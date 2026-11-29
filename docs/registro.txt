@@ -1,12 +1,12 @@
-Corrida: 2026-11-29 01:48 AM (hora RD)
+Corrida: 2026-11-29 02:48 AM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://www.presidencia.gob.do/en
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Policía Nacional de la República Dominicana: texto leído 0 letras -> https://www.policianacional.gob.do/policia-nacional-informa-avances-en-investigacion-por-fallecimiento-de-melisa-medina-espera-resultados-de-patologia-forense/
-No se pudo leer el artículo; no se publica para no salir corta: Policía Nacional informa avances en investigación por fallecimiento de Melisa Medina; espera resultados de Patología Forense – Inicio
-[República Dominicana] Banco Central de la República Dominicana: texto leído 0 letras -> https://cdn.bancentral.gov.do/documents/cuentas-abandonadas/documents/Bancotui.xlsx?v=1795737600162
-No se pudo leer el artículo; no se publica para no salir corta: Sheet1 - Banco Central de la República Dominicana
+[República Dominicana] Ministerio de Educación de la República Dominicana: texto leído 4016 letras -> https://www.ministeriodeeducacion.gob.do/comunicaciones/paginas/ministerio-de-educacion-promueve-la-crianza-positiva-en-el-cierre-del-mes-de-la-familia
+Fuente oficial encontrada: Ministerio de Educación de la República Dominicana 
+Revisión: corregida (quité "la importancia de" y frases de relleno; ajusté "de la jornada" a "del encuentro" donde aplicaba; el re
+[República Dominicana] DIRECCION DE EPIDEMIOLOGIA: texto leído 185 letras -> https://central.epidemiologia.gob.do/
+No se pudo leer el artículo; no se publica para no salir corta: - DIRECCION DE EPIDEMIOLOGIA
 [República Dominicana] De Último Minuto: texto leído 2546 letras -> https://deultimominuto.com/estilo/guasapotv-reconocido-trayectoria/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Premio Crecer reconoce a Guasapo TV por su trayectoria como comunicador y reportero
 [República Dominicana] De Último Minuto: texto leído 1597 letras -> https://deultimominuto.com/internacionales/40-replicas-california-terremoto/
@@ -17,21 +17,20 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Designarían n
 [República Dominicana] Clarin.com: texto leído 7000 letras -> https://www.clarin.com/astrologia/horoscopo-hoy-domingo-29-noviembre-predicciones-salud-amor-dinero_0_FfYNN0E0iz.html
 [República Dominicana] El Comercio Perú: texto leído 2784 letras -> https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-domingo-29-de-noviembre-lee-aqui-las-predicciones-para-tu-signo-zodiacal-noticia/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Zodiaco: horóscopo del domingo 29 de noviembre de 2026
-[República Dominicana] Noticias SIN: texto leído 2795 letras -> https://noticiassin.com/pais/nacional/2026/11/28/sepultan-a-ovanny-quezada-y-su-hijo-evans-sin-velatorio-en-cristo-rey-2178673/
-Revisión: corregida (ajusté "cabo" a "corporal" en el inglés sin cambiar nada más; el resto coincide con las fuentes: nombres, eda
-[República Dominicana] Noticias SIN: texto leído 4122 letras -> https://noticiassin.com/mundo/america/2026/11/28/almagro-insiste-la-integridad-electoral-en-ecuador-sigue-afectada-2178866/
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[República Dominicana] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/noticias/america-latina/article318296141.html
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Las versiones que me pasaste están truncadas (la Versión 1 se corta a mitad de frase y la Versión 2 solo trae el titular y la des')
+[República Dominicana] CDN: texto leído 2278 letras -> https://cdn.com.do/nacionales/desmantelan-cultivo-de-3750-plantas-de-marihuana-en-ocoa/?amp=1
+Revisión: corregida (cifra de inglés "3,750" en KEYS_EN estaba truncada a ",750"; "150 hombres" en español ajustado a "más de 150 
+[República Dominicana] CDN: texto leído 3552 letras -> https://cdn.com.do/nacionales/regional-15-del-minerd-gana-bronce-por-segundo-ano-consecutivo/
+Revisión: corregida (eliminé "con este resultado" y la frase de "Según explicó"... en realidad, ajusté: quité "Con este resultado"
 [Dominicanos en EE.UU.] NHC (.gov): texto leído 3470 letras -> https://www.nhc.noaa.gov/gtwo.php
-Fuente oficial encontrada: NHC (.gov) 
+[Dominicanos en EE.UU.] National Weather Service (.gov): texto leído 652 letras -> https://www.weather.gov/erh/ghwo?wfo=tbw
+Fuente oficial encontrada: NHC (.gov), National Weather Service (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Graphical Tropical Weather Outlook
 [Dominicanos en EE.UU.] NOAA (.gov): texto leído 7000 letras -> https://www.ndbc.noaa.gov/data/Forecasts/FZUS52.KKEY.html
 Fuente oficial encontrada: NOAA (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): National Weather Service Marine Forecast FZUS52 KKEY
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con los datos que me pasaste. Solo hay una versión, y es un pronóstico marino técnico de la NOAA (National Weather Service, Key West) para aguas costeras')
 [Dominicanos en EE.UU.] NOAA (.gov): texto leído 7000 letras -> https://www.ndbc.noaa.gov/data/Forecasts/FZCA52.TJSJ.html
 Fuente oficial encontrada: NOAA (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es un pronóstico marino automatizado del Servicio Nacional de Meteorología de EE.UU. (NOAA/NWS), no una noticia. Solo contiene condiciones del mar y del viento, sin he')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir esta noticia con la información que me has dado. El único texto disponible es un pronóstico marino de la NOAA (National Weather Service, San Juan) que describe vientos del este de 10')
 Fuente no confiable, se salta: primicias.net
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 3326 letras -> https://eldia.com.do/organizaciones-rechazan-presunta-intromision-de-embajadora-de-ee-uu-en-asuntos-dominicanos/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Organizaciones rechazan presunta intromisión de embajadora de EE. UU. en asuntos dominicanos
@@ -41,7 +40,6 @@ Fuente no confiable, se salta: proceso.com.do
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: rccnoticias.com.do
 Fuente no confiable, se salta: elviajero.com.do
-Fuente no confiable, se salta: lanaciondominicana.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
@@ -50,40 +48,29 @@ Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: ultimasnoticias.com.do
 [Internacionales] The White House (.gov): texto leído 4612 letras -> https://www.whitehouse.gov/videos/page/2/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene una noticia concreta que pueda redactar. Es la página de videos de la Casa Blanca (whitehouse.gov): un menú de navegación, una lista de títulos de v')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. La única versión que me compartiste es la página de videos de whitehouse.gov (una portada con menús, listas de videos y botones), y no contiene ningún h')
 [Internacionales] The White House (.gov): texto leído 3543 letras -> https://www.whitehouse.gov/videos/gavin-newsom-wants-to-champion-serial-killers/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión solo contiene el menú de navegación, enlaces y el título de un video de la Casa Blanca ("Gavin Newsom Wants to Champion Serial Killers", fechado 28 de noviembre de 2026), sin el contenido')
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente es una página de navegación de The White House (.gov) con menús, enlaces y un video titulado "Gavin Newsom Wants to Champion Serial Killers", fechado el 28 de noviembre de 2026. El texto n')
 [Internacionales] City of Opa-Locka, FL (.gov): texto leído 796 letras -> https://www.opalockafl.gov/facilities/facility/details/Sherbondy-Village-Community-Center-1
 Fuente oficial encontrada: City of Opa-Locka, FL (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Facilities • Sherbondy Village Community Center
-Fuente no confiable, se salta: cuballama.com
-[Famosos] Diario Libre: texto leído 1495 letras -> https://www.diariolibre.com/actualidad/sucesos/2026/11/28/ciudadano-haitiano-detenido-en-la-pina-por-muerte-en-su-pais/3734552
-Cambiada de sección: Famosos -> República Dominicana: Detienen en República Dominicana a haitiano vinculado con la muerte de una persona en su país
-Revisión: corregida (corregido el título: el arresto fue en La Piña, Villa Los Almácigos, no en "Santiago Rodríguez" como ciudad; 
-Fuente no confiable, se salta: lanaciondominicana.com
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 Es opinión o editorial, se salta: Stephany Ortega: una nominación que nos retrata
+Fuente no confiable, se salta: lanaciondominicana.com
 Fuente no confiable, se salta: bavarodigital.net
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: teleuniversotv.com
 Fuente no confiable, se salta: tiempo.hn
+[Famosos] MARCA: texto leído 5952 letras -> https://www.marca.com/futbol/mundial-sub-17/2026/11/29/hazana-acento-espanol-juego-espana-enfada-mi-madre-juego-dominicana-mi-padre.html
+Cambiada de sección: Famosos -> Deportes: Una hazaña con acento español: "Si juego con España, se enfada mi madre; si juego con Dominicana, mi padre"
+Revisión: corregida (eliminé la frase "Según MARCA" repetida en el lead y la atribución que pertenecía al texto cortado; corregí "
 Fuente no confiable, se salta: 21noticias.com
-[Famosos] Acento: texto leído 1480 letras -> https://acento.com.do/actualidad/intrant-fiscaliza-a-artista-urbano-linse-way-por-detener-vehiculos-en-el-puente-de-la-17-para-grabar-video-musical-9798386.html
-Cambiada de sección: Famosos -> República Dominicana: INTRANT fiscaliza a artista urbano Linse Way por detener vehículos en el puente de la 17 para grabar video musical
-Revisión: corregida (corregido "fiscalizó" a "fined" en inglés por precisión: INTRANT fiscalizó, no necesariamente multó; el nombr
 [Famosos] Acento: texto leído 2684 letras -> https://acento.com.do/cultura/casa-del-cordon-celebra-su-segundo-aniversario-con-mas-de-120-mil-visitantes-desde-su-apertura-9798366.html
 Cambiada de sección: Famosos -> República Dominicana: Casa del Cordón celebra su segundo aniversario con más de 120 mil visitantes desde su apertura
-Rechazada por la revisión: Casa del Cordón celebra su segundo aniversario con más de 120 mil visitantes desde su apertura -> cifras que no aparecen en las fuentes: 120000, 258
+Rechazada por la revisión: Casa del Cordón celebra su segundo aniversario con más de 120 mil visitantes desde su apertura -> cifras que no aparecen en las fuentes: 120000
 Fuente no confiable, se salta: bavarodigital.net
-Fuente no confiable, se salta: lavozarizona.com
-Fuente no confiable, se salta: elnorte.com
-Fuente no confiable, se salta: laverdad.com.mx
-Fuente no confiable, se salta: palomaynacho.com
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: radioformula.com.mx
-Fuente no confiable, se salta: esbarrio.com
-Fuente no confiable, se salta: ahoramismo.com
+Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: eldia.com
 [Famosos] RTVE.es: texto leído 4492 letras -> https://amp.rtve.es/play/noticias/20261128/nicole-kidman-tom-cruise-divorcio-carrera-hollywood/17330274.shtml
 [Famosos] RTVE.es: texto leído 4754 letras -> https://www.rtve.es/play/noticias/20261128/nicole-kidman-tom-cruise-divorcio-carrera-hollywood/17330274.shtml
@@ -91,54 +78,64 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Nicole Kidman 
 Fuente no confiable, se salta: nacionflix.com
 Fuente no confiable, se salta: reporteindigo.com
 Fuente no confiable, se salta: radiomitre.cienradios.com
-Fuente no confiable, se salta: vietnam.vn
 Fuente no confiable, se salta: imagenradio.com.mx
 Fuente no confiable, se salta: escribiendocine.com
+Fuente no confiable, se salta: nacionflix.com
 Fuente no confiable, se salta: facebook.com
-[Famosos] El Tiempo: texto leído 7000 letras -> https://www.eltiempo.com/cultura/musica-y-libros/la-costa-les-dio-a-mis-canciones-un-calor-unico-aria-vega-3604852
-Revisión: corregida (eliminé "según el medio El Tiempo" del primer párrafo que sobraba y ajusté "Latin Grammy" a "Latin Grammy a m
+Fuente no confiable, se salta: lasemanadelsur.com
+Fuente no confiable, se salta: newsinamerica.com
+Fuente no confiable, se salta: 21noticias.com
+Fuente no confiable, se salta: elmostrador.cl
+Fuente no confiable, se salta: prensaocesa.prowly.com
+Fuente no confiable, se salta: elperiodiquito.com
+Fuente no confiable, se salta: ellitoral.com
+[Famosos] HOLA: texto leído 3569 letras -> https://www.hola.com/actualidad/20261128937791/pocholo-martinez-bordiu-deja-a-todos-con-la-boca-abierta-tras-ser-pillado-en-plena-calle-vendiendo-sus-bolsos-de-lujo-valorados-en-mas-de-500-euros/
+Revisión: corregida (quité "de su propia marca" y la atribución de que la marca es suya, pues las fuentes dicen que vende sus dise
+[Famosos] HOLA: texto leído 5420 letras -> https://www.hola.com/horoscopo/escorpio/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Escorpio hoy: predicción y características del signo
 [Deportes] Lidom: texto leído 3720 letras -> https://lidom.com/lidom/duelo-de-invictos-abreu-y-peralta-sobresale-en-la-jornada-sabatina-101809.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Duelo de invictos Abreu y Peralta sobresale en la jornada sabatina
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/amp/news/gran-noche-de-leo-german-y-venados-vence-a-charros-en-la-lmp.html
-Revisión: corregida (Leo Germán es mexicano según las fuentes? No: las fuentes no indican nacionalidad, así que quité "dominicano"
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/amp/news/tigres-vienen-de-atras-para-vencer-a-tiburones-en-la-lvbp.html
-Revisión: corregida (corregí "4-2" a "4-2" en inglés sin cambio de sentido... ver detalle abajo; eliminé "En definitiva"-type rell
-Fuente no confiable, se salta: revistamercado.do
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/internacionales/nueva-york-celebra-desfile-de-accion-de-gracias-tras-aplazamiento-por-clima/
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Precios y combustibles] El Nuevo Herald: texto leído 0 letras -> https://amp.elnuevoherald.com/noticias/estados-unidos/article318293712.html
-[Precios y combustibles] ABC: texto leído 615 letras -> https://www.abc.es/sociedad/nueva-york-retoma-desfile-accion-gracias-tras-20261128190917-nt.html
-Cambiada de sección: Precios y combustibles -> Internacionales: Nueva York celebra desfile de Acción de Gracias tras aplazamiento por clima
-Revisión: corregida (se quitó la frase "Según informó EFE" para no atribuir a EFE lo que no dijo; se corrigió "dos días" a "dos dí
+[Deportes] MLB.com: texto leído 5873 letras -> https://www.mlb.com/es/amp/news/jonron-de-arroyo-da-triunfo-a-leones-sobre-criollos-en-lbprc.html
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí el inning del jonrón de Arroyo de quinto a cuarto según la fuente —la fuen
+Revisión: corregida (corregí el inning del jonrón de Arroyo de quinto a cuarto según la fuente —la fuente dice que Arroyo conectó 
+[Deportes] MLB.com: texto leído 6989 letras -> https://www.mlb.com/news/best-2026-performance-from-each-mlb-team
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. El texto que me pasaste es un artículo de MLB.com sobre el desempeño de los equipos de Grandes Ligas, y el formato que pides (un ')
+[Deportes] MLB.com: texto leído 2615 letras -> https://www.mlb.com/news/alex-vesia-mets-contract
+Revisión: corregida (eliminé "según varias fuentes" y dejé "según múltiples fuentes" tal como en la fuente; corregí "dynastic"→ no
+[Precios y combustibles] AlMomento.net: texto leído 1400 letras -> https://almomento.net/pld-denuncia-plan-del-gobierno-para-desplazar-a-productores/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): PLD denuncia plan del Gobierno para desplazar a productores
+[Precios y combustibles] Infobae: texto leído 4221 letras -> https://www.infobae.com/nicaragua/2026/11/28/el-adelanto-salarial-y-la-campana-navidena-del-regimen-de-ortega-entre-la-dadiva-politica-y-el-silencio-de-los-derechos-en-nicaragua/
+Cambiada de sección: Precios y combustibles -> Internacionales: El adelanto salarial y la campaña navideña del régimen de Ortega, entre la dádiva política y el silencio de los derechos en Nicaragua
+Rechazada por la revisión: El adelanto salarial y la campaña navideña del régimen de Ortega, entre la dádiva política y el silencio de los derechos en Nicaragua -> cifras que no aparecen en las fuentes: 21000
 Fuente no confiable, se salta: vigilanteinformativo.com
 Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: vive.click
+Fuente no confiable, se salta: revistamercado.do
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/ooe-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es únicamente la página de navegación de Nintendo (menús, enlaces de tienda y soporte) con el título "Ooe for Nintendo Switch". No contiene una noticia concreta, ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de un sitio de Nintendo (menús de navegación, enlaces de tienda y soporte), no una noticia concreta. Solo contiene el título "Ooe for Nintendo Switch" y una de')
 [Videojuegos] Nintendo: texto leído 1551 letras -> https://www.nintendo.com/us/store/products/18-in-1-cozy-games-mega-collection-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 18 in 1 Cozy Games Mega Collection
 [Videojuegos] Nintendo: texto leído 3144 letras -> https://www.nintendo.com/us/store/products/nba-2k27-vice-city-edition-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia porque la única fuente disponible es una página de producto de Nintendo, que es publicidad y no una noticia con hechos verificables. Según las reglas de Al Día RD, en es')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA 2K27 Vice City Edition
 [Videojuegos] Nintendo: texto leído 964 letras -> https://www.nintendo.com/us/store/products/little-genius-spot-the-difference-expansion-pack-4-70050000084253-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Little Genius: Spot the Difference Expansion Pack #4
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/legend-of-hand-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Legend of Hand for Nintendo Switch
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo hay una noticia concreta en el texto proporcionado. Lo que aparece es la página de navegación de Nintendo, con menús, enlaces a tiendas, soporte y categorías de personajes, además de')
 [Videojuegos] Nintendo: texto leído 1704 letras -> https://www.nintendo.com/us/store/products/yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2/
 [Videojuegos] PlayStation: texto leído 2581 letras -> https://store.playstation.com/en-bg/concept/10021243
 Fuente oficial encontrada: Nintendo, PlayStation 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Videojuegos] Pokemon.com: texto leído 1334 letras -> https://community.pokemon.com/en-us/discussion/27071/mega-lopunny-ex-vs-crustle
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLas dos versiones corresponden a fichas de producto de tiendas de videojuegos (Nintendo y PlayStation) sobre un juego en venta, con lenguaje promocional y sin un hecho noticioso concret')
+[Videojuegos] Pokemon.com: texto leído 1520 letras -> https://community.pokemon.com/en-us/discussion/27071/mega-lopunny-ex-vs-crustle
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Mega Lopunny EX vs Crustle
 [Videojuegos] Nintendo: texto leído 865 letras -> https://www.nintendo.com/es-pe/store/products/character-pass-vol-1-purchase-bonus-70050000084699-switch-2/
@@ -153,17 +150,20 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Pinball FX - W
 [Videojuegos] Nintendo: texto leído 978 letras -> https://www.nintendo.com/es-ar/store/products/little-genius-spot-the-difference-expansion-pack-2-70050000084251-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Little Genius: Spot the Difference Expansion Pack #2
-[Videojuegos] Nintendo: texto leído 2122 letras -> https://www.nintendo.com/es-cl/store/products/spellwire-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Spellwire para Nintendo Switch - Sitio Oficial de Nintendo para Chile
 [Videojuegos] Nintendo: texto leído 973 letras -> https://www.nintendo.com/es-co/store/products/additional-skin-white-slime-bodysuit-zeta-70050000084712-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aspecto adicional "Traje de slime (Blanco) (Zeta)"
 [Videojuegos] Nintendo: texto leído 924 letras -> https://www.nintendo.com/es-co/store/products/gt-racing-pro-expansion-pack-4-70050000084267-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): GT Racing Pro Expansion Pack #4
+[Videojuegos] Nintendo: texto leído 3634 letras -> https://www.nintendo.com/es-ar/store/products/nba-2k27-vice-city-edition-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA 2K27 Edición Vice City
+[Videojuegos] Nintendo: texto leído 2057 letras -> https://www.nintendo.com/es-pe/store/products/ecchi-crush-business-edition-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ecchi Crush: Business Edition
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 24 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 94 · ya cubiertas: 24 · no confiables: 47 · opinión: 1 · con texto leído: 41 · sin texto: 5 · medios juntados: 2 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 22 · cambiadas de sección: 4 · largas: 7 · ocultas (cortas): 2
+8 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 105 · ya cubiertas: 31 · no confiables: 45 · opinión: 1 · con texto leído: 46 · sin texto: 1 · medios juntados: 0 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 8 · descartadas por la IA: 24 · cambiadas de sección: 3 · largas: 7 · ocultas (cortas): 1
