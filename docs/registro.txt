@@ -1,10 +1,13 @@
-Corrida: 2026-11-29 06:48 AM (hora RD)
+Corrida: 2026-11-29 07:48 AM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://www.presidencia.gob.do/en
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
 [República Dominicana] Municipalidad En Tus Manos: texto leído 3239 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-loma-de-cabrera/
 Fuente oficial encontrada: Municipalidad En Tus Manos 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ayuntamiento de Loma De Cabrera
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar la noticia con este material porque la única versión disponible es una ficha oficial de transparencia del Ayuntamiento de Loma de Cabrera, y no contiene un hecho noticioso concreto (')
+[República Dominicana] Dirección Nacional de Control de Drogas: texto leído 1850 letras -> https://dncd.gob.do/noticias/capturan-a-alias-el-temible-john-vinculado-al-decomiso-de-237-paquetes-de-cocaina-en-pedro-brand/
+Fuente oficial encontrada: Dirección Nacional de Control de Drogas 
+Rechazada por la revisión: Dirección Nacional de Control de Drogas -> cifras que no aparecen en las fuentes: 243
 [República Dominicana] De Último Minuto: texto leído 5192 letras -> https://deultimominuto.com/estilo/efemerides/efemerides-29-noviembre/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Efemérides del 29 de noviembre: acontecimientos históricos, nacimientos y fallecimientos
 [República Dominicana] De Último Minuto: texto leído 2546 letras -> https://deultimominuto.com/estilo/guasapotv-reconocido-trayectoria/
@@ -15,23 +18,22 @@ No encaja en ninguna sección, se salta: Al menos 40 réplicas estremecen el sur
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Designarían nuevo comandante policial en Hato Mayor
 [República Dominicana] De Último Minuto: texto leído 6465 letras -> https://deultimominuto.com/estilo/horoscopo-de-hoy/horoscopo-29-noviembre-2026/
 [República Dominicana] Clarín: texto leído 7000 letras -> https://www.clarin.com/astrologia/horoscopo-hoy-domingo-29-noviembre-predicciones-salud-amor-dinero_0_FfYNN0E0iz.html
-[República Dominicana] El Comercio Perú: texto leído 2784 letras -> https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-domingo-29-de-noviembre-lee-aqui-las-predicciones-para-tu-signo-zodiacal-noticia/
+[República Dominicana] ABC: texto leído 3609 letras -> https://www.abc.es/recreo/horoscopo-domingo-29-noviembre-2026-nsv-20261129230007-nt.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Zodiaco: horóscopo del domingo 29 de noviembre de 2026
-[República Dominicana] Acento: texto leído 5762 letras -> https://acento.com.do/actualidad/los-riesgos-de-la-busqueda-de-belleza-9798704.html
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. El texto que me pasaste es una columna de opinión, no una nota informativa. Su tono es valorativo ("valioso informe", "acertadamente", "lectura esencial") y ')
-[República Dominicana] Acento: texto leído 4948 letras -> https://acento.com.do/cultura/los-relatos-de-ernesto-lozano-9797695.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los relatos de Ernesto Lozano
-[Dominicanos en EE.UU.] National Hurricane Center (.gov): texto leído 3470 letras -> https://www.nhc.noaa.gov/gtwo.php
-[Dominicanos en EE.UU.] National Weather Service (.gov): texto leído 652 letras -> https://www.weather.gov/erh/ghwo?wfo=tbw
+[República Dominicana] N Digital: texto leído 5228 letras -> https://n.com.do/2026/11/28/de-harry-potter-a-emily-in-paris-un-diciembre-lleno-de-series-en-las-plataformas-digitales/
+[República Dominicana] Listín Diario: texto leído 5500 letras -> https://listindiario.com/las-mundiales/20261128/harry-potter-salta-tele-diciembre-acaba-emily-in-paris_931827.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): De «Harry Potter» a «Emily in Paris»: un diciembre lleno de series en las plataformas digitales
+[Dominicanos en EE.UU.] National Hurricane Center (.gov): texto leído 3494 letras -> https://www.nhc.noaa.gov/gtwo.php
+[Dominicanos en EE.UU.] National Weather Service (.gov): texto leído 652 letras -> https://www.weather.gov/erh/ghwo?wfo=phi
 Fuente oficial encontrada: National Hurricane Center (.gov), National Weather Service (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Graphical Tropical Weather Outlook
 [Dominicanos en EE.UU.] NOAA (.gov): texto leído 7000 letras -> https://www.ndbc.noaa.gov/data/Forecasts/FZUS52.KKEY.html
 Fuente oficial encontrada: NOAA (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): National Weather Service Marine Forecast FZUS52 KKEY
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es un pronóstico marino técnico del Servicio Meteorológico Nacional de EE.UU. (NOAA) para los Cayos de la Florida, sin noticia concreta, y la única versión disponible no cont')
 [Dominicanos en EE.UU.] NOAA (.gov): texto leído 7000 letras -> https://www.ndbc.noaa.gov/data/Forecasts/FZCA52.TJSJ.html
 Fuente oficial encontrada: NOAA (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Rechazo confiable: sí/no no aplica. Este texto es un pronóstico marítimo automático del Servicio Nacional de Meteorología (NOAA/NWS San Juan), no una noticia con hechos ocurridos, sino una previsión d')
-Fuente no confiable, se salta: ultimasnoticias.com.do
+La IA la descartó (no es noticia, rumor, opinión o publicidad): National Weather Service Marine Forecast FZCA52 TJSJ
+Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: rccnoticias.com.do
 Fuente no confiable, se salta: proceso.com.do
@@ -46,17 +48,17 @@ Fuente no confiable, se salta: masvip.com.do
 [Dominicanos en EE.UU.] Clarin.com: texto leído 2548 letras -> https://www.clarin.com/informacion-general/clima-hoy-caracas-venezuela-pronostico-tiempo-domingo-29-noviembre-2026_0_TqoAUPvFsN.html
 [Dominicanos en EE.UU.] Página|12: texto leído 3352 letras -> https://www.pagina12.com.ar/2026/11/29/clima-en-buenos-aires-el-pronostico-del-tiempo-para-este-domingo-29-de-noviembre/
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+Fuente no confiable, se salta: ultimasnoticias.com.do
 [Internacionales] The White House (.gov): texto leído 4612 letras -> https://www.whitehouse.gov/videos/page/2/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero la única versión que me pasaste es una página de videos de la Casa Blanca (whitehouse.gov) con menús, enlaces y listados de videos, sin ninguna noticia concreta que redactar. Además, e')
-[Internacionales] The White House (.gov): texto leído 247 letras -> https://www.whitehouse.gov/biastips
-No se pudo leer el artículo; no se publica para no salir corta: - The White House (.gov)
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. La única versión que me pasaste es la página de videos de la Casa Blanca (whitehouse.gov), una lista de títulos y descripciones de videos con fechas de ')
 [Internacionales] The White House (.gov): texto leído 3543 letras -> https://www.whitehouse.gov/videos/gavin-newsom-wants-to-champion-serial-killers/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia a partir del material que me pasaste. La única versión disponible es una página del sitio oficial de la Casa Blanca cuyo contenido visible es, en su mayoría, ')
+Error IA: ValueError('respuesta sin el formato esperado: Solo recibí una versión de la noticia, y el texto que pegaste es, en su mayor parte, el menú y la navegación de la página de la Casa Blanca. El único contenido que aporta algo es un titular ("Gavin Ne')
+[Internacionales] City of Opa-Locka, FL (.gov): texto leído 796 letras -> https://www.opalockafl.gov/facilities/facility/details/Sherbondy-Village-Community-Center-1
+Fuente oficial encontrada: City of Opa-Locka, FL (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Facilities • Sherbondy Village Community Center
 Fuente no confiable, se salta: cuballama.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-Es opinión o editorial, se salta: Stephany Ortega: una nominación que nos retrata
 Fuente no confiable, se salta: lanaciondominicana.com
 Fuente no confiable, se salta: bavarodigital.net
 Fuente no confiable, se salta: cibercuba.com
@@ -66,23 +68,20 @@ Fuente no confiable, se salta: 21noticias.com
 Cambiada de sección: Famosos -> República Dominicana: Casa del Cordón celebra su segundo aniversario con más de 120 mil visitantes desde su apertura
 Rechazada por la revisión: Casa del Cordón celebra su segundo aniversario con más de 120 mil visitantes desde su apertura -> cifras que no aparecen en las fuentes: 120000, 159
 Fuente no confiable, se salta: bavarodigital.net
-[Famosos] Infobae: texto leído 3828 letras -> https://www.infobae.com/teleshow/2026/11/28/murio-a-los-66-anos-javier-lozano-historico-periodista-de-tn-y-el-trece/
-Cambiada de sección: Famosos -> Internacionales: Murió a los 66 años Javier Lozano, histórico periodista de TN y El Trece
-Revisión: corregida (se corrigió "Canal 13" por "eltrece" donde correspondía al nombre de la señal en el texto original; se cambió
-[Famosos] Infobae: texto leído 3538 letras -> https://www.infobae.com/teleshow/2026/11/28/el-desgarrador-adios-de-sergio-lapegue-y-bochi-a-javier-lozano-te-elegimos-padrino-de-nuestro-hijo/
-Revisión: corregida (Fuente: el mensaje de Lapegüe está en redes sociales y Infobae lo reproduce, no es una entrevista; se quitó "
-[Famosos] Infobae: texto leído 3929 letras -> https://www.infobae.com/teleshow/2026/11/28/martin-ortega-hablo-a-poco-mas-de-un-ano-de-su-internacion-despues-de-tanta-oscuridad-poder-decir-estoy-sano/
-Revisión: corregida (fechas: la fuente dice "mayo del 2025" para la internación y "durante un años" de permanencia; el borrador de
-[Deportes] Lidom: texto leído 3720 letras -> https://lidom.com/lidom/duelo-de-invictos-abreu-y-peralta-sobresale-en-la-jornada-sabatina-101809.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Duelo de invictos Abreu y Peralta sobresale en la jornada sabatina
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/los-ultimos-rumores-y-noticias-del-receso-de-temporada-2026-27
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los últimos rumores y noticias del receso de temporada 2026-27
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Keeping track of all the moves you might have missed over the holiday
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/mlb-free-agency-questions-entering-december-2026
-Revisión: corregida (corregí "Los Mets también anunciaron" a "Los Mets también hicieron movimientos" no; en realidad cambié: "Segú
-[Deportes] MLB.com: texto leído 4339 letras -> https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28
-Revisión: corregida (corregí "Los Padres, equipo que lo tenía" → los Padres eran el equipo incumbente según fuente, pero el borrad
+[Famosos] Univision: texto leído 1968 letras -> https://www.univision.com/horoscopos/capricornio-horoscopo-del-domingo-29-de-noviembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Capricornio, horóscopo del domingo 29 de noviembre de 2026: elige desde el corazón hoy
+[Famosos] Univision: texto leído 1972 letras -> https://www.univision.com/horoscopos/virgo-horoscopo-del-domingo-29-de-noviembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Virgo, horóscopo del domingo 29 de noviembre de 2026: establece límites para tu paz
+[Famosos] Univision: texto leído 2027 letras -> https://www.univision.com/horoscopos/libra-horoscopo-del-domingo-29-de-noviembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Libra, horóscopo del domingo 29 de noviembre de 2026: construye un refugio de paz
+[Famosos] Univision: texto leído 2044 letras -> https://www.univision.com/horoscopos/leo-horoscopo-del-domingo-29-de-noviembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Leo, horóscopo del domingo 29 de noviembre de 2026: fortalece tu mente antes de dormir
+[Famosos] Univision: texto leído 2170 letras -> https://www.univision.com/horoscopos/aries-horoscopo-del-domingo-29-de-noviembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Aries, horóscopo del domingo 29 de noviembre de 2026: inviértete, transforma e inspira ahora
+[Deportes] Lidom: texto leído 2452 letras -> https://lidom.com/toros-del-este/simon-y-alcantara-impulsan-triunfo-3-2-de-toros-sobre-estrellas-101871.html
+Revisión: corregida (eliminé "Es apenas la segunda vez"→ conservado; corregí "Es apenas la segunda ocasión"; quité la mención de q
+[Deportes] Lidom: texto leído 2782 letras -> https://lidom.com/aguilas-cibaenas/adael-amador-decide-con-sencillo-101855.html
+Revisión: corregida (corregí "Rayn Ritter" a "Ryan Ritter" según fuente —aunque la fuente aparece como "Rayn" en un lugar, la vers
 Fuente no confiable, se salta: latinoamerica21.com
 [Precios y combustibles] Infobae: texto leído 4221 letras -> https://www.infobae.com/nicaragua/2026/11/28/el-adelanto-salarial-y-la-campana-navidena-del-regimen-de-ortega-entre-la-dadiva-politica-y-el-silencio-de-los-derechos-en-nicaragua/
 Cambiada de sección: Precios y combustibles -> Internacionales: El adelanto salarial y la campaña navideña del régimen de Ortega, entre la dádiva política y el silencio de los derechos en Nicaragua
@@ -93,46 +92,52 @@ Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: primicias.net
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: vive.click
-Fuente no confiable, se salta: revistamercado.do
+[Precios y combustibles] AlMomento.net: texto leído 2624 letras -> https://almomento.net/economista-pide-prudencia-con-los-subsidios-a-los-combustibles/
+Revisión: corregida (se ajustó "agreed/backed" a "backed" más preciso para el llamado; se eliminó "En su opinión" redundante y se 
+[Videojuegos] Nintendo: texto leído 3087 letras -> https://www.nintendo.com/en-ca/store/products/royal-secret-love-a-crown-between-us-girls-switch/
+Fuente oficial encontrada: Nintendo 
+Error IA: ValueError('respuesta sin el formato esperado: Esta noticia no es publicable como nota informativa, así que no voy a redactarla. El texto que me pasaste es la ficha de venta de un videojuego para adultos: una novela visual con contenido sexual exp')
 [Videojuegos] Nintendo: texto leído 3144 letras -> https://www.nintendo.com/us/store/products/nba-2k27-vice-city-edition-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA 2K27 Vice City Edition
 [Videojuegos] Nintendo: texto leído 964 letras -> https://www.nintendo.com/us/store/products/little-genius-spot-the-difference-expansion-pack-4-70050000084253-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Little Genius: Spot the Difference Expansion Pack #4
-[Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/legend-of-hand-switch/
+[Videojuegos] Nintendo: texto leído 792 letras -> https://www.nintendo.com/en-ca/store/products/gt-racing-pro-expansion-pack-2-70050000084265-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es únicamente la página de navegación del sitio oficial de Nintendo, con menús, enlaces y accesos de tienda y soporte. No contiene una noticia concreta, por lo qu')
-[Videojuegos] Nintendo: texto leído 1704 letras -> https://www.nintendo.com/us/store/products/yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2/
-[Videojuegos] PlayStation: texto leído 2581 letras -> https://store.playstation.com/en-bg/concept/10021243
-Fuente oficial encontrada: Nintendo, PlayStation 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Yooka-Laylee and the Impossible Lair: Definitive Edition
+La IA la descartó (no es noticia, rumor, opinión o publicidad): GT Racing Pro Expansion Pack #2
+[Videojuegos] Nintendo: texto leído 2311 letras -> https://ec.nintendo.com/AU/en/aocs/70050000084818
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Videojuegos] PlayStation: texto leído 0 letras -> https://store.playstation.com/en-gb/product/EP8909-PPSA25758_00-PUNISHED00000000
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Monster Train 2: The Punished DLC
 [Videojuegos] Pokemon.com: texto leído 1520 letras -> https://community.pokemon.com/en-us/discussion/27071/mega-lopunny-ex-vs-crustle
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Mega Lopunny EX vs Crustle
 [Videojuegos] Pokemon.com: texto leído 1797 letras -> https://community.pokemon.com/en-us/discussion/27088/anybody-else-tired-of-the-champions-meta
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Anybody else tired of the Champions Meta?
-[Videojuegos] Nintendo: texto leído 2057 letras -> https://www.nintendo.com/es-co/store/products/ecchi-crush-business-edition-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ecchi Crush: Business Edition
 [Videojuegos] Nintendo: texto leído 865 letras -> https://www.nintendo.com/es-pe/store/products/character-pass-vol-1-purchase-bonus-70050000084699-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Bonificación por comprar el Pase de personajes Vol. 1
-[Videojuegos] Nintendo: texto leído 973 letras -> https://www.nintendo.com/es-co/store/products/additional-skin-white-slime-bodysuit-zeta-70050000084712-switch-2/
+[Videojuegos] Nintendo: texto leído 1841 letras -> https://www.nintendo.com/es-pe/store/products/character-pass-vol-1-70070000041971-switch-2/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Aspecto adicional "Traje de slime (Blanco) (Zeta)"
-[Videojuegos] Nintendo: texto leído 924 letras -> https://www.nintendo.com/es-co/store/products/gt-racing-pro-expansion-pack-4-70050000084267-switch/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pase de personajes Vol. 1
+[Videojuegos] Nintendo: texto leído 1401 letras -> https://www.nintendo.com/es-mx/store/products/pinball-fx-williams-pinball-volume-11-70050000083632-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): GT Racing Pro Expansion Pack #4
-[Videojuegos] Nintendo: texto leído 976 letras -> https://www.nintendo.com/es-co/store/products/additional-skin-white-slime-bodysuit-delta-70050000084708-switch-2/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pinball FX - Williams™ Pinball Volume 11
+[Videojuegos] Nintendo: texto leído 978 letras -> https://www.nintendo.com/es-ar/store/products/little-genius-spot-the-difference-expansion-pack-2-70050000084251-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Little Genius: Spot the Difference Expansion Pack #2
+[Videojuegos] Nintendo: texto leído 2057 letras -> https://www.nintendo.com/es-pe/store/products/ecchi-crush-business-edition-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ecchi Crush: Business Edition
+[Videojuegos] Nintendo: texto leído 976 letras -> https://www.nintendo.com/es-pe/store/products/additional-skin-white-slime-bodysuit-delta-70050000084708-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aspecto adicional "Traje de slime (Blanco) (Delta)"
-Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
+Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 1.
 Marcadores: 24 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-6 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 88 · ya cubiertas: 26 · no confiables: 29 · opinión: 1 · con texto leído: 42 · sin texto: 1 · medios juntados: 0 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 23 · cambiadas de sección: 3 · largas: 5 · ocultas (cortas): 1
+3 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 63 · ya cubiertas: 24 · no confiables: 26 · opinión: 0 · con texto leído: 45 · sin texto: 1 · medios juntados: 0 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 27 · cambiadas de sección: 2 · largas: 3 · ocultas (cortas): 0
+Para Instagram (tendencia 4): Gobierno mantiene precios de gasolinas y gasoil; bajan avtur, kerosene y fuel oíl
