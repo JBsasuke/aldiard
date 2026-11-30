@@ -1,79 +1,55 @@
-Corrida: 2026-11-29 07:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 7')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 7000 letras -> https://presidencia.gob.do/noticias/mas-de-2750000-dominicanos-seran-favorecidos-con-el-bono-navideno-entregado-por-el
+Corrida: 2026-11-29 08:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 7000 letras -> https://www.presidencia.gob.do/noticias/mas-de-2750000-dominicanos-seran-favorecidos-con-el-bono-navideno-entregado-por-el
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 Rechazada por la revisión: Más de 2,750,000 dominicanos serán favorecidos con el Bono Navideño entregado por el presidente Luis Abinader desde este domingo -> cifras que no aparecen en las fuentes: 27, 470000
 [República Dominicana] Dirección Nacional de Control de Drogas: texto leído 1850 letras -> https://dncd.gob.do/noticias/capturan-a-alias-el-temible-john-vinculado-al-decomiso-de-237-paquetes-de-cocaina-en-pedro-brand/
 Fuente oficial encontrada: Dirección Nacional de Control de Drogas 
-Rechazada por la revisión: Dirección Nacional de Control de Drogas -> cifras que no aparecen en las fuentes: 243
+Revisión: corregida (se corrigió "de le ocuparon" no aplica al borrador; se ajustó "a dos miembros del Ejército" para mayor precis
 [República Dominicana] Banco Central de la República Dominicana: texto leído 1557 letras -> https://www.bancentral.gov.do/a/d/6729-valdez-albizu-recibe-la-visita-de-la-firma-estadounidense-de-banca-de-inversion-oppenheimer-investment-management
 [República Dominicana] Periódico elDinero: texto leído 3827 letras -> https://eldinero.com.do/390310/valdez-albizu-recibe-la-visita-de-la-firma-estadounidense-de-banca-de-inversion-oppenheimer-investment-management/
 [República Dominicana] El Nuevo Diario: texto leído 2542 letras -> https://elnuevodiario.com.do/valdez-albizu-recibe-a-representantes-de-oppenheimer-y-otros-inversionistas-internacionales/
 Fuente oficial encontrada: Banco Central de la República Dominicana | para completar: Periódico elDinero
-Rechazada por la revisión: Valdez Albizu recibe la visita de la firma estadounidense de banca de inversión, Oppenheimer Investment Management -> cifras que no aparecen en las fuentes: 122, 126, 152, 172, 507, 53
+Rechazada por la revisión: Valdez Albizu recibe la visita de la firma estadounidense de banca de inversión, Oppenheimer Investment Management -> cifras que no aparecen en las fuentes: 122, 126, 152, 172, 53
 [República Dominicana] DGII: texto leído 1128 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/procedencia-de-emisin-de-e31b01-vs-e32b02-cuando-el-pago-es-personal-y-el-solicitante-no-valida-representacin-del-rnc/6b0c279d0626c86dcede3cbc
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no es una noticia: es una consulta escrita por una empresa a la DGII sobre cómo emitir comprobantes fiscales (E31/B01 o E32/B02) cuando el cliente no completa su registro ni valida su rep')
-[República Dominicana] De Último Minuto: texto leído 1719 letras -> https://deultimominuto.com/entretenimiento/bulin-47-y-lemar-ponen/
-Cambiada de sección: República Dominicana -> Famosos: Bulin 47 y Lemar ponen a vibrar al público en el recibimiento de Melissa Núñez
-Revisión: corregida (se quitó "Miss Samaná finalist" del inglés que no coincidía con el orden del español; se corrigió "Miss Saman
-[República Dominicana] De Último Minuto: texto leído 1594 letras -> https://deultimominuto.com/nacionales/sena-niega-presiones/
-Revisión: corregida (quité "Lo dijo durante el programa de cierre de temporada" y "en el programa de cierre" no está verificado co
-[República Dominicana] De Último Minuto: texto leído 2803 letras -> https://deultimominuto.com/nacionales/abinader-felicita-a-feijoo/
-Cambiada de sección: República Dominicana -> Internacionales: Abinader felicita a Feijóo tras su victoria electoral en España
-Revisión: corregida (se ajustó "Sánchez" a "Sánchez" sin cambio; se quitó la atribución de la cifra de escaños a Infobae solo en e
-[República Dominicana] De Último Minuto: texto leído 4991 letras -> https://deultimominuto.com/nacionales/navidad-decorar-bienestar-8/
-[República Dominicana] Infobae: texto leído 3473 letras -> https://www.infobae.com/salud/2026/11/29/decorar-temprano-para-las-fiestas-puede-favorecer-el-bienestar-emocional/
-Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Decorar temprano para las fiestas puede favorecer el bienestar emocional
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "es importante"/"cabe" y similares; en la sección de redes sociales precis
-Revisión: corregida (eliminé "es importante"/"cabe" y similares; en la sección de redes sociales precisé que la recomendación fue 
-[República Dominicana] De Último Minuto: texto leído 4599 letras -> https://deultimominuto.com/internacionales/espana-feijoo-gana-elecciones/
-[República Dominicana] DW.com: texto leído 7000 letras -> https://www.dw.com/es/elecciones-en-espa%C3%B1a-pp-y-vox-obtendr%C3%ADan-la-mayor%C3%ADa-absoluta-tras-un-recuento-de-infarto-pr%C3%A1cticamente-concluido/live-80089302
-[República Dominicana] BBC: texto leído 7000 letras -> https://www.bbc.com/mundo/articles/cwgklzygd5gno
-Cambiada de sección: República Dominicana -> Internacionales: Feijóo gana las elecciones en España y suma mayoría absoluta con Vox
-Revisión: corregida (eliminé "Diario Libre" de la atribución de cifras porque no aparece en las fuentes, dejé solo El País; correg
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Procedencia de emisión de E31/B01 vs. E32/B02 cuando el pago es personal y el solicitante no valida representación del RNC
+[República Dominicana] De Último Minuto: texto leído 1943 letras -> https://deultimominuto.com/nacionales/ministerio-publico-19/
+No se pudo bajar la página: <HTTPError 470: ''>
+[República Dominicana] Procuraduría General de la República Dominicana: texto leído 0 letras -> https://pgr.gob.do/ministerio-publico-arresta-a-eliezel-salvador-el-chey-por-feminicidio-agravado/
+[República Dominicana] AlMomento.net: texto leído 3687 letras -> https://almomento.net/ministerio-publico-arresta-a-eliezel-salvador-por-feminicidio-agravado-de-joven-de-22-anos/
+[República Dominicana] Listín Diario: texto leído 5352 letras -> https://listindiario.com/la-republica/justicia/20261129/ministerio-publico-arresta-eliezel-salvador-chey-feminicidio-agravado_931981.html
+Revisión: corregida (se cambió "Eliezel" por "Eliezer" según Listín Diario y se quitó "Eliezel" del nombre completo sin confirmar;
+[República Dominicana] De Último Minuto: texto leído 3246 letras -> https://deultimominuto.com/nacionales/munoz-debates-preparacion-politicos/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Iluminada Muñoz asegura que los debates obligarán a los aspirantes políticos a prepararse
+[República Dominicana] De Último Minuto: texto leído 3540 letras -> https://deultimominuto.com/nacionales/debates-obligatorios-elvin-19/
+Revisión: corregida (corregí "Elvin Castillo quiere que..." y "los aspirantes"; quité "sin una preparación adecuada" como añadido 
 [Dominicanos en EE.UU.] National Hurricane Center (.gov): texto leído 3469 letras -> https://www.nhc.noaa.gov/gtwo.php
 [Dominicanos en EE.UU.] National Weather Service (.gov): texto leído 641 letras -> https://www.weather.gov/erh/ghwo?wfo=phi
 Fuente oficial encontrada: National Hurricane Center (.gov), National Weather Service (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Graphical Tropical Weather Outlook
-[Dominicanos en EE.UU.] USGS (.gov): texto leído 282 letras -> https://earthquake.usgs.gov/earthquakes/eventpage/pr2026333000
-No se pudo leer el artículo; no se publica para no salir corta: M 3.5 - 35 km NE of Miches, Dominican Republic
-No se pudo bajar la página: URLError(TimeoutError('timed out'))
-[Dominicanos en EE.UU.] city of Laconia, NH (.gov): texto leído 0 letras -> https://www.laconianh.gov/calendar.aspx?view=list&year=2026&month=11&day=10&CID=29
-No se pudo leer el artículo; no se publica para no salir corta: Calendar • Laconia, NH • CivicEngage
-No se pudo bajar la página: URLError(TimeoutError('timed out'))
-[Dominicanos en EE.UU.] City of Norfolk (.gov): texto leído 0 letras -> https://www.norfolk.gov/calendar.aspx?view=list&year=2026&month=11&day=19&CID=24,25,73,75,41,143,141,145,142,146,140,147,164
-No se pudo leer el artículo; no se publica para no salir corta: Calendar • Norfolk, VA • CivicEngage
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: rccnoticias.com.do
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: rccnoticias.com.do
-Fuente no confiable, se salta: periodicocubano.com
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-[Dominicanos en EE.UU.] Acento: texto leído 7000 letras -> https://acento.com.do/actualidad/el-hombre-llamado-tio-9798871.html
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: El hombre llamado «Tío» (general dominicano había recibido soborno de US$1 millón)
-Revisión: corregida (se quitó "según la información reseñada" y "según el reportaje de Acento" por atribución mal ubicada en las f
-Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: periodicocubano.com
+Fuente no confiable, se salta: diariosocialrd.com
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: noticia.do
+Fuente no confiable, se salta: asturiasmundial.com
+[Dominicanos en EE.UU.] Noticias SIN: texto leído 4651 letras -> https://noticiassin.com/diaspora/2026/11/29/sns-y-consulado-en-nueva-york-coordinan-apoyo-a-la-diaspora-dominicana-2178947/?amp=1
+Revisión: corregida (se quitó "Dominican" repetido en el titular inglés por ser redundante; se corrigió "Vásquez" a "Vázquez" segú
+Fuente no confiable, se salta: rccnoticias.com.do
 [Internacionales] The White House (.gov): texto leído 3543 letras -> https://www.whitehouse.gov/videos/gavin-newsom-wants-to-champion-serial-killers/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo puedo generar una noticia a partir de este texto. La versión disponible es una página de navegación del sitio de la Casa Blanca con el título de un video ("Gavin Newsom Wants to Cham')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo puedo redactar una noticia a partir de esta versión. El texto que me pasaste es, en su mayor parte, el menú de navegación y los enlaces de la página web de la Casa Blanca. Del conten')
 [Internacionales] The White House (.gov): texto leído 4612 letras -> https://www.whitehouse.gov/videos/page/2/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero la única versión que me pasaste es la página de videos de la Casa Blanca (whitehouse.gov) con su menú de navegación y listados de videos. No contiene ninguna noticia concreta: no hay h')
-[Internacionales] US Embassy Online Auction (.gov): texto leído 2981 letras -> https://online-auction.state.gov/
-Fuente oficial encontrada: US Embassy Online Auction (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Famosos] Diario Libre: texto leído 2336 letras -> https://www.diariolibre.com/revista/sociales/2026/11/29/aliss-lleva-la-magia-de-los-cuentos-a-las-familias/3734958
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Aliss lleva la magia de los cuentos a las familias con “La Fábrica de Historias”
-[Famosos] Diario Libre: texto leído 3056 letras -> https://www.diariolibre.com/actualidad/politica/2026/11/29/inicio-de-la-brisita-navidena-con-llamado-a-la-union-familiar-de-abinader/3734949
-Cambiada de sección: Famosos -> República Dominicana: Abinader da inicio a la Brisita Navideña con llamado a la unión familiar
-Rechazada por la revisión: Abinader da inicio a la Brisita Navideña con llamado a la unión familiar -> cifras que no aparecen en las fuentes: 433781
-Fuente no confiable, se salta: meridiano.net
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Videos – Page 2 of 205
+[Internacionales] The White House (.gov): texto leído 3570 letras -> https://www.whitehouse.gov/videos/president-trump-gaggles-with-press-upon-arrival-at-the-white-house-nov-29-2026/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto de la Versión 1 es la página de navegación de la Casa Blanca con el título y enlaces de un video de prensa ("President Trump Gaggles with Press Upon Arrival at the Whit')
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: los40.com
@@ -83,45 +59,55 @@ Fuente no confiable, se salta: lapropuestadigital.com
 [Famosos] De Último Minuto: texto leído 2546 letras -> https://deultimominuto.com/estilo/guasapotv-reconocido-trayectoria/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Premio Crecer reconoce a Guasapo TV por su trayectoria como comunicador y reportero
 Fuente no confiable, se salta: extradigital.com.do
-[Famosos] Acento: texto leído 3550 letras -> https://acento.com.do/actualidad/banco-popular-es-reconocido-como-el-mejor-banco-para-pymes-del-caribe-por-global-finance-9798761.html
 [Famosos] Diario Libre: texto leído 5221 letras -> https://www.diariolibre.com/economia/finanzas/2026/11/29/popular-mejor-banco-para-pymes-del-caribe-segun-global-finance/3734842
+[Famosos] Acento: texto leído 3550 letras -> https://acento.com.do/actualidad/banco-popular-es-reconocido-como-el-mejor-banco-para-pymes-del-caribe-por-global-finance-9798761.html
 [Famosos] El Nuevo Diario: texto leído 5118 letras -> https://elnuevodiario.com.do/global-finance-reconoce-al-banco-popular-como-el-mejor-banco-para-pymes-del-caribe/
-No encaja en ninguna sección, se salta: Banco Popular es reconocido como el mejor banco para pymes del Caribe por Global Finance
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Banco Popular es el mejor banco para pymes del Caribe, según Global Finance
 Fuente no confiable, se salta: 21noticias.com
 Fuente no confiable, se salta: serperuano.com
 Fuente no confiable, se salta: serperuano.com
 Fuente no confiable, se salta: serperuano.com
 Fuente no confiable, se salta: qpasa.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/hombre-mata-vecino-con-espada-delante-prometida-12276762
-No se pudo leer el artículo; no se publica para no salir corta: Hombre mata a su vecino con una espada enfrente de su prometida: “Él no merecía algo así”
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/brad-pitt-e-ines-de-ramon-mas-enamorados-que-nunca-ella-es-la-alegria-del-actor-12283278
-No se pudo leer el artículo; no se publica para no salir corta: ¡Brad Pitt e Inés de Ramón, más enamorados que nunca! Ella es la alegría del actor
-[Deportes] Lidom: texto leído 2060 letras -> https://lidom.com/leones-del-escogido/erik-gonzalez-cuarto-pelotero-con-400-hits-en-el-escogido-101888.html
-[Deportes] Listin Diario: texto leído 2199 letras -> https://listindiario.com/el-deporte/beisbol/20261128/erik-gonzalez-cuarto-pelotero-400-hits-escogido_931903/amp.html
-[Deportes] El Nuevo Diario: texto leído 2029 letras -> https://elnuevodiario.com.do/erik-gonzalez-cuarto-pelotero-con-400-hits-en-el-escogido/
-Revisión: corregida (corregí el orden de los Rojas Alou según la fuente: Felipe y Mateo, y el inglés decía "Mateo, Felipe y Jesús"
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
+Fuente no confiable, se salta: imdb.com
+[Famosos] El Periódico: texto leído 3684 letras -> https://www.elperiodico.com/cuore/amp/famosos/2026/11/29/paco-leon-desvela-madre-carmina-hollywood-pelicula-pedro-pascal-nicolas-cage-136902538
+Revisión: corregida (eliminé "Spanish actor" en el gancho y el texto inglés y dejé "Spanish actor" solo donde aplica; quité "En en
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: okdiario.com
+Fuente no confiable, se salta: espinof.com
+[Famosos] El Mundo: texto leído 2012 letras -> https://www.elmundo.es/loc/famosos/2026/11/29/6b097617e9cf4add798b456d.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): El detective de LOC: la exposición de arte que ha visitado la actriz Amber Heard en Madrid
+Fuente no confiable, se salta: imdb.com
+Fuente no confiable, se salta: larazon.es
+Fuente no confiable, se salta: espinof.com
+Fuente no confiable, se salta: facebook.com
+[Famosos] El Nuevo Día: texto leído 2494 letras -> https://www.elnuevodia.com/entretenimiento/farandula/notas/el-influencer-ricardo-garcia-revela-detalles-de-como-sigue-su-abuela-juana-durante-su-hospitalizacion/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (la fuente dice que el 6 de noviembre fue el infarto y la publicación es del 29 de 
+Revisión: corregida (la fuente dice que el 6 de noviembre fue el infarto y la publicación es del 29 de noviembre; el borrador dice
 [Deportes] Lidom: texto leído 3180 letras -> https://lidom.com/lidom/jornada-completa-a-las-500-de-la-tarde-anima-la-cartelera-dominical-101917.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Jornada completa a las 5:00 de la tarde anima la cartelera dominical
-[Deportes] MLB.com: texto leído 3462 letras -> https://www.mlb.com/es/news/luis-arraez-y-yankees-llegan-a-un-acuerdo-de-tres-anos-fuente
-[Deportes] Listín Diario: texto leído 3534 letras -> https://listindiario.com/el-deporte/beisbol/20261129/arraez-pacta-yankees-tres-anos-us-45-millones_931976/amp.html
-Revisión: corregida (eliminé "según la misma fuente periodística" sustituyéndolo por atribución a MLB.com; precisé que el reporte 
-[Precios y combustibles] Diario Libre: texto leído 3859 letras -> https://www.diariolibre.com/politica/partidos/2026/11/29/leonel-las-ollas-estan-vacias-y-la-estufa-apagada/3735014
-Cambiada de sección: Precios y combustibles -> República Dominicana: Leonel marcha contra el costo de la vida: “Las ollas están vacías y la estufa apagada”
-Rechazada por la revisión: Leonel marcha contra el costo de la vida: “Las ollas están vacías y la estufa apagada” -> RECHAZADA: el borrador no contiene el texto de la nota (el campo TEXTO dice "[Pendiente...]"), por lo que no hay nada completo que revisar ni que entregar como versión final. Además, el campo IMPORTA 
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: latinoamerica21.com
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: robertocavada.com
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-leones/2026/11/29/851480/live
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Leones, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/gigantes-vs-estrellas/2026/11/29/851520/live
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Gigantes vs. Estrellas, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 317 letras -> https://www.mlb.com/es/video/jonron-solitario-de-randy-florentino
+No se pudo leer el artículo; no se publica para no salir corta: Jonrón solitario de Randy Florentino
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251562
+No se pudo leer el artículo; no se publica para no salir corta: LIVE: Tigres del Licey @ Leones del Escogido | 29/11/2026
+[Deportes] MLB.com: texto leído 2133 letras -> https://www.mlb.com/news/luis-arraez-yankees-contract
+Revisión: corregida (corregí "Los Yankees de Nueva York"... ajusté "Filis" a "Phillies" en el español, "Morejón" a "Morejon" según
+[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 660 letras -> https://micm.gob.do/transparencia/base-legal-de-la-institucion/category/resoluciones-2026/11
+Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Resoluciones 2026 - Ministerio de Industria, Comercio y Mipymes
 Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: telesurtv.net
+[Precios y combustibles] Z Digital: texto leído 2337 letras -> https://z101digital.com/rafael-paz-denuncia-que-el-costo-de-la-vida-asfixia-a-las-familias-dominicanas/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Rafael Paz denuncia que el costo de la vida asfixia a las familias dominicanas
+Revisión: corregida (quité "alto" del título en español para igualarlo a la fuente; el inglés del título y las claves quedó según 
 [Precios y combustibles] Acento: texto leído 4438 letras -> https://acento.com.do/economia/inversionistas-de-ee-uu-ven-a-republica-dominicana-encaminada-hacia-el-grado-de-inversion-9798758.html
+Cambiada de sección: Precios y combustibles -> República Dominicana: Inversionistas de EE. UU. ven a República Dominicana encaminada hacia el grado de inversión
 Rechazada por la revisión: Inversionistas de EE. UU. ven a República Dominicana encaminada hacia el grado de inversión -> cifras que no aparecen en las fuentes: 122, 126, 152, 172, 507, 53
-[Precios y combustibles] Clarín: texto leído 2293 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-domingo-29-de-noviembre-de-2026_0_HGrFOnJwTk.amp.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este domingo 29 de noviembre de 2026
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Videojuegos] Nintendo: texto leído 0 letras -> https://accounts.nintendo.com/portal/vgcs
-No se pudo leer el artículo; no se publica para no salir corta: Virtual Game Cards - Nintendo Account
 [Videojuegos] Nintendo: texto leído 964 letras -> https://www.nintendo.com/us/store/products/little-genius-spot-the-difference-expansion-pack-4-70050000084253-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Little Genius: Spot the Difference Expansion Pack #4
@@ -130,36 +116,36 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Little Genius: Spot the Difference Expansion Pack #1
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/legend-of-hand-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Legend of Hand for Nintendo Switch
-[Videojuegos] Nintendo: texto leído 1704 letras -> https://www.nintendo.com/us/store/products/yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2/
-[Videojuegos] PlayStation Store: texto leído 2581 letras -> https://store.playstation.com/en-bg/concept/10021243
-Fuente oficial encontrada: Nintendo, PlayStation Store 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Yooka-Laylee and the Impossible Lair: Definitive Edition
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de navegación del sitio de Nintendo, con menús y enlaces, sin una noticia concreta sobre un hecho. Solo muestra el título de un juego ("Legend of Hand for Nint')
+[Videojuegos] Pokemon.com: texto leído 1286 letras -> https://community.pokemon.com/en-us/discussion/27096/top-10-favorite-pokemon
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Top 10 Favorite Pokemon?
 [Videojuegos] Pokemon.com: texto leído 1284 letras -> https://community.pokemon.com/en-us/discussion/27094/living-in-the-pokemon-world
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Living in the Pokemon World
 [Videojuegos] Pokemon.com: texto leído 1853 letras -> https://community.pokemon.com/en-us/discussion/27088/anybody-else-tired-of-the-champions-meta
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Anybody else tired of the Champions Meta?
-[Videojuegos] Pokemon.com: texto leído 446 letras -> https://access.pokemon.com/login
-No se pudo leer el artículo; no se publica para no salir corta: Play! Pokémon-account - Pokemon.com
-[Videojuegos] Nintendo: texto leído 4711 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Winx-Club-Moonlight-Quest-3244107.html
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Winx Club - Moonlight Quest
 [Videojuegos] Nintendo: texto leído 2621 letras -> https://www.nintendo.com/es-es/Contenido-descargable/Rayman-Legends-Retold-Atuendo-de-Cazador-retro-3246586.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia. Es la página de un contenido descargable de Nintendo (un atuendo para Globox en Rayman Legends Retold), con texto de navegación, menús, avisos legales y una encues')
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia. Es la página de un producto de Nintendo (un atuendo descargable para el juego Rayman Legends Retold, de Ubisoft), con menús, avisos legales y una encuesta de la we')
+[Videojuegos] Nintendo: texto leído 2268 letras -> https://www.nintendo.com/es-ar/store/products/winx-club-moonlight-quest-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Winx Club - Moonlight Quest
+[Videojuegos] Nintendo: texto leído 1249 letras -> https://www.nintendo.com/es-cl/store/products/additional-character-shadow-plus-additional-skin-pack-70050000084704-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Personaje adicional "Shadow" + paquete de aspectos adicionales
 [Videojuegos] Nintendo: texto leído 4218 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/100th-Dawn-Farm-Defense-3230903.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 100th Dawn: Farm & Defense
-[Videojuegos] Nintendo: texto leído 1358 letras -> https://www.nintendo.com/es-cl/store/products/bloom-cardix-transformation-skin-70050000083866-switch/
+[Videojuegos] Nintendo: texto leído 1347 letras -> https://www.nintendo.com/es-cl/store/products/bloom-cardix-transformation-skin-70050000083866-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aspecto de transformación Cardix de Bloom
 Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 3.
 Marcadores: 24 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 44 · ya cubiertas: 18 · no confiables: 30 · opinión: 0 · con texto leído: 46 · sin texto: 7 · medios juntados: 6 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 6 · con video: 0 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 15 · cambiadas de sección: 7 · largas: 8 · ocultas (cortas): 7
-Para Instagram (tendencia 3): Erik González llega al hit 400 y entra al selecto club del Escogido
-Para Instagram (tendencia 3): PP gana las elecciones en España y suma mayoría absoluta junto a Vox
-Para Instagram (tendencia 3): Bulin 47 y Lemar animan el recibimiento de Melissa Núñez, Miss RD Universo
+12 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 52 · ya cubiertas: 14 · no confiables: 34 · opinión: 0 · con texto leído: 40 · sin texto: 5 · medios juntados: 3 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 5 · descartadas por la IA: 17 · cambiadas de sección: 2 · largas: 8 · ocultas (cortas): 4
+Para Instagram (tendencia 4): Acusan a Eliezel Salvador de violación seguida de muerte y feminicidio agravado
+Para Instagram (tendencia 3): Rafael Paz denuncia alto costo de la vida en marcha popular en Santo Domingo
+Para Instagram (tendencia 3): Miss Dinamarca dedica emotivo mensaje a Melissa Núñez, su compañera de cuarto en Miss Universo
