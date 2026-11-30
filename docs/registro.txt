@@ -1,55 +1,52 @@
-Corrida: 2026-11-30 02:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 70')
-[República Dominicana] centralnoticias.gob.do: texto leído 3686 letras -> https://centralnoticias.gob.do/inicia-en-rd-reunion-presencial-del-comite-directivo-de-alianza-para-el-gobierno-abierto/
-[República Dominicana] Acento: texto leído 1526 letras -> https://acento.com.do/actualidad/republica-dominicana-sera-sede-de-reunion-del-comite-directivo-de-la-alianza-para-el-gobierno-abierto-9799056.html
-[República Dominicana] Noticias SIN: texto leído 2038 letras -> https://noticiassin.com/pais/nacional/2026/11/29/rd-sera-sede-de-reunion-ogp-sobre-anticorrupcion-2179266/
-Fuente oficial encontrada: centralnoticias.gob.do | para completar: Noticias SIN
-Revisión: corregida (eliminé "clave" del título y "cabe"-style relleno no había; corregí "Punta Cana" y el encuentro ocurrió en Pu
+Corrida: 2026-11-30 03:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6100')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3945 letras -> https://presidencia.gob.do/noticias/la-republica-dominicana-activa-iniciativas-navidenas-amplia-oportunidades-de-formacion-y
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Rechazada por la revisión: La República Dominicana activa iniciativas navideñas, amplía oportunidades de formación y fortalece su turismo -> cifras que no aparecen en las fuentes: 296
 [República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 1533 letras -> https://www.gob.do/servicios/pago-de-las-solicitudes-de-subsidios-lactancia?from=%2Fservicios%3Fentity%3D107
 Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pago de las solicitudes de subsidios lactancia
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] DIRECCIÓN GENERAL DE MIGRACIÓN: texto leído 0 letras -> https://migracion.gob.do/foro/Debate/dgm-hands-over-297-citizens-with-criminal-records-to-haiti-detained-while-trying-to-enter-the-dominican-republic/
-No se pudo leer el artículo; no se publica para no salir corta: DGM hands over 297 citizens with criminal records to Haiti, detained while trying to enter the Dominican Republic
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] DIRECCIÓN GENERAL DE MIGRACIÓN: texto leído 0 letras -> https://migracion.gob.do/foro/Debate/celebran-misa-de-accion-de-gracias-en-dgm/
-No se pudo leer el artículo; no se publica para no salir corta: Celebran Misa de Acción de Gracias en DGM
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://www.dgcp.gob.do/foro/?wpfin=tag&wpfs=WA+0812+2782+5310+Biaya+Bikin+Plafon+PVC+Drop+Tengah+Terpercaya+Salatiga
+No se pudo leer el artículo; no se publica para no salir corta: Etiqueta del debate: WA 0812 2782 5310 Biaya Bikin Plafon PVC Drop Tengah Terpercaya Salatiga
 [República Dominicana] DGII: texto leído 528 letras -> https://ayuda.dgii.gov.do/conversations/oficina-virtual-ofv-y-dispositivos-de-seguridad/ca5378-cmo-se-comporta-digi-dgii-cuando-se-le-realiza-una-pregunta-fuera-de-su-conocimiento-o-alcance/6b0d9e594175d10cffc581ad
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de la fuente es una publicación de la comunidad de ayuda de la DGII, sobre cómo funciona su chatbot, y no describe un hecho noticioso concreto. Por tanto, no hay una noticia qu')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): CA5378 ¿Cómo se comporta DIGI DGII cuando se le realiza una pregunta fuera de su conocimiento o alcance?
+[República Dominicana] DGII: texto leído 628 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/impuesto-de-020-en-cuentas-matrices/6b0dc9d10626c86dce03ab03
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Impuesto de 0.20% en cuentas matrices
+[República Dominicana] DGII: texto leído 439 letras -> https://ayuda.dgii.gov.do/conversations/recurso-reconsideracin-y-reclamos-tributarios/ca5179-con-la-interposicin-de-un-recurso-contencioso-se-suspenden-los-recargos-por-mora-e-inters-indemnizatorio/6b0dc4fa0626c86dce0346e9
+No se pudo leer el artículo; no se publica para no salir corta: CA5179 Con la interposición de un Recurso Contencioso ¿se suspenden los recargos por mora e interés indemnizatorio?
 [República Dominicana] DGII: texto leído 2512 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cuales-impuestos-se-le-retiene-a-una-persona-fsica-que-presta-servicios-jurdicos-al-estado-dominicano/6b0d73a64175d10cffbf7f6c
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cuales impuestos se le retiene a una persona física que presta servicios jurídicos al estado dominicano
-[República Dominicana] De Último Minuto: texto leído 2594 letras -> https://deultimominuto.com/nacionales/hipolito-mejia-llama-a-la-unidad/
-Revisión: corregida (se corrigió "durante la gestión de aquel gobierno" a "durante su gobierno", que es lo que dice la fuente sobr
-[República Dominicana] De Último Minuto: texto leído 4915 letras -> https://deultimominuto.com/nacionales/sismo-guatemala-evacuar-19/
-[República Dominicana] El Nuevo Diario: texto leído 849 letras -> https://elnuevodiario.com.do/un-sismo-de-magnitud-preliminar-68-sacude-el-sur-de-mexico/
-Cambiada de sección: República Dominicana -> Internacionales: Sismo de magnitud 7.1 sacude Guatemala y provoca evacuaciones preventivas
-Revisión: corregida (Se corrigió la afirmación de que el sismo ocurrió en Guatemala: la fuente de De Último Minuto dice que el epi
-[República Dominicana] De Último Minuto: texto leído 2180 letras -> https://deultimominuto.com/nacionales/valeria-rompe-en-llanto/
-Revisión: corregida (Se quitó "Acusada" con mayúscula incorrecta en el título inglés, y "Young Woman Acusada" se cambió a "Young W
-[Dominicanos en EE.UU.] Presidencia de la República Dominicana: texto leído 3945 letras -> https://presidencia.gob.do/noticias/la-republica-dominicana-activa-iniciativas-navidenas-amplia-oportunidades-de-formacion-y
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: La República Dominicana activa iniciativas navideñas, amplía oportunidades de formación y fortalece su turismo
-Rechazada por la revisión: La República Dominicana activa iniciativas navideñas, amplía oportunidades de formación y fortalece su turismo -> cifras que no aparecen en las fuentes: 296
+[República Dominicana] De Último Minuto: texto leído 3056 letras -> https://deultimominuto.com/nacionales/operacion-criptox-desmantela-red/
+[República Dominicana] El Nuevo Diario: texto leído 4412 letras -> https://elnuevodiario.com.do/desmantelan-con-operacion-criptox-una-estructura-de-narcotrafico-y-lavado-de-activos/
+[República Dominicana] Ensegundos.do: texto leído 3601 letras -> https://ensegundos.do/2026/11/30/desmantelan-red-de-narcotrafico-digital-mediante-la-operacion-criptox-en-republica-dominicana/
+Revisión: corregida (se corrigió la atribución de la búsqueda de prófugos y el lavado de activos a Ensegundos.do, que lo reporta p
+[República Dominicana] De Último Minuto: texto leído 3854 letras -> https://deultimominuto.com/deportes/la-asociacion-internacional-de-agentes-de-ciclistas-pide-elevar-a-18-anos-la-edad-minima-para-firmar-contratos-profesionales/
+Cambiada de sección: República Dominicana -> Deportes: La Asociación Internacional de Agentes de Ciclistas pide elevar a 18 años la edad mínima para firmar contratos profesionales
+Revisión: corregida (quité "cabe destacar" y similares en la versión española; "in today's world"/"plays a crucial role" no aparec
 [Dominicanos en EE.UU.] Supérate: texto leído 4049 letras -> https://www.superate.gob.do/noticias/gobierno-entrega-bono-navideno-a-mas-de-2753781-personas-en-todo-el-territorio-nacional/
 [Dominicanos en EE.UU.] Infobae: texto leído 3917 letras -> https://www.infobae.com/republica-dominicana/2026/11/30/el-gobierno-dominicano-inicia-el-bono-navideno-2026-para-2753781-personas-vulnerables/
 [Dominicanos en EE.UU.] Z Digital: texto leído 5223 letras -> https://z101digital.com/gobierno-inicia-entrega-del-bono-navideno-con-cobertura-para-casi-2-8-millones-de-personas/
 Fuente oficial encontrada: Supérate | para completar: Z Digital
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional
-Rechazada por la revisión: Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional -> cifras que no aparecen en las fuentes: 433781
+Rechazada por la revisión: Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional -> cifras que no aparecen en las fuentes: 320000, 433781, 753781
+[Dominicanos en EE.UU.] Ministerio de Administración Pública: texto leído 5933 letras -> https://map.gob.do/
+Fuente oficial encontrada: Ministerio de Administración Pública 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene una noticia. Lo que aparece es la navegación completa del sitio del Ministerio de Administración Pública (menús, botones de inicio de sesión, listas')
 [Dominicanos en EE.UU.] Presidencia de la República Dominicana: texto leído 5834 letras -> https://presidencia.gob.do/noticias/exportaciones-dominicanas-de-bienes-alcanzan-usd-133041-millones-entre-enero-y-octubre
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 4315 letras -> https://elnuevodiario.com.do/exportaciones-dominicanas-superan-los-us13304-millones-entre-enero-y-octubre-de-2026/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
 Cambiada de sección: Dominicanos en EE.UU. -> Precios y combustibles: Exportaciones dominicanas de bienes alcanzan USD 13,304.1 millones entre enero y octubre
 Rechazada por la revisión: Exportaciones dominicanas de bienes alcanzan USD 13,304.1 millones entre enero y octubre -> cifras que no aparecen en las fuentes: 133
-[Dominicanos en EE.UU.] Presidencia de la República Dominicana: texto leído 5985 letras -> https://presidencia.gob.do/noticias/ministro-de-administracion-publica-deposita-ante-el-senado-proyecto-de-modificacion-la-ley
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Ministro de Administración Pública deposita ante el Senado proyecto de modificación a la Ley de Función Pública
-Revisión: corregida (eliminé "Dominican Minister" redundancia sin cambiar sentido; cambié "filed a draft bill this Monday" por "de
-[Dominicanos en EE.UU.] NOAA (.gov): texto leído 7000 letras -> https://www.ndbc.noaa.gov/data/Forecasts/FZUS52.KKEY.html
-Fuente oficial encontrada: NOAA (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1239 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-november-30-2026/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – November 30, 2026
+[Dominicanos en EE.UU.] U.S. Embassy in the Dominican Republic (.gov): texto leído 1157 letras -> https://do.usembassy.gov/recycled-atc-what-services-does-the-consular-section-provide-to-u-s-citizens/
+Fuente oficial encontrada: U.S. Embassy in the Dominican Republic (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Recycled ATC: What Services Does the Consular Section Provide to U.S. Citizens?
 [Dominicanos en EE.UU.] IRS (.gov): texto leído 1803 letras -> http://irs.gov/tin/itin/itin-acceptance-agents
 Fuente oficial encontrada: IRS (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): IRS Certified Acceptance Agent (CAA)
@@ -59,50 +56,57 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Compliance Sup
 [Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
-[Internacionales] U.S. Department of State (.gov): texto leído 1239 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-november-30-2026/
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – November 30, 2026
+[Internacionales] The White House (.gov): texto leído 0 letras -> https://www.whitehouse.gov/wp-content/uploads/2026/11/Entire-2026-Supplement-11.24.26.pdf
+No se pudo leer el artículo; no se publica para no salir corta: Compliance Supplement - November 2026
 Fuente no confiable, se salta: cuballama.com
-[Famosos] Diario Libre: texto leído 1540 letras -> https://www.diariolibre.com/actualidad/sucesos/2026/11/30/incendio-en-fabrica-de-tabaco-la-flor-dominicana-en-tamboril/3735905
-[Famosos] Noticias SIN: texto leído 1212 letras -> https://noticiassin.com/pais/provincias/2026/11/30/incendio-afecta-fabrica-de-tabaco-la-flor-dominicana-en-tamboril-2179581/?amp=1
-Cambiada de sección: Famosos -> República Dominicana: Incendio causa daños en fábrica de tabaco en Santiago
-Revisión: corregida (se corrigió la atribución de la hora: el aviso de las 5:45 viene de Diario Libre, y Noticias SIN dice que el 
-Fuente no confiable, se salta: masvip.com.do
-Es opinión o editorial, se salta: Memoria viva de un duende creador (2 de 2)
-Fuente no confiable, se salta: masvip.com.do
-[Famosos] El Nuevo Diario: texto leído 3002 letras -> https://elnuevodiario.com.do/desde-colombia-llegan-a-conquistar-escenarios-dominicanos-haga-que-pase/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Desde Colombia llegan a conquistar escenarios dominicanos “Haga que pase”
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: newsinamerica.com
-Fuente no confiable, se salta: cubanoticias360.com
-Fuente no confiable, se salta: t.co
-[Famosos] El Nuevo Diario: texto leído 2872 letras -> https://elnuevodiario.com.do/victor-roque-y-la-gran-manzana-ponen-a-bailar-la-casa-de-alofoke-3-al-ritmo-del-merengue/
-[Famosos] CDN: texto leído 3019 letras -> https://cdn.com.do/entretenimiento/victor-roque-y-la-gran-manzana-llevan-merengue-a-alofoke-3/?amp=1
-Rechazada por la revisión: Víctor Roque y La Gran Manzana ponen a bailar la Casa de Alofoke 3 al ritmo del merengue -> cifras que no aparecen en las fuentes: 1990
-Fuente no confiable, se salta: cibercuba.com
-[Famosos] De Último Minuto: texto leído 1036 letras -> https://deultimominuto.com/en/world/video-pedro-sanchez-after-resigning-as-psoe-leader-this-ending-is-also-a-beginning/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): VIDEO: Pedro Sánchez after resigning as PSOE leader: “This ending is also a beginning”
-[Famosos] eldia.com.do: texto leído 3942 letras -> https://eldia.com.do/luis-vargas-y-el-chacal-se-unen-en-la-cancion-vanidosa/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un comunicado de promoción musical (lanzamiento de un sencillo con biografías de los artistas), no una noticia periodística con hechos verificables, por lo que no se')
-[Deportes] MLB.com: texto leído 326 letras -> https://www.mlb.com/es/video/hot-stove-on-burleson-s-extension-with-cardinals
-No se pudo leer el artículo; no se publica para no salir corta: Hot Stove on Burleson's extension with Cardinals
-[Deportes] MLB.com: texto leído 3885 letras -> https://www.mlb.com/news/connor-onion-named-white-sox-new-tv-play-by-play-voice
-Revisión: corregida (quité "Los Medias Blancas de Chicago" → mantenido como nombre habitual; ajusté "cubierto" a "cubre" en CLAVES
-[Deportes] MLB.com: texto leído 2273 letras -> https://www.mlb.com/news/teruaki-sato-introduced-by-cubs
-Revisión: corregida (nombre corregido a Teruaki Sato como en la fuente; "jardinero corregido" a "jardinero corner"; Guante de Oro 
+[Famosos] CDN: texto leído 3158 letras -> https://cdn.com.do/entretenimiento/victor-roque-y-la-gran-manzana-llevan-merengue-a-alofoke-3/
+Rechazada por la revisión: ¡A manzanazo limpio! Víctor Roque y La Gran Manzana ponen a bailar la Casa de Alofoke 3 -> cifras que no aparecen en las fuentes: 1990
+[Famosos] CDN: texto leído 3184 letras -> https://cdn.com.do/nacionales/capp-llevara-el-pensamiento-dominicano-a-la-fil-guadalajara-2026/
+[Famosos] El Nuevo Diario: texto leído 3093 letras -> https://elnuevodiario.com.do/centro-que-preside-ito-bisono-llevara-el-pensamiento-dominicano-a-la-fil-en-guadalajara/
+Cambiada de sección: Famosos -> Internacionales: Centro que preside Ito Bisonó llevará el pensamiento dominicano a la Feria Internacional del Libro en Guadalajara
+Revisión: corregida (eliminé una palabra en ruso que se coló en el inglés, "особенно", y la reemplacé por "especially"; ajusté la 
+[Famosos] CDN: texto leído 3336 letras -> https://cdn.com.do/nacionales/trasladan-de-madrugada-a-eliezer-salvador-al-palacio-de-justicia/
+[Famosos] El Nuevo Diario: texto leído 2383 letras -> https://elnuevodiario.com.do/video-eliezer-salvador-es-trasladado-esta-madrugada-a-la-fiscalia-con-el-rostro-cubierto/
+[Famosos] Ensegundos.do: texto leído 1071 letras -> https://ensegundos.do/2026/11/30/eliezer-salvador-es-trasladado-esta-madrugada-a-la-fiscalia-con-el-rostro-cubierto/
+Cambiada de sección: Famosos -> República Dominicana: De madrugada y con el rostro cubierto: así fue trasladado Eliezer Salvador
+Revisión: corregida (eliminé la atribución errónea de "salió/regresó" y el detalle de la yipeta a otra fuente sin cambios de hecho
+[Famosos] CDN: texto leído 2846 letras -> https://cdn.com.do/nacionales/arrestan-a-dominicano-solicitado-en-extradicion-por-cocaina/
+Cambiada de sección: Famosos -> República Dominicana: DNCD arresta a dirigente del PRD solicitado en extradición por Estados Unidos
+Revisión: corregida (Se corrigió el titular y el gancho: el borrador decía "dirigente del PRD" como dato establecido, pero las fue
+[Famosos] CDN: texto leído 4514 letras -> https://cdn.com.do/nacionales/anje-juramenta-junta-directiva-para-2027-presidida-por-kalil-diaz-hache/
+Cambiada de sección: Famosos -> República Dominicana: ANJE juramenta junta directiva para 2027, presidida por Kalil Díaz Haché
+Revisión: corregida (se cambió "miles de jóvenes" por "cientos de jóvenes" según la fuente; se atribuyó "se cumplen 48 años" y el 
+[Famosos] CDN: texto leído 2287 letras -> https://cdn.com.do/nacionales/ee-uu-selecciona-al-diputado-vicente-sanchez-para-el-ivlp/
+[Famosos] El Dia.com.do: texto leído 1712 letras -> https://eldia.com.do/ee-uu-selecciona-al-diputado-vicente-sanchez-para-programa-de-liderazgo/
+[Famosos] El Nuevo Diario: texto leído 1960 letras -> https://elnuevodiario.com.do/departamento-de-estado-de-ee-uu-selecciona-a-diputado-dominicano-para-programa-internacional-de-liderazgo/
+Cambiada de sección: Famosos -> República Dominicana: EE. UU. selecciona al diputado Vicente Sánchez para programa de liderazgo
+Revisión: corregida (eliminé la atribución a CDN sobre "el más joven" que, según las fuentes, solo dice El Nuevo Diario; quité "se
+[Deportes] Lidom: texto leído 251 letras -> https://lidom.com/videos/berroa-remolca-carrera-para-las-guilas-101995.html
+No se pudo leer el artículo; no se publica para no salir corta: Berroa remolca carrera para las Águilas
+[Deportes] Lidom: texto leído 260 letras -> https://lidom.com/videos/pablo-reyes-conecta-la-ventaja-para-los-gigantes-101989.html
+No se pudo leer el artículo; no se publica para no salir corta: Pablo Reyes conecta la ventaja para los Gigantes
+[Deportes] Lidom: texto leído 248 letras -> https://lidom.com/videos/poderoso-cuadrangular-de-angel-ortiz-101992.html
+No se pudo leer el artículo; no se publica para no salir corta: Poderoso cuadrangular de Angel Ortiz
+[Deportes] MLB.com: texto leído 344 letras -> https://www.mlb.com/es/video/mike-hazen-on-additions-of-davis-oviedo-takahashi
+No se pudo leer el artículo; no se publica para no salir corta: Mike Hazen on additions of Davis, Oviedo, Takahashi
+[Deportes] MLB.com: texto leído 885 letras -> https://www.mlb.com/es/mets/news/payamps-con-contrato-de-liga-menor-en-mets
+Revisión: corregida (Cambié "con promedio de carreras limpias" por "con efectividad" en el apartado de 2023-2024? No: el cambio re
+[Deportes] MLB.com: texto leído 1019 letras -> https://www.mlb.com/news/adrian-morejon-jazz-chisholm-jr-introduced-by-blue-jays
+Rechazada por la revisión: LIVE: Blue Jays welcome new slugger Jazz Chisholm Jr. -> cifras que no aparecen en las fuentes: 2028
 [Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 660 letras -> https://micm.gob.do/transparencia/proyectos-y-programas/category/julio-septiembre-49
 Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ministerio de Industria, Comercio y Mipymes
-[Precios y combustibles] Acento: texto leído 3253 letras -> https://acento.com.do/economia/calendario-de-pagos-superate-diciembre-2026-cuando-depositan-alimentate-bonogas-y-bonoluz-9797411.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Calendario de pagos Supérate diciembre 2026: cuándo depositan Aliméntate, Bonogás y Bonoluz
 Fuente no confiable, se salta: telesurtv.net
+[Precios y combustibles] Infobae: texto leído 5054 letras -> https://www.infobae.com/america/america-latina/2026/11/30/chile-cae-la-industria-y-el-comercio-registra-su-peor-desempeno-en-dos-anos/
+Cambiada de sección: Precios y combustibles -> Internacionales: Chile: cae la industria y el comercio registra su peor desempeño en dos años
+Revisión: corregida (Se corrigió "respecto de" y se ajustó la atribución de la encuesta del Banco Central a la EEE; se corrigió el
 Fuente no confiable, se salta: crprensa.com
-[Precios y combustibles] Infobae: texto leído 6084 letras -> https://www.infobae.com/el-salvador/2026/11/30/queremos-quitar-el-iva-a-la-canasta-basica-la-propuesta-de-arena-para-las-elecciones-de-2027/
-Cambiada de sección: Precios y combustibles -> Internacionales: “Queremos quitar el IVA a la canasta básica”: la propuesta de ARENA para las elecciones de 2027
-Revisión: corregida (eliminé "principales" y "central plank" por sobrestimar la centralidad de la propuesta; quité "cabe destacar"
+[Precios y combustibles] Infobae: texto leído 3876 letras -> https://www.infobae.com/america/america-latina/2026/11/30/uber-analiza-su-continuidad-en-uruguay-tras-la-prohibicion-de-los-taxis-en-las-aplicaciones-resuelta-en-montevideo/
+Cambiada de sección: Precios y combustibles -> Internacionales: Uber analiza su continuidad en Uruguay tras la prohibición de los taxis en las aplicaciones resuelta en Montevideo
+Revisión: corregida (eliminé "Uruguay" y "Montevideo" sin problema; corregí la atribución del decreto a la Junta Departamental com
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/the-ascent-ultimate-edition-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no corresponde a una noticia. Es una página de producto y navegación de la tienda de Nintendo (menús, enlaces de soporte y de compra) que solo muestra el título "THE ASCEN')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con los materiales que me has pasado. Lo que aparece en la Versión 1 es solo el texto de navegación de la página de Nintendo (menús, botones y enlaces de')
 [Videojuegos] Nintendo: texto leído 964 letras -> https://www.nintendo.com/us/store/products/little-genius-spot-the-difference-expansion-pack-4-70050000084253-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Little Genius: Spot the Difference Expansion Pack #4
@@ -112,7 +116,7 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Yooka-Laylee and the Impossible Lair: Definitive Edition
 [Videojuegos] Pokemon.com: texto leído 1318 letras -> https://community.pokemon.com/en-us/discussion/27096/top-10-favorite-pokemon
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es un foro de usuarios de Pokemon.com con listas de Pokémon favoritos, no una noticia. No hay hechos, fuentes ni acontecimientos que informar, así que no se redacta nota.')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Top 10 Favorite Pokemon?
 [Videojuegos] Pokemon.com: texto leído 1285 letras -> https://community.pokemon.com/en-us/discussion/27094/living-in-the-pokemon-world
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Living in the Pokemon World
@@ -122,9 +126,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Anybody else t
 [Videojuegos] Pokemon.com: texto leído 3032 letras -> https://community.pokemon.com/en-us/categories/tcg-pocket-bugs-feedback
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG Pocket Bugs & Feedback
-[Videojuegos] Nintendo: texto leído 1841 letras -> https://www.nintendo.com/es-cl/store/products/character-pass-vol-1-70070000041971-switch-2/
+[Videojuegos] Nintendo: texto leído 2348 letras -> https://www.nintendo.com/es-pe/store/products/solitaire-world-cozy-anime-switch/
 Fuente oficial encontrada: Nintendo 
-Revisión: corregida (eliminé "Nintendo anunció/anuncia" como atribución única en el titular y el gancho sin cambiar la fuente; aju
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Solitaire World - Cozy Anime
 [Videojuegos] Nintendo: texto leído 2945 letras -> https://www.nintendo.com/es-mx/store/products/gods-of-olympus-capture-and-date-mythical-lovers-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Gods of Olympus: Capture & Date Mythical Lovers
@@ -134,13 +138,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Aspecto adicio
 [Videojuegos] Nintendo: texto leído 2040 letras -> https://www.nintendo.com/es-mx/store/products/winx-club-moonlight-quest-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Winx Club - Moonlight Quest
-[Videojuegos] Nintendo: texto leído 1124 letras -> https://www.nintendo.com/es-ar/store/products/bloom-cardix-transformation-skin-70050000083866-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Aspecto de transformación Cardix de Bloom
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
+Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 1.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 71 · ya cubiertas: 18 · no confiables: 10 · opinión: 1 · con texto leído: 46 · sin texto: 4 · medios juntados: 3 · con fuente oficial: 26 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 3 · error IA: 5 · descartadas por la IA: 19 · cambiadas de sección: 7 · largas: 10 · ocultas (cortas): 3
-Para Instagram (tendencia 4): Arrestan en El Portal a dominicano solicitado en extradición por EE. UU. por cocaína
-Para Instagram (tendencia 3): Leonel Fernández encabeza marcha contra el alto costo de la vida
+17 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 60 · ya cubiertas: 9 · no confiables: 3 · opinión: 0 · con texto leído: 47 · sin texto: 8 · medios juntados: 7 · con fuente oficial: 25 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 0 · error IA: 2 · descartadas por la IA: 20 · cambiadas de sección: 10 · largas: 10 · ocultas (cortas): 7
+Para Instagram (tendencia 3): Vicente Sánchez Henríquez, seleccionado por EE. UU. para programa internacional de liderazgo
