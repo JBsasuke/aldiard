@@ -1,97 +1,124 @@
-Corrida: 2026-11-30 05:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
-[República Dominicana] Supérate: texto leído 4049 letras -> https://www.superate.gob.do/noticias/gobierno-entrega-bono-navideno-a-mas-de-2753781-personas-en-todo-el-territorio-nacional/
-[República Dominicana] Infobae: texto leído 3917 letras -> https://www.infobae.com/republica-dominicana/2026/11/30/el-gobierno-dominicano-inicia-el-bono-navideno-2026-para-2753781-personas-vulnerables/
-[República Dominicana] eldia.com.do: texto leído 3253 letras -> https://eldia.com.do/?p=1985637
-Fuente oficial encontrada: Supérate | para completar: Infobae
-Rechazada por la revisión: Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional -> cifras que no aparecen en las fuentes: 27, 320000, 433781
-[República Dominicana] DGII: texto leído 285 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/no-hay-conexion-con-la-dgii/6b0ddd120626c86dce051acd
-No se pudo leer el artículo; no se publica para no salir corta: No hay conexion con la dgii
-[República Dominicana] DGII: texto leído 317 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/venta-desde-una-zona-franca-a-embajada-internacional/6b0ddd55e31105f889daf762
-No se pudo leer el artículo; no se publica para no salir corta: VENTA DESDE UNA ZONA FRANCA A EMBAJADA INTERNACIONAL
-[República Dominicana] DGII: texto leído 330 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/notas-de-credito-e34-para-corregir-e41/6b0ddde64175d10cffcaee24
-No se pudo leer el artículo; no se publica para no salir corta: NOTAS DE CREDITO E34 PARA CORREGIR E41
+Corrida: 2026-11-30 06:48 PM (hora RD)
+Noticia con datos propios: Dólar en RD: dónde cambiar hoy y cuánto pagan por tus billetes
+[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 1533 letras -> https://www.gob.do/servicios/pago-de-las-solicitudes-de-subsidios-lactancia?from=%2Fservicios%3Fentity%3D107
+Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pago de las solicitudes de subsidios lactancia
 [República Dominicana] DGII: texto leído 528 letras -> https://ayuda.dgii.gov.do/conversations/oficina-virtual-ofv-y-dispositivos-de-seguridad/ca5378-cmo-se-comporta-digi-dgii-cuando-se-le-realiza-una-pregunta-fuera-de-su-conocimiento-o-alcance/6b0d9e594175d10cffc581ad
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de la fuente es una publicación de la comunidad de ayuda de la DGII que describe el funcionamiento de su chatbot DIGI DGII. No se trata de una noticia concreta de un hecho, sin')
-[República Dominicana] De Último Minuto: texto leído 2290 letras -> https://deultimominuto.com/entretenimiento/wason-brazoban-conquista/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Wason Brazobán conquista Estados Unidos con su gira y múltiples conciertos agotados
-[República Dominicana] De Último Minuto: texto leído 3297 letras -> https://deultimominuto.com/deportes/voleibol-playa-rincon-las-galeras/
-Cambiada de sección: República Dominicana -> Deportes: Fundación Rincón y Federación de Voleibol de Playa impulsan el deporte en Las Galeras
-Revisión: corregida (se cambió "Federación" a "Federación de Voleibol de Playa" en el gancho y el titular para ser exactos; se qui
-[República Dominicana] De Último Minuto: texto leído 2196 letras -> https://deultimominuto.com/nacionales/identifican-a-los-presuntos/
-Revisión: corregida (título: "Ministerio Público identifica" → comillas de cierre faltantes en el título español; "identifican" en
-[República Dominicana] De Último Minuto: texto leído 2123 letras -> https://deultimominuto.com/nacionales/lavado-de-activos-millonario/
-Revisión: corregida (título en español: se cerró la comilla que faltaba en “Glizzy Zaza”; título en inglés: igual; se quitó "Domin
+La IA la descartó (no es noticia, rumor, opinión o publicidad): CA5378 ¿Cómo se comporta DIGI DGII cuando se le realiza una pregunta fuera de su conocimiento o alcance?
+[República Dominicana] De Último Minuto: texto leído 2403 letras -> https://deultimominuto.com/nacionales/hostos-rizik-asegura-rd-vial/
+Revisión: corregida (se quitó "en entrevista con De Último Minuto" porque la fuente no dice que fuera entrevista, solo "aseguró"; 
+[República Dominicana] De Último Minuto: texto leído 2820 letras -> https://deultimominuto.com/nacionales/apedi-autopista-del-ambar/
+[República Dominicana] Z Digital: texto leído 7000 letras -> https://z101digital.com/abinader-da-inicio-a-construccion-de-autopista-del-ambar-que-unira-santiago-y-puerto-plata-en-35-minutos/
+Revisión: corregida (se atribuyó a Z Digital el dato de que el primer palazo fue "encabezado" y se separó la cita de García como e
+[República Dominicana] De Último Minuto: texto leído 2365 letras -> https://deultimominuto.com/nacionales/eduardo-estrella-autopista/
+[República Dominicana] Presidencia de la República Dominicana: texto leído 7000 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-da-inicio-la-construccion-de-la-autopista-del-ambar-de-333
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: De Último Minuto
+Rechazada por la revisión: Eduardo Estrella: Autopista del Ámbar tendrá 33 kilómetros y un 10 % de su trazado será mediante túneles y puentes -> cifras que no aparecen en las fuentes: 288
+[República Dominicana] De Último Minuto: texto leído 3712 letras -> https://deultimominuto.com/internacionales/argentina-vuelo-no-autorizado/
+Cambiada de sección: República Dominicana -> Internacionales: Argentina denuncia vuelo no autorizado hacia las Islas Malvinas y anuncia sanciones
+Revisión: corregida (se corrigió el gancho en inglés y la frase "Argentina sostiene..."; se quitó "Por ello" por "Como resultado";
+[República Dominicana] De Último Minuto: texto leído 1934 letras -> https://deultimominuto.com/entretenimiento/mcguinness-historico/
+[República Dominicana] El Universo: texto leído 1997 letras -> https://www.eluniverso.com/entretenimiento/gente/muere-paul-mcguinness-historico-manager-de-u2-a-los-75-anos-nota/
+[República Dominicana] BioBioChile: texto leído 1780 letras -> https://www.biobiochile.cl/noticias/espectaculos-y-tv/celebridades/2026/11/30/a-los-75-anos-muere-paul-mcguinness-historico-manager-de-u2-durante-mas-de-tres-decadas.shtml
+Cambiada de sección: República Dominicana -> Famosos: Muere Paul McGuinness, histórico mánager de U2, a los 75 años
+Revisión: corregida (eliminé la frase "Su familia reveló cómo ocurrió su muerte" del gancho, porque la familia no dio causas; el t
+[República Dominicana] De Último Minuto: texto leído 4080 letras -> https://deultimominuto.com/entretenimiento/ivy-negro-16/
+Cambiada de sección: República Dominicana -> Famosos: Ivy Negro presenta “A Los Ojos”, un nuevo capítulo en su propuesta musical
+Revisión: corregida (Se corrigió "presentó" por "presenta" en el gancho y texto para ajustar el tiempo verbal al de la fuente; se 
+[República Dominicana] De Último Minuto: texto leído 2751 letras -> https://deultimominuto.com/entretenimiento/milagros-german-16/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: la versión única disponible es un artículo sin fuente oficial que mezcla una nota de polémica entre comunicadores (un comentario en Instagram y un programa de TV) con un bloque s')
+[Dominicanos en EE.UU.] Supérate: texto leído 4049 letras -> https://www.superate.gob.do/noticias/gobierno-entrega-bono-navideno-a-mas-de-2753781-personas-en-todo-el-territorio-nacional/
+[Dominicanos en EE.UU.] Infobae: texto leído 3917 letras -> https://www.infobae.com/republica-dominicana/2026/11/30/el-gobierno-dominicano-inicia-el-bono-navideno-2026-para-2753781-personas-vulnerables/
+[Dominicanos en EE.UU.] Z Digital: texto leído 5223 letras -> https://z101digital.com/gobierno-inicia-entrega-del-bono-navideno-con-cobertura-para-casi-2-8-millones-de-personas/
+Fuente oficial encontrada: Supérate | para completar: Z Digital
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional
+Rechazada por la revisión: Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional -> cifras que no aparecen en las fuentes: 27, 433781
 [Dominicanos en EE.UU.] Ministerio de Administración Pública: texto leído 5933 letras -> https://map.gob.do/
 Fuente oficial encontrada: Ministerio de Administración Pública 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Solo recibí la Versión 1, y su contenido es principalmente navegación y menús de la web del Ministerio de Administración Pública:')
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://comunidad.comprasdominicana.gob.do/Public/Archive/RetrieveFile/Index?DocumentId=13123749&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier=
-No se pudo leer el artículo; no se publica para no salir corta: Nombre del Capitulo y/o dependencia gubernamental Unidad Operativa de Contrataciones Publicas INVITACION A PARTICIPAR EN EL PROC
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1239 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-november-30-2026/
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – November 30, 2026
-[Dominicanos en EE.UU.] U.S. Embassy in the Dominican Republic (.gov): texto leído 1157 letras -> https://do.usembassy.gov/recycled-atc-what-services-does-the-consular-section-provide-to-u-s-citizens/
-Fuente oficial encontrada: U.S. Embassy in the Dominican Republic (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Recycled ATC: What Services Does the Consular Section Provide to U.S. Citizens?
-[Dominicanos en EE.UU.] IRS (.gov): texto leído 1803 letras -> http://irs.gov/tin/itin/itin-acceptance-agents
-Fuente oficial encontrada: IRS (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): IRS Certified Acceptance Agent (CAA)
-[Dominicanos en EE.UU.] NOAA (.gov): texto leído 7000 letras -> https://www.ndbc.noaa.gov/data/Forecasts/FZCA52.TJSJ.html
-Fuente oficial encontrada: NOAA (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es un pronóstico marino automatizado del Servicio Nacional de Meteorología de EE.UU. (NOAA), con oleaje y vientos previstos para aguas de Puerto Rico y las Islas Vírge')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ministerio de Administración Pública – Ministerio de Administración Pública
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1413 letras -> https://elnuevodiario.com.do/joe-veras-culmina-gira-a-casa-llena-por-estados-unidos-y-anuncia-su-regreso-en-febrero-de-2027/
+Cambiada de sección: Dominicanos en EE.UU. -> Famosos: Joe Veras culmina gira a casa llena por Estados Unidos y anuncia su regreso en febrero de 2027
+Revisión: corregida (ajusté "escuchadas" a "popular" en YouTube Music para seguir la fuente; eliminé la frase "en la continuación 
+[Dominicanos en EE.UU.] De Último Minuto: texto leído 2290 letras -> https://deultimominuto.com/entretenimiento/wason-brazoban-conquista/
+Cambiada de sección: Dominicanos en EE.UU. -> Famosos: Wason Brazobán conquista Estados Unidos con su gira y múltiples conciertos agotados
+Revisión: corregida (eliminé la atribución "según la información publicada" y "según el mismo reporte" por ser redundante y poco n
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: travelandleisure-es.com
+Fuente no confiable, se salta: martinoticias.com
+Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: elsoldelaflorida.com
+Fuente no confiable, se salta: elsoldelaflorida.com
+Fuente no confiable, se salta: elsoldelaflorida.com
+Fuente no confiable, se salta: diariosalud.do
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: robertocavada.com
+[Dominicanos en EE.UU.] Infobae: texto leído 4000 letras -> https://www.infobae.com/republica-dominicana/2026/11/30/el-sistema-de-salud-de-republica-dominicana-planea-retomar-los-trasplantes-de-medula-osea-en-enero/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto de la Versión 1 se corta justo antes de terminar (en "resaltó la cer"), y solo tengo esta versión de la noticia. Para redactar la nota con las reglas que indicas, necesito el ')
+[Dominicanos en EE.UU.] Infobae: texto leído 4350 letras -> https://www.infobae.com/republica-dominicana/2026/11/30/militares-dominicanos-participan-en-practicas-de-tiro-navegacion-y-atencion-medica-de-combate/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. La versión que me pasaste es la única fuente disponible, y el texto aparece cortado justo al final ("Esta graduación repres"), así que no tengo completos los')
+[Internacionales] The White House (.gov): texto leído 1073 letras -> https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Nominations Sent to the Senate
+[Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
 [Internacionales] The White House (.gov): texto leído 2888 letras -> https://www.whitehouse.gov/omb/information-resources/guidance/compliance-supplement/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Compliance Supplement – OMB
-[Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo se puede escribir una noticia de Al Día RD a partir de esta versión. Es el texto de la Casa Blanca (whitehouse.gov) presentando cifras económicas en tono propagandístico ("economía r')
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] U.S. Department of State (.gov): texto leído 0 letras -> https://www.webgels.state.gov/gels/index.min.html
-No se pudo leer el artículo; no se publica para no salir corta: - U.S. Department of State (.gov)
 Fuente no confiable, se salta: cuballama.com
-[Famosos] CDN: texto leído 3158 letras -> https://cdn.com.do/entretenimiento/victor-roque-y-la-gran-manzana-llevan-merengue-a-alofoke-3/
-[Famosos] El Nuevo Diario: texto leído 2872 letras -> https://elnuevodiario.com.do/victor-roque-y-la-gran-manzana-ponen-a-bailar-la-casa-de-alofoke-3-al-ritmo-del-merengue/
-Rechazada por la revisión: ¡A manzanazo limpio! Víctor Roque y La Gran Manzana ponen a bailar la Casa de Alofoke 3 -> cifras que no aparecen en las fuentes: 1990
-[Famosos] CDN: texto leído 3006 letras -> https://cdn.com.do/estilos-de-vida/artefacto-reune-arte-y-diseno-dominicano-en-las-terrenas/
-No encaja en ninguna sección, se salta: Artefacto, nuevo espacio para el talento creativo dominicano en Las Terrenas
+[Famosos] Diario Libre: texto leído 2887 letras -> https://www.diariolibre.com/actualidad/nacional/2026/11/30/cruz-roja-dominicana-advierte-que-los-riesgos-de-inundaciones/3735896
+Cambiada de sección: Famosos -> República Dominicana: Cruz Roja Dominicana advierte que los riesgos de inundaciones persisten tras la temporada ciclónica
+Revisión: corregida (cambié "llegada de ciclones al territorio nacional" por "ciclones al territorio nacional"; "prolongados" en v
 Fuente no confiable, se salta: cadenagramonte.cu
 Es opinión o editorial, se salta: Memoria viva de un duende creador (2 de 2)
 Fuente no confiable, se salta: masvip.com.do
+[Famosos] El Dia.com.do: texto leído 3942 letras -> https://eldia.com.do/luis-vargas-y-el-chacal-se-unen-en-la-cancion-vanidosa/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un comunicado promocional sobre el lanzamiento de una canción ("Vanidosa"), sin fuente periodística independiente ni hechos verificables más allá de lo que el propio')
 Fuente no confiable, se salta: bavarodigital.net
-[Famosos] Listín Diario: texto leído 7000 letras -> https://listindiario.com/entretenimiento/redes-sociales/20261130/primera-semana-casa-alofoke-3-termina-conflictos-musica-sorpresas_932070.html
-Revisión: corregida (Se corrigió "Según Listín Diario" sin cambios de hechos; se quitó "Las Mellas" como "agresión física" no es e
+Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: newsinamerica.com
 Fuente no confiable, se salta: cubanoticias360.com
 Fuente no confiable, se salta: t.co
+[Famosos] El Nuevo Diario: texto leído 2872 letras -> https://elnuevodiario.com.do/victor-roque-y-la-gran-manzana-ponen-a-bailar-la-casa-de-alofoke-3-al-ritmo-del-merengue/
+Rechazada por la revisión: Víctor Roque y La Gran Manzana ponen a bailar la Casa de Alofoke 3 al ritmo del merengue -> cifras que no aparecen en las fuentes: 1990
 [Famosos] El Nuevo Diario: texto leído 2057 letras -> https://elnuevodiario.com.do/yaya-la-voz-apuesta-por-la-autenticidad-en-su-nueva-propuesta-musical/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una nota promocional sobre el lanzamiento de un sencillo, con lenguaje de publicidad ("apuesta", "llega decidida", "elevar la temperatura") y sin hechos verificables más')
-[Famosos] eldia.com.do: texto leído 3942 letras -> https://eldia.com.do/luis-vargas-y-el-chacal-se-unen-en-la-cancion-vanidosa/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es un comunicado promocional (publicidad de un lanzamiento musical) con formato de nota de prensa, por lo que no corresponde a una noticia de Al Día RD.')
-[Deportes] Lidom: texto leído 165 letras -> https://lidom.com/videos/hernandez-conecta-la-del-desempate-102019.html
-No se pudo leer el artículo; no se publica para no salir corta: Hernandez conecta la del desempate
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872026/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Santurce vs. Mayaguez, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 343 letras -> https://www.mlb.com/es/video/adrian-morejon-on-five-year-deal-with-the-blue-jays
-No se pudo leer el artículo; no se publica para no salir corta: Adrian Morejon on five-year deal with the Blue Jays
-[Deportes] MLB.com: texto leído 355 letras -> https://www.mlb.com/es/video/aj-cassavell-recaps-padres-recent-transactions
-No se pudo leer el artículo; no se publica para no salir corta: AJ Cassavell recaps Padres' recent transactions
-[Deportes] MLB.com: texto leído 1988 letras -> https://www.mlb.com/news/taj-bradley-extension-with-twins
-Revisión: corregida (corregí "Bradley se ganó el cariño" sin cambios de fondo; ajusté "marcó récords personales" a "mejores marcas
-[Deportes] MLB.com: texto leído 3681 letras -> https://www.mlb.com/news/jp-sears-connor-wong-pirates-contracts
-Revisión: corregida (Se corrigió la fecha de "Wong tuvo un OPS..." sin cambios de cifras; se corrigió que Wong fue dejado sin cont
-[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 660 letras -> https://micm.gob.do/transparencia/proyectos-y-programas/category/julio-septiembre-49
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Yaya La Voz apuesta por la autenticidad en su nueva propuesta musical
+Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: serperuano.com
+Fuente no confiable, se salta: identidadcorrentina.com.ar
+[Famosos] El Nuevo Diario: texto leído 3002 letras -> https://elnuevodiario.com.do/desde-colombia-llegan-a-conquistar-escenarios-dominicanos-haga-que-pase/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Desde Colombia llegan a conquistar escenarios dominicanos “Haga que pase”
+[Deportes] Lidom: texto leído 255 letras -> https://lidom.com/videos/marmolejos-abre-la-pizarra-para-el-escogido-102013.html
+No se pudo leer el artículo; no se publica para no salir corta: Marmolejos abre la pizarra para el Escogido
+[Deportes] MLB.com: texto leído 311 letras -> https://www.mlb.com/es/video/cedric-mullins-discusses-signing-with-rangers
+No se pudo leer el artículo; no se publica para no salir corta: Cedric Mullins discusses signing with Rangers
+[Deportes] MLB.com: texto leído 2039 letras -> https://www.mlb.com/es/braves/video/tres-temas-a-seguir-22-11-26
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión corresponde a una página de portada/navegación de MLB.com con enlaces a un video ("Tres Temas a Seguir", 29/11/2026), sin una noticia concreta: solo menciona de forma breve que David Venn')
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-toros/2026/12/02/851428/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Toros, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 5984 letras -> https://www.mlb.com/es/amp/news/podria-tatis-volver-al-campo-corto-en-padres.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Podría Tatis Jr. volver al campo corto ante la llegada de Suzuki?
+[Deportes] MLB.com: texto leído 333 letras -> https://www.mlb.com/es/video/jonron-con-bases-llenas-de-rodolfo-castro
+No se pudo leer el artículo; no se publica para no salir corta: Jonrón con bases llenas de Rodolfo Castro
+[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 1729 letras -> https://micm.gob.do/micm-lanza-campana-contra-el-comercio-ilicito/
 Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ministerio de Industria, Comercio y Mipymes
+Cambiada de sección: Precios y combustibles -> República Dominicana: MICM lanza campaña contra el comercio ilícito
+Revisión: corregida (se quitó "antes de Navidad" del titular y "sobre todo a la temporada navideña" del IMPORTA, porque la fuente 
 [Precios y combustibles] Acento: texto leído 3253 letras -> https://acento.com.do/economia/calendario-de-pagos-superate-diciembre-2026-cuando-depositan-alimentate-bonogas-y-bonoluz-9797411.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Calendario de pagos Supérate diciembre 2026: cuándo depositan Aliméntate, Bonogás y Bonoluz
 Fuente no confiable, se salta: telesurtv.net
-[Precios y combustibles] Infobae: texto leído 2930 letras -> https://www.infobae.com/america/america-latina/2026/11/30/el-yacht-club-punta-del-este-prohibio-el-uso-del-celular-en-su-salon-principal-para-recuperar-la-conversacion-entre-los-comensales/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): El Yacht Club Punta del Este prohibió el uso del celular en su salón principal para recuperar la conversación entre los comensales
+[Precios y combustibles] El Dia.com.do: texto leído 3675 letras -> https://eldia.com.do/mujeres-en-zonas-francas-y-servicio-domestico-ganan-salarios-que-no-cubren-el-costo-de-la-vida/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Mujeres en zonas francas y servicio doméstico ganan salarios que no cubren el costo de la vida
+Rechazada por la revisión: Mujeres en zonas francas y servicio doméstico ganan salarios que no cubren el costo de la vida -> cifras que no aparecen en las fuentes: 85
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/the-ascent-ultimate-edition-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir esta noticia porque el texto que me pasaste no contiene información sobre ningún hecho concreto. Solo trae el titular de un producto ("THE ASCENT ULTIMATE EDITION for Nintendo Switch')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia con los datos que me has pasado. La única versión que se presenta como fuente oficial es una página de la tienda de Nintendo que contiene solo menús, enlaces de navegaci')
 [Videojuegos] Nintendo: texto leído 3992 letras -> https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Winx-Club-Moonlight-Quest-3244107.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Winx Club - Moonlight Quest
@@ -128,11 +155,11 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Gods of Olympus: Capture & Date Mythical Lovers
 [Videojuegos] Nintendo: texto leído 976 letras -> https://www.nintendo.com/es-cl/store/products/additional-skin-white-slime-bodysuit-delta-70050000084708-switch-2/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Aspecto adicional "Traje de slime (Blanco) (Delta)"
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 2.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 78 · ya cubiertas: 20 · no confiables: 8 · opinión: 1 · con texto leído: 39 · sin texto: 10 · medios juntados: 0 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 21 · cambiadas de sección: 1 · largas: 6 · ocultas (cortas): 9
-Para Instagram (tendencia 3): Centro de Ito Bisonó llevará el pensamiento dominicano a la Feria del Libro de Guadalajara
-Para Instagram (tendencia 3): Melania Trump engalana la Casa Blanca con más de 50 árboles por Navidad
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 83 · ya cubiertas: 20 · no confiables: 27 · opinión: 1 · con texto leído: 47 · sin texto: 5 · medios juntados: 3 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 7 · descartadas por la IA: 21 · cambiadas de sección: 9 · largas: 9 · ocultas (cortas): 4
+Para Instagram (tendencia 3): Muere Paul McGuinness, el mánager que llevó a U2 a la fama mundial
+Para Instagram (tendencia 3): Ataque con drones contra base militar en Colombia deja un muerto y seis heridos
