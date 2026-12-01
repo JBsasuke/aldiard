@@ -1,22 +1,17 @@
-Corrida: 2026-12-01 05:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6100')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4421 letras -> https://presidencia.gob.do/noticias/infotep-gradua-2306-nuevos-tecnicos-en-tres-regionales
-[República Dominicana] El Nacional — La voz de todos: texto leído 4515 letras -> https://elnacional.com.do/nacionales/infotep-impulsa-desarrollo-nacional-graduacion-2-300-nuevos-tecnicos_587679.html
-[República Dominicana] El Nuevo Diario: texto leído 4445 letras -> https://elnuevodiario.com.do/infotep-gradua-a-2306-nuevos-tecnicos-para-fortalecer-el-mercado-laboral-dominicano/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nacional — La voz de todos
-Revisión: corregida (quité "Eddy Olivares… en entrevista con El Nacional" y lo atribuí a la fuente de Presidencia, que es donde ap
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4554 letras -> https://presidencia.gob.do/noticias/presidente-de-guatemala-instruye-su-ministro-de-defensa-visitar-la-republica-dominicana
-[República Dominicana] Hoy Digital: texto leído 4514 letras -> https://hoy.com.do/el-pais/presidente-guatemala-bernardo-arevalo-leon-instruye-ministro-defensa-visitar-republica-dominicana-conocer-industria-militar-fabrica-vehiculos-blindados-ambulancias-desarrolla-tecnologia-seguridad-vigilancia_1110549.html
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Hoy Digital
-Cambiada de sección: República Dominicana -> Internacionales: Presidente de Guatemala instruye a su ministro de Defensa a visitar la República Dominicana para conocer la industria militar
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Hoy Digital informa que" del párrafo 3 y su equivalente en inglés, porque e
-Revisión: corregida (quité "Hoy Digital informa que" del párrafo 3 y su equivalente en inglés, porque esa atribución sólo aparece 
-No se pudo bajar la página: <HTTPError 470: ''>
-[República Dominicana] Procuraduría General de la República Dominicana: texto leído 0 letras -> https://pgr.gob.do/pgase-e-infotep-fortalecen-las-competencias-del-personal-administrativo-con-curso-redaccion-de-informes-tecnicos/
-No se pudo leer el artículo; no se publica para no salir corta: PGASE e Infotep fortalecen las competencias del personal administrativo con curso “Redacción de Informes Técnicos”
+Corrida: 2026-12-01 06:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
+[República Dominicana] centralnoticias.gob.do: texto leído 1994 letras -> https://centralnoticias.gob.do/bad-bunny-lidera-por-octava-vez-consecutiva-la-lista-latina-de-billboard/
+[República Dominicana] EFE - Agencia de noticias: texto leído 2000 letras -> https://efe.com/cultura/bad-bunny-lidera-lista-latina-billboard/
+[República Dominicana] Prensa Libre: texto leído 1112 letras -> https://www.prensalibre.com/ahora/vida/escenario/bad-bunny-lidera-por-octava-vez-consecutiva-la-lista-latina-de-billboard/
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: EFE - Agencia de noticias
+Cambiada de sección: República Dominicana -> Famosos: Bad Bunny lidera por octava vez consecutiva la lista latina de Billboard
+Revisión: corregida (el borrador afirma que Bad Bunny "lidera por octava vez seguida" y que la lista es la "anual de artistas lati
+[República Dominicana] Junta Central Electoral de la República Dominicana: texto leído 1841 letras -> https://jce.gob.do/portaltransparencia/Repositorio?EntryId=35741
+Fuente oficial encontrada: Junta Central Electoral de la República Dominicana 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Centro de Documentación Digital
 [República Dominicana] DGII: texto leído 1054 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/dgii-vehculo-de-motor-santiago-una-persona-fallecida-vendi-su-vehculo-y-luego-falleci-y-en-la-dgii-no-quieren-hacer-el-traspaso-porque-el-contrato-se-registr-en-la-procuradura-despus-del-fallecimiento/6b0ece104175d10cffdfcfea
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es un mensaje de consulta de un lector (una persona pidiendo ayuda con un trámite), no una noticia publicada por un medio ni un comunicado oficial. No hay hechos verificados ')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): DGII VEHÍCULO DE MOTOR SANTIAGO. Una persona fallecida vendió su vehículo y luego falleció y en la DGII no quieren hacer el traspaso porque el contrato se registró en la procuraduría después del fallecimiento.
 [República Dominicana] DGII: texto leído 2145 letras -> https://ayuda.dgii.gov.do/conversations/facturacin/ca3745-cules-validaciones-realiza-la-oficina-virtual-ofv-despus-de-remitir-el-formato-606/6b0ef91a4175d10cffe35f63
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): CA3745 ¿Cuáles validaciones realiza la Oficina Virtual (OFV) después de remitir el formato 606?
@@ -25,72 +20,81 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre facturación electrónica y presentación del Formato 607
 [República Dominicana] DGII: texto leído 634 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/recepcin-tipo-de-ncf-b01-diciembre-2026-facturacin-electrnica/6b0f2cfbe31105f889f8d3fa
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esta noticia a partir del texto que me pasaste. Lo que aparece en la versión 1 es un mensaje de un usuario en un foro sobre facturación electrónica, con una consulta de un')
-[República Dominicana] DGII: texto leído 442 letras -> https://ayuda.dgii.gov.do/conversations/informacin-general/ca3334-cmo-debo-notificar-a-la-direccin-general-de-impuestos-internos-dgii-sobre-robo-en-el-inventario-de-mi-empresa/6b0ec36e4175d10cffde639f
-No se pudo leer el artículo; no se publica para no salir corta: CA3334 ¿Cómo debo notificar a la Dirección General de Impuestos Internos (DGII) sobre robo en el inventario de mi empresa?
-[República Dominicana] DGII: texto leído 290 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/exencin-de-itbis-de-charlas-educativas/6b0efe053a9daeeaea54f91c
-No se pudo leer el artículo; no se publica para no salir corta: Exención de ITBIS de charlas educativas
+La IA la descartó (no es noticia, rumor, opinión o publicidad): RECEPCIÓN TIPO DE NCF B01 DICIEMBRE 2026 - FACTURACIÓN ELECTRÓNICA
+[República Dominicana] DGII: texto leído 1260 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/se-puede-hacer-facturas-con-fecha-futura-con-comprobante-fiscal-electronico/6b0ecd414175d10cffdfc249
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Se puede hacer facturas con fecha futura con comprobante fiscal electronico
+[República Dominicana] DGII: texto leído 1139 letras -> https://ayuda.dgii.gov.do/conversations/facturacin-electrnica/ca4740-en-qu-consisti-el-programa-piloto-de-facturador-gratuito/6b0ef3d20626c86dce1df624
+Fuente oficial encontrada: DGII 
+Revisión: corregida (se ajustó la frase "sin costo adicional" en CLAVES/IMPORTA para decir "sin costo" y se alineó el inglés; se q
+[República Dominicana] De Último Minuto: texto leído 1706 letras -> https://deultimominuto.com/nacionales/incendio-afecta-camioneta/
+Revisión: corregida (se cambió "un incendio madrugador" por "un incendio ocurrido de madrugada" en el gancho y se corrigió "A earl
 [Dominicanos en EE.UU.] Autoridad Portuaria Dominicana.: texto leído 2868 letras -> https://portuaria.gob.do/mas-de-105-mil-cruceristas-llegaron-a-rd-en-la-ultima-semana-de-noviembre-32-embarcaciones-tocaron-sus-puertos/
 Fuente oficial encontrada: Autoridad Portuaria Dominicana. 
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Más de 105 mil cruceristas llegaron a RD en la última semana de noviembre; 32 embarcaciones tocaron sus puertos
 Rechazada por la revisión: Más de 105 mil cruceristas llegaron a RD en la última semana de noviembre; 32 embarcaciones tocaron sus puertos -> cifras que no aparecen en las fuentes: 105000, 375
-[Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 2755 letras -> https://noticias.mitur.gob.do/noticias/rd-cierra-su-participacion-en-fitur-2026-con-us-6-mil-millones-mas-que-en-2025/
-Fuente oficial encontrada: Ministerio de Turismo de la República Dominicana 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: RD cierra su participación en Fitur 2026 con US$ 6 mil millones más que en 2025
-Rechazada por la revisión: RD cierra su participación en Fitur 2026 con US$ 6 mil millones más que en 2025 -> cifras que no aparecen en las fuentes: 1337, 297, 42, 62, 88568
-[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 1603 letras -> https://centralnoticias.gob.do/claudiess-hace-historia-en-roma-al-representar-la-bachata-y-el-merengue-tipico-en-la-parada-dominicana-de-italia/
-Fuente oficial encontrada: centralnoticias.gob.do 
-Revisión: corregida (cambié la sección de "Dominicanos en EE.UU." a "Dominicanos en Europa" porque el evento es en Roma; quité "ca
+[Dominicanos en EE.UU.] MIREX | Ministerio de Relaciones Exteriores: texto leído 3281 letras -> https://mirex.gob.do/noticias/
+Fuente oficial encontrada: MIREX | Ministerio de Relaciones Exteriores 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Noticias Archives - MIREX | Ministerio de Relaciones Exteriores
+[Dominicanos en EE.UU.] Indotel: texto leído 1506 letras -> https://indotel.gob.do/indotel-y-el-adn-inaguaran-punto-de-acceso-a-internet-wi-fi-gratuito-en-el-malecon-deportivo/
+Fuente oficial encontrada: Indotel 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Indotel y el ADN inaguaran punto de acceso a internet Wi-Fi gratuito en Malecón Deportivo
+Revisión: corregida (la fuente dice "inaguaran" y el borrador "inauguraron": ortografía; el borrador dice "Archivo General de la N
+Salió corta (2 párrafos, 48 palabras, 1506 letras leídas); se oculta: Indotel y el ADN inaguaran punto de acceso a internet Wi-Fi gratuito en Malecón Deportivo
 [Dominicanos en EE.UU.] NHC (.gov): texto leído 4829 letras -> https://www.nhc.noaa.gov/gtwo.php
 Fuente oficial encontrada: NHC (.gov) 
-No encaja en ninguna sección, se salta: Graphical Tropical Weather Outlook
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Graphical Tropical Weather Outlook
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1261 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-december-1-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Dominicanos en EE.UU.] U.S. Embassy & Consulates in Saudi Arabia (.gov): texto leído 2097 letras -> https://sa.usembassy.gov/gsmp27/
-Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Global Sports Mentoring Program (GSMP)
-[Internacionales] The White House (.gov): texto leído 4618 letras -> https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 1, 2026
+[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 800 letras -> https://www.federalregister.gov/public-inspection/2026-24420/determination-under-the-textile-and-apparel-commercial-availability-provision-of-the-dominican
+[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 0 letras -> https://public-inspection.federalregister.gov/2026-24420.pdf
+Fuente oficial encontrada: Federal Register (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Inspection: Determination under the Textile and Apparel Commercial Availability Provision of the Dominican Republic-Central America-United States Free Trade Agreement
+[Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
 Fuente oficial encontrada: The White House (.gov) 
-Revisión: corregida (cambié "diseñador" por "director artístico" en la línea final del español, añadí "artistic director" en el in
-[Famosos] El Nacional — La voz de todos: texto leído 1747 letras -> https://elnacional.com.do/fama-y-vida/farandula/interprete-urbana-apuesta-autenticidad-nueva-propuesta-musical_587672_amp.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Intérprete urbana apuesta por la autenticidad en su nueva propuesta musical
-[Famosos] Diario Libre: texto leído 5046 letras -> https://www.diariolibre.com/actualidad/politica/2026/12/01/inversion-publica-en-republica-dominicana-aumenta-bajo-luis-abinader/3737143
-Error IA: ValueError('respuesta sin el formato esperado: Entiendo la tarea, pero el texto de la Versión 1 se corta justo al final, antes de que termine el párrafo, y solo tengo esta versión. Además, la única versión disponible es un comunicado del PRM (part')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Internacionales] U.S. Department of State (.gov): texto leído 1239 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-november-30-2026
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – November 30, 2026
+[Internacionales] sanrafael.gov: texto leído 6489 letras -> https://sanrafael.gov/library-and-recreation-events/
+Fuente oficial encontrada: sanrafael.gov 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Library and Recreation events
+[Famosos] El Nacional — La voz de todos: texto leído 1372 letras -> https://elnacional.com.do/fama-y-vida/farandula/playa-familia-eva-longoria-comparte-imagenes-casa-campo_587691_amp.html
+Revisión: corregida (se quitó "está de vacaciones" por no decirlo la fuente, que habla de "estadía"; se cambió "La acompañó el men
 Fuente no confiable, se salta: remolacha.net
-[Famosos] N Digital: texto leído 4561 letras -> https://n.com.do/2026/12/01/llego-la-navidad-estos-son-los-eventos-que-pondran-ritmo-al-cierre-de-ano/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Llegó la Navidad! Estos son los eventos que pondrán ritmo al cierre de año
-[Famosos] El Nuevo Diario: texto leído 1702 letras -> https://elnuevodiario.com.do/ninoska-guzman-lleva-mensajes-de-fe-a-los-regalos-personalizados-de-nini-creativa/
-No encaja en ninguna sección, se salta: Ninoska Guzmán lleva mensajes de fe a los regalos personalizados de Nini Creativa
-[Famosos] Acento: texto leído 3860 letras -> https://acento.com.do/entretenimientos/entre-saltos-abrazos-y-merengue-la-navidad-se-armo-en-el-aeropuerto-las-americas-9800450.html
-Cambiada de sección: Famosos -> República Dominicana: Entre saltos, abrazos y merengue, la Navidad se armó en el aeropuerto Las Américas
-Revisión: corregida (Se quitó "Los viajeros que salían..." sin cambio; se corrigió "en Navidad" → "en las fiestas navideñas"; se e
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: robertocavada.com
-[Famosos] AlMomento.net: texto leído 1891 letras -> https://almomento.net/autoridades-desmantelan-red-de-narcotrafico-glizzy-zaza/
-Cambiada de sección: Famosos -> República Dominicana: Autoridades RD desmantelan red narcotráfico “Glizzy Zaza”
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó "Dominican prosecutors and" → se mantuvo; se cambió "Según la indagación"
-Revisión: corregida (se quitó "Dominican prosecutors and" → se mantuvo; se cambió "Según la indagación" a atribución al expediente
-[Deportes] Lidom: texto leído 4671 letras -> https://lidom.com/lidom/duelos-estelares-de-pitcheo-marcan-la-jornada-nocturna-del-martes-102096.html
-Revisión: corregida (Se corrigió "Estrellas van 4-3 arriba" a "aventajan 4-3" en el texto, se mantuvo la serie; se quitó la menció
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/guardians-vs-royals/2027/06/13/853528/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Guardians vs. Royals, lanzadores probables, alineaciones, y más
+[Famosos] CDN: texto leído 0 letras -> sin enlace
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Famosos] El Nuevo Herald: texto leído 0 letras -> https://amp.elnuevoherald.com/entretenimiento/article318333848.html
+[Famosos] Telemundo Puerto Rico: texto leído 2341 letras -> https://www.telemundopr.com/entretenimiento/condenan-a-netflix-a-pagar-una-multa-a-italia-por-una-pelicula-con-una-broma-sobre-los-genitales-del-david/2865367/?amp=1
+Cambiada de sección: Famosos -> Internacionales: Condenan a Netflix a pagar multa a Italia por película con una broma sobre los genitales del David
+Rechazada por la revisión: Condenan a Netflix a pagar multa a Italia por película con una broma sobre los genitales del David -> cifras que no aparecen en las fuentes: 1310226, 5460200
+[Famosos] Acento: texto leído 2715 letras -> https://acento.com.do/entretenimientos/grupo-atrevete-pone-a-bailar-el-aeropuerto-al-ritmo-de-merengues-navidenos-9800464.html
+Revisión: corregida (atribución del origen de la fundación a UASD ya estaba bien; se corrigió que la nota de Acento solo dice que 
 [Deportes] MLB.com: texto leído 2196 letras -> https://www.mlb.com/es/video/braves-country-convos-c-j-and-megan-nitkowski
-Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir esta noticia a partir de lo que me has pasado, porque el material no contiene un hecho noticioso. La única versión que tengo es una página de MLB.com con menús de navegación, listas ')
-[Deportes] MLB.com: texto leído 2052 letras -> https://www.mlb.com/es/amp/news/aaron-civale-contrato-medias-rojas.html
-Revisión: corregida (atribuí el acuerdo a la fuente en titular, gancho y texto, quité la valoración "trayectoria inestable" y ajus
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero la única versión que me pasaste no contiene una noticia concreta que pueda redactar. Es la portada de navegación de MLB.com (menús de equipos, calendarios, enlaces a boletos y tienda) ')
+[Deportes] MLB.com: texto leído 2066 letras -> https://www.mlb.com/es/player/geoffrey-smart-447619
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Geoffrey Smart Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
+[Deportes] MLB.com: texto leído 4645 letras -> https://www.mlb.com/news/trevor-rogers-cubs-rotation-free-agent-signing
+Revisión: corregida (cambié "Jed Hoyer" de "presidente de operaciones de béisbol" a "presidente de operaciones de béisbol" [sin ca
+[Deportes] MLB.com: texto leído 2271 letras -> https://www.mlb.com/news/ramon-laureano-phillies-contract
+Revisión: corregida (Edad: el borrador dice 32 años, la fuente dice que cumple 33 el 15 de julio, así que lo corregí a 33 en ambas
+[Precios y combustibles] ProConsumidor.gob.do: texto leído 833 letras -> https://proconsumidor.gob.do/
+[Precios y combustibles] centralnoticias.gob.do: texto leído 2223 letras -> https://centralnoticias.gob.do/pro-consumidor-capacita-en-el-salvador-sobre-proteccion-al-consumidor-y-vigilancia-de-mercados/
+[Precios y combustibles] El Nuevo Diario: texto leído 2203 letras -> https://elnuevodiario.com.do/pro-consumidor-capacita-a-personal-de-el-salvador-en-proteccion-al-consumidor-y-vigilancia-de-mercados/
+Fuente oficial encontrada: ProConsumidor.gob.do, centralnoticias.gob.do | para completar: El Nuevo Diario
+Cambiada de sección: Precios y combustibles -> República Dominicana: Pro Consumidor capacita a personal de El Salvador en protección al consumidor y vigilancia de mercados
+Revisión: corregida (quité "Según informó" y "Alcántara señaló"/"dijo" donde no era necesario atribuir de más; corregí "Sistema Do
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/nba-hoy-1-diciembre-2026/
+No se pudo leer el artículo; no se publica para no salir corta: NBA hoy: Towns y Lendeborg vuelven a la acción
 Es opinión o editorial, se salta: Escenario dominicano 2026: economía, política y sociedad (1)
-[Precios y combustibles] El Dia.com.do: texto leído 3675 letras -> https://eldia.com.do/mujeres-en-zonas-francas-y-servicio-domestico-ganan-salarios-que-no-cubren-el-costo-de-la-vida/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Mujeres en zonas francas y servicio doméstico ganan salarios que no cubren el costo de la vida
-Rechazada por la revisión: Mujeres en zonas francas y servicio doméstico ganan salarios que no cubren el costo de la vida -> cifras que no aparecen en las fuentes: 85
-[Precios y combustibles] Infobae: texto leído 4668 letras -> https://www.infobae.com/nicaragua/2026/12/01/cereales-arroz-y-aceites-proyecciones-economicas-que-pueden-impactar-el-costo-de-vida-en-nicaragua/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste está cortado: termina a mitad de frase y solo incluye una versión (Infobae, citando a Diario La Prensa). No hay una fuente oficial ni otras versiones que contrasta')
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
 [Videojuegos] Nintendo: texto leído 7000 letras -> https://www.nintendo.com/us/whatsnew/my-nintendo-november-wrap-up-2026/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: el texto recibido es la portada de un sitio (lista de recompensas, sorteos y promociones de My Nintendo), no una noticia concreta, por lo que no se redacta una noticia a partir de')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): My Nintendo November Wrap-Up - News - Nintendo Official Site
 [Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
@@ -102,10 +106,13 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Community Challenge: Mega Malamar’s Battle Marathon - Event Overview
 [Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no corresponde a una noticia. Es una publicación de un foro de discusión de aficionados de Pokémon en la que los usuarios comparten títulos descriptivos para sus Pokémon f')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El material que me pasaste es un hilo de foro de Pokémon.com donde los usuarios comparten títulos humorísticos para sus Pokémon favoritos (por ejemplo, ')
 [Videojuegos] Pokemon.com: texto leído 879 letras -> https://community.pokemon.com/en-us/discussion/27105/pokemon-za-and-its-dlc-make-me-want-to-quit-pokemon
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokemon ZA, and its DLC, make me want to quit Pokemon
+[Videojuegos] Pokemon.com: texto leído 1491 letras -> https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Check Out Every Pokémon TCG Product Release for December 2026
 [Videojuegos] Pokemon.com: texto leído 3092 letras -> https://www.pokemon.com/us/features/bring-fall-vibes-with-our-pokemon-tcg-binder-layout
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Bring Fall Vibes with Our Pokémon TCG Binder Layout
@@ -115,23 +122,23 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): MY HERO ACADEM
 [Videojuegos] Nintendo: texto leído 1356 letras -> https://www.nintendo.com/es-ar/store/products/minecraft-dungeons-ii-the-humblers-awaken-70050000077051-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Minecraft Dungeons II: El despertar de los quitinones
+[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/dice-gambit-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dice Gambit para Nintendo Switch - Sitio Oficial de Nintendo para Chile
 [Videojuegos] Nintendo: texto leído 4353 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Speedy-Bundle-Hypercar-Speedway-3233505.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Speedy Bundle Hypercar & Speedway
 [Videojuegos] Nintendo: texto leído 3694 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/-Sobrevive-cueste-lo-que-cueste-en-el-proximo-evento-europeo-en-linea-de-Mario-Kart-World--3252643.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Sobrevive cueste lo que cueste en el próximo evento europeo en línea de Mario Kart World!
-[Videojuegos] Nintendo: texto leído 4533 letras -> https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Eriksholm-The-Stolen-Dream-3248173.html
+[Videojuegos] Nintendo: texto leído 2210 letras -> https://www.nintendo.com/es-cl/store/products/orpheus-to-hell-and-back-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Eriksholm: The Stolen Dream
-[Videojuegos] Nintendo: texto leído 533 letras -> https://www.nintendo.com/es-mx/store/products/the-rainbow-coalition-switch/
-Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-Instagram: 29 usadas en 24 horas, quedan 13; esta corrida sube hasta 3.
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Orpheus: To Hell and Back
+Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 3.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-12 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 55 · ya cubiertas: 7 · no confiables: 3 · opinión: 1 · con texto leído: 41 · sin texto: 4 · medios juntados: 2 · con fuente oficial: 27 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 4 · error IA: 9 · descartadas por la IA: 18 · cambiadas de sección: 6 · largas: 8 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Desmantelan red de narcotráfico vinculada a artistas urbanos en RD
-Para Instagram (tendencia 3): Cándido Simón advierte que caso Melissa Medina podría llevar a 60 años de prisión
-Para Instagram (tendencia 3): Netanyahu ordena detener a responsables del incendio de dos iglesias en Cisjordania
+10 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 74 · ya cubiertas: 14 · no confiables: 1 · opinión: 1 · con texto leído: 45 · sin texto: 4 · medios juntados: 3 · con fuente oficial: 33 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 3 · error IA: 3 · descartadas por la IA: 27 · cambiadas de sección: 5 · largas: 8 · ocultas (cortas): 2
+Para Instagram (tendencia 3): Pro Consumidor capacita a personal de El Salvador en vigilancia de precios y protección al consumidor
+Para Instagram (tendencia 3): Haraca Kiko será deportado de EE. UU. y llegará a RD este martes
+Para Instagram (tendencia 3): Maria Ressa es la primera testigo de la Fiscalía en el juicio contra Duterte en La Haya
