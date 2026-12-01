@@ -1,68 +1,67 @@
-Corrida: 2026-12-01 04:48 AM (hora RD)
-[República Dominicana] catalogo.ideice.gob.do: texto leído 4163 letras -> https://catalogo.ideice.gob.do/bib/5515
-Fuente oficial encontrada: catalogo.ideice.gob.do 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLo que recibí es la ficha de catálogo de una tesis universitaria (un trabajo de investigación académica sobre estrategias para nivelar a niños con sobreedad escolar en una escuela de Sa')
+Corrida: 2026-12-01 05:48 AM (hora RD)
+[República Dominicana] centralnoticias.gob.do: texto leído 2854 letras -> https://centralnoticias.gob.do/rodolfo-castro-y-wily-peralta-fueron-electos-como-los-mas-destacados-de-la-semana-en-el-pelotero-estrella/
+[República Dominicana] AlMomento.net: texto leído 3191 letras -> https://almomento.net/rodolfo-castro-y-wily-peralta-electos-en-el-pelotero-estrella/
+[República Dominicana] Hoy Digital: texto leído 3138 letras -> https://hoy.com.do/deportes/rodolfo-castro-wily-peralta-electos-destacados-semana_1110438.html
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: AlMomento.net
+Cambiada de sección: República Dominicana -> Deportes: Rodolfo Castro y Wily Peralta fueron electos como los más destacados de la semana en “El Pelotero Estrella”
+Revisión: corregida (corregí "4-2" a "4-for-2" → en inglés debía ser "4-for-4"? No: la fuente dice "bateó de 4-2", que significa 4
+[República Dominicana] centralnoticias.gob.do: texto leído 1549 letras -> https://centralnoticias.gob.do/trump-felicita-a-feijoo-y-cree-que-espana-tiene-la-oportunidad-de-volver-a-ser-grande/
+[República Dominicana] N Digital: texto leído 3590 letras -> https://n.com.do/2026/11/30/trump-felicita-a-feijoo-por-su-victoria-electoral-y-afirma-que-espana-puede-volver-a-ser-grande/
+[República Dominicana] El Nuevo Diario: texto leído 2746 letras -> https://elnuevodiario.com.do/trump-felicita-a-feijoo-por-su-victoria-electoral-y-critica-a-sanchez/
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: N Digital
+Cambiada de sección: República Dominicana -> Internacionales: Trump felicita a Feijóo y cree que España tiene la oportunidad de «volver a ser grande»
+Revisión: corregida (se corrigió la cita de Trump al inglés/español fiel a la fuente, se atribuyó a N Digital lo que solo ese medi
 [República Dominicana] DGII: texto leído 528 letras -> https://ayuda.dgii.gov.do/conversations/oficina-virtual-ofv-y-dispositivos-de-seguridad/ca5378-cmo-se-comporta-digi-dgii-cuando-se-le-realiza-una-pregunta-fuera-de-su-conocimiento-o-alcance/6b0d9e594175d10cffc581ad
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): CA5378 ¿Cómo se comporta DIGI DGII cuando se le realiza una pregunta fuera de su conocimiento o alcance?
-[República Dominicana] De Último Minuto: texto leído 2249 letras -> https://deultimominuto.com/nacionales/buscan-a-2-urbanos-por-presuntos/
-[República Dominicana] Z Digital: texto leído 3596 letras -> https://z101digital.com/autoridades-buscan-al-urbano-lil-naay-por-presuntos-vinculos-con-red-de-narcotrafico-glizzy-zaza/
-Revisión: corregida (quité "en el país como en Estados Unidos" de IMPORTA porque las fuentes no dicen que la preocupación de las f
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/internacionales/elecciones-espana-2026-claves-resultados-pp-vox/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] EL PAÍS: texto leído 0 letras -> https://elpais.com/espana/elecciones-generales/2026-12-01/fronteras-vuelcos-y-casos-aislados-cinco-claves-escondidas-en-el-mapa-del-voto.html
-[República Dominicana] BBC: texto leído 7000 letras -> https://www.bbc.com/mundo/articles/cx8dve3p7918o
-Cambiada de sección: República Dominicana -> Internacionales: Elecciones en España 2026: siete claves del «giro a la derecha»
-Revisión: corregida (eliminé la atribución errónea al Ministerio de Interior/"Partido Socialista" no; corregí "Junts... bloquear" 
 [República Dominicana] Acento: texto leído 4033 letras -> https://acento.com.do/actualidad/47-mil-mujeres-y-ninas-fueron-asesinadas-por-sus-parientes-9799892.html
-No encaja en ninguna sección, se salta: 47 mil mujeres y niñas fueron asesinadas por sus parientes
+Cambiada de sección: República Dominicana -> Internacionales: 47 mil mujeres y niñas fueron asesinadas por sus parientes
+Rechazada por la revisión: 47 mil mujeres y niñas fueron asesinadas por sus parientes -> cifras que no aparecen en las fuentes: 100000, 47000, 78000
 Es opinión o editorial, se salta: La llegada de diciembre
-[República Dominicana] Acento: texto leído 1975 letras -> https://acento.com.do/cultura/festival-minutos-escenicos-cierra-con-exito-9799815.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Festival Minutos Escénicos cierra con éxito
 Es opinión o editorial, se salta: Que no terminemos soltando a Barrabás
-[República Dominicana] N Digital: texto leído 933 letras -> https://n.com.do/2026/11/30/escogido-buscaria-anular-cambio-de-vladdy-al-licey-por-supuesto-veto-a-su-llegada-a-los-azules/
-Cambiada de sección: República Dominicana -> Deportes: Escogido buscaría anular cambio de Vladdy al Licey por supuesto veto a su llegada a los azules
-Revisión: corregida (corregí el título y el gancho que afirmaban como hecho el "veto" y el "acuerdo", que solo son alegatos; añadí
+[República Dominicana] N Digital: texto leído 3184 letras -> https://n.com.do/2026/11/30/expertos-advierten-posibles-sanciones-por-filtracion-de-imagenes-de-necropsia-de-melissa-medina/
+Revisión: corregida (se cambió "Eliezel" por "Eliezer" no aplica; cambios: se eliminó "y luego" → "y posteriormente"/ajuste de fue
+[República Dominicana] N Digital: texto leído 2076 letras -> https://n.com.do/2026/11/30/sheinbaum-defiende-mantener-relaciones-con-israel-y-reivindica-la-soberania-de-mexico/
+Cambiada de sección: República Dominicana -> Internacionales: Sheinbaum defiende mantener relaciones con Israel y reivindica la soberanía de México
+Revisión: corregida (eliminé "este lunes", que no aparece en la fuente; quité la frase "Según explicó" redundante sin cambiar el s
+[República Dominicana] N Digital: texto leído 1000 letras -> https://n.com.do/2026/11/30/parlamento-de-israel-avanza-en-la-derogacion-de-la-reforma-judicial-impulsada-por-netanyahu/
+Cambiada de sección: República Dominicana -> Internacionales: Parlamento de Israel avanza en la derogación de la reforma judicial impulsada por Netanyahu
+Revisión: aprobada
+[Dominicanos en EE.UU.] Superintendencia de Salud y Riesgo Laboral: texto leído 2419 letras -> https://www.sisalril.gob.do/
+Fuente oficial encontrada: Superintendencia de Salud y Riesgo Laboral 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 [Dominicanos en EE.UU.] Senado de la República Dominicana: texto leído 1535 letras -> https://www.senadord.gob.do/
 Fuente oficial encontrada: Senado de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sitio oficial del Senado de la República Dominicana
-[Dominicanos en EE.UU.] DGCINE: texto leído 7000 letras -> https://dgcine.gob.do/bajo-el-mismo-sol-se-convierte-en-la-gran-ganadora-de-los-premios-la-silla-2026/
-[Dominicanos en EE.UU.] Acento: texto leído 6257 letras -> https://acento.com.do/cine/bajo-el-mismo-sol-gran-ganadora-de-los-xii-premios-la-silla-2026-con-seis-galardones-9799367.html
-[Dominicanos en EE.UU.] De Último Minuto: texto leído 7000 letras -> https://deultimominuto.com/entretenimiento/bajo-el-mismo-sol-premios-26/
-Fuente oficial encontrada: DGCINE | para completar: De Último Minuto
-Cambiada de sección: Dominicanos en EE.UU. -> Famosos: Bajo el mismo sol se convierte en la gran ganadora de los Premios La Silla 2026
-Revisión: corregida (Mejor Dirección de Fotografía → Mejor Dirección de Fotografía ya estaba bien en fuente; corregí "Mejor Direcc
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 736 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Travel to Belgium
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1239 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-november-30-2026
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – November 30, 2026
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: si.com
 Fuente no confiable, se salta: travelandleisure-es.com
 Fuente no confiable, se salta: martinoticias.com
 Fuente no confiable, se salta: elsoldelaflorida.com
+Fuente no confiable, se salta: cuballama.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: robertocavada.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 7000 letras -> https://www.diariolibre.com/amp/mundo/estados-unidos/2026/11/30/viettell-coloca-a-rd-en-medio-de-conflicto-entre-china-y-ee-uu/3734991
-Error IA: ValueError('respuesta sin el formato esperado: No puedo completar esta tarea tal como está planteada, porque el texto que me pasaste está incompleto: la Versión 1 se corta a mitad de una frase ("...podría encarecer los servicios de tel") y no hay ')
 Fuente no confiable, se salta: robertocavada.com
+[Dominicanos en EE.UU.] Diario Libre: texto leído 7000 letras -> https://www.diariolibre.com/mundo/estados-unidos/2026/11/30/viettell-coloca-a-rd-en-medio-de-conflicto-entre-china-y-ee-uu/3734991
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: República Dominicana, otra vez en la frontera imperial
+Revisión: corregida (se corrigió que Chen Luning fue el portavoz de la Embajada, no "respondió con cuatro cuestionamientos" sin co
 [Dominicanos en EE.UU.] Hoy Digital: texto leído 5594 letras -> https://hoy.com.do/economia/espana-deberia-convertir-remesas-nueva-carga-fiscal_1110421.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: la versión proporcionada es una columna de opinión (el texto argumenta a favor de que España no grave las remesas, con tono editorial, y no reporta un hecho noticioso concreto que')
+Rechazada por la revisión: España no debería convertir las remesas en una nueva carga fiscal -> RECHAZADA: el borrador está vacío. No contiene titular, gancho, claves, ni texto que revisar; además, la sección declarada ("Dominicanos en EE.UU.") no corresponde a ninguna de las fuentes, que tratan
 [Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] U.S. Department of State (.gov): texto leído 0 letras -> https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html
-No se pudo leer el artículo; no se publica para no salir corta: Visa Bulletin For December 2026
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] Eugene-Or.gov: texto leído 0 letras -> https://www.eugene-or.gov/Calendar.aspx?EID=37898
-No se pudo leer el artículo; no se publica para no salir corta: Calendar • Baile Folklórico en la Biblioteca
+[Internacionales] Department of Consumer Affairs (DCA) (.gov): texto leído 7000 letras -> https://www.dca.ca.gov/newsroom/2026/bar/20261130_bar_storage_fees_sp.pdf
+Fuente oficial encontrada: Department of Consumer Affairs (DCA) (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión no contiene texto legible de la noticia. Lo que llegó es una cadena de datos binarios comprimidos (un PDF codificado en caracteres ilegibles), sin párrafos que pueda leer, ')
+[Internacionales] NOAA (.gov): texto leído 847 letras -> https://www.ndbc.noaa.gov/station_page.php?station=44084
+Fuente oficial encontrada: NOAA (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la página de datos de la boya meteorológica 44084 de la NOAA (Bethany Beach, Delaware). Contiene únicamente enlaces, descripciones técnicas del instrumento y menús ')
 Fuente no confiable, se salta: cuballama.com
 [Famosos] CDN: texto leído 3158 letras -> https://cdn.com.do/entretenimiento/victor-roque-y-la-gran-manzana-llevan-merengue-a-alofoke-3/
 [Famosos] El Nuevo Diario: texto leído 2872 letras -> https://elnuevodiario.com.do/victor-roque-y-la-gran-manzana-ponen-a-bailar-la-casa-de-alofoke-3-al-ritmo-del-merengue/
@@ -75,41 +74,48 @@ Fuente no confiable, se salta: newsinamerica.com
 Fuente no confiable, se salta: cubanoticias360.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: prensa-latina.cu
 [Famosos] El Nuevo Diario: texto leído 2057 letras -> https://elnuevodiario.com.do/yaya-la-voz-apuesta-por-la-autenticidad-en-su-nueva-propuesta-musical/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: el texto es un comunicado promocional sobre el lanzamiento de un sencillo, sin una noticia concreta verificable ni fuente independiente. Se trata de material de promoción artístic')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es un comunicado promocional sobre el lanzamiento de un sencillo, sin hechos noticiosos verificables ni fuente oficial, por lo que no se redacta una noticia.')
+Fuente no confiable, se salta: prensa-latina.cu
+Fuente no confiable, se salta: robertocavada.com
 [Famosos] De Último Minuto: texto leído 2205 letras -> https://deultimominuto.com/entretenimiento/irving-alberti-16/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Irving Alberti dice si no fuera por Tolentino, Nuria, Alicia y otros, muchas cosas pasaran por debajo de la mesa en RD
-[Famosos] HOLA: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: De Salma Hayek a Danna: las mejor vestidas de los Fashion Trust Arabia 2026
-[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/cocina/recetas/20261130937637/isabel-preysler-plato-que-no-falta-mesa-navidad-pavo-asado-receta/
-Revisión: corregida (eliminé "con la Navidad cerca"/"Cada Navidad" sin cambiar hechos; corregí la afirmación de que la familia con
-[Famosos] HOLA: texto leído 3814 letras -> https://www.hola.com/actualidad/20261130938137/elena-guillermo-furiase-juntos-pequena-pantalla/
-Revisión: corregida (quité la mención de "hijos de Lolita Flores" en el encabezado de TEXTO no, sino que corregí "cantante" (la fu
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851530?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Aguilas Cibaenas vs Estrellas Orientales
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/868322
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Rangers vs. Brewers, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/red-sox-vs-angels/2027/06/01/853439/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Red Sox vs. Angels, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 5866 letras -> https://www.mlb.com/es/amp/news/ranking-de-los-agentes-libres-de-mlb-que-siguen-disponibles-en-el-mercado-2026-2027.html
-Revisión: corregida (Se corrigió "Veintitrés" a 23 en la clave y se eliminó el error de "of the top 30" en inglés; se añadió "Nine
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/se-caso-marielena-hija-chiquinquira-delgado-12288509
+No se pudo leer el artículo; no se publica para no salir corta: Se casó Marielena, la hija mayor de Chiquinquirá Delgado: “Oficialmente una señora”
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/las-lagrimas-de-alejandra-espinoza-ante-el-mensaje-que-le-dedico-su-papa-jose-12289066
+No se pudo leer el artículo; no se publica para no salir corta: Las lágrimas de Alejandra Espinoza ante el mensaje que le dedicó su papá José
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/mujer-cae-balcon-concierto-harry-styles-melbourne-australia-hospitalizada-12289299
+No se pudo leer el artículo; no se publica para no salir corta: Fan de Harry Styles cae al vacío tomando una foto en medio de un concierto
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/868290
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Rockies vs. Reds, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872833
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: White Sox vs. Rangers, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/868283
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Reds vs. Mariners, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/868284
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Mariners vs. Rangers, lanzadores probables, alineaciones, y más
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline
 Rechazada por la revisión: Here's where CBA negotiations stand ahead of Dec. 1 deadline -> cifras que no aparecen en las fuentes: 50
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión 1 no contiene texto periodístico utilizable: es un archivo PDF en bruto (binario comprimido, objetos, imágenes codificadas) del "Injury Report" de la NBA del 30/11/26. No aparece en el ma')
-Fuente no confiable, se salta: surtidoreslatam.com
-Es opinión o editorial, se salta: Escenario dominicano 2026: economía, política y sociedad (1)
-Fuente no confiable, se salta: bloomberglinea.com
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí es el contenido binario crudo de un archivo PDF (objetos, flujos comprimidos e imágenes codificadas), no el texto de una noticia. Este fragmento no contiene información periodística que ')
+[Precios y combustibles] Acento: texto leído 5586 letras -> https://acento.com.do/economia/a-dos-semanas-de-la-nueva-medida-sobre-fundas-plasticas-el-pais-sigue-sin-una-linea-base-sobre-su-consumo-y-desecho-9799609.html
+Cambiada de sección: Precios y combustibles -> República Dominicana: A dos semanas de la nueva medida sobre fundas plásticas, el país sigue sin una línea base sobre su consumo y desecho
+Revisión: corregida (eliminé la cifra de Ocean Conservancy/Nature Sustainability que no estaba en el borrador pero sí en fuentes y
 Fuente no confiable, se salta: nodal.am
 Fuente no confiable, se salta: t.co
+Es opinión o editorial, se salta: Escenario dominicano 2026: economía, política y sociedad (1)
 [Precios y combustibles] El Dia.com.do: texto leído 3675 letras -> https://eldia.com.do/mujeres-en-zonas-francas-y-servicio-domestico-ganan-salarios-que-no-cubren-el-costo-de-la-vida/
 Cambiada de sección: Precios y combustibles -> República Dominicana: Mujeres en zonas francas y servicio doméstico ganan salarios que no cubren el costo de la vida
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la atribución de la fuente, quité la frase de relleno "Ninguno de esos mon
 Rechazada por la revisión: Mujeres en zonas francas y servicio doméstico ganan salarios que no cubren el costo de la vida -> cifras que no aparecen en las fuentes: 85
 [Videojuegos] Nintendo: texto leído 7000 letras -> https://www.nintendo.com/us/whatsnew/my-nintendo-november-wrap-up-2026/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste está incompleto: la Versión 1 (Nintendo) se corta a mitad de la lista de sorteos ("featuring...") y no tiene el resto de las versiones que mencionaste. Con lo q')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasas es una página de recompensas y sorteos de Nintendo (un resumen de promociones de My Nintendo), no una noticia concreta. Contiene premios, reglas de sorteo y oferta')
+[Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
 [Videojuegos] Nintendo: texto leído 3992 letras -> https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Winx-Club-Moonlight-Quest-3244107.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Winx Club - Moonlight Quest
@@ -119,28 +125,28 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Hela: of Mice 
 [Videojuegos] Nintendo: texto leído 888 letras -> https://www.nintendo.com/en-ca/store/showroom/the-game-awards/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Game Awards—2026 Nominees
-[Videojuegos] Nintendo: texto leído 308 letras -> https://www.nintendo.com/us/store/products/pocket-nook-special-holidays-edition-switch/dlc/
-[Videojuegos] Nintendo: texto leído 1838 letras -> https://ec.nintendo.com/AU/en/bundles/70070000041665
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pocket Nook Special Holidays Edition
 [Videojuegos] Pokemon.com: texto leído 2981 letras -> https://community.pokemon.com/en-us/discussion/27106/community-challenge-mega-malamar-s-battle-marathon-event-overview
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Community Challenge: Mega Malamar’s Battle Marathon - Event Overview
-[Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Titles For Your Favorite Pokemon (not just nicknames)
 [Videojuegos] Pokemon.com: texto leído 879 letras -> https://community.pokemon.com/en-us/discussion/27105/pokemon-za-and-its-dlc-make-me-want-to-quit-pokemon
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokemon ZA, and its DLC, make me want to quit Pokemon
 [Videojuegos] Pokemon.com: texto leído 1285 letras -> https://community.pokemon.com/en-us/discussion/27094/living-in-the-pokemon-world
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Living in the Pokemon World
+[Videojuegos] Pokemon.com: texto leído 3032 letras -> https://community.pokemon.com/en-us/categories/tcg-pocket-bugs-feedback
+Fuente oficial encontrada: Pokemon.com 
+Error IA: ValueError('respuesta sin el formato esperado: Lo que tienes aquí no es una noticia, sino la página de foros oficiales de Pokémon sobre el juego Pokémon TCG Pocket. La portada de un foro, con listas de hilos de usuarios sobre errores, sugerencias ')
 [Videojuegos] Nintendo: texto leído 605 letras -> https://www.nintendo.com/es-es/Contenido-descargable/The-Great-Villainess-Strategy-of-Lily-DIGITAL-ART-WORKS-MUSIC-PLAYER-3253509.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Great Villainess: Strategy of Lily DIGITAL ART WORKS & MUSIC PLAYER
 [Videojuegos] Nintendo: texto leído 4353 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Speedy-Bundle-Hypercar-Speedway-3233505.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Speedy Bundle Hypercar & Speedway
+[Videojuegos] Nintendo: texto leído 373 letras -> https://www.nintendo.com/es-ar/store/products/pocket-nook-special-holidays-edition-switch/dlc/
+[Videojuegos] Nintendo: texto leído 1838 letras -> https://ec.nintendo.com/AU/en/bundles/70070000041665
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pocket Nook Special Holidays Edition
 [Videojuegos] Nintendo: texto leído 4533 letras -> https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Eriksholm-The-Stolen-Dream-3248173.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Eriksholm: The Stolen Dream
@@ -150,11 +156,8 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Orpheus: To He
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/dice-gambit-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dice Gambit para Nintendo Switch - Sitio Oficial de Nintendo para Argentina
-[Videojuegos] Nintendo: texto leído 3119 letras -> https://www.nintendo.com/es-mx/store/products/goddesses-of-olympus-capture-and-date-mythical-lovers-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Goddesses of Olympus: Capture & Date Mythical Lovers
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 154 · ya cubiertas: 29 · no confiables: 25 · opinión: 3 · con texto leído: 42 · sin texto: 9 · medios juntados: 4 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 22 · cambiadas de sección: 4 · largas: 7 · ocultas (cortas): 6
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 142 · ya cubiertas: 28 · no confiables: 22 · opinión: 3 · con texto leído: 43 · sin texto: 8 · medios juntados: 2 · con fuente oficial: 25 · aprobadas por la revisión: 1 · corregidas por la revisión: 6 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 2 · error IA: 7 · descartadas por la IA: 19 · cambiadas de sección: 8 · largas: 7 · ocultas (cortas): 7
