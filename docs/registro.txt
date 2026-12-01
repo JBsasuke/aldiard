@@ -1,106 +1,89 @@
-Corrida: 2026-12-01 11:48 AM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6100')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4252 letras -> https://presidencia.gob.do/noticias/ministerio-de-defensa-clausura-competencia-fuerza-comando-nacional-2026
+Corrida: 2026-12-01 12:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 250, 35, 6100')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4252 letras -> https://www.presidencia.gob.do/noticias/ministerio-de-defensa-clausura-competencia-fuerza-comando-nacional-2026
+[República Dominicana] El Nuevo Diario: texto leído 3171 letras -> https://elnuevodiario.com.do/mide-clausura-competencia-fuerza-comando-nacional-2026-ejercito-obtiene-el-primer-lugar/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+Revisión: corregida (eliminé "Cabe destacar"-tipo relleno; en inglés reemplacé "an event that evaluated" y ajusté "identify operat
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3985 letras -> https://presidencia.gob.do/noticias/ministerio-de-energia-y-minas-electrifica-barrio-lindo-en-montecristi
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-No encaja en ninguna sección, se salta: Ministerio de Defensa clausura competencia Fuerza Comando Nacional 2026
-[República Dominicana] Junta Central Electoral de la República Dominicana: texto leído 1858 letras -> https://jce.gob.do/portaltransparencia/Repositorio?EntryId=35259
-Fuente oficial encontrada: Junta Central Electoral de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar una noticia a partir de esta versión. El texto que recibí es la página del Centro de Documentación Digital de la Junta Central Electoral: un menú de navegación con secciones, enlaces')
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://www.dgcp.gob.do/foro/?wpfin=tag&wpfs=%E3%80%90TG%3A%40fakeidiploma%E3%80%91%E7%B2%BE%E4%BB%BFUniversity+College+London%28UCL%29%E4%BC%A6%E6%95%A6%E5%A4%A7%E5%AD%A6%E5%AD%A6%E9%99%A2%E6%96%87%E5%87%AD%E6%88%90%E7%BB%A9%E5%8D%95lpzazy
-No se pudo leer el artículo; no se publica para no salir corta: Etiqueta del debate: 【TG:@fakeidiploma】精仿University College London(UCL)伦敦大学学院文凭成绩单lpzazy
-[República Dominicana] DGII: texto leído 1054 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/dgii-vehculo-de-motor-santiago-una-persona-fallecida-vendi-su-vehculo-y-luego-falleci-y-en-la-dgii-no-quieren-hacer-el-traspaso-porque-el-contrato-se-registr-en-la-procuradura-despus-del-fallecimiento/6b0ece104175d10cffdfcfea
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): DGII VEHÍCULO DE MOTOR SANTIAGO. Una persona fallecida vendió su vehículo y luego falleció y en la DGII no quieren hacer el traspaso porque el contrato se registró en la procuraduría después del fallecimiento.
-[República Dominicana] DGII: texto leído 1481 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-facturacin-electrnica-y-presentacin-del-formato-607/6b0edf304175d10cffe157d3
-Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nHay un único texto y es una consulta de un contribuyente a la DGII (un mensaje de un particular, no un comunicado oficial ni una noticia). No hay una noticia concreta que informar: solo')
-[República Dominicana] DGII: texto leído 528 letras -> https://ayuda.dgii.gov.do/conversations/oficina-virtual-ofv-y-dispositivos-de-seguridad/ca5378-cmo-se-comporta-digi-dgii-cuando-se-le-realiza-una-pregunta-fuera-de-su-conocimiento-o-alcance/6b0d9e594175d10cffc581ad
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): CA5378 ¿Cómo se comporta DIGI DGII cuando se le realiza una pregunta fuera de su conocimiento o alcance?
-[República Dominicana] De Último Minuto: texto leído 4011 letras -> https://deultimominuto.com/uncategorized/menegildo-de-la-rosa-advierte/
-Revisión: corregida (se cambió "en medio de una propuesta" por "mientras el Gobierno impulsa una reforma"; se añadió "2026" en la 
-[República Dominicana] De Último Minuto: texto leído 3048 letras -> https://deultimominuto.com/nacionales/simon-caso-melissa-medina/
-Cambiada de sección: República Dominicana -> Famosos: Cándido Simón afirma caso Melissa Medina podría alcanzar una pena de hasta 60 años
-Revisión: corregida (quité "Aquí lo que dijo" del gancho, "cabe" no aparecía; cambié "Simón" sin tilde a ortografía consistente; a
-[República Dominicana] De Último Minuto: texto leído 1822 letras -> https://deultimominuto.com/nacionales/ministro-de-camps-encabeza/
-Revisión: corregida (eliminé "en Santo Domingo" del título porque la fuente no dice la ciudad; quité "Conoce los temas que se disc
+Revisión: corregida (cambié "RD$" por "RD" para ajustarme a la fuente; quité "Presidencia" no aplica; eliminé la frase "Más de 80 
+[República Dominicana] Presidencia de la República Dominicana: texto leído 2118 letras -> https://presidencia.gob.do/noticias/gobierno-asumira-la-construccion-de-estancia-infantil-impulsada-por-la-fundacion-comunidad
+[República Dominicana] El Nuevo Diario: texto leído 651 letras -> https://elnuevodiario.com.do/gobierno-asumira-construccion-de-estancia-infantil-impulsada-por-fundacion-comunidad-sanchez-ramirez/gobierno-asumira-construccion-de-estancia-infantil-impulsada-por-fundacion-comunidad-sanchez-ramirez-1/
+[República Dominicana] De Último Minuto: texto leído 3286 letras -> https://deultimominuto.com/nacionales/gobierno-estancia-infantil-cotui/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: De Último Minuto
+Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Gobierno asumirá la construcción de estancia infantil impulsada por la Fundación Comunidad Sánchez Ramírez
+Revisión: corregida (quité "Por disposición" → se mantiene; ajusté "en su intervención" a "durante su intervención" sin cambio de 
+[República Dominicana] centralnoticias.gob.do: texto leído 4045 letras -> https://centralnoticias.gob.do/inabie-realiza-cirugias-oculares-gratuitas-a-11-estudiantes-y-alcanza-50-intervenciones-en-2026/
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4236 letras -> https://www.presidencia.gob.do/noticias/inabie-realiza-cirugias-oculares-gratuitas-11-estudiantes-y-alcanza-50-intervenciones-en
+[República Dominicana] AlMomento.net: texto leído 2878 letras -> https://almomento.net/inabie-realiza-cirugias-oculares-gratuitas-a-11-estudiantes-de-rd/
+[República Dominicana] Noticias SIN: texto leído 4618 letras -> https://noticiassin.com/pais/nacional/2026/11/30/inabie-realiza-11-cirugias-oculares-gratuitas-y-suma-50-en-2026-2179690/
+Fuente oficial encontrada: centralnoticias.gob.do, Presidencia de la República Dominicana | para completar: Noticias SIN
+Revisión: corregida (quité "Así suma" del gancho en español, cambié "Dominican authorities" por nombre del INABIE en el gancho ing
 [Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 2755 letras -> https://noticias.mitur.gob.do/noticias/rd-cierra-su-participacion-en-fitur-2026-con-us-6-mil-millones-mas-que-en-2025/
 Fuente oficial encontrada: Ministerio de Turismo de la República Dominicana 
 Cambiada de sección: Dominicanos en EE.UU. -> Precios y combustibles: RD cierra su participación en Fitur 2026 con US$ 6 mil millones más que en 2025
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la cifra de Fitur 2026 en el gancho/texto según fuentes no lo cambié; ajus
 Rechazada por la revisión: RD cierra su participación en Fitur 2026 con US$ 6 mil millones más que en 2025 -> cifras que no aparecen en las fuentes: 1337, 297, 42, 62, 88568
+[Dominicanos en EE.UU.] INESPRE: texto leído 2611 letras -> https://inespre.gob.do/gran-feria-agropecuaria-del-inespre-beneficia-a-cientos-de-familias-en-san-cristobal/
+Fuente oficial encontrada: INESPRE 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Gran Feria Agropecuaria del Inespre beneficia a cientos de familias en San Cristóbal
+Revisión: corregida (quité "Dominicans in the Dominican Republic" del WHY_EN por redundante, cambié "Here are the fairs coming up"
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [Dominicanos en EE.UU.] Ministerio de Educación de la República Dominicana: texto leído 7000 letras -> https://www.minerd.gob.do/comunicaciones/noticias/minerd-y-mescyt-acuerdan-emitir-constancia-provisional-a-estudiantes-de-pruebas-nacionales-para-que-ingresen-en-agosto-a-universidades
 Fuente oficial encontrada: Ministerio de Educación de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la única versión disponible es una página institucional del Ministerio de Educación que describe la entrega del Premio a la Calidad Educativa (PRECE) 2026. El texto está incompl')
-[Dominicanos en EE.UU.] En Salud Digital: texto leído 1578 letras -> https://ensaluddigital.gob.do/sns-e-inaipi-realizan-jornadas-de-salud-bucal-en-salcedo-y-villa-tapia/
-Fuente oficial encontrada: En Salud Digital 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: SNS e INAIPI realizan jornadas de salud bucal en Salcedo y Villa Tapia
-Revisión: corregida (quité la frase "sin costo mencionado en la nota" del IMPORTA, que sugería un dato no presente en las fuentes;
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: MINERD y MESCYT acuerdan emitir constancia provisional a estudiantes de Pruebas Nacionales para que ingresen en agosto a universidades
+Revisión: corregida (se eliminó la frase final sobre lo que "necesito" del periodista, que no pertenece a la nota; se corrigió "Vi
 [Dominicanos en EE.UU.] NHC (.gov): texto leído 4829 letras -> https://www.nhc.noaa.gov/gtwo.php
 Fuente oficial encontrada: NHC (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia como nota de Al Día RD porque la única fuente disponible es el pronóstico de tiempo tropical del Centro Nacional de Huracanes, que no describe ningún suceso concreto: so')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Graphical Tropical Weather Outlook
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1261 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-december-1-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 1, 2026
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1239 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-november-30-2026/
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – November 30, 2026
+Fuente no confiable, se salta: si.com
+Fuente no confiable, se salta: holanews.com
+Fuente no confiable, se salta: unocontraunoweb.com
+Fuente no confiable, se salta: ciudadmcy.info.ve
+Fuente no confiable, se salta: martinoticias.com
+Fuente no confiable, se salta: elperiodico.com.do
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2010 letras -> https://elnuevodiario.com.do/el-senado-de-massachusetts-y-la-alcaldia-de-lawrence-reconocen-a-sabdy-lemuel-guerrero-pimentel/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): El Senado de Massachusetts y la Alcaldía de Lawrence reconocen a Sabdy Lemuel Guerrero Pimentel
 [Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Internacionales] USGS (.gov): texto leído 282 letras -> https://earthquake.usgs.gov/earthquakes/eventpage/nc75472276
-No se pudo leer el artículo; no se publica para no salir corta: M 0.2 - 8 km NW of The Geysers, CA
-[Internacionales] NHC (.gov): texto leído 1034 letras -> https://www.nhc.noaa.gov/mobile/text/refresh/MIATWOSEP+html/301717_MIATWOSEP.html
-Fuente oficial encontrada: NHC (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
+[Internacionales] U.S. Department of State (.gov): texto leído 1239 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-november-30-2026
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – November 30, 2026
+[Internacionales] CDMX: texto leído 657 letras -> https://mexicocity.cdmx.gob.mx/category/colosos-deporte/page/2/?lang=zh
+Fuente oficial encontrada: CDMX 
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es una página de directorio (listado de direcciones de instalaciones deportivas en la Ciudad de México, con títulos como "Colosos del deporte – 第 2 页") sin hechos')
 [Famosos] Diario Libre: texto leído 1886 letras -> https://www.diariolibre.com/revista/farandula/2026/12/01/eva-longoria-disfruta-de-las-playas-de-republica-dominicana/3736757
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Eva Longoria disfruta del sol y las playas de República Dominicana
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se cambió "Longoria" por "Longoria" sin cambios relevantes; se atribuyó el hecho d
+Revisión: corregida (se cambió "Longoria" por "Longoria" sin cambios relevantes; se atribuyó el hecho de las fotos y los 130,000 "
 Fuente no confiable, se salta: cuballama.com
-[Famosos] CDN: texto leído 3993 letras -> https://cdn.com.do/internacionales/china-aprueba-1-978-videojuegos-hasta-noviembre-pero-no-gta-vi/
-Cambiada de sección: Famosos -> Videojuegos: China aprueba 1.978 videojuegos hasta noviembre, pero GTA VI sigue sin autorización
-Rechazada por la revisión: China aprueba 1.978 videojuegos hasta noviembre, pero GTA VI sigue sin autorización -> cifras que no aparecen en las fuentes: 2000
-[Famosos] CDN: texto leído 3032 letras -> https://cdn.com.do/internacionales/resto-del-mundo/pedro-sanchez-insta-a-la-reconciliacion-en-bosnia-al-conmemorar-srebrenica/
-Cambiada de sección: Famosos -> Internacionales: Pedro Sánchez insta a la reconciliación en Bosnia al conmemorar Srebrenica
-Revisión: corregida (quité "Este sábado" sin cambiar; ajusté la atribución de las declaraciones y la frase "Según el texto" a "seg
-Fuente no confiable, se salta: visitantes.do
-Fuente no confiable, se salta: rccnoticias.com.do
-[Famosos] CDN: texto leído 3458 letras -> https://cdn.com.do/nacionales/regionales/digesett-lanza-en-la-vega-navi-vida-2026-para-prevenir-accidentes/?amp=1
-Cambiada de sección: Famosos -> República Dominicana: Digesett inicia en La Vega campaña Navi-Vida 2026 para prevenir accidentes en Navidad
-Revisión: corregida (Se cambió "Federación Regional Vegana de Motoconchistas" por "Federación Regional Vegana de Motoconchistas" s
-[Famosos] CDN: texto leído 2867 letras -> https://cdn.com.do/estilos-de-vida/artefacto-reune-arte-y-diseno-dominicano-en-las-terrenas/?amp=1
-No encaja en ninguna sección, se salta: Artefacto lleva el talento creativo dominicano a Las Terrenas
-Fuente no confiable, se salta: cibercuba.com
-Fuente no confiable, se salta: cuballama.com
-Fuente no confiable, se salta: cibercuba.com
-Fuente no confiable, se salta: newsinamerica.com
-[Famosos] El Nuevo Diario: texto leído 2872 letras -> https://elnuevodiario.com.do/victor-roque-y-la-gran-manzana-ponen-a-bailar-la-casa-de-alofoke-3-al-ritmo-del-merengue/
-[Famosos] CDN: texto leído 3019 letras -> https://cdn.com.do/entretenimiento/victor-roque-y-la-gran-manzana-llevan-merengue-a-alofoke-3/?amp=1
-Rechazada por la revisión: Víctor Roque y La Gran Manzana ponen a bailar la Casa de Alofoke 3 al ritmo del merengue -> cifras que no aparecen en las fuentes: 1990
-[Deportes] Lidom: texto leído 1559 letras -> https://lidom.com/aguilas-cibaenas/aguilas-contratan-al-zurdo-thomas-szapuck-102056.html
-Revisión: corregida (se cambió "firman" por "contratan" en el título y se atribuyó el dato de la contratación a la fuente; se corr
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/rays-vs-rangers/2027/04/08/852325/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Rays vs. Rangers, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 330 letras -> https://www.mlb.com/es/video/breaking-down-nick-martinez-white-sox-deal
-No se pudo leer el artículo; no se publica para no salir corta: Breaking down Nick Martinez, White Sox deal
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/power-rankings-2026-27-week-7
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Power Rankings, Week 7: West squads on the rise as season nears quarter point
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_04_00PM.pdf
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 11/30/26 04:00 PM
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibiste no es una noticia. Es el contenido binario de un archivo PDF (encabezados como `%PDF-1.4`, objetos, streams comprimidos e imágenes codificadas) con el título genérico "Injury Report: ')
-Fuente no confiable, se salta: t.co
-Es opinión o editorial, se salta: Escenario dominicano 2026: economía, política y sociedad (1)
-Fuente no confiable, se salta: ladiaria.com.uy
-[Precios y combustibles] El Dia.com.do: texto leído 3675 letras -> https://eldia.com.do/mujeres-en-zonas-francas-y-servicio-domestico-ganan-salarios-que-no-cubren-el-costo-de-la-vida/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Mujeres en zonas francas y servicio doméstico ganan salarios que no cubren el costo de la vida
-Rechazada por la revisión: Mujeres en zonas francas y servicio doméstico ganan salarios que no cubren el costo de la vida -> cifras que no aparecen en las fuentes: 85
-Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: agencianova.com
-Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: remolacha.net
+[Famosos] CDN: texto leído 2055 letras -> https://cdn.com.do/entretenimiento/yailin-quiere-tener-entre-tres-y-cuatro-hijos-mas/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (el borrador decía "cuatro hijos más" en el título y gancho, pero la fuente dice "t
+Revisión: corregida (el borrador decía "cuatro hijos más" en el título y gancho, pero la fuente dice "tres o cuatro"; también "sor
+[Deportes] MLB.com: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Lo último sobre las negociaciones del pacto colectivo rumbo al 1ro de diciembre
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/royals-vs-yankees/2027/06/02/852950/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Royals vs. Yankees, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 2217 letras -> https://www.mlb.com/es/video/live-st-louis-cardinals-player-contract-signing-251569
+La IA la descartó (no es noticia, rumor, opinión o publicidad): St. Louis Cardinals GM Introduction | 01/12/2026
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/rays-vs-yankees/2027/02/28/868493/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Rays vs. Yankees, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 2714 letras -> https://www.mlb.com/es/brewers/news/ramon-laureano-contrato-con-filis
+Revisión: corregida (Se corrigió el enunciado sobre los Filis en el tercer párrafo: el borrador decía que "la temporada 2025 con B
+[Deportes] MLB.com: texto leído 1890 letras -> https://www.mlb.com/es/amp/news/padres-le-otorgan-extension-a-miller.html
+Revisión: corregida (cambié "Azulejos" por "Azulejos" sin cambios de fondo; corregí "reporters" no aplica—ajusté "Mark Feinsand y 
+Fuente no confiable, se salta: surtidoreslatam.com
 [Precios y combustibles] Infobae: texto leído 3603 letras -> https://www.infobae.com/republica-dominicana/2026/12/01/republica-dominicana-suma-cuatro-meses-sin-aumentos-en-las-tasas-bancarias/
 Rechazada por la revisión: República Dominicana suma cuatro meses sin aumentos en las tasas bancarias -> cifras que no aparecen en las fuentes: 507
+[Precios y combustibles] CDN: texto leído 3716 letras -> https://cdn.com.do/economicas/el-alza-del-combustible-impulsa-las-ventas-de-hibridos-en-ee-uu/
+[Precios y combustibles] Clarin.com: texto leído 1807 letras -> https://www.clarin.com/estados-unidos/el-encarecimiento-de-los-combustibles-dispara-las-ventas-de-vehiculos-hibridos-en-ee-uu_0_pH0gqEgMw8.html
+Cambiada de sección: Precios y combustibles -> Internacionales: Alza de los combustibles impulsa las ventas de vehículos híbridos en Estados Unidos
+Revisión: corregida (en el texto en español cambié "elegir modelos más pequeños" por "modelos de menores dimensiones" para ser fie
+Fuente no confiable, se salta: t.co
+Es opinión o editorial, se salta: Escenario dominicano 2026: economía, política y sociedad (1)
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
@@ -137,18 +120,17 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Minecraft Dung
 [Videojuegos] Nintendo: texto leído 605 letras -> https://www.nintendo.com/es-es/Contenido-descargable/The-Great-Villainess-Strategy-of-Lily-DIGITAL-ART-WORKS-MUSIC-PLAYER-3253509.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Great Villainess: Strategy of Lily DIGITAL ART WORKS & MUSIC PLAYER
+[Videojuegos] Nintendo: texto leído 412 letras -> https://www.nintendo.com/es-co/store/products/cynthia-hidden-in-the-moonshadow-santa-edition-switch/dlc/
+No se pudo leer el artículo; no se publica para no salir corta: Cynthia: Hidden in the Moonshadow - Santa Edition
 [Videojuegos] Nintendo: texto leído 4353 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Speedy-Bundle-Hypercar-Speedway-3233505.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Speedy Bundle Hypercar & Speedway
 [Videojuegos] Nintendo: texto leído 3694 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/-Sobrevive-cueste-lo-que-cueste-en-el-proximo-evento-europeo-en-linea-de-Mario-Kart-World--3252643.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Sobrevive cueste lo que cueste en el próximo evento europeo en línea de Mario Kart World!
-[Videojuegos] Nintendo: texto leído 4533 letras -> https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Eriksholm-The-Stolen-Dream-3248173.html
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Eriksholm: The Stolen Dream
 Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 88 · ya cubiertas: 16 · no confiables: 12 · opinión: 1 · con texto leído: 44 · sin texto: 4 · medios juntados: 0 · con fuente oficial: 28 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 1 · error IA: 7 · descartadas por la IA: 24 · cambiadas de sección: 7 · largas: 7 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Policía lanzará operativo especial de seguridad navideña el 8 de diciembre
+15 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 59 · ya cubiertas: 12 · no confiables: 10 · opinión: 1 · con texto leído: 41 · sin texto: 4 · medios juntados: 5 · con fuente oficial: 26 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 5 · error IA: 1 · descartadas por la IA: 20 · cambiadas de sección: 5 · largas: 11 · ocultas (cortas): 4
+Para Instagram (tendencia 3): INABIE realiza 11 cirugías oculares gratuitas a estudiantes y suma 50 en 2026
