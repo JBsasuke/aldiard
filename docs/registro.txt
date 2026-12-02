@@ -1,34 +1,39 @@
-Corrida: 2026-12-02 06:48 PM (hora RD)
+Corrida: 2026-12-02 07:48 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000, 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4831 letras -> https://presidencia.gob.do/noticias/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih
-[República Dominicana] El Nuevo Diario: texto leído 4177 letras -> https://elnuevodiario.com.do/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 355, 723, 80000
+[República Dominicana] En Salud Digital: texto leído 4738 letras -> https://ensaluddigital.gob.do/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
+Fuente oficial encontrada: Presidencia de la República Dominicana, En Salud Digital 
+Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 450, 723
+[República Dominicana] Presidencia de la República Dominicana: texto leído 5322 letras -> https://presidencia.gob.do/noticias/ideice-inicia-congreso-internacional-2026-que-reune-expertos-nacionales-e-internacionales
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Revisión: corregida (corregí "Asimismo" y la atribución de las cuatro cifras y del formato de pósteres a las fuentes; quité el "gr
+[República Dominicana] Consultoría Jurídica del Poder Ejecutivo: texto leído 0 letras -> https://consultoria.gov.do/api/document/3276036
+No se pudo leer el artículo; no se publica para no salir corta: COLECCION DE LEYES, DECRETOS &.-1907 Art. 2 9 El producido de este rmpuesto sc destinark exclusi- vamente a1 estnblecimiento
 [República Dominicana] DGII: texto leído 948 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retencion-a-persona-fisica-con-actividad-economica-servicios-de-organizacion-de-eventos/6b10546c4175d10cff02327d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): RETENCION A PERSONA FISICA CON ACTIVIDAD ECONOMICA SERVICIOS DE ORGANIZACION DE EVENTOS
-[República Dominicana] DGII: texto leído 1316 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-saldo-a-favor-de-itbis-en-rnc-de-persona-fsica/6b105a1e0626c86dce3dec6e
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre saldo a favor de ITBIS en RNC de persona física
-[República Dominicana] De Último Minuto: texto leído 2556 letras -> https://deultimominuto.com/entretenimiento/alleh-marca-16/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Alleh marca un antes y un después con “Cuando sea Grande” y despedirá el año con gran concierto en Cap Cana
-[República Dominicana] De Último Minuto: texto leído 2870 letras -> https://deultimominuto.com/deportes/armada-inaugura-torneo-4/
-Cambiada de sección: República Dominicana -> Deportes: Armada Dominicana inaugura torneo de softbol navideño con cuatro equipos
-Revisión: corregida (quité "Bautista jugaba en la modalidad..." no, en realidad lo mantuve; corregí "dos ex jugadores que también 
-[República Dominicana] De Último Minuto: texto leído 2833 letras -> https://deultimominuto.com/nacionales/policia-mata-a-presunto-ladron/
-Revisión: corregida (quité "Cabe destacar"-type filler no presente; ajusté "Dominican Republic's central investigative police dire
-[República Dominicana] De Último Minuto: texto leído 3245 letras -> https://deultimominuto.com/economia/port-samana-recibe/
-Rechazada por la revisión: Port Samaná recibe su segundo crucero y supera los 5,500 pasajeros en apenas ocho días -> cifras que no aparecen en las fuentes: 3500
-[República Dominicana] De Último Minuto: texto leído 3085 letras -> https://deultimominuto.com/nacionales/justicia/condenan-a-johanna-madera/
-[República Dominicana] AlMomento.net: texto leído 1770 letras -> https://almomento.net/condenan-a-johanna-madera-por-usurpacion-de-identidad/
-[República Dominicana] Z Digital: texto leído 2913 letras -> https://z101digital.com/condenan-a-johanna-madera-por-amenazar-a-hija-de-jaime-rincon-y-usurpar-identidad-de-karla-fitch/
-Rechazada por la revisión: Condenan a Johanna Madera por amenazas y usurpación de identidad -> cifras que no aparecen en las fuentes: 2000000
-[República Dominicana] De Último Minuto: texto leído 2760 letras -> https://deultimominuto.com/uncategorized/sns-ampliara-a-nueve-modulos-el-psicosocial-padre-billini-para-atender-a-mas-de-350-personas/
-Revisión: corregida (eliminé "de 350 personas" como cifra exacta sobre capacidad? No: corregí la atribución de la donación y la ca
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es&Country=DO&Theme=DGCP&Page=Login
-Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir del texto que me pasaste. La Versión 1 es un listado de procesos de compra publicados en el portal de la Dirección General de Contrataciones Púb')
+[República Dominicana] De Último Minuto: texto leído 1831 letras -> https://deultimominuto.com/estilo/paliza-destaca-respaldo/
+Revisión: corregida (eliminé la afirmación de que la unión incluye a la comunidad dominicana en el extranjero, que no aparece en l
+[República Dominicana] De Último Minuto: texto leído 1766 letras -> https://deultimominuto.com/deportes/beisbol/christopher-morel-contempla-continuar-su-carrera-en-japon/
+Cambiada de sección: República Dominicana -> Deportes: Christopher Morel contempla continuar su carrera en Japón
+Revisión: corregida (se cambió "slugger" por "infielder" en el gancho en inglés para coincidir con el texto; se corrigió "Mets de 
+[República Dominicana] De Último Minuto: texto leído 3062 letras -> https://deultimominuto.com/deportes/dasac-y-fundacion-de-marileidy/
+[República Dominicana] N Digital: texto leído 2738 letras -> https://n.com.do/2026/12/02/dasac-y-fundacion-de-marileidy-paulino-unen-esfuerzos-para-llevar-asistencia-social-a-atletas-dominicanos/
+[República Dominicana] Hoy Digital: texto leído 3106 letras -> https://hoy.com.do/deportes/dasac-fundacion-marileidy-paulino-unen-esfuerzos-llevar-asistencia-social-atletas-dominicanos_1110684_amp.html
+Cambiada de sección: República Dominicana -> Deportes: DASAC y Fundación de Marileidy Paulino unen esfuerzos para llevar asistencia social a atletas dominicanos
+Revisión: corregida (se cambió "firmaron" por "firmarán/unirán esfuerzos" según las fuentes, que hablan de un acuerdo "que unirá e
+[República Dominicana] De Último Minuto: texto leído 2972 letras -> https://deultimominuto.com/internacionales/policia-nueva-jersey-tiroteos/
+[República Dominicana] El Nuevo Diario: texto leído 2697 letras -> https://elnuevodiario.com.do/una-cadena-de-tiroteos-en-nueva-jersey-acaba-con-la-vida-de-dos-ninos-y-un-policia/
+Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Cadena de tiroteos en Nueva Jersey acaba con la vida de dos niños y un policía
+Revisión: corregida (la fuente dice "Dos niños y un policía murieron..." y el borrador lo reproduce bien; corregí "heridos" a "que
+[República Dominicana] De Último Minuto: texto leído 1280 letras -> https://deultimominuto.com/nacionales/politica/cid-latinoamerica-abinader/
+Revisión: corregida (cambié "Santo Domingo's Mayor" por "Mayor of the National District" para ajustarlo al cargo tal como aparece 
+[Dominicanos en EE.UU.] Junta Central Electoral de la República Dominicana: texto leído 6003 letras -> https://jce.gob.do/Noticias/jce-alcanza-cinco-millones-de-cedulas-renovadas-y-advierte-que-no-habra-prorroga
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 6224 letras -> https://elnuevodiario.com.do/jce-alcanza-cinco-millones-de-cedulas-renovadas-y-advierte-que-no-habra-prorroga/
+[Dominicanos en EE.UU.] Listín Diario: texto leído 5628 letras -> https://listindiario.com/la-republica/20261202/jce-lleva-cinco-millones-cedulas-renovadas-advierte-habra-prorroga_932404.html
+Fuente oficial encontrada: Junta Central Electoral de la República Dominicana | para completar: El Nuevo Diario
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: JCE alcanza cinco millones de cédulas renovadas y advierte que no habrá prórroga
+Revisión: corregida (se cambió "descarta prórroga" a "no habrá prórroga" en el título para mayor precisión; se atribuyó la cifra d
 [Dominicanos en EE.UU.] U.S. Embassy in Bahrain (.gov): texto leído 2451 letras -> https://bh.usembassy.gov/security-alert-u-s-embassy-manama-december-2-2026/
 Fuente oficial encontrada: U.S. Embassy in Bahrain (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: U.S. Embassy Manama – December 2, 2026
@@ -36,72 +41,80 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert
 Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Road Blockades in Nayarit
 Fuente no confiable, se salta: pressdigital.es
-Fuente no confiable, se salta: laprensani.com
 Fuente no confiable, se salta: democrata.es
+Fuente no confiable, se salta: elsoldelaflorida.com
 Fuente no confiable, se salta: agencianova.com
+Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: asturiasmundial.com
 [Dominicanos en EE.UU.] Europa Press: texto leído 5883 letras -> https://www.europapress.es/comunicados/empresas-00908/noticia-comunicado-catenon-impulsa-division-turismo-estados-unidos-mexico-republica-dominicana-caribe-20261202134144.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de Europa Press es un comunicado de prensa remitido por la empresa, en el que Catenon anuncia un acuerdo con la consultora dpersonas y el nombramiento de Raúl Castro como Opera')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Catenon impulsa su división de turismo en Estados Unidos, México, República Dominicana y el Caribe
 Fuente no confiable, se salta: crprensa.com
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: elpregonerord.com
-[Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): White House 2026 Advent Calendar
-[Internacionales] The White House (.gov): texto leído 640 letras -> https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Nominations Sent to the Senate
-[Internacionales] The White House (.gov): texto leído 3518 letras -> https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-republic-of-azerbaijan/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Greets the President of the Republic of Azerbaijan
+Fuente no confiable, se salta: remolacha.net
+[Dominicanos en EE.UU.] Noticias SIN: texto leído 4912 letras -> https://noticiassin.com/vida-y-estilo/moda/2026/12/02/mts-fashion-week-2026-impulsa-a-maria-trinidad-sanchez-en-la-moda-internacional-2181063/?amp=1
+No encaja en ninguna sección, se salta: María Trinidad Sánchez debuta en la moda caribeña con su primera Fashion Week
+[Internacionales] U.S. Department of State (.gov): texto leído 1261 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-december-1-2026
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Internacionales] dos.ny.gov: texto leído 0 letras -> https://dos.ny.gov/system/files/documents/2026/11/updated-july-dec-2026-notary-written-exam-info-and-schedule_0.pdf
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Internacionales] U.S. Department of State (.gov): texto leído 2787 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-2-2026
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 2, 2026
+[Internacionales] Delaware.gov: texto leído 3882 letras -> https://dnrec.delaware.gov/public-notices/espanol-aq20260453/
+Fuente oficial encontrada: Delaware.gov 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitudes de Modificación del Título V: Qnity Electronics Inc.
+Fuente no confiable, se salta: brujuladigital.net
+[Famosos] El Nacional — La voz de todos: texto leído 4023 letras -> https://elnacional.com.do/deportes/lado-emocional-beisbol-ganar-perder-afecta-esperado_587747_amp.html
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste está cortado justo antes de terminar la versión 1 y no incluye otras versiones ni la fuente oficial. Con una sola versión, parcial, de un periódico, no puedo redac')
+[Famosos] Diario Libre: texto leído 1881 letras -> https://www.diariolibre.com/revista/moda/2026/12/02/desfile-de-moda-leydi-marine-en-washington/3738188
+Revisión: corregida (se cambió "Istituto Europeo di Design" en el texto y se quitó la mención de "Madrid" donde ya estaba bien; se
+[Famosos] CDN: texto leído 4649 letras -> https://cdn.com.do/internacionales/la-unica-pastora-trans-de-colombia-parecia-que-personas-como-yo-no-tenian-cabida/
+No encaja en ninguna sección, se salta: La única pastora trans de Colombia: "Parecía que personas como yo no tenían cabida"
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: superregional.com
 [Famosos] N Digital: texto leído 2005 letras -> https://n.com.do/2026/12/02/juan-luis-guerra-celebra-alcance-de-su-musica-en-spotify-gracias-por-cada-vez-que-nos-escuchan/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Juan Luis Guerra celebra alcance de su música en Spotify: "Gracias por cada vez que nos escuchan"
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: youtu.be
 Fuente no confiable, se salta: cuballama.com
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: tunota.com
 Fuente no confiable, se salta: oncenoticias.hn
-Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: freim.tv
 Fuente no confiable, se salta: diarioeco.com.do
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: diaadia.com.pa
+[Famosos] El Dia.com.do: texto leído 5393 letras -> https://eldia.com.do/red-caso-criptox-tenia-conexion-con-otra-organizacion-criminales-para-suplir-la-cocaina/
+Cambiada de sección: Famosos -> República Dominicana: Red caso Criptox tenia conexión con otra organización criminales para suplir la cocaína
+Revisión: corregida (eliminé "de acuerdo con la solicitud/instancia" repetido, quité frases de relleno, corregí que el 80 % y la m
+Fuente no confiable, se salta: freim.tv
 Es opinión o editorial, se salta: La siembran y la cantan
-Fuente no confiable, se salta: labazuca.com
-Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: masvip.com.do
-[Famosos] HOLA: texto leído 3905 letras -> https://www.hola.com/viajes/20261202938317/jijona-pueblo-turron-alicante/
-No encaja en ninguna sección, se salta: El pueblo más dulce de la Navidad está en Alicante, huele a almendra tostada y sabe a uno de los turrones más famosos de España
-[Famosos] HOLA: texto leído 3656 letras -> https://www.hola.com/us-es/celebrities/20261202938674/lucero-hija-lucerito-mijares-yuri-concierto-auditorio-nacional-fotos-video/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Lucero, la madre más orgullosa al ver a su hija Lucerito Mijares compartir el escenario con Yuri
-[Famosos] HOLA: texto leído 2943 letras -> https://www.hola.com/us-es/celebrities/20261202938693/salma-hayek-saul-canelo-alvarez-proyecto-juntos-productores-cortometraje-para-los-contrincantes/
-Revisión: corregida (se quitó "significativo"; se aclaró que el Academy/Variety attribution estaba bien; se corrigió "Para Los Con
-[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/tags/alicante/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Alicante: Actualidad, moda y belleza
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/estrellas-vs-aguilas/2026/12/02/851545/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Estrellas vs. Aguilas, lanzadores probables, alineaciones, y más
 [Deportes] MLB.com: texto leído 6052 letras -> https://www.mlb.com/es/amp/news/numeros-retirados-en-cada-equipo-de-mlb.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Los números retirados en cada equipo de MLB
+[Deportes] MLB.com: texto leído 1638 letras -> https://www.mlb.com/es/video/lidom-live-estrellas-vs-aguilas-251590
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851545?ins=previa&sec=boxscore
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: Los textos proporcionados no contienen una noticia concreta. La Versión 1 es la portada/transmisión en vivo de MLB.com con menús de navegación, y la Versión 2 es una página de e')
+[Deportes] MLB.com: texto leído 230 letras -> https://www.mlb.com/video/lidom-live-licey-vs-toros-251583
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851428?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: LIVE: Tigres del Licey @ Toros del Este | 12/02/2026
 [Deportes] MLB.com: texto leído 1533 letras -> https://www.mlb.com/es/player/445437
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Leonidas Calderon Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] MLB.com: texto leído 4389 letras -> https://www.mlb.com/news/rangers-introduce-shota-imanaga
-Revisión: corregida (corregí "traje de mezclilla" a "atuendo de mezclilla" para mayor naturalidad; ajusté la atribución de la rota
+[Deportes] MLB.com: texto leído 4312 letras -> https://www.mlb.com/news/mason-miller-padres-contract-extension
+Revisión: corregida (corregí la cifra del total a 110 millones de dólares en seis años según la fuente, aclaré que "el 2025 trade 
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que me pasaste es un PDF en crudo (código interno del archivo, streams comprimidos y metadatos) y no contiene texto periodístico legible. Del contenido visible solo se distingue un encabezado, "Inj')
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí es el contenido binario crudo de un archivo PDF (encabezados como %PDF-1.4, objetos, streams comprimidos e imágenes codificadas), no el texto de una noticia. Dentro de ese material no ha')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar una noticia a partir de este material, porque lo que recibí no contiene texto periodístico utilizable. La "Versión 1" es un archivo PDF en formato binario (flujos comprimidos, objeto')
 [Precios y combustibles] El Nuevo Diario: texto leído 2508 letras -> https://elnuevodiario.com.do/comunicador-afirma-a-leonel-fernandez-no-le-luce-criticar-aumento-de-canasta-familiar-en-gobierno-de-abinader/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Comunicador afirma a Leonel Fernández no le luce criticar aumento de canasta familiar en gobierno de Abinader
 Fuente no confiable, se salta: proceso.hn
-Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: revistamercado.do
-[Precios y combustibles] De Último Minuto: texto leído 2695 letras -> https://deultimominuto.com/economia/indice-de-mejores-trabajos-bid/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Índice de mejores trabajos del BID posiciona al país por encima del promedio regional
 Fuente no confiable, se salta: rccnoticias.com.do
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: surtidoreslatam.com
@@ -114,9 +127,6 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo Switc
 [Videojuegos] Nintendo: texto leído 3334 letras -> https://www.nintendo.com/en-gb/News/2026/December/The-next-Mario-Kart-World-European-online-event-is-a-real-knockout--3252643.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The next Mario Kart World European online event is a real knockout!
-[Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Regulation Set M-D Is Now Live in Pokémon Champions
@@ -135,13 +145,12 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Bring Fall Vib
 [Videojuegos] Nintendo: texto leído 779 letras -> https://www.nintendo.com/es-co/store/products/colorful-golf-balls-11-70050000084014-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Colorful Golf Balls 11
-[Videojuegos] Nintendo: texto leído 352 letras -> https://www.nintendo.com/es-co/store/products/cook-for-love-montmartre-pack-switch/dlc/
-No se pudo leer el artículo; no se publica para no salir corta: Cook For Love Montmartre Pack
-Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 3.
+Traducidas al inglés: 1 (quedan 0 por traducir)
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 3.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-7 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 114 · ya cubiertas: 36 · no confiables: 35 · opinión: 1 · con texto leído: 40 · sin texto: 2 · medios juntados: 0 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 4 · descartadas por la IA: 25 · cambiadas de sección: 1 · largas: 5 · ocultas (cortas): 2
-Para Instagram (tendencia 4): Huan 62 se entrega a la justicia en medio de la Operación Criptox
-Para Instagram (tendencia 3): La OTAN ya ha aportado 67.000 millones de euros a Ucrania este año
-Para Instagram (tendencia 3): Agricultura destinará más de RD$10 millones a productores de cerdo para la Navidad
+12 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 102 · ya cubiertas: 29 · no confiables: 38 · opinión: 1 · con texto leído: 41 · sin texto: 5 · medios juntados: 4 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 2 · error IA: 4 · descartadas por la IA: 20 · cambiadas de sección: 5 · largas: 10 · ocultas (cortas): 2
+Para Instagram (tendencia 3): DASAC y Fundación de Marileidy Paulino unen esfuerzos para asistir a atletas de escasos recursos
+Para Instagram (tendencia 3): El petróleo de Texas sube tras nuevos ataques a buques en el estrecho de Ormuz
+Para Instagram (tendencia 3): Raulin Rodríguez llevará su "Navidad 2026" al Hard Rock Café este sábado
