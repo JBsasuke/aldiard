@@ -1,8 +1,15 @@
-Corrida: 2026-12-01 10:48 PM (hora RD)
+Corrida: 2026-12-01 11:48 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6100')
-[República Dominicana] Junta Central Electoral de la República Dominicana: texto leído 1858 letras -> https://jce.gob.do/portaltransparencia/Repositorio?EntryId=35259
-Fuente oficial encontrada: Junta Central Electoral de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: No hay una noticia que redactar. La versión que me pasaste es la página del Centro de Documentación Digital de la Junta Central Electoral: un menú de navegación, enlaces a secciones de transparencia y')
+[República Dominicana] Junta Central Electoral de la República Dominicana: texto leído 0 letras -> https://jce.gob.do/portaltransparencia/Repositorio/Vista-Escritorio?EntryId=35994&Command=Core_Download&Method=attachment
+No se pudo leer el artículo; no se publica para no salir corta: FINAL 2026 DEFINITIVO POLITICAS SGI Modificado
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Policía Nacional de la República Dominicana: texto leído 4173 letras -> https://www.policianacional.gob.do/policia-nacional-ejecuta-1343-ordenes-de-arresto-ocupa-576-armas-de-fuego-y-reporta-reduccion-de-52-1-en-los-robos/
+[República Dominicana] Acento: texto leído 2810 letras -> https://acento.com.do/actualidad/policia-ejecuta-1343-ordenes-de-arresto-y-reporta-reduccion-de-52-1-en-los-robos-durante-noviembre-9800403.html
+[República Dominicana] El Nuevo Diario: texto leído 2697 letras -> https://elnuevodiario.com.do/policia-ejecuta-1343-ordenes-de-arresto-y-reporta-reduccion-de-52-1-en-robos/
+Fuente oficial encontrada: Policía Nacional de la República Dominicana | para completar: Acento
+Rechazada por la revisión: Policía Nacional ejecuta 1,343 órdenes de arresto, ocupa 576 armas de fuego y reporta reducción de 52.1 % en los robos – Inicio -> cifras que no aparecen en las fuentes: 1300, 213, 343
+[República Dominicana] SISMAP: texto leído 0 letras -> https://www.sismap.gob.do/Municipal/uploads/evidencias/639316500697824500-Justificacin-del-6.04-de-la-suficiencia-financiera..pdf
+No se pudo leer el artículo; no se publica para no salir corta: INFORME DE LA SUFICIENCIA FINANCIERA DEL GOBIERNO LOCAL CORRESPONDIENTE AL 3ER. TRIMESTRE 2026. JUNTA DE DISTRITO MUNI
 [República Dominicana] DGII: texto leído 1054 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/dgii-vehculo-de-motor-santiago-una-persona-fallecida-vendi-su-vehculo-y-luego-falleci-y-en-la-dgii-no-quieren-hacer-el-traspaso-porque-el-contrato-se-registr-en-la-procuradura-despus-del-fallecimiento/6b0ece104175d10cffdfcfea
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): DGII VEHÍCULO DE MOTOR SANTIAGO. Una persona fallecida vendió su vehículo y luego falleció y en la DGII no quieren hacer el traspaso porque el contrato se registró en la procuraduría después del fallecimiento.
@@ -11,105 +18,96 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): CA3745 ¿Cuáles validaciones realiza la Oficina Virtual (OFV) después de remitir el formato 606?
 [República Dominicana] DGII: texto leído 1481 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-facturacin-electrnica-y-presentacin-del-formato-607/6b0edf304175d10cffe157d3
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre facturación electrónica y presentación del Formato 607
-[República Dominicana] DGII: texto leído 634 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/recepcin-tipo-de-ncf-b01-diciembre-2026-facturacin-electrnica/6b0f2cfbe31105f889f8d3fa
-Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. El texto que me pasaste es una consulta de un usuario en un foro de la DGII (una pregunta sobre cómo reportar comprobantes B01 en el formato 606), no un')
-[República Dominicana] De Último Minuto: texto leído 2364 letras -> https://deultimominuto.com/entretenimiento/martha-candela/
-Cambiada de sección: República Dominicana -> Famosos: Martha Candela agradece reconocimiento en Premios La Flor y adelanta nueva producción musical para 2027
-Revisión: corregida (se cambió "premio" por "galardón" en el titular y se quitó "ya" en el gancho; se atribuyó a De Último Minuto 
-[República Dominicana] De Último Minuto: texto leído 1499 letras -> https://deultimominuto.com/nacionales/apresan-a-dos-influencers/
-Revisión: corregida (quité la frase "acusados de" del titular y el texto, ya que la fuente solo dice "presuntamente"; ajusté "simu
-[República Dominicana] De Último Minuto: texto leído 3548 letras -> https://deultimominuto.com/nacionales/vitafer-l-la-miel/
-Revisión: corregida (título y gancho corregidos: el borrador decía "vinculado a El Chey" y "retirado"; las fuentes dicen "habría c
-[República Dominicana] De Último Minuto: texto leído 2245 letras -> https://deultimominuto.com/entretenimiento/alleh-marca-un-antes/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Alleh marca un antes y un después con “Cuando sea Grande” y despedirá el año con gran concierto en Cap Cana
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNinguna. Nota: el texto es una consulta de un contribuyente, no una noticia; no hay hechos publicados por la DGII.')
+[República Dominicana] DGII: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: RECEPCIÓN TIPO DE NCF B01 DICIEMBRE 2026 - FACTURACIÓN ELECTRÓNICA
+[República Dominicana] De Último Minuto: texto leído 1932 letras -> https://deultimominuto.com/internacionales/presidenta-banco-chile-renuncia/
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[República Dominicana] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/noticias/estados-unidos/article318345193.html
+[República Dominicana] La Tercera: texto leído 6229 letras -> https://www.latercera.com/pulso/noticia/rosanna-costa-presenta-su-renuncia-al-banco-central/
+Cambiada de sección: República Dominicana -> Internacionales: Presidenta del Banco Central de Chile renuncia y dejará el cargo en febrero de 2027
+Revisión: corregida (eliminé la frase sobre la relación con dominicanos no pedida... en realidad no aparece en el texto; cambios: 
+[República Dominicana] De Último Minuto: texto leído 2480 letras -> https://deultimominuto.com/nacionales/ministerio-publico-identifica/
+Revisión: corregida (cambié "Investigan a 17 jóvenes" por "Ministerio Público identifica a 17 jóvenes" para atribuir correctamente
 [Dominicanos en EE.UU.] Autoridad Portuaria Dominicana.: texto leído 2868 letras -> https://portuaria.gob.do/mas-de-105-mil-cruceristas-llegaron-a-rd-en-la-ultima-semana-de-noviembre-32-embarcaciones-tocaron-sus-puertos/
 Fuente oficial encontrada: Autoridad Portuaria Dominicana. 
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Más de 105 mil cruceristas llegaron a RD en la última semana de noviembre; 32 embarcaciones tocaron sus puertos
 Rechazada por la revisión: Más de 105 mil cruceristas llegaron a RD en la última semana de noviembre; 32 embarcaciones tocaron sus puertos -> cifras que no aparecen en las fuentes: 105000, 375
-[Dominicanos en EE.UU.] Registro Inmobiliario: texto leído 0 letras -> https://ri.gob.do/wp-content/uploads/2026/12/04.T%C3%A9rminos-de-Referencia.pdf
-No se pudo leer el artículo; no se publica para no salir corta: Termino de referencias para Adquisición de Equipos Tecnológicos para el registro Inmobiliario, Dirigido a Mipymes Compra Menor
-Fuente no confiable, se salta: robbreportenespanol.com
-Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: si.com
-Fuente no confiable, se salta: laprensani.com
-Fuente no confiable, se salta: cibercuba.com
-[Dominicanos en EE.UU.] eldia.com.do: texto leído 2633 letras -> https://eldia.com.do/demanda-navidena-y-ajustes-de-aerolineas-complican-los-viajes-de-la-diaspora-dominicana/
-Revisión: corregida (Se corrigió "Aerodom descartó que haya una reducción generalizada" a "descartó que exista una reducción gener
-Fuente no confiable, se salta: ciudadmcy.info.ve
-Fuente no confiable, se salta: elperiodico.com.do
+[Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 2755 letras -> https://noticias.mitur.gob.do/noticias/rd-cierra-su-participacion-en-fitur-2026-con-us-6-mil-millones-mas-que-en-2025/
+Fuente oficial encontrada: Ministerio de Turismo de la República Dominicana 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: RD cierra su participación en Fitur 2026 con US$ 6 mil millones más que en 2025
+Rechazada por la revisión: RD cierra su participación en Fitur 2026 con US$ 6 mil millones más que en 2025 -> cifras que no aparecen en las fuentes: 1337, 297, 42, 62, 662, 675
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 4945 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China
+Revisión: corregida (cambié "Departamento de Seguridad Nacional" por "Seguridad Nacional" en ambos idiomas sin cambio de sentido; 
 Fuente no confiable, se salta: impactomedia.com
 Fuente no confiable, se salta: impactomedia.com
 Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: crprensa.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: arecoa.com
-[Dominicanos en EE.UU.] CDN: texto leído 3045 letras -> https://cdn.com.do/internacionales/muere-warren-buffett-referente-mundial-de-las-inversiones/
-[Dominicanos en EE.UU.] nacion.com: texto leído 3710 letras -> https://www.nacion.com/el-mundo/muere-warren-buffett-legendario-inversionista-a/NL3DA6S2DRGZBBIESSEKU4NTNQ/story/
-No encaja en ninguna sección, se salta: Warren Buffett, referente de las inversiones, muere a los 96 años
-[Dominicanos en EE.UU.] Infobae: texto leído 5463 letras -> https://www.infobae.com/america/agencias/2026/12/01/agenda-informativa-multisoporte-america-para-el-martes-1-de-diciembre-de-2026/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una agenda informativa multisoporte de una agencia (Infobae), es decir, una lista de eventos programados para el día, no una noticia concreta con hechos ocurridos. Ademá')
-Fuente no confiable, se salta: revistamercado.do
 Es opinión o editorial, se salta: Periodismo informativo y crítico al servicio de la comunidad
+[Dominicanos en EE.UU.] Diario Libre: texto leído 1505 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/01/arrestan-a-hombre-en-caso-de-barbero-baleado-en-el-bronx/3736684
+Revisión: corregida (ajusté la edad del arrestado: las fuentes solo dicen "21 años" en un caso y no dan edad en el otro; el borrad
+Fuente no confiable, se salta: revistamercado.do
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 2520 letras -> https://eldia.com.do/marta-gonzalez-gana-mejor-actriz-de-reparto-en-los-premios-la-silla-2026-por-dia-8/
+Cambiada de sección: Dominicanos en EE.UU. -> Famosos: Marta González gana Mejor Actriz de Reparto en los Premios La Silla 2026 por "Día 8″
+Revisión: corregida (se cambió "Premios La Silla" por ADOCINE sin cambios de cifras; se atribuyó "Día 8" y la preselección a El Dí
 [Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
 [Internacionales] U.S. Department of State (.gov): texto leído 1261 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-december-1-2026
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 1, 2026
-[Internacionales] U.S. Department of State (.gov): texto leído 1239 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-november-30-2026
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Internacionales] U.S. Department of State (.gov): texto leído 7000 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-24/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – November 30, 2026
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo puedo generar la noticia a partir de este texto. La versión proporcionada es una transcripción de declaraciones del Secretario de Estado de EE.UU., Marco Rubio, a la prensa en la Bas')
 Fuente no confiable, se salta: remolacha.net
-[Famosos] CDN: texto leído 2160 letras -> https://cdn.com.do/nacionales/danilo-medina-vincula-proceso-judicial-con-muerte-de-calderon/
-Cambiada de sección: Famosos -> República Dominicana: Danilo Medina lamenta muerte de Rafael Calderón y cuestiona proceso judicial en su contra
-Revisión: corregida (se atribuyó a Medina y al PLD lo que dicen y no se afirmó como hecho; se cambió "Según el partido" por la atr
 [Famosos] El Nuevo Diario: texto leído 1702 letras -> https://elnuevodiario.com.do/ninoska-guzman-lleva-mensajes-de-fe-a-los-regalos-personalizados-de-nini-creativa/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una entrevista promocional con una emprendedora sobre su negocio de regalos personalizados. No es una noticia concreta de hechos sino un contenido de promoción de un empre')
+No encaja en ninguna sección, se salta: Ninoska Guzmán lleva mensajes de fe a los regalos personalizados de Nini Creativa
 [Famosos] N Digital: texto leído 6513 letras -> https://n.com.do/2026/12/01/de-johnny-pacheco-a-marileidy-paulino-documentales-que-preservan-la-memoria-dominicana/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): De Johnny Pacheco a Marileidy Paulino: documentales que preservan la memoria dominicana
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: robertocavada.com
-Es opinión o editorial, se salta: Escenario dominicano 2026: economía, política y sociedad (1)
+Fuente no confiable, se salta: reddenoticias.online
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: cuballama.com
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: revistamercado.do
 [Famosos] El Nacional — La voz de todos: texto leído 1747 letras -> https://elnacional.com.do/fama-y-vida/farandula/interprete-urbana-apuesta-autenticidad-nueva-propuesta-musical_587672_amp.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Intérprete urbana apuesta por la autenticidad en su nueva propuesta musical
 Fuente no confiable, se salta: monitorlatino.com
-[Famosos] Primera Hora: texto leído 0 letras -> sin enlace
-[Famosos] Ensegundos.do: texto leído 2415 letras -> https://ensegundos.do/2026/12/01/arrestan-al-exponente-urbano-lil-naay-por-el-caso-criptox/
-Revisión: corregida (quité frases de relleno como "Según la información publicada" y "Los hechos atribuidos al artista permanecen 
-[Deportes] MLB.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Águilas estallan con seis carreras en la 2da
-[Deportes] MLB.com: texto leído 1783 letras -> https://www.mlb.com/es/news/marlins-le-dan-una-extension-a-sanoja
-Revisión: corregida (Corregí "primer jugador de la organización en recibir una extensión" para ajustarlo a la fuente, que dice "pr
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/amp/news/cierre-patronal-mlb-comienza-2-de-diciembre-2026.html
-Revisión: corregida (eliminé la frase "Las reuniones... no tomamos" no; principalmente corregí atribuciones: el cierre "se prepara
-[Precios y combustibles] AlMomento.net: texto leído 2208 letras -> https://almomento.net/el-dolar-subio-70-cts-y-este-martes-era-vendido-a-61-80/
-Revisión: corregida (Se atribuyó el dato del WTI a AlMomento.net, que no lo dijo como su propia fuente de la cifra del dólar; se m
-Salió corta (2 párrafos, 60 palabras, 2208 letras leídas); se oculta: Dólar subió 70 cts. en RD; este martes era vendido a $61.80
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/sin-categoria/grupo-eulen-destaca-la-formalidad-como-clave-para-la-competitividad-empresarial/
-No se pudo leer el artículo; no se publica para no salir corta: Grupo EULEN destaca la formalidad como clave para la competitividad empresarial
-Fuente no confiable, se salta: bloomberglinea.com
+[Famosos] Diario Libre: texto leído 2402 letras -> https://www.diariolibre.com/actualidad/justicia/2026/12/01/que-significa-glizzy-zaza-caso-que-involucra-a-lil-naay-y-huan62/3736868
+Cambiada de sección: Famosos -> República Dominicana: ¿Qué significa Glizzy Zaza, el nombre de la red investigada en la Operación Criptox?
+Revisión: corregida (se eliminó la afirmación de que Lil Naay fue detenido el lunes en Pedro Brand, ya que la fuente lo dice pero 
+Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: zapala-noticias.com.ar
+[Famosos] De Último Minuto: texto leído 2599 letras -> https://deultimominuto.com/entretenimiento/premios-soberano-2/
+Revisión: corregida (se quitó "Nelfa Núñez, reconocida como Animadora de Televisión en la edición de 2026", que no aparece en las 
+[Famosos] Noticias SIN: texto leído 1595 letras -> https://noticiassin.com/pais/nacional/2026/12/01/alicia-ortega-llama-a-cuidar-la-credibilidad-en-el-periodismo-digital-2180712/?amp=1
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Alicia Ortega: “La credibilidad se construye durante años, pero se derrumba en un solo minuto”
+[Deportes] Lidom: texto leído 4038 letras -> https://lidom.com/gigantes-del-cibao/gigantes-remontan-y-vencen-9-7-a-las-aguilas-para-ampliar-su-ventaja-en-el-cuarto-lugar-102159.html
+Revisión: corregida (quité "Allí" y el "Después" de relleno; corregí "en la Lidom" a "en la Lidom" sin cambio de fondo; corregí qu
+[Deportes] MLB.com: texto leído 1807 letras -> https://www.mlb.com/es/news/jarren-duran-pasaria-de-los-medias-rojas-a-los-padres-via-cambio-fuente
+Revisión: corregida (se corrigió "Padres de San Diego" sin cambios de hecho; se quitó "Durán llevaba casi dos años en la lista de 
+Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: ladiaria.com.uy
-[Precios y combustibles] El Universal: texto leído 3412 letras -> https://www.eluniversal.com.mx/nacion/sheinbaum-celebra-8-anos-de-la-llegada-de-la-4t-con-amlo-presenta-30-logros-y-asegura-que-cambio-mexico-para-bien/?outputType=amp
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Precios y combustibles] Proceso: texto leído 2240 letras -> https://www.proceso.com.mx/nacional/2026/12/1/sheinbaum-celebra-ocho-anos-de-la-llegada-de-amlo-al-poder-384651.html
-Cambiada de sección: Precios y combustibles -> Internacionales: Sheinbaum celebra 8 años de la llegada de la 4T con AMLO
-Revisión: corregida (cambié "al poder con AMLO" por "al poder de Andrés Manuel López Obrador" en el título, quité "de la llamada" 
+Fuente no confiable, se salta: agencianova.com
+[Precios y combustibles] Infobae: texto leído 3603 letras -> https://www.infobae.com/republica-dominicana/2026/12/01/republica-dominicana-suma-cuatro-meses-sin-aumentos-en-las-tasas-bancarias/
+Rechazada por la revisión: República Dominicana suma cuatro meses sin aumentos en las tasas bancarias -> cifras que no aparecen en las fuentes: 507
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: bloomberglinea.com
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
 [Videojuegos] Nintendo: texto leído 7000 letras -> https://www.nintendo.com/us/whatsnew/my-nintendo-november-wrap-up-2026/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): My Nintendo November Wrap-Up - News - Nintendo Official Site
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una publicación de portal oficial de Nintendo con recompensas y sorteos promocionales; no es una noticia concreta sobre un hecho reportado, sino un resumen promocional con')
 [Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
@@ -124,9 +122,7 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Community Challenge: Mega Malamar’s Battle Marathon - Event Overview
 [Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto corresponde a un hilo de foro de fans en Pokemon.com, sin noticia concreta: son usuarios compartiendo títulos informales para sus Pokémon favoritos. No hay hechos noticiosos, f')
-[Videojuegos] Pokemon.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Pokemon ZA, and its DLC, make me want to quit Pokemon
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia concreta: se trata de un hilo de un foro de fans en Pokemon.com en el que los usuarios comparten apodos o "títulos" para sus Pokémon favoritos (por ejemp')
 [Videojuegos] Pokemon.com: texto leído 873 letras -> https://community.pokemon.com/en-us/discussion/27120/more-tiensi-dynamic-pokemon
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): More Tiensi Dynamic Pokemon!!!
@@ -145,14 +141,11 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Dice Gambit pa
 [Videojuegos] Nintendo: texto leído 4353 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Speedy-Bundle-Hypercar-Speedway-3233505.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Speedy Bundle Hypercar & Speedway
-[Videojuegos] Nintendo: texto leído 3694 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/-Sobrevive-cueste-lo-que-cueste-en-el-proximo-evento-europeo-en-linea-de-Mario-Kart-World--3252643.html
+[Videojuegos] Nintendo: texto leído 2210 letras -> https://www.nintendo.com/es-cl/store/products/orpheus-to-hell-and-back-switch/
 Fuente oficial encontrada: Nintendo 
-Revisión: corregida (eliminé "Nintendo dijo" y "Nintendo says" en la lista de premios de la web, que no son afirmaciones explícita
-Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 3.
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Orpheus: To Hell and Back
+Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 24 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 96 · ya cubiertas: 20 · no confiables: 27 · opinión: 2 · con texto leído: 41 · sin texto: 5 · medios juntados: 2 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 22 · cambiadas de sección: 4 · largas: 10 · ocultas (cortas): 5
-Para Instagram (tendencia 4): Arrestan al artista urbano Lil Naay en la Operación CRIPTOX
-Para Instagram (tendencia 2): Apresan a dos influencers por simular operativos policiales en Santo Domingo Este
-Para Instagram (tendencia 2): ONU reconoce esfuerzos de Abinader contra narcotráfico y crimen organizado
+12 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 94 · ya cubiertas: 25 · no confiables: 27 · opinión: 1 · con texto leído: 40 · sin texto: 4 · medios juntados: 2 · con fuente oficial: 24 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 5 · descartadas por la IA: 19 · cambiadas de sección: 6 · largas: 9 · ocultas (cortas): 3
