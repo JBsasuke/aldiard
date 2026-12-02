@@ -1,125 +1,119 @@
-Corrida: 2026-12-02 10:48 AM (hora RD)
+Corrida: 2026-12-02 11:48 AM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4831 letras -> https://presidencia.gob.do/noticias/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih
 [República Dominicana] En Salud Digital: texto leído 4738 letras -> https://ensaluddigital.gob.do/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
+[República Dominicana] Z Digital: texto leído 4622 letras -> https://z101digital.com/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
 [República Dominicana] El Nuevo Diario: texto leído 4177 letras -> https://elnuevodiario.com.do/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
-Fuente oficial encontrada: Presidencia de la República Dominicana, En Salud Digital | para completar: El Nuevo Diario
-Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 355, 723, 80000
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2525 letras -> https://www.presidencia.gob.do/noticias/ministerio-de-deportes-inicia-la-construccion-de-techado-en-boca-chica-con-una-inversion
-[República Dominicana] El Nuevo Diario: texto leído 2442 letras -> https://elnuevodiario.com.do/ministro-kelvin-cruz-inicia-construccion-de-techado-en-boca-chica-con-inversion-de-rd33-millones/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Cambiada de sección: República Dominicana -> Deportes: Ministerio de Deportes inicia la construcción de techado en Boca Chica con una inversión de RD 33 millones
-Revisión: corregida (vice ministro: "Kennedy" → "Keneddy" según El Nuevo Diario, que es la fuente que lo escribe distinto; se mant
+Fuente oficial encontrada: Presidencia de la República Dominicana, En Salud Digital | para completar: Z Digital
+Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 723
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3089 letras -> https://www.presidencia.gob.do/noticias/indotel-lleva-estudio-de-grabacion-movil-de-sonando-al-liceo-tecnico-cardenal-sancha
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Revisión: corregida (corregí "primer parada" → "primera parada" en el gancho; cambié "Esto fue lo que se vio en el primer parada" 
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://www.dgcp.gob.do/foro/?wpfin=tag&wpfs=WA+0859+3970+0884+Rumah+Minimalis+3+Kamar+Luas+Tanah+6x10+Selogiri+Wonogiri
+No se pudo leer el artículo; no se publica para no salir corta: Etiqueta del debate: WA 0859 3970 0884 Rumah Minimalis 3 Kamar Luas Tanah 6x10 Selogiri Wonogiri
 [República Dominicana] DGII: texto leído 2145 letras -> https://ayuda.dgii.gov.do/conversations/facturacin/ca3745-cules-validaciones-realiza-la-oficina-virtual-ofv-despus-de-remitir-el-formato-606/6b0ef91a4175d10cffe35f63
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): CA3745 ¿Cuáles validaciones realiza la Oficina Virtual (OFV) después de remitir el formato 606?
-[República Dominicana] DGII: texto leído 1481 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-facturacin-electrnica-y-presentacin-del-formato-607/6b0edf304175d10cffe157d3
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre facturación electrónica y presentación del Formato 607
+[República Dominicana] DGII: texto leído 173 letras -> https://ayuda.dgii.gov.do/conversations/compensaciones-y-reembolsos-de-impuestos/ca4444-si-soy-persona-fsica-y-asalariado-al-mismo-tiempo-puedo-compensarme-el-saldo-a-favor-que-poseo-en-el-ir1-con-las-retenciones-del-isr-que-me-realiza-mi-empleador/6b102cfe4175d10cfffe4f7b
+No se pudo leer el artículo; no se publica para no salir corta: CA4444 Si soy Persona Física y asalariado al mismo tiempo ¿Puedo compensarme el saldo a favor que poseo en el IR-1 con las retenciones del ISR que me realiza mi empleador?
 [República Dominicana] DGII: texto leído 1892 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/tratamiento-fiscal-de-indemnizacin-recibida-por-daos-ocasionados-a-vehculo-propiedad-de-una-empresa/6b101ed84175d10cfffd1a5c
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Tratamiento fiscal de indemnización recibida por daños ocasionados a vehículo propiedad de una empresa
-[República Dominicana] DGII: texto leído 527 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-de-informacin-sobre-oposicin-administrativa/6b102077e31105f8890d9410
-Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibimos no es una noticia: es el mensaje de un ciudadano que consulta por una oposición administrativa sobre su vehículo. No hay hechos verificados de un suceso público, ni declaraciones de u')
-[República Dominicana] De Último Minuto: texto leído 3883 letras -> https://deultimominuto.com/deportes/beisbol/tatis-jr-afirma-que-las-estrellas-orientales-siempre-han-sido-su-casa/
-Cambiada de sección: República Dominicana -> Deportes: Tatis Jr. afirma que las Estrellas Orientales siempre han sido su casa
-Revisión: corregida (corregí "4-3" a "4-de-4"? No: la fuente dice "4-3", que es 4 turnos al bate con 3 hits pero los hits listados
-[República Dominicana] De Último Minuto: texto leído 4987 letras -> https://deultimominuto.com/economia/este-jueves-en-cabo-rojo/
-[República Dominicana] El Nuevo Diario: texto leído 4339 letras -> https://elnuevodiario.com.do/el-crucero-mas-grande-del-mundo-llegara-este-jueves-a-cabo-rojo-informa-apordom/
-Rechazada por la revisión: El crucero más grande del mundo llega este jueves a Cabo Rojo -> cifras que no aparecen en las fuentes: 6600
-[República Dominicana] De Último Minuto: texto leído 4000 letras -> https://deultimominuto.com/internacionales/siete-heridos-en-incendio/
-[República Dominicana] La Opinión: texto leído 3076 letras -> https://laopinion.com/2026/12/02/siete-inmigrantes-deportados-por-trump-a-africa-resultan-heridos-al-escapar-de-un-incendio/
-Cambiada de sección: República Dominicana -> Internacionales: Siete personas resultan heridas en incendio en centro que alojaba deportados por EE. UU. en Centroafricana
-Revisión: corregida (se quitó la cifra "170 personas" como total atribuido sin matiz y se corrigió "deportados" a "deportees" en i
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[República Dominicana] DGII: texto leído 0 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-de-informacin-sobre-oposicin-administrativa/6b102077e31105f8890d9410
+No se pudo leer el artículo; no se publica para no salir corta: Solicitud de información sobre oposición administrativa
+[República Dominicana] De Último Minuto: texto leído 2785 letras -> https://deultimominuto.com/nacionales/justicia/aplazan-para-el-lunes-medida/
+[República Dominicana] Acento: texto leído 1582 letras -> https://acento.com.do/actualidad/aplazan-audiencia-de-medida-de-coercion-contra-ezequiel-salvador-por-muerte-de-melissa-medina-9800880.html
+Revisión: corregida (quité la atribución a Acento de las 17 víctimas, que es de Acento pero el borrador la atribuía sin cambio; en
+[República Dominicana] De Último Minuto: texto leído 1699 letras -> https://deultimominuto.com/nacionales/eliezer-salvador-alquilaba/
+Revisión: corregida (se corrigió "Eliezel" por "Eliezer" según la fuente en el borrador español; se quitó "de Santo Domingo" del i
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 1473 letras -> https://mx.usembassy.gov/security-alert-road-blockades-in-nayarit/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Road Blockades in Nayarit
 [Dominicanos en EE.UU.] United States Mission to the United Nations (.gov): texto leído 7000 letras -> https://usun.usmission.gov/remarks-at-a-un-security-council-meeting-on-the-situation-in-the-middle-east-6/
 Fuente oficial encontrada: United States Mission to the United Nations (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Remarks at a UN Security Council Meeting on the Situation in the Middle East
-Rechazada por la revisión: Remarks at a UN Security Council Meeting on the Situation in the Middle East -> cifras que no aparecen en las fuentes: 17000, 2450
-Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: revistamercado.do
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 2296 letras -> https://almomento.net/omar-furment-anuncia-libro-sobre-presidente-luis-abinader/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Anuncia libro sobre legado de gestión del Presidente Abinader
-Fuente no confiable, se salta: labazuca.com
-Fuente no confiable, se salta: elpregonerord.com
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: laprensani.com
 Fuente no confiable, se salta: pressdigital.es
 Fuente no confiable, se salta: democrata.es
-Fuente no confiable, se salta: elperiodico.com.do
+[Dominicanos en EE.UU.] Diario Libre: texto leído 1335 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/02/dominicano-condenado-a-seis-anos-por-narcotrafico-en-massachusetts/3737842
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se ajustó "Es su segunda condena" a "Fue su segunda condena"... en realidad la fue
+Revisión: corregida (Se ajustó "Es su segunda condena" a "Fue su segunda condena"... en realidad la fuente dice "Esta es su segund
 Fuente no confiable, se salta: impactomedia.com
 Fuente no confiable, se salta: impactomedia.com
 Fuente no confiable, se salta: noticentro.com.do
 [Dominicanos en EE.UU.] Infobae: texto leído 3728 letras -> https://www.infobae.com/republica-dominicana/2026/12/02/republica-dominicana-extraditara-a-un-excandidato-a-alcalde-por-narcotrafico-operaba-en-colombia-rumbo-a-estados-unidos/
-Error IA: ValueError('respuesta sin el formato esperado: El texto de la versión 1 se corta justo al final, en la parte sobre el caso de 2008 ("lo d..."), así que no puedo confirmar cómo terminó ese proceso. Además, solo tengo una versión, de Infobae, y no h')
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: República Dominicana extraditará a un excandidato a alcalde por narcotráfico: operaba en Colombia rumbo a Estados Unidos
+Revisión: corregida (se eliminó la frase truncada sobre el desenlace de 2008 porque el texto original se corta y no se puede confi
 Fuente no confiable, se salta: asturiasmundial.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 [Dominicanos en EE.UU.] Europa Press: texto leído 5883 letras -> https://www.europapress.es/comunicados/empresas-00908/noticia-comunicado-catenon-impulsa-division-turismo-estados-unidos-mexico-republica-dominicana-caribe-20261202134144.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Catenon impulsa su división de turismo en Estados Unidos, México, República Dominicana y el Caribe
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: crprensa.com
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es un comunicado de prensa remitido por la empresa (información patrocinada: "Información remitida por la empresa firmante"), sobre el fichaje de un directivo y un acu')
+Fuente no confiable, se salta: robertocavada.com
+[Dominicanos en EE.UU.] Infobae: texto leído 3405 letras -> https://www.infobae.com/republica-dominicana/2026/12/02/republica-dominicana-devolvio-al-98-de-los-mas-de-280000-haitianos-expulsados-en-2026/
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: República Dominicana devolvió al 98% de los más de 280,000 haitianos expulsados en 2026
+Revisión: corregida (el borrador atribuye a la OIM "más de 280,000" y "98%" como si fueran confirmados por la OIM, y dice que la O
 [Internacionales] The White House (.gov): texto leído 1073 letras -> https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nominations Sent to the Senate
 [Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
-[Internacionales] The White House (.gov): texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: President Trump Participates in a Bilateral Signing Ceremony with the President of Azerbaijan
+[Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): White House 2026 Advent Calendar
+[Famosos] Diario Libre: texto leído 4427 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/02/unicef-y-la-educacion-inclusiva-en-republica-dominicana/3737813
+[Famosos] AlMomento.net: texto leído 1856 letras -> https://almomento.net/unicef-pide-garantizar-derechos-ninos-con-discapacidad-en-rd/
+[Famosos] Infobae: texto leído 2635 letras -> https://www.infobae.com/america/agencias/2026/12/02/unicef-pide-eliminar-barreras-que-afectan-a-ninos-con-discapacidad-en-republica-dominicana/
+Cambiada de sección: Famosos -> República Dominicana: Unicef: Solo el 32 % de los niños con discapacidad de 3 a 4 años asiste a educación inicial en RD
+Revisión: corregida (eliminé la frase "Para la familia dominicana..." que no aparece como tal en las fuentes ni contradice nada; c
+[Famosos] CDN: texto leído 3242 letras -> https://cdn.com.do/nacionales/procuradora-dice-que-abinader-nunca-la-llamo-para-interferir/
+[Famosos] Listín Diario: texto leído 3413 letras -> https://listindiario.com/la-republica/justicia/20261201/procuradora-asegura-nunca-recibido-llamadas-presidente-intervenir-investigaciones_932299/amp.html
+Cambiada de sección: Famosos -> República Dominicana: Procuradora asegura que nunca ha recibido llamadas del Presidente para intervenir en investigaciones
+Revisión: corregida (se cambió "Attorney General" por "Prosecutor General" en el título y el gancho para mantener el cargo exacto;
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: youtu.be
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: oncenoticias.hn
+[Famosos] N Digital: texto leído 2109 letras -> https://n.com.do/2026/12/02/equipo-de-lil-naay-tras-arresto-por-operacion-criptox-todo-se-aclarara-en-su-debido-momento/
+[Famosos] Diario Libre: texto leído 3636 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/01/equipo-de-lil-naay-califica-de-malentendido-su-vinculacion-con-glizzy/3737466
+Revisión: corregida (título cerrado con comillas; "Glizzy Zaza" y "Pasao de farmacia" corregidos a "videoclip" con atribución al M
 Fuente no confiable, se salta: revistamercado.do
-[Famosos] El Nacional — La voz de todos: texto leído 1747 letras -> https://elnacional.com.do/fama-y-vida/farandula/interprete-urbana-apuesta-autenticidad-nueva-propuesta-musical_587672.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Intérprete urbana apuesta por la autenticidad en su nueva propuesta musical
 Fuente no confiable, se salta: monitorlatino.com
 Es opinión o editorial, se salta: La siembran y la cantan
 Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: superregional.com
-[Famosos] Noticias SIN: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Alicia Ortega: “La credibilidad se construye durante años, pero se derrumba en un solo minuto”
+Fuente no confiable, se salta: lifeboxset.com
 [Famosos] De Último Minuto: texto leído 2204 letras -> https://deultimominuto.com/en/uncategorized/which-figures-resonate-the-most-to-be-the-hosts-of-the-premios-soberano-red-carpet/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Which figures resonate the most to be the hosts of the Premios Soberano red carpet?
-Fuente no confiable, se salta: imdb.com
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
 Fuente no confiable, se salta: rpp.pe
-Fuente no confiable, se salta: oem.com.mx
-Fuente no confiable, se salta: imdb.com
-[Famosos] El Mundo: texto leído 369 letras -> https://www.elmundo.es/album/loc/famosos/2026/12/02/6b0fef6ee4d4d883378b4591.html
-No se pudo leer el artículo; no se publica para no salir corta: El desnudo publicitario de Alessandra Ambrosio, la actriz de Hollywood que ha presentado una demanda de divorcio y los abdominales de Pablo Chiapella, entre las fotos de este miércoles
-[Famosos] Univision: texto leído 1530 letras -> https://www.univision.com/famosos/muere-michael-caine-alfred-batman
-[Famosos] IGN Latinoamérica: texto leído 3093 letras -> https://latam.ign.com/michael-caine/115533/muere-michael-caine-93-anos-alfred-batman-trilogia-nolan-oscar
-[Famosos] El Nuevo Día: texto leído 6045 letras -> https://www.elnuevodia.com/entretenimiento/peliculas-series/notas/michael-caine-el-inolvidable-alfred-de-batman-muere-a-los-93-anos/
-Rechazada por la revisión: Muere Michael Caine, el inolvidable ‘Alfred’ de Batman, a los 93 años -> cifras que no aparecen en las fuentes: 1960
-[Deportes] Lidom: texto leído 255 letras -> https://lidom.com/videos/hit-de-rodolfo-castro-que-amplia-la-ventaja-102203.html
-No se pudo leer el artículo; no se publica para no salir corta: Hit de Rodolfo Castro que amplia la ventaja
+Fuente no confiable, se salta: ponferrada.org
+[Famosos] El Nuevo Día: texto leído 2162 letras -> https://www.elnuevodia.com/entretenimiento/farandula/notas/jennifer-barreto-volvera-a-puerto-rico-para-celebrar-su-victoria-en-miss-universe/
+Revisión: corregida (eliminé "En declaraciones recogidas por El Nuevo Día" por redundante con la atribución a la fuente; ajusté "S
+[Deportes] Lidom: texto leído 1438 letras -> https://lidom.com/toros-del-este/juan-brito-destaca-el-trabajo-diario-como-clave-de-su-aporte-ofensivo-102217.html
+Revisión: corregida (corregí "4-3" a "4-de-4"? No: la fuente dice 4-3, que es 4 turnos al bate con 3 hits; en inglés "4-for-3" es 
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/que-es-un-cierre-patronal-todo-lo-que-debes-saber-del-proceso
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Qué es un cierre patronal? Todo lo que debes saber del proceso
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: el texto proporcionado es una explicación general de MLB.com sobre qué es un cierre patronal y el contexto del convenio colectivo vencido (2 de diciembre de 2026). Es un artículo ')
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872024/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Ponce vs. Carolina, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872023/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Santurce vs. Mayaguez, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/lidom-all-stars-vs-lbprc-all-stars/2026/12/05/874113/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: LIDOM All-Stars vs. LBPRC All-Stars, lanzadores probables, alineaciones, y más
 [Deportes] MLB.com: texto leído 4389 letras -> https://www.mlb.com/news/rangers-introduce-shota-imanaga
 Rechazada por la revisión: Cowboy Shota strides into Texas, lets Rangers fans know 'there's a new sheriff in town' -> cifras que no aparecen en las fuentes: 2017, 2023
-[Deportes] NBA.com: texto leído 7000 letras -> https://cdn-uat.nba.com/news/december-2026-schedule-analysis
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/december-2026-schedule-analysis
-La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA schedule analysis: Each team’s December outlook
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión no es una noticia. Lo que llegó es un archivo PDF en bruto (código interno, metadatos y flujos binarios) con el título "Injury Report" de la NBA. No contiene texto periodís')
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_04_00PM.pdf
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/01/26 04:00 PM
 Fuente no confiable, se salta: prensa-latina.cu
-Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] Infobae: texto leído 3603 letras -> https://www.infobae.com/republica-dominicana/2026/12/01/republica-dominicana-suma-cuatro-meses-sin-aumentos-en-las-tasas-bancarias/
-Cambiada de sección: Precios y combustibles -> República Dominicana: República Dominicana suma cuatro meses sin aumentos en las tasas bancarias
-Rechazada por la revisión: República Dominicana suma cuatro meses sin aumentos en las tasas bancarias -> cifras que no aparecen en las fuentes: 507
 Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: eljaya.com
 [Videojuegos] Nintendo: texto leído 3334 letras -> https://www.nintendo.com/en-gb/News/2026/December/The-next-Mario-Kart-World-European-online-event-is-a-real-knockout--3252643.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The next Mario Kart World European online event is a real knockout!
@@ -129,36 +123,34 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sa
 [Videojuegos] Nintendo: texto leído 7000 letras -> https://www.nintendo.com/us/whatsnew/my-nintendo-november-wrap-up-2026/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): My Nintendo November Wrap-Up - News - Nintendo Official Site
-[Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
+[Videojuegos] Nintendo Support: texto leído 3034 letras -> https://en-americas-support.nintendo.com/app/answers/detail/a_id/71859/~/how-to-update-the-legend-of-zelda%3A-ocarina-of-time
+[Videojuegos] Nintendo: texto leído 3900 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/Nintendo-lleva-la-magia-de-The-Legend-of-Zelda-Ocarina-of-Time-a-Manga-Barcelona-3256546.html
+Fuente oficial encontrada: Nintendo Support, Nintendo 
+Revisión: corregida (se corrigió "200 puestos" a "más de 200 puestos" para mantener la cifra de la fuente, se cambió "Dandori" a "
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLo que recibí es un anuncio oficial de Pokémon.com sobre una actualización de juego (Regulation Set M-D en Pokémon Champions), sin ninguna noticia de interés periodístico para el públic')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Regulation Set M-D Is Now Live in Pokémon Champions
 [Videojuegos] Pokemon.com: texto leído 1491 letras -> https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Check Out Every Pokémon TCG Product Release for December 2026
 [Videojuegos] Pokemon.com: texto leído 7000 letras -> https://www.pokemon.com/us/features/pokemon-tcg-building-and-playing-iron-thorns-ex-with-mega-evolution-delta-reign
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Building and Playing Iron Thorns ex with Mega Evolution—Delta Reign
+[Videojuegos] Pokemon.com: texto leído 2981 letras -> https://community.pokemon.com/en-us/discussion/27106/community-challenge-mega-malamar-s-battle-marathon-event-overview
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Community Challenge: Mega Malamar’s Battle Marathon - Event Overview
 [Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Titles For Your Favorite Pokemon (not just nicknames)
+[Videojuegos] Pokemon.com: texto leído 2349 letras -> https://www.pokemon.com/us/news/pokemon-pokopia-expansion-pass-part-2-dazzling-decorations-introduces-galcremie
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations Introduces Galcremie
 [Videojuegos] Pokemon.com: texto leído 873 letras -> https://community.pokemon.com/en-us/discussion/27120/more-tiensi-dynamic-pokemon
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): More Tiensi Dynamic Pokemon!!!
-[Videojuegos] Pokemon.com: texto leído 3092 letras -> https://www.pokemon.com/us/features/bring-fall-vibes-with-our-pokemon-tcg-binder-layout
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Bring Fall Vibes with Our Pokémon TCG Binder Layout
-[Videojuegos] Pokemon.com: texto leído 563 letras -> https://community.pokemon.com/en-us/discussion/27121/whats-new-about-champions-reg-m-d
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): What's new about Champions Reg. M-D?
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/dice-gambit-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dice Gambit para Nintendo Switch - Sitio Oficial de Nintendo para Chile
-[Videojuegos] Nintendo: texto leído 909 letras -> https://www.nintendo.com/es-ar/store/products/my-hero-academia-alls-justice-playable-character-nezu-70050000074023-switch-2/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): MY HERO ACADEMIA: All’s Justice - Personaje jugable: Nezu
 [Videojuegos] Nintendo: texto leído 1356 letras -> https://www.nintendo.com/es-cl/store/products/minecraft-dungeons-ii-the-humblers-awaken-70050000077051-switch-2/
 [Videojuegos] XBOX: texto leído 910 letras -> https://www.xbox.com/es-ES/games/store/minecraft-dungeons-ii-el-despertar-de-los-quitinones/9nl044rh2ljg
 Fuente oficial encontrada: Nintendo, XBOX 
@@ -166,6 +158,6 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Minecraft Dung
 Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-7 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 118 · ya cubiertas: 25 · no confiables: 37 · opinión: 1 · con texto leído: 48 · sin texto: 4 · medios juntados: 2 · con fuente oficial: 24 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 6 · con video: 0 · con foto oficial: 1 · error IA: 4 · descartadas por la IA: 26 · cambiadas de sección: 5 · largas: 3 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Policía reporta menos robos y más arrestos durante noviembre
+18 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 102 · ya cubiertas: 26 · no confiables: 31 · opinión: 1 · con texto leído: 46 · sin texto: 6 · medios juntados: 6 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 12 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 3 · descartadas por la IA: 19 · cambiadas de sección: 4 · largas: 12 · ocultas (cortas): 6
+Para Instagram (tendencia 3): Solo 32 % de niños con discapacidad de 3 a 4 años asiste a educación inicial en RD
