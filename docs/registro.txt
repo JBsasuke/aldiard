@@ -1,8 +1,21 @@
-Corrida: 2026-12-02 03:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 50, 6000, 6100')
+Corrida: 2026-12-02 04:48 PM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí el dato de SCT/Panora y la compra de Banreservas/Banesco/Lafise según fuen
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4831 letras -> https://presidencia.gob.do/noticias/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih
-Fuente oficial encontrada: Presidencia de la República Dominicana 
+[República Dominicana] El Nuevo Diario: texto leído 4177 letras -> https://elnuevodiario.com.do/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
 Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 355, 450, 723
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3512 letras -> https://presidencia.gob.do/noticias/ministerio-de-salud-mantiene-operativos-de-fumigacion-y-prevencion-del-dengue-en-distintos
+[República Dominicana] El Nuevo Diario: texto leído 3181 letras -> https://elnuevodiario.com.do/salud-publica-mantiene-fumigacion-contra-el-dengue-en-el-pais/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+Revisión: corregida (se corrigió "Hospital Materno Infantil San Lorenzo de Los Minas" a "Los Mina" según las fuentes; se eliminó "
+[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 2451 letras -> https://www.gob.do/servicios/atencion-de-quejas-denuncias-y-reclamaciones-dida?from=%2Fpuntos-gob%2Fpuntos-gob-sambil
+Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Atención de Quejas, Denuncias y Reclamaciones (DIDA)
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-US&Country=DO&Theme=DGCP&Page=Login
+Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es un listado de procesos de compra publicados en el portal de la Dirección General de Contrataciones Públicas, no una noticia. Contiene referencias, descripciones de contrat')
 [República Dominicana] DGII: texto leído 948 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retencion-a-persona-fisica-con-actividad-economica-servicios-de-organizacion-de-eventos/6b10546c4175d10cff02327d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): RETENCION A PERSONA FISICA CON ACTIVIDAD ECONOMICA SERVICIOS DE ORGANIZACION DE EVENTOS
@@ -12,63 +25,60 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre
 [República Dominicana] DGII: texto leído 1892 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/tratamiento-fiscal-de-indemnizacin-recibida-por-daos-ocasionados-a-vehculo-propiedad-de-una-empresa/6b101ed84175d10cfffd1a5c
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Tratamiento fiscal de indemnización recibida por daños ocasionados a vehículo propiedad de una empresa
-[República Dominicana] De Último Minuto: texto leído 2932 letras -> https://deultimominuto.com/nacionales/manglar-de-playa-el-estillero/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Manglar de Playa El Estillero reverdece con nuevos brotes y renueva las esperanzas para la conservación ambiental
-[República Dominicana] De Último Minuto: texto leído 3211 letras -> https://deultimominuto.com/deportes/diputados-piden-a-mlb-mantener/
-Cambiada de sección: República Dominicana -> Deportes: Diputados piden a MLB mantener el inicio de firmas internacionales para el 15 de enero de 2027
-Revisión: corregida (se quitaron los detalles que no están en las fuentes sobre el contenido de la publicación original, se ajustó
-[República Dominicana] De Último Minuto: texto leído 2381 letras -> https://deultimominuto.com/nacionales/evacuan-estudiantes-y-residentes/
-Revisión: corregida (quité "cabe destacar"-type filler no presente; ajusté "transformadores" y "explosiones" ya coincidían; agregu
-[República Dominicana] De Último Minuto: texto leído 1700 letras -> https://deultimominuto.com/estilo/fundacion-oncoserv/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Jergens entrega donativo a Fundación ONCOSERV en apoyo a la lucha contra el cáncer de mama
-[República Dominicana] De Último Minuto: texto leído 3406 letras -> https://deultimominuto.com/nacionales/camara-de-diputados-10/
-[República Dominicana] Noticias SIN: texto leído 1430 letras -> https://noticiassin.com/pais/congreso-nacional/2026/12/02/camara-de-diputados-reconoce-trayectoria-de-tito-bisono-2181160/
-Revisión: corregida (Tato→"Tito" en el título y gancho no, la fuente de De Último Minuto usa "Tato" y el borrador lo sigue; además
+[República Dominicana] De Último Minuto: texto leído 1361 letras -> https://deultimominuto.com/nacionales/dicrim-identifica/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió "Nizao" para respetar la fuente: "Santana, Nizao" sin cambio de sentid
+Revisión: corregida (se corrigió "Nizao" para respetar la fuente: "Santana, Nizao" sin cambio de sentido; se atribuyó el hecho del
+[República Dominicana] De Último Minuto: texto leído 4758 letras -> https://deultimominuto.com/economia/agricultura-apoya-al-cerdo/
+[República Dominicana] N Digital: texto leído 4512 letras -> https://n.com.do/2026/12/02/agricultura-asegura-estabilidad-en-precio-del-cerdo-en-navidad-tras-apoyar-a-productores-con-mas-de-rd10-millones/
+[República Dominicana] Acento: texto leído 3435 letras -> https://acento.com.do/economia/agricultura-destinara-mas-de-rd-10-millones-a-productores-de-cerdo-para-la-venta-navidena-9801136.html
+Cambiada de sección: República Dominicana -> Precios y combustibles: Agricultura apoyará con RD$10 millones a productores de cerdo por Navidad
+Revisión: corregida (quité la atribución "En entrevista con Acento" que no está en las fuentes como entrevista; corregí el título 
 [Dominicanos en EE.UU.] Autoridad Portuaria Dominicana.: texto leído 4614 letras -> https://portuaria.gob.do/legend-of-the-seas-el-crucero-mas-grande-del-mundo-llega-este-jueves-a-cabo-rojo/
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 4339 letras -> https://elnuevodiario.com.do/el-crucero-mas-grande-del-mundo-llegara-este-jueves-a-cabo-rojo-informa-apordom/
 Fuente oficial encontrada: Autoridad Portuaria Dominicana. | para completar: El Nuevo Diario
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Legend of the Seas el crucero más grande del mundo llega este jueves a Cabo Rojo
-Rechazada por la revisión: Legend of the Seas el crucero más grande del mundo llega este jueves a Cabo Rojo -> cifras que no aparecen en las fuentes: 6600
+Cambiada de sección: Dominicanos en EE.UU. -> Precios y combustibles: Legend of the Seas el crucero más grande del mundo llega este jueves a Cabo Rojo
+Revisión: corregida (Se corrigió "Precios y combustibles" por "Turismo" porque la sección no corresponde al contenido; se eliminó 
+[Dominicanos en EE.UU.] Presidencia de la República Dominicana: texto leído 3913 letras -> https://www.presidencia.gob.do/noticias/indotel-y-promipyme-anuncian-mil-becas-y-entregan-rd-233-millones-en-creditos
+[Dominicanos en EE.UU.] Acento: texto leído 1526 letras -> https://acento.com.do/economia/promipyme-anuncia-mas-de-rd-200-millones-en-prestamos-para-mas-de-500-emprendedores-de-santo-domingo-este-9800852.html
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Acento
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Indotel y Promipyme anuncian mil becas y entregan RD 233 millones en créditos a emprendedores de Villa Duarte
+Rechazada por la revisión: Indotel y Promipyme anuncian mil becas y entregan RD 233 millones en créditos a emprendedores de Villa Duarte -> cifras que no aparecen en las fuentes: 1000
 [Dominicanos en EE.UU.] U.S. Embassy in Bahrain (.gov): texto leído 2451 letras -> https://bh.usembassy.gov/security-alert-u-s-embassy-manama-december-2-2026/
 Fuente oficial encontrada: U.S. Embassy in Bahrain (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: U.S. Embassy Manama – December 2, 2026
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 1473 letras -> https://mx.usembassy.gov/security-alert-road-blockades-in-nayarit/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Road Blockades in Nayarit
+[Dominicanos en EE.UU.] Diario Libre: texto leído 4047 letras -> https://www.diariolibre.com/revista/sociales/2026/12/02/indomita-lleva-la-moda-local-a-boston/3738217
+Revisión: corregida (Cambié "primera presentación" a "primera aparición" en inglés para mantener exacto el sentido; agregué "con e
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: asturiasmundial.com
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 7000 letras -> https://eldia.com.do/viettel-en-una-encrucijada-urgencia-economica-o-seguridad-nacional/
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/viettel-en-una-encrucijada-urgencia-economica-o-seguridad-nacional/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Viettel en una encrucijada: ¿urgencia económica o seguridad nacional?
-Fuente no confiable, se salta: crprensa.com
-Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: labazuca.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: robbreportenespanol.com
-Fuente no confiable, se salta: pressdigital.es
-Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: laprensani.com
-Fuente no confiable, se salta: democrata.es
-Fuente no confiable, se salta: agencianova.com
-[Internacionales] The White House (.gov): texto leído 1073 letras -> https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Nominations Sent to the Senate
 [Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Según el sitio oficial de la Casa Blanca (whitehouse.gov), la institución publicó un calendario de Adviento interactivo para 2026. Se trata de una página web en la que el usuario puede explorar 25 pue')
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] U.S. Department of State (.gov): texto leído 0 letras -> https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html
-No se pudo leer el artículo; no se publica para no salir corta: Visa Bulletin For December 2026
-[Famosos] CDN: texto leído 2384 letras -> https://cdn.com.do/entretenimiento/bad-bunny-vuelve-a-ser-el-artista-mas-escuchado-en-spotify-por-quinta-vez/
-[Famosos] Euronews.com: texto leído 3521 letras -> https://es.euronews.com/2026/12/02/spotify-wrapped-2026-bad-bunny-vuelve-a-ser-el-artista-mas-escuchado-del-mundo
-Revisión: corregida (se eliminó la frase "sin estrenar canciones" del gancho y se atribuyó el dato de que no publicó canciones a S
-[Famosos] CDN: texto leído 1524 letras -> https://cdn.com.do/nacionales/exigen-justicia-por-muerte-de-dhayana-tras-agresion-en-billar/
-Cambiada de sección: Famosos -> República Dominicana: Exigen justicia por muerte de joven Dhayana tras agresión en un billar
-Revisión: corregida (se quitó la frase "Hospital Docente Universitario Traumatológico" sin cambios necesarios... ver abajo; se aña
+La IA la descartó (no es noticia, rumor, opinión o publicidad): White House 2026 Advent Calendar
+[Internacionales] The White House (.gov): texto leído 640 letras -> https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Nominations Sent to the Senate
+[Internacionales] The White House (.gov): texto leído 0 letras -> https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR2347SAmend.pdf
+[Internacionales] House.gov: texto leído 1220 letras -> https://strickland.house.gov/2026/12/01/strickland-statement-on-the-bipartisan-american-affordability-and-jobs-act/
+[Internacionales] House.gov: texto leído 0 letras -> https://amendments-rules.house.gov/amendments/Spartz%20Amendment%201261130154831039.pdf
+Fuente oficial encontrada: House.gov 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Senate Amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026
+[Famosos] CDN: texto leído 3198 letras -> https://cdn.com.do/internacionales/la-otan-ya-ha-comprometido-67-000-millones-a-ucrania-este-ano/
+[Famosos] El Nacional: texto leído 3371 letras -> https://www.elnacional.com/2026/12/la-otan-ha-proporcionado-67-000-millones-de-euros-a-ucrania-en-materia-de-defensa-durante-2026/
+[Famosos] ABC: texto leído 1723 letras -> https://www.abc.es/espana/otan-proporcionado-67000-millones-euros-ucrania-ano-20261202210925-nt.html
+Cambiada de sección: Famosos -> Internacionales: La OTAN ya ha proporcionado 67.000 millones de euros a Ucrania este año
+Revisión: corregida (se corrigió el énfasis de "cumbre de Ankara en julio" sin cambios de cifras; se quitó la afirmación de que "p
+[Famosos] CDN: texto leído 1318 letras -> https://cdn.com.do/nacionales/pareja-senalada-por-muerte-de-hombre-en-barahona-se-entrega/
+Cambiada de sección: Famosos -> República Dominicana: Detienen a pareja vinculada a muerte de hombre en Barahona
+Revisión: corregida (ajusté "pareja sentimental" a "pareja" en el titular/texto y "en una relación" en inglés según la fuente; cam
+[Famosos] CDN: texto leído 993 letras -> https://cdn.com.do/nacionales/hombre-muere-apunalado-en-la-calle-duarte-de-barahona/
+Cambiada de sección: Famosos -> República Dominicana: Hombre muere tras ser apuñalado en confuso incidente en Barahona
+Revisión: corregida (se cambió el gancho en español e inglés: "Police have not said" se ajustó a la fuente, que dice que se descon
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: superregional.com
@@ -76,22 +86,45 @@ Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: youtu.be
 Fuente no confiable, se salta: cuballama.com
 Fuente no confiable, se salta: tunota.com
-[Famosos] Ensegundos.do: texto leído 1982 letras -> https://ensegundos.do/2026/12/02/hony-estrella-y-la-esposa-de-santiago-matias-se-tiran-las-cajas-y-los-cajones/
-Revisión: corregida (eliminé "Dominican entertainment figure" y "broadcaster" para ajustar a la fuente, quité "que ha generado num
-[Deportes] Lidom: texto leído 1358 letras -> https://lidom.com/noticias/escogido-integra-al-receptor-panameno-miguel-amaya-102271.html
-[Deportes] El Nuevo Diario: texto leído 1348 letras -> https://elnuevodiario.com.do/escogido-integra-al-receptor-panameno-miguel-amaya/
-Revisión: corregida (se quitó "bicampeones dominicanos" del inglés porque el español decía "bicampeones nacionales", se corrigió "
+Fuente no confiable, se salta: oncenoticias.hn
+Fuente no confiable, se salta: diarioeco.com.do
+Fuente no confiable, se salta: diaadia.com.pa
+Fuente no confiable, se salta: revistamercado.do
+Es opinión o editorial, se salta: La siembran y la cantan
+Fuente no confiable, se salta: labazuca.com
+[Famosos] De Último Minuto: texto leído 3155 letras -> https://deultimominuto.com/nacionales/urbano-huan-62-se-entrega/
+Cambiada de sección: Famosos -> República Dominicana: Urbano Huan 62 se entrega a la justicia tras ser vinculado a la Operación Criptox
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Diario Libre+1" del texto fuente que no pertenece al artículo, no hubo camb
+Revisión: corregida (quité "Diario Libre+1" del texto fuente que no pertenece al artículo, no hubo cambios en el borrador; ver not
+Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: theportugalnews.com
+Fuente no confiable, se salta: forbesargentina.com
+Fuente no confiable, se salta: nacionflix.com
+Fuente no confiable, se salta: espinof.com
+Fuente no confiable, se salta: es.hollywoodreporter.com
+[Famosos] Diario AS: texto leído 3020 letras -> https://as.com/meristation/cine/ana-de-armas-arruina-la-vida-de-keanu-reeves-en-su-debut-en-hollywood-que-puedes-ver-en-streaming-f202612-n/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ana de Armas arruina la vida de Keanu Reeves en su debut en Hollywood que puedes ver en streaming
 [Deportes] MLB.com: texto leído 1533 letras -> https://www.mlb.com/es/player/445437
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Leonidas Calderon Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
 [Deportes] MLB.com: texto leído 4389 letras -> https://www.mlb.com/news/rangers-introduce-shota-imanaga
 Rechazada por la revisión: Cowboy Shota strides into Texas, lets Rangers fans know 'there's a new sheriff in town' -> cifras que no aparecen en las fuentes: 2017, 2023
-[Deportes] MLB.com: texto leído 282 letras -> https://www.mlb.com/padres/video/the-padres-welcome-their-recently-signed-players-251571
-No se pudo leer el artículo; no se publica para no salir corta: 12/1/26: The Padres welcome recently signed players
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que me pasaste es un archivo PDF en bruto (código interno, objetos, streams comprimidos y datos de imagen) del reporte de lesiones de la NBA, con la fecha 12/02/26 a las 2:00 PM. No contiene el tex')
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí es el contenido binario en bruto de un archivo PDF (un injury report de la NBA), no texto periodístico legible. Solo aparecen metadatos, estructura interna del archivo y datos de imagen ')
 [Deportes] NBA.com: texto leído 7000 letras -> https://cdn-uat.nba.com/news/december-2026-schedule-analysis
 [Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/december-2026-schedule-analysis
 La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA schedule analysis: Each team’s December outlook
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta entrada no es una noticia concreta. Es un archivo PDF de un parte de lesiones (Injury Report) de la NBA, con metadatos y datos binarios ilegibles en el texto que se pasó, sin ningú')
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_04_00PM.pdf
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/01/26 04:00 PM
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: proceso.hn
+Fuente no confiable, se salta: surtidoreslatam.com
+[Precios y combustibles] Noticias SIN: texto leído 2151 letras -> https://noticiassin.com/pais/nacional/2026/12/02/sanz-lovaton-defiende-economia-dominicana-y-reconoce-retos-2181110/?amp=1
+Cambiada de sección: Precios y combustibles -> República Dominicana: Sanz Lovatón sobre economía dominicana: «No todo está resuelto, pero estamos por un muy buen camino»
+Revisión: corregida (eliminé "es importante"-tipo muletillas no presentes; ajusté "Según el ministro" y "frente a" por fidelidad a
 Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: revistamercado.do
@@ -100,10 +133,6 @@ Fuente no confiable, se salta: bloomberglinea.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Índice de mejores trabajos del BID posiciona al país por encima del promedio regional
 Fuente no confiable, se salta: rccnoticias.com.do
 Fuente no confiable, se salta: agencianova.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: proceso.hn
-Fuente no confiable, se salta: surtidoreslatam.com
 [Videojuegos] Nintendo: texto leído 1132 letras -> https://www.nintendo.com/us/store/products/nintendo-switch-sports-resort-beltpouch-129818/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo Switch Sports Resort™ Beltpouch
@@ -113,16 +142,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): The next Mario
 [Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
-[Videojuegos] Nintendo: texto leído 888 letras -> https://www.nintendo.com/us/store/showroom/the-game-awards/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): The Game Awards—2026 Nominees
-[Videojuegos] Pokemon.com: texto leído 3745 letras -> https://www.pokemon.com/uk/news/pokemon-tcg-pocket-legend-of-the-silver-ocean-expansion-coming-soon
-Fuente oficial encontrada: Pokemon.com 
-Revisión: corregida (Se corrigió "ex" de Piplup en la lista de Pokémon ex: el texto original sí lo incluye, así que se mantuvo; lo
-Video de YouTube agregado: [UK] Pokémon TCG Pocket: Legend of the Silver Ocean 🌊 | Official Trailer
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: el texto proporcionado es un anuncio oficial de The Pokémon Company sobre actualizaciones de juego (un nuevo conjunto de reglas para batallas competitivas en Pokémon Champions), p')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no corresponde a una noticia concreta en el sentido periodístico: es un anuncio oficial de la compañía sobre una actualización de juego (un nuevo conjunto de reglas para las')
 [Videojuegos] Pokemon.com: texto leído 1491 letras -> https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Check Out Every Pokémon TCG Product Release for December 2026
@@ -134,16 +156,17 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Building and Playing Iron Thorns ex with Mega Evolution—Delta Reign
 [Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Titles For Your Favorite Pokemon (not just nicknames)
+Error IA: ValueError('respuesta sin el formato esperado: Lo que tengo aquí no es una noticia. Es un hilo del foro oficial de Pokémon.com donde un usuario, Morpekofreako, invita a los miembros a ponerle títulos de dos o más palabras a sus Pokémon favoritos, ')
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/dice-gambit-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dice Gambit para Nintendo Switch - Sitio Oficial de Nintendo para Chile
 [Videojuegos] Nintendo: texto leído 1356 letras -> https://www.nintendo.com/es-cl/store/products/minecraft-dungeons-ii-the-humblers-awaken-70050000077051-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Minecraft Dungeons II: El despertar de los quitinones
-Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
+Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 110 · ya cubiertas: 28 · no confiables: 33 · opinión: 0 · con texto leído: 42 · sin texto: 2 · medios juntados: 3 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 1 · error IA: 3 · descartadas por la IA: 22 · cambiadas de sección: 3 · largas: 8 · ocultas (cortas): 2
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 104 · ya cubiertas: 28 · no confiables: 32 · opinión: 1 · con texto leído: 51 · sin texto: 2 · medios juntados: 6 · con fuente oficial: 24 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 2 · error IA: 5 · descartadas por la IA: 23 · cambiadas de sección: 8 · largas: 10 · ocultas (cortas): 0
+Para Instagram (tendencia 4): Huan 62 se entrega a la justicia en medio de la Operación Criptox
 Para Instagram (tendencia 3): Hallan termo con polvo blanco en vehículo de Melissa Medina, según expediente
