@@ -1,107 +1,122 @@
-Corrida: 2026-12-02 12:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
+Corrida: 2026-12-02 01:48 PM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la cifra de la diferencia de venta, que es 0.35 entre RM 61.60 y Banesco/L
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4831 letras -> https://presidencia.gob.do/noticias/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih
 [República Dominicana] En Salud Digital: texto leído 4738 letras -> https://ensaluddigital.gob.do/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
 [República Dominicana] Z Digital: texto leído 4622 letras -> https://z101digital.com/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
 [República Dominicana] El Nuevo Diario: texto leído 4177 letras -> https://elnuevodiario.com.do/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih/
 Fuente oficial encontrada: Presidencia de la República Dominicana, En Salud Digital | para completar: Z Digital
-Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 723
-[República Dominicana] Presidencia de la República Dominicana: texto leído 5709 letras -> https://www.presidencia.gob.do/noticias/indrhi-reporta-70-de-avance-en-obras-en-puerto-plata-e-inicia-intervencion-preventiva-en
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (eliminé "con algunas intervenciones concluidas" → mantuve; corregí "dispuso" a "desplegó" no fue necesario; a
-[República Dominicana] DGII: texto leído 171 letras -> https://ayuda.dgii.gov.do/conversations/fideicomiso-inmuebles-sucesiones-y-donaciones/ca3835-cundo-las-fiduciarias-deben-distribuir-los-beneficios-generados-por-los-bienes-que-conforman-el-patrimonio-de-los-fideicomisos/6b103e7b4175d10cff0011a4
-No se pudo leer el artículo; no se publica para no salir corta: CA3835 ¿Cuándo las fiduciarias deben distribuir los beneficios generados por los bienes que conforman el patrimonio de los fideicomisos?
-[República Dominicana] DGII: texto leído 353 letras -> https://ayuda.dgii.gov.do/conversations/fideicomiso-inmuebles-sucesiones-y-donaciones/ca5246-qu-debo-hacer-para-dejar-sin-efecto-la-determinacin-del-monto-a-devolver-del-bono-vivienda-de-bajo-costo-cuando-la-respuesta-se-encuentra-en-proceso-o-ha-sido-emitida/6b10411a0626c86dce3bbf2d
-No se pudo leer el artículo; no se publica para no salir corta: CA5246 ¿Qué debo hacer para dejar sin efecto la determinación del monto a devolver del Bono Vivienda de Bajo Costo, cuando la respuesta se encuentra en proceso o ha sido emitida?
-[República Dominicana] DGII: texto leído 1892 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/tratamiento-fiscal-de-indemnizacin-recibida-por-daos-ocasionados-a-vehculo-propiedad-de-una-empresa/6b101ed84175d10cfffd1a5c
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Tratamiento fiscal de indemnización recibida por daños ocasionados a vehículo propiedad de una empresa
-[República Dominicana] De Último Minuto: texto leído 3142 letras -> https://deultimominuto.com/nacionales/dida-exige-a-las-ars-garantizar/
-Revisión: corregida (quité la frase "y frena" del titular que implicaba resultado no reportado, y la atribución de "copagos de ref
-[República Dominicana] De Último Minuto: texto leído 2066 letras -> https://deultimominuto.com/nacionales/policia-despliega-equipos/
-Revisión: corregida (eliminé "cabe destacar"-tipo relleno, quité "según las investigaciones" redundante, corregí "pertenencias" y 
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí ",723" a 58,723 y "...,450" a 6,450 en claves y ajusté la nota de "usuario
+Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 450, 723
+[República Dominicana] De Último Minuto: texto leído 4851 letras -> https://deultimominuto.com/nacionales/ministerio-publico-pide-18-meses-2/
+No se pudo bajar la página: <HTTPError 470: ''>
+[República Dominicana] Procuraduría General de la República Dominicana: texto leído 0 letras -> https://pgr.gob.do/ministerio-publico-solicita-18-meses-de-prision-preventiva-y-declaracion-de-caso-complejo-contra-red-desmantelada-con-operacion-criptox/
+[República Dominicana] N Digital: texto leído 4748 letras -> https://n.com.do/2026/12/02/operacion-criptox-18-meses-prision-preventiva-16-imputados/
+[República Dominicana] Acento: texto leído 3965 letras -> https://acento.com.do/actualidad/mp-pide-18-meses-de-prision-para-16-imputados-en-red-que-promovia-drogas-con-figuras-urbanas-9800917.html
+Revisión: corregida (quité "Según Acento" al atribuir el producto personalizado de Lil Naay, porque solo lo reporta Acento; correg
+[República Dominicana] De Último Minuto: texto leído 2023 letras -> https://deultimominuto.com/nacionales/aerodom-habilita-pago/
+Revisión: aprobada
+[República Dominicana] De Último Minuto: texto leído 2218 letras -> https://deultimominuto.com/nacionales/hallan-termo-con-polvo-blanco/
+[República Dominicana] N Digital: texto leído 3930 letras -> https://n.com.do/2026/12/02/encuentran-un-termo-con-un-polvo-blanco-en-el-carro-de-melissa-medina/
+Revisión: corregida (se corrigió que la víctima fue descrita como "Medina" con 22 años y se aclaró la atribución a N Digital; se c
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 1473 letras -> https://mx.usembassy.gov/security-alert-road-blockades-in-nayarit/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Road Blockades in Nayarit
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 4480 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Secretary of State Marco Rubio And NATO Secretary General Mark Rutte After Their Meeting
-Revisión: corregida (Se eliminó la atribución a "fuentes consultadas" sobre la reunión, que no aparecía en el borrador salvo por u
-Video de YouTube agregado: Secretary Rubio meets with NATO Secretary General Mark Rutte
+Fuente no confiable, se salta: impactomedia.com
+Fuente no confiable, se salta: impactomedia.com
+Fuente no confiable, se salta: noticentro.com.do
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: crprensa.com
+Fuente no confiable, se salta: noticentro.com.do
+[Dominicanos en EE.UU.] N Digital: texto leído 4805 letras -> https://n.com.do/2026/12/02/cierre-patronal-mlb-firmas-internacionales-prospectos-dominicanos-2027/
+Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Cierre patronal de MLB pone en pausa firmas internacionales de prospectos dominicanos
+Revisión: corregida (quité el titular de "frena" por "pone en pausa" para ajustarlo a la fuente, cambié "tercer" lugar... no aplic
+Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: labazuca.com
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: laprensani.com
 Fuente no confiable, se salta: pressdigital.es
 Fuente no confiable, se salta: democrata.es
-Fuente no confiable, se salta: impactomedia.com
-Fuente no confiable, se salta: impactomedia.com
-Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: asturiasmundial.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] Europa Press: texto leído 5883 letras -> https://www.europapress.es/comunicados/empresas-00908/noticia-comunicado-catenon-impulsa-division-turismo-estados-unidos-mexico-republica-dominicana-caribe-20261202134144.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsto es un comunicado de prensa remitido por la empresa ("Información remitida por la empresa firmante"), que promociona un acuerdo comercial y el nombramiento de un directivo. No es un')
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: labazuca.com
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: remolacha.net
 [Internacionales] The White House (.gov): texto leído 1073 letras -> https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nominations Sent to the Senate
 [Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene una noticia. Es la página interactiva del calendario de Adviento 2026 de la Casa Blanca (sitio whitehouse.gov): instrucciones para navegar un recorr')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia con los textos proporcionados. La única fuente es la página de la Casa Blanca con el calendario de Adviento 2026: un sitio interactivo con instrucciones de navegación, p')
 [Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
 Fuente oficial encontrada: The White House (.gov) 
 Cambiada de sección: Internacionales -> Dominicanos en EE.UU.: Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
-Rechazada por la revisión: Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data -> cifras que no aparecen en las fuentes: 13100, 15000
-[Famosos] Diario Libre: texto leído 3783 letras -> https://www.diariolibre.com/revista/cultura/2026/12/02/agn-inaugura-la-13-feria-del-libro-de-historia-dominicana/3737893
-Cambiada de sección: Famosos -> República Dominicana: El Archivo General de la Nación inaugura la 13.ª Feria del Libro de Historia Dominicana
-Revisión: corregida (eliminé "cabe destacar"-tipo relleno y ajusté el lead; cambié "Archivo General de la Nación" a "Archivo Gener
-[Famosos] Diario Libre: texto leído 3103 letras -> https://www.diariolibre.com/revista/sociales/2026/12/02/consultora-dominicana-tabuga-obtiene-certificacion-de-lovable/3737816
-Cambiada de sección: Famosos -> República Dominicana: Tabuga se convierte en Solution Partner certificado de Lovable
-Revisión: corregida (eliminé frases de relleno tipo IA como "Según la empresa" repetido y "Con este reconocimiento... en un moment
-[Famosos] CDN: texto leído 1469 letras -> https://cdn.com.do/entretenimiento/nelfa-nunez-debuta-y-sophia-sanabria-repite-en-premios-soberano-2027/
-Revisión: corregida (Quité "Según la información disponible" y "El texto no detalla otros nombres del equipo" por ser redundantes;
-[Famosos] CDN: texto leído 7000 letras -> https://cdn.com.do/nacionales/plan-internacional-alerta-sobre-el-castigo-fisico-infantil-en-rd/
-Cambiada de sección: Famosos -> República Dominicana: Plan Internacional alerta sobre las huellas de la violencia infantil en República Dominicana
-Revisión: corregida (quité la línea de "IMPORTA" que atribuye a la organización una recomendación para familias en EE.UU. que la f
-Video de YouTube agregado: Plan Internacional alerta sobre las huellas de la violencia infantil en RD
+Rechazada por la revisión: Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data -> cifras que no aparecen en las fuentes: 13100
+Fuente no confiable, se salta: brujuladigital.net
+[Famosos] CDN: texto leído 3045 letras -> https://cdn.com.do/internacionales/muere-warren-buffett-referente-mundial-de-las-inversiones/
+Revisión: corregida (se cambió "este martes" por "este martes" sin cambio? No: se eliminó la afirmación de que la familia "expresó
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: youtu.be
 Fuente no confiable, se salta: cuballama.com
 Fuente no confiable, se salta: oncenoticias.hn
-Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: monitorlatino.com
-Es opinión o editorial, se salta: La siembran y la cantan
 Fuente no confiable, se salta: robertocavada.com
+Es opinión o editorial, se salta: La siembran y la cantan
 Fuente no confiable, se salta: lifeboxset.com
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/a-y-e/premios-soberanos-2027-estas-son-dos-de-las-presentadoras-de-la-alfombra/
+No se pudo leer el artículo; no se publica para no salir corta: Premios Soberanos 2027: Estas son dos de las presentadoras de la alfombra
 [Famosos] De Último Minuto: texto leído 2204 letras -> https://deultimominuto.com/en/uncategorized/which-figures-resonate-the-most-to-be-the-hosts-of-the-premios-soberano-red-carpet/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Which figures resonate the most to be the hosts of the Premios Soberano red carpet?
-[Deportes] Lidom: texto leído 1837 letras -> https://lidom.com/lidom/rodolfo-castro-y-wily-peralta-son-electos-102119.html
-Revisión: corregida (se cambió "Andújar" a nombre completo no disponible en fuentes? No: se corrigió "Andújar" sin cambio posible;
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/que-es-un-cierre-patronal-todo-lo-que-debes-saber-del-proceso
-[Deportes] El Nacional: texto leído 4855 letras -> https://www.elnacional.com/2026/12/llego-el-cierre-patronal-de-mlb-todo-lo-que-hay-que-saber/
-Revisión: corregida (eliminé la atribución errónea de que la liga "lleva el conflicto a los tribunales" sin cambiar el hecho —se m
+[Famosos] Telemundo: texto leído 2003 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/gracie-bon-explica-por-que-la-celulitis-es-su-mejor-accesorio-y-no-se-esconde-tmvo13250413
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es una página de portada de Telemundo con un titular y una lista de otros titulares, sin el cuerpo de una noticia concreta. Además, la fuente solo aporta una desc')
+Fuente no confiable, se salta: lasestrellas.tv
+[Famosos] Univision: texto leído 2845 letras -> https://www.univision.com/noticias/hollywood-de-luto-muere-hoy-a-los-93-anos-de-edad-michael-cane-interpreto-a-alfred-en-batman-video
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Hollywood de luto: Muere hoy a los 93 años de edad Michael Cane; interpretó a Alfred en Batman
+[Deportes] MLB.com: texto leído 258 letras -> https://www.mlb.com/es/video/tom-verducci-on-mlb-commencing-a-lockout
+No se pudo leer el artículo; no se publica para no salir corta: Tom Verducci on MLB commencing a lockout
+[Deportes] MLB.com: texto leído 1533 letras -> https://www.mlb.com/es/player/445437
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Leonidas Calderon Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
+[Deportes] MLB.com: texto leído 4389 letras -> https://www.mlb.com/news/rangers-introduce-shota-imanaga
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió "zurdo" → no aparece en fuentes; se quitó "zurdo" del texto. Se quitó 
+Rechazada por la revisión: Cowboy Shota strides into Texas, lets Rangers fans know 'there's a new sheriff in town' -> cifras que no aparecen en las fuentes: 2017, 2023
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/kia-rookie-ladder-december-2-2026
+Revisión: corregida (corregí "pace" en el gancho inglés? no; ajusté: "Acuff Jr. tiene el segundo mayor total de un novato" ya esta
+[Deportes] NBA.com: texto leído 7000 letras -> https://cdn-uat.nba.com/news/december-2026-schedule-analysis
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/december-2026-schedule-analysis
+La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA schedule analysis: Each team’s December outlook
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que recibí de la Versión 1 (NBA.com) es un archivo PDF en bruto, con estructura interna y datos binarios, y no contiene un informe de lesiones legible ni ningún hecho que pueda')
+Fuente no confiable, se salta: prensa-latina.cu
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: agencianova.com
+Fuente no confiable, se salta: campechehoy.mx
+Fuente no confiable, se salta: rccnoticias.com.do
 Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] Hoy Digital: texto leído 2995 letras -> https://hoy.com.do/economia/combustibles-permaneceran-congelados-7-enero-reitera-sanz-lovaton_1110651.html
-Revisión: corregida (Se corrigió la atribución de la recomendación del FMI en ambos idiomas, que las fuentes no dicen que el minis
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: proceso.hn
+[Precios y combustibles] El Dia.com.do: texto leído 1417 letras -> https://eldia.com.do/el-petroleo-de-texas-sube-un-336-tras-los-ataques-a-petroleros-en-el-estrecho-de-ormuz/
+[Precios y combustibles] Noticias SIN: texto leído 2654 letras -> https://noticiassin.com/economia/mundial/2026/12/02/el-petroleo-de-texas-sube-un-069-por-ataques-en-ormuz-2181005/
+[Precios y combustibles] EFE - Agencia de noticias: texto leído 2421 letras -> https://efe.com/economia/2026-12-01/petroleo-texas-ataques-estrecho-ormuz/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió "al día siguiente" por "el mismo día" en la atribución de Noticias SIN
+Rechazada por la revisión: El petróleo de Texas sube un 3,36 % tras los ataques a petroleros en el estrecho de Ormuz -> cifras que no aparecen en las fuentes: 3
+Fuente no confiable, se salta: surtidoreslatam.com
 [Videojuegos] Nintendo: texto leído 3334 letras -> https://www.nintendo.com/en-gb/News/2026/December/The-next-Mario-Kart-World-European-online-event-is-a-real-knockout--3252643.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna\n\nNota: Este texto es una publicación promocional de Nintendo sobre un evento online de Mario Kart World. Por las reglas del medio, no corresponde a una noticia concreta ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna\n\nMotivo: el texto es un anuncio oficial de un evento promocional de Nintendo (torneo en línea de Mario Kart World, con reglas de participación, premios en Platinum Point')
+[Videojuegos] Nintendo: texto leído 7000 letras -> https://www.nintendo.com/us/whatsnew/my-nintendo-november-wrap-up-2026/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): My Nintendo November Wrap-Up - News - Nintendo Official Site
 [Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
-[Videojuegos] Nintendo: texto leído 7000 letras -> https://www.nintendo.com/us/whatsnew/my-nintendo-november-wrap-up-2026/
+[Videojuegos] Nintendo: texto leído 888 letras -> https://www.nintendo.com/us/store/showroom/the-game-awards/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): The Game Awards—2026 Nominees
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Regulation Set M-D Is Now Live in Pokémon Champions
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material es un anuncio oficial de la compañía de videojuegos sobre una actualización de juego (una nueva "regulación" de batallas). Es publicidad del producto, no una noticia perio')
 [Videojuegos] Pokemon.com: texto leído 1491 letras -> https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Check Out Every Pokémon TCG Product Release for December 2026
@@ -114,21 +129,18 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: 
 [Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Titles For Your Favorite Pokemon (not just nicknames)
-[Videojuegos] Pokemon.com: texto leído 4148 letras -> https://press.pokemon.com/en/releases/Show-a-Passion-for-Fashion-with-New-Features-Announced-for-Pokemon-Pok
-[Videojuegos] Nintendo: texto leído 3254 letras -> https://www.nintendo.com/es-co/whatsnew/se-anuncian-nuevas-funciones-para-pokemon-pokopia-pase-de-expansion-parte-2-accesorios-asombrosos-con-la-moda-como-protagonista/
-Fuente oficial encontrada: Pokemon.com, Nintendo 
-Revisión: corregida (corregí "Estepa Estéril" a "Withered Wasteland" en la versión inglesa de la fuente de Pokemon.com y dejé "Bar
-Video de YouTube agregado: Part 2: Dazzling Decorations | ¡LaKremie llega a Pokémon Pokopia!
+[Videojuegos] Nintendo: texto leído 2476 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/-El-evento-Animal-Crossing-New-Horizons-vuelve-a-SEA-LIFE-Benalmadena--3257621.html
+Fuente oficial encontrada: Nintendo 
+Revisión: corregida (se atribuyó a Nintendo la información de la fuente oficial; se quitó "apasionado" repetido y se ajustó el ton
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/dice-gambit-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dice Gambit para Nintendo Switch - Sitio Oficial de Nintendo para Chile
-[Videojuegos] Nintendo: texto leído 0 letras -> sin enlace
-[Videojuegos] XBOX: texto leído 910 letras -> https://www.xbox.com/es-ES/games/store/minecraft-dungeons-ii-el-despertar-de-los-quitinones/9nl044rh2ljg
-Fuente oficial encontrada: XBOX 
+[Videojuegos] Nintendo: texto leído 1356 letras -> https://www.nintendo.com/es-cl/store/products/minecraft-dungeons-ii-the-humblers-awaken-70050000077051-switch-2/
+Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Minecraft Dungeons II: El despertar de los quitinones
 Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-14 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 94 · ya cubiertas: 22 · no confiables: 27 · opinión: 1 · con texto leído: 35 · sin texto: 3 · medios juntados: 2 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 12 · rechazadas por la revisión: 2 · con video: 3 · con foto oficial: 3 · error IA: 4 · descartadas por la IA: 12 · cambiadas de sección: 5 · largas: 12 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Velarán este martes al exsenador Rafael Calderón en el Distrito Nacional
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 112 · ya cubiertas: 36 · no confiables: 36 · opinión: 1 · con texto leído: 40 · sin texto: 3 · medios juntados: 4 · con fuente oficial: 17 · aprobadas por la revisión: 1 · corregidas por la revisión: 6 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 15 · cambiadas de sección: 2 · largas: 7 · ocultas (cortas): 2
+Para Instagram (tendencia 5): MP pide 18 meses de prisión preventiva para 16 imputados en caso Criptox
