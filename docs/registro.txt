@@ -1,70 +1,64 @@
-Corrida: 2026-12-02 06:48 AM (hora RD)
+Corrida: 2026-12-02 07:48 AM (hora RD)
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 [República Dominicana] Policía Nacional de la República Dominicana: texto leído 0 letras -> https://www.policianacional.gob.do/policia-nacional-ejecuta-1343-ordenes-de-arresto-ocupa-576-armas-de-fuego-y-reporta-reduccion-de-52-1-en-los-robos/
 [República Dominicana] Acento: texto leído 2810 letras -> https://acento.com.do/actualidad/policia-ejecuta-1343-ordenes-de-arresto-y-reporta-reduccion-de-52-1-en-los-robos-durante-noviembre-9800403.html
 [República Dominicana] El Nuevo Diario: texto leído 2697 letras -> https://elnuevodiario.com.do/policia-ejecuta-1343-ordenes-de-arresto-y-reporta-reduccion-de-52-1-en-robos/
-Rechazada por la revisión: Policía Nacional ejecuta 1,343 órdenes de arresto, ocupa 576 armas de fuego y reporta reducción de 52.1 % en los robos – Inicio -> cifras que no aparecen en las fuentes: 1300, 343
+Rechazada por la revisión: Policía Nacional ejecuta 1,343 órdenes de arresto, ocupa 576 armas de fuego y reporta reducción de 52.1 % en los robos – Inicio -> cifras que no aparecen en las fuentes: 343
 [República Dominicana] DGII: texto leído 1054 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/dgii-vehculo-de-motor-santiago-una-persona-fallecida-vendi-su-vehculo-y-luego-falleci-y-en-la-dgii-no-quieren-hacer-el-traspaso-porque-el-contrato-se-registr-en-la-procuradura-despus-del-fallecimiento/6b0ece104175d10cffdfcfea
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es un mensaje de consulta de un lector o usuario que pide ayuda con un caso personal de traspaso vehicular en la DGII. No es una noticia concreta, sino una solicitud de aseso')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): DGII VEHÍCULO DE MOTOR SANTIAGO. Una persona fallecida vendió su vehículo y luego falleció y en la DGII no quieren hacer el traspaso porque el contrato se registró en la procuraduría después del fallecimiento.
 [República Dominicana] DGII: texto leído 2145 letras -> https://ayuda.dgii.gov.do/conversations/facturacin/ca3745-cules-validaciones-realiza-la-oficina-virtual-ofv-despus-de-remitir-el-formato-606/6b0ef91a4175d10cffe35f63
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): CA3745 ¿Cuáles validaciones realiza la Oficina Virtual (OFV) después de remitir el formato 606?
 [República Dominicana] DGII: texto leído 1481 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-facturacin-electrnica-y-presentacin-del-formato-607/6b0edf304175d10cffe157d3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre facturación electrónica y presentación del Formato 607
+[República Dominicana] De Último Minuto: texto leído 3635 letras -> https://deultimominuto.com/el-tiempo/indomet-pronostica/
+[República Dominicana] El Dia.com.do: texto leído 3760 letras -> https://eldia.com.do/ambiente-soleado-predominara-este-miercoles-con-chubascos-aislados-en-varias-localidades-del-pais/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un pronóstico del tiempo emitido por Indomet y reproducido en medios. No es una noticia concreta con hechos ocurridos, sino una previsión meteorológica general de publica')
 [República Dominicana] De Último Minuto: texto leído 3808 letras -> https://deultimominuto.com/estilo/efemerides/abolicion-de-la-esclavitud/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): El Día Internacional para la Abolición de la Esclavitud
 [República Dominicana] De Último Minuto: texto leído 5610 letras -> https://deultimominuto.com/estilo/efemerides/efemerides-del-2-de-diciembre-2/
 [República Dominicana] Acento: texto leído 6276 letras -> https://acento.com.do/actualidad/que-se-celebra-hoy-en-el-mundo-efemerides-del-2-de-diciembre-hechos-y-conmemoraciones-de-esta-fecha-9800444.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido es una página de efemérides del día (listados de fechas históricas, santoral y celebraciones), no una noticia concreta sobre un hecho de actualidad. Por eso no pued')
-[República Dominicana] Acento: texto leído 6419 letras -> https://acento.com.do/economia/resurgimiento-petrolero-y-gasifero-de-colombia-enfrenta-dura-competencia-9800707.html
-Cambiada de sección: República Dominicana -> Internacionales: Resurgimiento petrolero y gasífero de Colombia enfrenta dura competencia
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se eliminó la cifra de COP 33,4 billones y 2022 como "2022" sin cambio; se corrigi
-Revisión: corregida (Se eliminó la cifra de COP 33,4 billones y 2022 como "2022" sin cambio; se corrigió "its CEO" a "su director 
-[República Dominicana] Acento: texto leído 2341 letras -> https://acento.com.do/rfi/venezuela-delcy-rodriguez-anuncia-indultos-a-presos-politicos-9800722.html
-[República Dominicana] DW.com: texto leído 2545 letras -> https://www.dw.com/es/delcy-rodr%C3%ADguez-anuncia-que-habr%C3%ADa-indultos-a-presos-pol%C3%ADticos-en-diciembre-en-venezuela/a-80112442
-[República Dominicana] Telemundo Miami (51): texto leído 2104 letras -> https://www.telemundo51.com/noticias/local/delcy-rodriguez-anuncia-indultos-a-presos-politicos-para-diciembre-en-venezuela/2855989/?amp=1
-Cambiada de sección: República Dominicana -> Internacionales: Venezuela: Delcy Rodríguez anuncia indultos a presos políticos
-Revisión: corregida (quité "firmará" → "anunció que firmará" se mantiene; corregí atribución de la cifra de 319 y la de 1.000 libe
-[República Dominicana] Acento: texto leído 3155 letras -> https://acento.com.do/actualidad/encuesta-acento-mayoria-de-participantes-confia-en-que-el-caso-melissa-medina-no-quedara-impune-9800402.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Encuesta Acento: mayoría de participantes confía en que el caso Melissa Medina no quedará impune
-[Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 1707 letras -> https://mx.usembassy.gov/weather-alert-flooding-in-tijuana-december-1-2026/
-Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Weather Alert: Flooding in Tijuana (December 1, 2026)
-Revisión: corregida (atribuí la alerta a la Embajada de EE. UU. en lugar de a "autoridades" en general; eliminé "según un aviso" r
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Efemérides del 2 de diciembre: acontecimientos históricos y conmemoraciones
+[República Dominicana] N Digital: texto leído 2200 letras -> https://n.com.do/2026/12/01/italia-reino-unido-y-ee-uu-lideran-percepcion-de-conduccion-agresiva-en-el-mundo-segun-encuesta/
+Cambiada de sección: República Dominicana -> Internacionales: Italia, Reino Unido y EE. UU. lideran percepción de conducción agresiva en el mundo, según encuesta
+Revisión: corregida (se ajustó "Italia lidera un ranking mundial de conducción agresiva según viajeros" para atribuir el dato a la
+[República Dominicana] N Digital: texto leído 5622 letras -> https://n.com.do/2026/12/01/canastas-navidenas-de-2026-se-ofertan-desde-rd990-hasta-mas-de-rd31000/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Las versiones que me pasaste están incompletas: la Versión 1 se corta a mitad de frase, y no aparecen las demás versiones, así qu')
+[Dominicanos en EE.UU.] transparencia.poderjudicial.gob.do: texto leído 0 letras -> https://transparencia.poderjudicial.gob.do/documentos/PDF/actas-compras-menores/Com_08.%20Ficha%20t%C3%A9cnica%20CPJ-DA-CM-2026-163.pdf
+No se pudo leer el artículo; no se publica para no salir corta: Pliego de Servicios de Consultoria
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 1473 letras -> https://mx.usembassy.gov/security-alert-road-blockades-in-nayarit/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Road Blockades in Nayarit
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1261 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-december-1-2026
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Fuente no confiable, se salta: impactomedia.com
 Fuente no confiable, se salta: impactomedia.com
+[Dominicanos en EE.UU.] Infobae: texto leído 3728 letras -> https://www.infobae.com/republica-dominicana/2026/12/02/republica-dominicana-extraditara-a-un-excandidato-a-alcalde-por-narcotrafico-operaba-en-colombia-rumbo-a-estados-unidos/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste está incompleto: la Versión 1 termina a mitad de una oración ("...en diciembre de 2010 la Justicia dominicana lo d") y no aparecen las demás versiones. Con solo es')
 Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: crprensa.com
+Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: crprensa.com
 Fuente no confiable, se salta: instagram.com
 Es opinión o editorial, se salta: Periodismo informativo y crítico al servicio de la comunidad
 Fuente no confiable, se salta: revistamercado.do
 [Dominicanos en EE.UU.] AlMomento.net: texto leído 2296 letras -> https://almomento.net/omar-furment-anuncia-libro-sobre-presidente-luis-abinader/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Anuncia libro sobre legado de gestión del Presidente Abinader
+Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: laprensani.com
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: ciudadmcy.info.ve
-Fuente no confiable, se salta: elperiodico.com.do
 [Internacionales] The White House (.gov): texto leído 2396 letras -> https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
 [Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia tal como está planteada. La única versión que me pasas es la página del Calendario de Adviento 2026 de la Casa Blanca (una experiencia interactiva con puertas')
-[Internacionales] NYC.gov: texto leído 6928 letras -> https://www.nyc.gov/site/doh/about/press/pr2026sp/for-you-too-new-media-campaign-for-world-aids-day-sp.page
-Fuente oficial encontrada: NYC.gov 
-No encaja en ninguna sección, se salta: Para ti, también: el Departamento de Salud lanza nueva campaña en los medios en el Día Mundial del Sida
-Fuente no confiable, se salta: remolacha.net
+La IA la descartó (no es noticia, rumor, opinión o publicidad): White House 2026 Advent Calendar
+[Internacionales] U.S. Department of State (.gov): texto leído 1261 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-december-1-2026
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 1, 2026
 [Famosos] El Nuevo Diario: texto leído 1702 letras -> https://elnuevodiario.com.do/ninoska-guzman-lleva-mensajes-de-fe-a-los-regalos-personalizados-de-nini-creativa/
 No encaja en ninguna sección, se salta: Ninoska Guzmán lleva mensajes de fe a los regalos personalizados de Nini Creativa
 Fuente no confiable, se salta: revistamercado.do
@@ -77,42 +71,39 @@ Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: revistamercado.do
 [Famosos] El Nacional — La voz de todos: texto leído 1747 letras -> https://elnacional.com.do/fama-y-vida/farandula/interprete-urbana-apuesta-autenticidad-nueva-propuesta-musical_587672.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es un comunicado promocional sobre el lanzamiento de un sencillo, sin datos verificables independientes ni fuente oficial; el texto es publicidad disfrazada de nota, por lo')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una nota promocional de un nuevo sencillo, sin datos verificables de interés periodístico más allá del lanzamiento de una canción. El texto contiene lenguaje publicitari')
 Fuente no confiable, se salta: monitorlatino.com
+Es opinión o editorial, se salta: La siembran y la cantan
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: zapala-noticias.com.ar
 [Famosos] Noticias SIN: texto leído 1595 letras -> https://noticiassin.com/pais/nacional/2026/12/01/alicia-ortega-llama-a-cuidar-la-credibilidad-en-el-periodismo-digital-2180712/?amp=1
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Alicia Ortega: “La credibilidad se construye durante años, pero se derrumba en un solo minuto”
-[Famosos] Infobae: texto leído 6685 letras -> https://www.infobae.com/teleshow/2026/12/01/lo-juro-por-mis-cuatro-hijos-el-descargo-de-ana-paula-dutil-tras-las-fotos-que-la-vinculan-con-emanuel-ortega/
-Revisión: corregida (fecha de la visita cambiada del 7 de noviembre al "fin de semana del siete" de noviembre con su posteo del 10
-[Famosos] Infobae: texto leído 4539 letras -> https://www.infobae.com/teleshow/2026/12/01/polemica-entre-jose-maria-listorti-y-marco-antonio-caponi-por-la-nueva-version-de-la-revista-del-cervantes/
-Revisión: corregida (eliminé "Según se comentó en Intrusos" del título/gancho sin cambios de fondo; corregí "Listorti dice que le 
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851425?ins=resultado
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/video/lidom-live-escogido-vs-toros-251578
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas y resultado del juego Leones del Escogido vs Toros del Este
+[Famosos] Billboard: texto leído 5384 letras -> https://www.billboard.com/espanol/noticias/fuerza-regida-demanda-sony-music-tras-victoria-legal-1236391770/
+Revisión: corregida (se corrigió "Un juez federal determinó" sin cambios de fondo; se corrigió "Fuerza Regida" sin cambios; se qui
+[Famosos] Billboard: texto leído 4206 letras -> https://www.billboard.com/espanol/noticias/julion-alvarez-demanda-umg-sanciones-contrato-1236391962/
+[Famosos] Infobae: texto leído 4711 letras -> https://www.infobae.com/mexico/2026/12/02/julion-alvarez-demanda-a-universal-music-usan-tiempo-que-eeuu-lo-incluyo-en-su-lista-negra-para-extender-su-contrato/
+Revisión: corregida (eliminé la mención de "sin cargos penales" en el gancho y claves no respaldada, ajusté "Sinaloa" a "Cártel de
 [Deportes] MLB.com: texto leído 5375 letras -> https://www.mlb.com/news/michael-soroka-brewers-contract
-Rechazada por la revisión: Banking on return to peak form, Brewers sign Soroka -> cifras que no aparecen en las fuentes: 2022
-[Deportes] MLB.com: texto leído 1211 letras -> https://www.mlb.com/news/padres-introduce-new-signings
-Revisión: corregida (eliminé "Según los detalles de cada contrato" y "Por su parte"; ajusté "pasaron de observar el mercado" a un 
+Revisión: corregida (corregí que Soroka firmó con Milwaukee como campeón de la Serie Mundial, no "anterior"; que los Brewers "fuer
+[Deportes] MLB.com: texto leído 4389 letras -> https://www.mlb.com/news/rangers-introduce-shota-imanaga
+Rechazada por la revisión: Cowboy Shota strides into Texas, lets Rangers fans know 'there's a new sheriff in town' -> cifras que no aparecen en las fuentes: 2017, 2023
 [Deportes] NBA.com: texto leído 7000 letras -> https://cdn-uat.nba.com/news/december-2026-schedule-analysis
 [Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/december-2026-schedule-analysis
 La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA schedule analysis: Each team’s December outlook
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no contiene una noticia redactable: el texto recibido es el contenido binario crudo de un archivo PDF (objetos, flujos comprimidos e imágenes codificadas) y no hay ningún he')
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es el contenido bruto de un archivo PDF (encabezados, objetos, streams comprimidos e imágenes binarias) de un reporte de lesiones de la NBA, sin texto legible sob')
 [Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/starting-5-december-1-2026
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Starting 5: Rockets soar, NBC Coast 2 Coast Tuesday to start December
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/power-rankings-2026-27-week-7
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no es una noticia de hechos sino un ranking semanal de opinión de NBA.com, así que no la puedo convertir en una nota confiable para Al Día RD.\n\nCONFIABLE: no\n\nEl texto es el Power Ranking')
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: agencianova.com
+Fuente no confiable, se salta: surtidoreslatam.com
 [Precios y combustibles] Infobae: texto leído 3603 letras -> https://www.infobae.com/republica-dominicana/2026/12/01/republica-dominicana-suma-cuatro-meses-sin-aumentos-en-las-tasas-bancarias/
 Rechazada por la revisión: República Dominicana suma cuatro meses sin aumentos en las tasas bancarias -> cifras que no aparecen en las fuentes: 507
 Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: proceso.hn
-[Precios y combustibles] Infobae: texto leído 3684 letras -> https://www.infobae.com/peru/2026/12/01/la-inflacion-de-lima-metropolitana-se-dispara-63-en-noviembre-y-alcanza-su-peor-registro-desde-2023/
-Cambiada de sección: Precios y combustibles -> Internacionales: La inflación de Lima Metropolitana se dispara 6,3% en noviembre y alcanza su peor registro en 41 meses
-Revisión: corregida (se corrigió la frase "de cerca de 200 productos" que quedó sin sujeto en CLAVES, se cambió "presionadores" po
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
@@ -124,31 +115,31 @@ Fuente oficial encontrada: Nintendo, XBOX, XBOX Wire, PlayStation Store
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Minecraft Dungeons II: The Humblers Awaken
 [Videojuegos] Nintendo: texto leído 7000 letras -> https://www.nintendo.com/us/whatsnew/my-nintendo-november-wrap-up-2026/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: no puedo redactar esta noticia porque el material recibido es la portada de un sitio oficial de Nintendo, con promociones, sorteos y reglas de participación, y no una noticia conc')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLas versiones proporcionadas son una página de recompensas y sorteos de Nintendo (un resumen de promociones y reglas de concursos), no una noticia concreta. Es una lista de promociones ')
 [Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Regulation Set M-D Is Now Live in Pokémon Champions
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Videojuegos\nTITULO: no aplica\n\nNota: No puedo producir esta noticia. El único texto proporcionado es un comunicado de la propia compañía Pokémon Company (pokemon.com) sobre una ')
 [Videojuegos] Pokemon.com: texto leído 1491 letras -> https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Check Out Every Pokémon TCG Product Release for December 2026
 [Videojuegos] Pokemon.com: texto leído 7000 letras -> https://www.pokemon.com/us/features/pokemon-tcg-building-and-playing-iron-thorns-ex-with-mega-evolution-delta-reign
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Building and Playing Iron Thorns ex with Mega Evolution—Delta Reign
-[Videojuegos] Pokemon.com: texto leído 2981 letras -> https://community.pokemon.com/en-us/discussion/27106/community-challenge-mega-malamar-s-battle-marathon-event-overview
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Community Challenge: Mega Malamar’s Battle Marathon - Event Overview
 [Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que tengo aquí no es una noticia. Es un hilo del foro oficial de Pokémon.com donde un usuario, Morpekofreako, invita a otros a proponer "títulos" de dos o más palabras para sus Pokémon favoritos, c')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El material que me pasaste es únicamente un hilo de foro en Pokemon.com donde usuarios comparten apodos y "títulos" para sus Pokémon favoritos. No descr')
 [Videojuegos] Pokemon.com: texto leído 873 letras -> https://community.pokemon.com/en-us/discussion/27120/more-tiensi-dynamic-pokemon
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): More Tiensi Dynamic Pokemon!!!
 [Videojuegos] Pokemon.com: texto leído 3092 letras -> https://www.pokemon.com/us/features/bring-fall-vibes-with-our-pokemon-tcg-binder-layout
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Bring Fall Vibes with Our Pokémon TCG Binder Layout
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna')
+[Videojuegos] Pokemon.com: texto leído 563 letras -> https://community.pokemon.com/en-us/discussion/27121/whats-new-about-champions-reg-m-d
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): What's new about Champions Reg. M-D?
 [Videojuegos] Nintendo: texto leído 909 letras -> https://www.nintendo.com/es-co/store/products/my-hero-academia-alls-justice-playable-character-nezu-70050000074023-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): MY HERO ACADEMIA: All’s Justice - Personaje jugable: Nezu
@@ -156,13 +147,12 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): MY HERO ACADEM
 [Videojuegos] XBOX: texto leído 910 letras -> https://www.xbox.com/es-ES/games/store/minecraft-dungeons-ii-el-despertar-de-los-quitinones/9nl044rh2ljg
 Fuente oficial encontrada: Nintendo, XBOX 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Minecraft Dungeons II: El despertar de los quitinones
-[Videojuegos] Nintendo: texto leído 376 letras -> https://www.nintendo.com/es-ar/store/products/paint-for-kids-art-enthusiast-edition-switch/dlc/
-No se pudo leer el artículo; no se publica para no salir corta: Paint For Kids Art Enthusiast Edition
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/dice-gambit-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dice Gambit para Nintendo Switch - Sitio Oficial de Nintendo para Chile
-Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
+Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 153 · ya cubiertas: 28 · no confiables: 32 · opinión: 1 · con texto leído: 51 · sin texto: 4 · medios juntados: 2 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 9 · descartadas por la IA: 23 · cambiadas de sección: 4 · largas: 7 · ocultas (cortas): 2
+5 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 149 · ya cubiertas: 29 · no confiables: 32 · opinión: 2 · con texto leído: 50 · sin texto: 2 · medios juntados: 1 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 10 · descartadas por la IA: 24 · cambiadas de sección: 1 · largas: 4 · ocultas (cortas): 1
+Para Instagram (tendencia 4): Congreso de EE.UU. aprueba reforma de permisos federales para proyectos de energía
