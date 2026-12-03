@@ -1568,12 +1568,16 @@ var LIDOM=/licey|escogido|[aá]guilas|cibae|estrellas|toros|gigantes/i;
 var ESPN=[['NBA','basketball/nba'],['NFL','football/nfl'],['Champions League','soccer/uefa.champions'],
  ['LaLiga','soccer/esp.1'],['Premier League','soccer/eng.1'],['Liga MX','soccer/mex.1'],['MLS','soccer/usa.1']];
 var ORDEN=['LIDOM','MLB','NBA','NFL','Champions League','LaLiga','Premier League','Liga MX','MLS','Ligas invernales'];
+var BRD='Baloncesto RD';   // los torneos de baloncesto dominicano (basket.do) van justo después de LIDOM
+function orden(l){return l.indexOf(BRD)===0?0.5:ORDEN.indexOf(l)}
 var TX=EN?{vivo:'LIVE',final:'Final',pos:'Postponed',sus:'Suspended',med:'Halftime',alta:'Top',baja:'Bot',mit:'Mid',fin:'End',hoy:'Today',
   nada:'No games today in these leagues.',err:'Scores could not be loaded. Trying again soon.',mlb:'MLB',inv:'Other winter leagues',
-  lidomHoy:'Dominican League (LIDOM) · today',lidomRes:'LIDOM · latest results',lidomProx:'LIDOM · upcoming games',proximos:'Next LIDOM games'}
+  lidomHoy:'Dominican League (LIDOM) · today',lidomRes:'LIDOM · latest results',lidomProx:'LIDOM · upcoming games',proximos:'Next LIDOM games',
+  bRes:'Dominican basketball · latest results',bProx:'Dominican basketball · upcoming games',bTit:'Dominican basketball'}
  :{vivo:'EN VIVO',final:'Final',pos:'Pospuesto',sus:'Suspendido',med:'Medio tiempo',alta:'Alta',baja:'Baja',mit:'Mitad',fin:'Fin',hoy:'Hoy',
   nada:'Hoy no hay juegos en estas ligas.',err:'No se pudieron cargar los marcadores. Se intenta de nuevo en un rato.',mlb:'Grandes Ligas',inv:'Otras ligas invernales',
-  lidomHoy:'Pelota invernal (LIDOM) · hoy',lidomRes:'LIDOM · últimos resultados',lidomProx:'LIDOM · próximos juegos',proximos:'Próximos juegos de LIDOM'};
+  lidomHoy:'Pelota invernal (LIDOM) · hoy',lidomRes:'LIDOM · últimos resultados',lidomProx:'LIDOM · próximos juegos',proximos:'Próximos juegos de LIDOM',
+  bRes:'Baloncesto RD · últimos resultados',bProx:'Baloncesto RD · próximos juegos',bTit:'Baloncesto RD'};
 var ZONA='America/Santo_Domingo';
 function diaRD(d){return new Date(d).toLocaleDateString('en-CA',{timeZone:ZONA})}
 function sumar(dias){return diaRD(Date.now()+dias*86400000)}
@@ -1630,6 +1634,27 @@ function espn(nombre,ruta){
  return pedir('https://site.api.espn.com/apis/site/v2/sports/'+ruta+'/scoreboard').then(function(j){return deEspn(nombre,ruta,j)})
   .catch(function(){return deportesJson().then(function(j){var x=j&&j.espn&&j.espn[nombre];if(!x)throw 'sin datos';return deEspn(nombre,ruta,x)})});
 }
+// Baloncesto dominicano: la planilla oficial de los torneos (basket.do): torneos superiores, LNB… según la temporada.
+// 3 días atrás y 5 adelante. El marcador sale mientras el juego está en curso.
+function titulo(t){return String(t||'').toLowerCase().replace(/\s+/g,' ').trim().replace(/(^|\s|\.)\S/g,function(c){return c.toUpperCase()})}
+function nombreBasket(l){l=String(l||'').replace(/^\s*TBS\s*-\s*/i,'Superior de ').replace(/\s+/g,' ').trim();return BRD+(l?' · '+l:'')}
+function baloncesto(){
+ return pedir('https://basket.do/api/matches?startDate='+sumar(-3)+'&endDate='+sumar(5)).then(function(j){
+  var out=[],hoy=diaRD(Date.now());
+  (j.data||[]).forEach(function(l){var liga=nombreBasket(l.liga);(l.series||[]).forEach(function(se){(se.partidos||[]).forEach(function(m){
+   if(!m||!m.fecha)return;
+   var iso=m.fecha+'T'+String(m.hora_partido||'00:00:00').slice(0,8)+'-04:00';   // hora de RD
+   var pl=+m.puntos_local||0,pv=+m.puntos_visitante||0,txt=String(m.estado||'');
+   var fin=m.idestado==1,vivo=!fin&&m.fecha===hoy&&(pl>0||pv>0);
+   var estado=/pospu/i.test(txt)?TX.pos:/suspend/i.test(txt)?TX.sus:fin?TX.final:vivo?(EN?'In progress':'En juego'):hora(iso);
+   if(m.fecha!==hoy&&!vivo)estado=fechaCorta(iso)+' · '+estado;
+   var eq=function(n,alias,foto,p){return{n:titulo(alias||n),c:(fin||vivo)?p:'',logo:foto||''}};
+   out.push({liga:liga,vivo:vivo,fin:fin,dia:m.fecha,fecha:iso,a:eq(m.visitante,m.alias_visitante,m.foto_visitante,pv),
+    h:eq(m.local,m.alias_local,m.foto_local,pl),estado:estado});
+  })})});
+  return out;
+ });
+}
 function equipo(t,gana){return '<div class="eq'+(gana?' gana':'')+'"><img src="'+esc(t.logo)+'" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><span>'+esc(t.n)+'</span><b>'+esc(t.c)+'</b></div>'}
 function nombreLiga(l){return l==='MLB'?TX.mlb:l==='Ligas invernales'?TX.inv:l}
 function juego(g,conLiga){var na=parseFloat(g.a.c),nh=parseFloat(g.h.c);
@@ -1638,16 +1663,22 @@ function juego(g,conLiga){var na=parseFloat(g.a.c),nh=parseFloat(g.h.c);
 function grupo(titulo,gs,conLiga){return gs.length?'<h2 class="liga">'+esc(titulo)+'</h2><div class="juegos">'+gs.map(function(g){return juego(g,conLiga)}).join('')+'</div>':''}
 var timer;
 function cargar(){
- Promise.allSettled([beisbol()].concat(ESPN.map(function(x){return espn(x[0],x[1])}))).then(function(rs){
+ Promise.allSettled([beisbol(),baloncesto()].concat(ESPN.map(function(x){return espn(x[0],x[1])}))).then(function(rs){
   var todos=[],fallas=0;rs.forEach(function(r){if(r.status==='fulfilled')todos=todos.concat(r.value);else fallas++});
   var hoy=diaRD(Date.now()),rango=function(g){return g.vivo?0:!g.fin?1:2};
-  todos.sort(function(x,y){return rango(x)-rango(y)||ORDEN.indexOf(x.liga)-ORDEN.indexOf(y.liga)||(x.fecha<y.fecha?-1:1)});
+  todos.sort(function(x,y){return rango(x)-rango(y)||orden(x.liga)-orden(y.liga)||(x.fecha<y.fecha?-1:1)});
   var deHoy=todos.filter(function(g){return g.vivo||g.dia===hoy});
   var lidom=todos.filter(function(g){return g.liga==='LIDOM'});
   var prox=lidom.filter(function(g){return g.dia>hoy}).sort(function(x,y){return x.fecha<y.fecha?-1:1});
   var res=lidom.filter(function(g){return g.dia<hoy&&g.fin}).sort(function(x,y){return x.fecha>y.fecha?-1:1});
   if(COMPLETO){
    var html=grupo(TX.lidomHoy,deHoy.filter(function(g){return g.liga==='LIDOM'}))+grupo(TX.lidomRes,res.slice(0,9))+grupo(TX.lidomProx,prox.slice(0,12));
+   // baloncesto dominicano: lo de hoy de cada torneo, los últimos resultados y los próximos juegos
+   var bas=todos.filter(function(g){return g.liga.indexOf(BRD)===0});
+   bas.map(function(g){return g.liga}).filter(function(l,i,a){return a.indexOf(l)===i}).forEach(function(l){
+    html+=grupo(l+' · '+TX.hoy.toLowerCase(),deHoy.filter(function(g){return g.liga===l}))});
+   html+=grupo(TX.bRes,bas.filter(function(g){return g.dia<hoy&&g.fin}).sort(function(x,y){return x.fecha>y.fecha?-1:1}).slice(0,6),true);
+   html+=grupo(TX.bProx,bas.filter(function(g){return g.dia>hoy}).sort(function(x,y){return x.fecha<y.fecha?-1:1}).slice(0,6),true);
    ORDEN.forEach(function(l){if(l!=='LIDOM')html+=grupo(nombreLiga(l),deHoy.filter(function(g){return g.liga===l}))});
    caja.innerHTML=html||'<p class="sinjuegos">'+(fallas===rs.length?TX.err:TX.nada)+'</p>';
   }else{
@@ -1718,9 +1749,9 @@ T = {
            "siguenos": "Síguenos", "tambien": "También", "quienes": "Quiénes somos", "contacto": "Contacto",
            "privacidad": "Política de privacidad", "cambiar": "Read in English", "otro": "EN",
            "guias": "Guías", "guias_tit": "Guías útiles", "guias_todas": "Ver todas las guías →",
-           "marc": "Marcadores en vivo", "marc_todos": "Todos los marcadores →", "marc_tit": "Marcadores en vivo: LIDOM, Grandes Ligas, NBA y fútbol",
-           "marc_desc": "Resultados y juegos en vivo de hoy: pelota invernal dominicana (LIDOM), Grandes Ligas, NBA, NFL y fútbol, actualizados solos.",
-           "marc_nota": "Se actualiza solo cada 30 segundos mientras hay juegos en vivo. Horas en hora de RD. Datos de MLB y ESPN.",
+           "marc": "Marcadores en vivo", "marc_todos": "Todos los marcadores →", "marc_tit": "Marcadores en vivo: LIDOM, baloncesto dominicano, Grandes Ligas, NBA y fútbol",
+           "marc_desc": "Resultados y juegos en vivo de hoy: pelota invernal dominicana (LIDOM), baloncesto dominicano, Grandes Ligas, NBA, NFL y fútbol, actualizados solos.",
+           "marc_nota": "Se actualiza solo cada 30 segundos mientras hay juegos en vivo. Horas en hora de RD. Datos de MLB, ESPN y basket.do.",
            "tema": "Cambiar entre modo claro y oscuro", "solo_es": ""},
     "en": {"todas": "All", "leer": "Read the full story", "fuente": "Source", "fuentes": "Sources",
            "en": "at", "consejo": "💡 Tip of the day", "vacio": "English news coming soon.",
@@ -1739,9 +1770,9 @@ T = {
            "siguenos": "Follow us", "tambien": "Also", "quienes": "About us", "contacto": "Contact",
            "privacidad": "Privacy policy", "cambiar": "Leer en español", "otro": "ES",
            "guias": "Guides (Spanish)", "guias_tit": "Helpful guides (in Spanish)", "guias_todas": "See all guides →",
-           "marc": "Live scores", "marc_todos": "All scores →", "marc_tit": "Live scores: Dominican League, MLB, NBA and soccer",
-           "marc_desc": "Today's live scores and results: Dominican winter baseball (LIDOM), MLB, NBA, NFL and soccer, updated automatically.",
-           "marc_nota": "Updates every 30 seconds while games are live. Times in Dominican Republic time. Data from MLB and ESPN.",
+           "marc": "Live scores", "marc_todos": "All scores →", "marc_tit": "Live scores: Dominican League, Dominican basketball, MLB, NBA and soccer",
+           "marc_desc": "Today's live scores and results: Dominican winter baseball (LIDOM), Dominican basketball, MLB, NBA, NFL and soccer, updated automatically.",
+           "marc_nota": "Updates every 30 seconds while games are live. Times in Dominican Republic time. Data from MLB, ESPN and basket.do.",
            "tema": "Switch between light and dark mode", "solo_es": "In Spanish"},
 }
 
