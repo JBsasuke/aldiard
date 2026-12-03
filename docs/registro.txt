@@ -1,5 +1,5 @@
-Corrida: 2026-12-03 06:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 3, 4, 6000, 6100')
+Corrida: 2026-12-03 07:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 1942 letras -> https://presidencia.gob.do/noticias/reconocen-manejo-digital-de-la-presidencia-de-la-republica-dominicana-en-los-reed-latino
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Reconocen manejo digital de la Presidencia de la República Dominicana en los Reed Latino Awards 2026
@@ -7,14 +7,6 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Reconocen mane
 [República Dominicana] El Nuevo Diario: texto leído 1635 letras -> https://elnuevodiario.com.do/fellito-subervi-agrega-mas-de-1-6-millones-de-galones-de-agua-potable-a-cristo-rey-y-villa-maria/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
 Rechazada por la revisión: Caasd agrega más de 1.6 millones de galones de agua potable a Cristo Rey y Villa María -> cifras que no aparecen en las fuentes: 417600
-[República Dominicana] Senado de la República Dominicana: texto leído 5198 letras -> https://www.senadord.gob.do/senado-de-la-republica-y-conadis-lanzan-guia-para-fortalecer-la-inclusion-laboral-de-personas-con-discapacidad/
-[República Dominicana] Cámara de Diputados: texto leído 2104 letras -> https://diputados.gov.py/noticias/noticias/3418
-[República Dominicana] El Dia.com.do: texto leído 7000 letras -> https://eldia.com.do/personas-con-discapacidad-reclaman-inclusion-laboral-transporte-accesible-y-cumplimiento-de-sus-derechos-en-rd/
-Fuente oficial encontrada: Senado de la República Dominicana, Cámara de Diputados | para completar: El Dia.com.do
-Revisión: corregida (quité "Según dijo" redundante y ajusté el gancho y el inglés; ver abajo)
-[República Dominicana] congreso.innovacioncultural.gob.do: texto leído 7000 letras -> https://congreso.innovacioncultural.gob.do/
-Fuente oficial encontrada: congreso.innovacioncultural.gob.do 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Congreso de Innovación Cultural
 [República Dominicana] DGII: texto leído 511 letras -> https://ayuda.dgii.gov.do/conversations/informacin-general/ca4211-el-archivo-de-la-norma-0719-con-las-informaciones-de-las-retenciones-realizadas-puede-ser-rectificado/6b118e1de31105f8892f5c47
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): CA4211 ¿El archivo de la norma 07-19 con las informaciones de las retenciones realizadas puede ser rectificado?
@@ -27,108 +19,112 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): CA2030 ¿Qué 
 [República Dominicana] DGII: texto leído 1538 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/codigo-ciiu-por-actvividad-economica/6b11aa9b0626c86dce5cfa7f
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Codigo CIIU por actvividad economica.
-[República Dominicana] De Último Minuto: texto leído 2846 letras -> https://deultimominuto.com/internacionales/fiscalia-de-paraguay-allana/
-[República Dominicana] ABC Color: texto leído 1853 letras -> https://www.abc.com.py/policiales/2026/12/03/fiscalia-allana-la-estancia-del-hermano-de-santiago-pena/
-Cambiada de sección: República Dominicana -> Internacionales: Fiscalía de Paraguay allana propiedad vinculada al hermano del expresidente Santiago Peña
-Revisión: corregida (se quitó "cabe destacar" del borrador... ver detalles abajo; se corrigió el texto de Santiago Peña en español
+[República Dominicana] De Último Minuto: texto leído 2462 letras -> https://deultimominuto.com/nacionales/raymond-rodriguez-desde-alcaldia/
+Revisión: corregida (quité "Según el funcionario" repetido y la frase de relleno "Rodríguez lo describió..." se mantuvo; ajusté "L
+[República Dominicana] De Último Minuto: texto leído 1598 letras -> https://deultimominuto.com/nacionales/justicia/jean-andre-pumarol/
+Revisión: corregida (eliminé "la audiencia estaba prevista para ser conocida", que altera la secuencia; el titular y gancho decían
+[República Dominicana] De Último Minuto: texto leído 3755 letras -> https://deultimominuto.com/estilo/alcaldia-inaugura-paseo-12cuentos/
+[República Dominicana] El Nuevo Diario: texto leído 2661 letras -> https://elnuevodiario.com.do/carolina-mejia-inaugura-experiencia-inmersiva-paseo-de-los-cuentos-navidenos-en-el-distrito-nacional/
+Rechazada por la revisión: Alcaldía del Distrito Nacional inaugura el “Paseo de los Cuentos Navideños” una experiencia inmersiva para toda la familia -> cifras que no aparecen en las fuentes: 50000
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 546 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/ChangePagingStyle?mkey=8c4c5941_beb0_4164_a19f_9c400694b520
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 03/12/2026 13:02 (UTC -4 hours) - Contrataciones Públicas
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: comunicae.es
 Fuente no confiable, se salta: elsoldelaflorida.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 2779 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/03/reportan-demoras-en-las-lineas-a-b-y-c-del-metro-de-ny/3739316
-Revisión: corregida (cambié "cerca de la estación de la calle 135" a "cerca de la estación de la calle 135" → mantuve; ajusté "de 
-[Dominicanos en EE.UU.] Infobae: texto leído 3863 letras -> https://www.infobae.com/republica-dominicana/2026/12/03/port-samana-suma-su-segundo-crucero-y-apunta-a-ampliar-el-negocio-turistico-en-el-nordeste-dominicano/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Port Samaná suma su segundo crucero y apunta a ampliar el negocio turístico en el nordeste dominicano
-Rechazada por la revisión: Port Samaná suma su segundo crucero y apunta a ampliar el negocio turístico en el nordeste dominicano -> cifras que no aparecen en las fuentes: 230000, 540000
+Fuente no confiable, se salta: comunicae.es
+[Dominicanos en EE.UU.] Infobae: texto leído 3453 letras -> https://www.infobae.com/educacion/2026/12/03/abdiel-y-neorelis-dos-historias-de-aprendizaje-que-llegaron-al-reconocimiento-escolar-en-republica-dominicana/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Abdiel y Neorelis: dos historias de aprendizaje que llegaron al reconocimiento escolar en República Dominicana
+Revisión: corregida (se corrigió el título en inglés, que estaba incompleto ("named Ministry of Education 'Students of the Week");
 Fuente no confiable, se salta: udgtv.com
 Fuente no confiable, se salta: superregional.com
 [Dominicanos en EE.UU.] AlMomento.net: texto leído 3831 letras -> https://almomento.net/liderazgo-femenino-impulsa-la-moda-dominicana-en-boston/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Liderazgo femenino impulsa la moda dominicana en Boston
 Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: labazuca.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elviajero.com.do
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: lmb.com.mx
+Fuente no confiable, se salta: elpregonerord.com
 [Internacionales] The White House (.gov): texto leído 648 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Congressional Bill H.R. 2347 Signed into Law
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un documento oficial que describe una ley federal estadounidense sin dar más contexto, y únicamente hay una versión. Según las reglas, la nota debe tener un hecho concret')
 [Internacionales] The White House (.gov): texto leído 2813 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the 203rd Anniversary of the Monroe Doctrine
 [Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que tengo es la página del calendario de Adviento 2026 de la Casa Blanca, publicada en whitehouse.gov. El texto es principalmente instrucciones de navegación y un recorrido interactivo, sin una not')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): White House 2026 Advent Calendar
 [Famosos] Diario Libre: texto leído 2896 letras -> https://www.diariolibre.com/revista/cultura/2026/12/03/daniel-sarcos-critica-medios-de-comunicacion-en-entretenimiento/3739220
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Daniel Sarcos cuestiona el entretenimiento que hace circo con las miserias humanas
 [Famosos] CDN: texto leído 2121 letras -> https://cdn.com.do/entretenimiento/cristiano-ronaldo-sigue-a-activate-con-el-negro-en-instagram/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cristiano Ronaldo sigue a cuenta dominicana “Actívate con el Negro” en Instagram
-[Famosos] CDN: texto leído 3553 letras -> https://cdn.com.do/en-desarrollo/republica-dominicana-lidera-el-clasi-contra-el-crimen-organizado/
-Cambiada de sección: Famosos -> República Dominicana: República Dominicana dirigirá cooperación regional contra el crimen organizado desde el Clasi
-Revisión: corregida (se quitó "según expuso la funcionaria" y se atribuyó a la fuente; se quitó "lo que puede afectar la seguridad
-[Famosos] CDN: texto leído 1011 letras -> https://cdn.com.do/nacionales/buscan-al-abogado-eduardo-luna-vilorio-desaparecido/
-Cambiada de sección: Famosos -> República Dominicana: Familiares reportan desaparecido al abogado Eduardo Luna Vilorio
-Revisión: corregida (quité "Desde entonces, sus allegados desconocen dónde se encuentra" → mantenido pero reescrito como "Desde en
+[Famosos] AlMomento.net: texto leído 846 letras -> https://almomento.net/activate-con-el-negro-en-listado-de-cristiano-ronaldo/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: no es una noticia verificada con fuente oficial. Las dos versiones solo informan que la cuenta "Actívate con el Negro" aparece en la lista de seguidos de Cristiano Ronaldo en In')
 [Famosos] CDN: texto leído 3254 letras -> https://cdn.com.do/entretenimiento/taylor-swift-vuelve-a-despertar-rumores-de-embarazo-en-una-gala/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Taylor Swift vuelve a despertar rumores de embarazo por su aparición pública
-[Famosos] CDN: texto leído 1879 letras -> https://cdn.com.do/entretenimiento/jennifer-barreto-defiende-su-respuesta-en-miss-universe-2026/
-[Famosos] El Dia.com.do: texto leído 1442 letras -> https://eldia.com.do/alla-ustedes-si-no-entendieron-jennifer-barreto-defiende-su-respuesta-en-miss-universe-2026/
-[Famosos] La Nación Costa Rica: texto leído 3307 letras -> https://www.nacion.com/viva/miss-universo-jennifer-barreto-responde-a-las/CPQOXPQA7BBYTJT77Y32C4AFSE/story/
-Revisión: corregida (ajusté la cita en inglés a "if you didn't understand, that's on you" para que coincida con "Allá ustedes si n
+Fuente no confiable, se salta: remolacha.net
+[Famosos] Hoy Digital: texto leído 7000 letras -> https://hoy.com.do/vivir/realidad-detras-sueno-verdaderamente-vivir-musica-republica-dominicana_1110758.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La realidad detrás del sueño: ¿Cómo es verdaderamente vivir de la música en la República Dominicana?
+Fuente no confiable, se salta: robertocavada.com
+[Famosos] El Nacional — La voz de todos: texto leído 3512 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/sabado-corporan-campeon-television-conquisto-hogares-dominicanos_587873.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sábado de Corporán: El campeón de la televisión que conquistó los hogares dominicanos
+[Famosos] Infobae: texto leído 3456 letras -> https://www.infobae.com/republica-dominicana/2026/12/03/fiscalia-desarticulo-red-criminal-que-uso-de-empaques-de-golosinas-para-vender-drogas-a-menores-en-republica-dominicana/
+Cambiada de sección: Famosos -> República Dominicana: Fiscalía desarticuló red criminal que uso de empaques de golosinas para vender drogas a menores en República Dominicana
+Revisión: corregida (eliminé "según Infobae" y "Diario Libre" como atribuciones redundantes porque la fuente es Infobae citando a 
 [Deportes] Lidom: texto leído 4419 letras -> https://lidom.com/lidom/lidom-presenta-triple-cartelera-este-jueves-102402.html
-Error IA: ValueError('respuesta sin el formato esperado: No puedo completar esta tarea con el material que me pasaste. La única versión incluida es una nota de Lidom (PERIÓDICO) con la programación de tres juegos de béisbol, y el texto se corta antes de ter')
-[Deportes] MLB.com: texto leído 246 letras -> https://www.mlb.com/video/lidom-live-aguilas-vs-licey-251597
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigieron datos de horarios y pronósticos según fuentes, se atribuyó el dato 
+Revisión: corregida (se corrigieron datos de horarios y pronósticos según fuentes, se atribuyó el dato de posiciones y el historia
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851499?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Toros del Este vs Gigantes del Cibao
+[Deportes] MLB.com: texto leído 250 letras -> https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597
 [Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851447?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: LIVE: Águilas Cibaeñas @ Tigres del Licey | 12/03/2026
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026
-Revisión: corregida (se eliminó la atribución de "la última negociación se realizó este día" al comunicado sin cambiar el hecho; s
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/mlb-lockout-begins-december-2-2026
-Revisión: corregida (Se corrigió "Tarik Skubal... 'el más grande en la historia para un lanzador'" sin cambios de hecho; se ajustó
-[Precios y combustibles] Hoy Digital: texto leído 910 letras -> https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-3-diciembre-2026_1110752.html
-[Precios y combustibles] El Comercio Perú: texto leído 2704 letras -> https://elcomercio.pe/mag/respuestas/co/precio-del-dolar-en-colombia-hoy-jueves-3-de-diciembre-2026-trm-tipo-de-cambio-usd-a-cop-compra-y-venta-nnda-nnrt-noticia/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+No se pudo leer el artículo; no se publica para no salir corta: LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026
+[Deportes] MLB.com: texto leído 978 letras -> https://www.mlb.com/news/cubs-cancel-2027-cubs-convention
+Revisión: corregida (eliminé "Por eso" y ajusté algunos giros para que suenen más naturales; el resto coincide con las fuentes).
+Fuente no confiable, se salta: amp.larepublica.co
+Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: canalantigua.tv
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: forbes.co
-Fuente no confiable, se salta: forbescentroamerica.com
-Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: onexpo.com.mx
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: suelosolar.com
+[Precios y combustibles] Hoy Digital: texto leído 910 letras -> https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-3-diciembre-2026_1110752.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en República Dominicana: tasas de compra y venta para este 3 de diciembre de 2026
 [Videojuegos] Nintendo: texto leído 845 letras -> https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-holiday-ornament-130092/
 [Videojuegos] My Nintendo: texto leído 0 letras -> https://my.nintendo.com/news/86de1650ea0b68dc
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Legend of Zelda™: Ocarina of Time Holiday Ornament
+[Videojuegos] Nintendo: texto leído 2819 letras -> https://www.nintendo.com/us/whatsnew/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Show a passion for fashion with new features announced for Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations
+[Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es un anuncio oficial de un videojuego (un cambio de reglamento para batallas), más un comunicado de producto que una noticia de interés periodístico. Además, la fuente es la p')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto corresponde a un anuncio oficial de juego (novedades de una temporada competitiva de Pokémon Champions), sin un hecho noticioso de interés público, por lo que no se redacta com')
 [Videojuegos] Pokemon.com: texto leído 1056 letras -> https://community.pokemon.com/en-us/discussion/27142/pokemon-champions-title-and-badge-sorting-system
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokemon Champions: Title and Badge Sorting System
-[Videojuegos] Pokemon.com: texto leído 570 letras -> https://www.pokemon.com/uk/play-pokemon/regionals/2027/stuttgart/event-results
+[Videojuegos] Pokemon.com: texto leído 570 letras -> https://www.pokemon.com/us/play-pokemon/regionals/2027/stuttgart/event-results
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 2027 Pokémon Stuttgart Regional Championships Event Results
-[Videojuegos] Pokemon.com: texto leído 655 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/valentines-box
+[Videojuegos] Pokemon.com: texto leído 663 letras -> https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/series/me06/98
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Valentine’s Box
-[Videojuegos] Pokemon.com: texto leído 596 letras -> https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto recibido es la ficha de una carta del juego (Legendary Trench, de la expansión Delta Reign) junto con avisos y mensajes de interfaz de Pokemon.com. No es una noticia co')
+[Videojuegos] Pokemon.com: texto leído 563 letras -> https://community.pokemon.com/en-us/discussion/27121/whats-new-about-champions-reg-m-d
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: 30th Celebration Binder Collection
-[Videojuegos] Nintendo: texto leído 825 letras -> https://www.nintendo.com/es-es/Contenido-descargable/Personaje-adicional-Shadow-paquete-de-aspectos-adicionales-3257329.html
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Personaje adicional "Shadow" + paquete de aspectos adicionales
+La IA la descartó (no es noticia, rumor, opinión o publicidad): What's new about Champions Reg. M-D?
 [Videojuegos] Nintendo: texto leído 2645 letras -> https://www.nintendo.com/es-cl/store/products/my-cozy-room-ultra-deluxe-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): My Cozy Room Ultra Deluxe
-[Videojuegos] Nintendo: texto leído 924 letras -> https://www.nintendo.com/es-ar/store/products/granblue-fantasy-relink-endless-ragnarok-character-outfit-seofon-70050000081758-switch-2/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Atuendo de personaje de Granblue Fantasy: Relink - Endless Ragnarok: Seofon
 [Videojuegos] Nintendo: texto leído 2634 letras -> https://www.nintendo.com/es-mx/store/products/rayman-origins-enhanced-edition-switch-2/
 [Videojuegos] Ubisoft: texto leído 0 letras -> https://www.ubisoft.com/es-es/help/rayman-origins-enhanced-edition/connectivity-and-performance/article/troubleshooting-connectivity-issues-in-rayman-origins-enhanced-edition/000117327
 Fuente oficial encontrada: Nintendo 
@@ -136,10 +132,16 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Rayman Origins
 [Videojuegos] Nintendo: texto leído 5540 letras -> https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/-EY-QUIERES-JUGAR-A-ESOS-JUEGOS-VERDAD-PUES-AQUI-LOS-TIENES-VEAMOS-COMO-LOS-COMPLETAS-3252184.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡EY! ¿QUIERES JUGAR A "ESOS JUEGOS", VERDAD? ¡PUES AQUÍ LOS TIENES! VEAMOS CÓMO LOS COMPLETAS.
-Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 2.
+[Videojuegos] Nintendo: texto leído 924 letras -> https://www.nintendo.com/es-cl/store/products/granblue-fantasy-relink-endless-ragnarok-character-outfit-seofon-70050000081758-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Atuendo de personaje de Granblue Fantasy: Relink - Endless Ragnarok: Seofon
+[Videojuegos] Nintendo: texto leído 2844 letras -> https://www.nintendo.com/es-cl/store/products/math-pals-number-circus-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Math Pals – Number Circus
+Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 2.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 90 · ya cubiertas: 25 · no confiables: 22 · opinión: 0 · con texto leído: 44 · sin texto: 4 · medios juntados: 5 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 4 · descartadas por la IA: 23 · cambiadas de sección: 4 · largas: 8 · ocultas (cortas): 1
-Para Instagram (tendencia 3): Senado y CONADIS lanzan guía para la inclusión laboral de personas con discapacidad
-Para Instagram (tendencia 3): Jennifer Barreto defiende su respuesta en Miss Universo y dice: "Allá ustedes si no entendieron
+8 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 101 · ya cubiertas: 22 · no confiables: 27 · opinión: 0 · con texto leído: 40 · sin texto: 5 · medios juntados: 0 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 4 · descartadas por la IA: 25 · cambiadas de sección: 2 · largas: 6 · ocultas (cortas): 2
+Para Instagram (tendencia 2): Decomisan cerca de 26,000 artículos ilícitos en operativo en La Vega
+Para Instagram (tendencia 2): Leonel Fernández culpa al PRM de la crisis económica por su política fiscal
