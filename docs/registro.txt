@@ -1,49 +1,48 @@
-Corrida: 2026-12-02 09:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 250, 5900, 6000, 6100')
+Corrida: 2026-12-02 10:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4831 letras -> https://presidencia.gob.do/noticias/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 355, 58000, 723
+Rechazada por la revisión: SNS exhibe importantes logros y avances en respuesta al VIH -> cifras que no aparecen en las fuentes: 355, 450, 723
+[República Dominicana] SISMAP: texto leído 0 letras -> https://www.sismap.gob.do/GestionPublica/uploads/evidencias/639153951027700143-(695)-Acuerdos-CAID-2026.pdf
+No se pudo leer el artículo; no se publica para no salir corta: ACUERDOS DESEMPEÃ‚O 2026 - CAID.xlsx
+[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 2451 letras -> https://www.gob.do/servicios/atencion-de-quejas-denuncias-y-reclamaciones-dida?from=%2Fpuntos-gob%2Fpuntos-gob-sambil
+Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Atención de Quejas, Denuncias y Reclamaciones (DIDA)
+[República Dominicana] Ministerio de Administración Pública: texto leído 5240 letras -> https://map.gob.do/transparencia/link-de-acceso-y-registro-al-portal-311-sobre-quejas-reclmaciones-sugerencias-y-denuncias/
+Fuente oficial encontrada: Ministerio de Administración Pública 
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí no es una noticia, sino el texto de una página del portal institucional del Ministerio de Administración Pública (MAP): un menú de navegación con enlaces de su sitio web (Institucional, ')
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))
+[República Dominicana] Ministerio de Educación de la República Dominicana: texto leído 573 letras -> https://debate-plerd.minerd.gob.do/VCND-PRE-CND/participants/adjudicator/6289/
+Fuente oficial encontrada: Ministerio de Educación de la República Dominicana 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): V CND - PRE-CND | Registro para SAHONI DICENT
+[República Dominicana] centralnoticias.gob.do: texto leído 2237 letras -> https://centralnoticias.gob.do/georgina-duluc-invita-a-descubrir-japon-el-destino-del-momento/
+[República Dominicana] El Nacional — La voz de todos: texto leído 2504 letras -> https://elnacional.com.do/fama-y-vida/quieres-conocer-japon-georgina-duluc-te-invita_587827.html
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: El Nacional — La voz de todos
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Georgina Duluc invita a descubrir ‘Japón: El Destino del momento’
+No se pudo bajar la página: <HTTPError 470: ''>
+[República Dominicana] Empresa de Generación Hidroeléctrica Dominicana: texto leído 0 letras -> https://egehid.gob.do/egehid-y-el-ministerio-de-hacienda-exploran-oportunidades-para-impulsar-el-desarrollo-de-moncion/
+No se pudo leer el artículo; no se publica para no salir corta: EGEHID y el Ministerio de Hacienda exploran oportunidades para impulsar el desarrollo de Monción
 [República Dominicana] DGII: texto leído 948 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retencion-a-persona-fisica-con-actividad-economica-servicios-de-organizacion-de-eventos/6b10546c4175d10cff02327d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): RETENCION A PERSONA FISICA CON ACTIVIDAD ECONOMICA SERVICIOS DE ORGANIZACION DE EVENTOS
-[República Dominicana] De Último Minuto: texto leído 1633 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/modelo-colombiano-luis-vergel/
-Cambiada de sección: República Dominicana -> Famosos: Modelo colombiano Luis Vergel entra a La Casa de Alofoke 3
-Rechazada por la revisión: Modelo colombiano Luis Vergel entra a La Casa de Alofoke 3 -> cifras que no aparecen en las fuentes: 206000
-[República Dominicana] De Último Minuto: texto leído 2784 letras -> https://deultimominuto.com/estilo/cultura-entrega-15reconocimientos/
-Rechazada por la revisión: Ministerio de Cultura entrega 15 reconocimientos literarios durante la Gala de la Cultura Dominicana -> cifras que no aparecen en las fuentes: 100000, 150000, 300000
-[República Dominicana] De Último Minuto: texto leído 1867 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/andrea-valdiri-se-convierte/
-Cambiada de sección: República Dominicana -> Famosos: Andrea Valdiri se convierte en la nueva inquilina de La Casa de Alofoke 3
-Revisión: corregida (se quitó "creadora de contenido" → se mantuvo, pero se atribuyó la descripción "bailarina, modelo, empresaria
-[República Dominicana] De Último Minuto: texto leído 2463 letras -> https://deultimominuto.com/nacionales/instituto-duartiano-juramenta-2/
-[República Dominicana] El Nuevo Diario: texto leído 2519 letras -> https://elnuevodiario.com.do/instituto-duartiano-juramenta-a-20-nuevos-miembros-y-presenta-obra-postuma-de-adriano-miguel-tejada/
-Revisión: corregida (Se quitó el dato "según El Nuevo Diario" en el texto de los nuevos miembros, que no lo atribuía bien y dejaba
-[República Dominicana] De Último Minuto: texto leído 3824 letras -> https://deultimominuto.com/internacionales/el-gobierno-colombiano/
-[República Dominicana] El Comercio Perú: texto leído 4049 letras -> https://elcomercio.pe/mundo/latinoamerica/gustavo-petro-colombia-gobierno-de-abelardo-de-la-espriella-eleva-a-48-las-mujeres-incluidas-en-los-sexo-contratos-del-expresidente-deicy-jimenez-ultimas-noticia/
-Cambiada de sección: República Dominicana -> Internacionales: El Gobierno colombiano eleva a 48 las mujeres incluidas en los «sexo-contratos» de Petro
-Revisión: corregida (se corrigió "48 mujeres de los sexo-contratos" a que la denuncia es del Gobierno y se atribuyó a Ríos y al Da
-[República Dominicana] De Último Minuto: texto leído 1848 letras -> https://deultimominuto.com/nacionales/pueblo-nuevo-alza-su-voz/
-Revisión: corregida (el borrador dice "por segunda vez" y "segunda protesta", lo cual coincide con la fuente; "Father" está bien; 
-[República Dominicana] De Último Minuto: texto leído 1924 letras -> https://deultimominuto.com/estilo/ministerio-de-cultura-reune/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó "Según el funcionario" y se ajustó el resto a la fuente; el titular y la 
-Revisión: corregida (se quitó "Según el funcionario" y se ajustó el resto a la fuente; el titular y la frase "en una misma noche" 
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es&Country=DO&Theme=DGCP&Page=Login
-Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. La única versión que me pasaste es un listado de procesos de compra de la Dirección General de Contrataciones Públicas, es decir, una tabla con referenc')
+[República Dominicana] De Último Minuto: texto leído 2110 letras -> https://deultimominuto.com/internacionales/diosdado-cabello-sobre/
+[República Dominicana] ABC: texto leído 610 letras -> https://www.abc.es/internacional/diosdado-cabello-sobre-regreso-venezuela-edmundo-gonzalez-20261203033920-nt.html
+Cambiada de sección: República Dominicana -> Internacionales: Diosdado Cabello sobre el regreso a Venezuela de Edmundo González Urrutia: «Que venga»
+Revisión: corregida (corregí "jueves siguiente" a "jueves" en la clave; agregué la fuente del dato del texto de la fuente Último M
 [Dominicanos en EE.UU.] U.S. Embassy in Bahrain (.gov): texto leído 2451 letras -> https://bh.usembassy.gov/security-alert-u-s-embassy-manama-december-2-2026/
 Fuente oficial encontrada: U.S. Embassy in Bahrain (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: U.S. Embassy Manama – December 2, 2026
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 1473 letras -> https://mx.usembassy.gov/security-alert-road-blockades-in-nayarit/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Road Blockades in Nayarit
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1029 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-arab-emirates-national-day-2
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): United Arab Emirates National Day
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1261 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/11/public-schedule-december-1-2026
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] dos.ny.gov: texto leído 0 letras -> https://dos.ny.gov/system/files/documents/2026/11/updated-july-dec-2026-notary-written-exam-info-and-schedule_0.pdf
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 1, 2026
+[Dominicanos en EE.UU.] U.S. Embassy & Consulates in Saudi Arabia (.gov): texto leído 6557 letras -> https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026/
+[Dominicanos en EE.UU.] U.S. Embassy & Consulates in Germany (.gov): texto leído 1351 letras -> https://de.usembassy.gov/alert-u-s-embassy-berlin-december-2-2026/
+[Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 816 letras -> https://mx.usembassy.gov/security-alert-u-s-consulate-general-guadalajara-mexico-december-2-2026/
+Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov), U.S. Embassy & Consulates in Germany (.gov), U.S. Embassy & Consulates in Mexico (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Security Alert: U.S. Mission to Saudi Arabia – December 2, 2026
+Revisión: corregida (eliminé "Las" suelto en mayúscula en "Las Autoridades saudíes", corregí "smart traveler" y "Alerta" en el bor
+[Dominicanos en EE.UU.] National Institutes of Health (NIH) | (.gov): texto leído 127 letras -> https://pubmed.ncbi.nlm.nih.gov/43118987/
+No se pudo leer el artículo; no se publica para no salir corta: Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023
 Fuente no confiable, se salta: pressdigital.es
 Fuente no confiable, se salta: democrata.es
 Fuente no confiable, se salta: elsoldelaflorida.com
@@ -51,28 +50,42 @@ Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: noticentro.com.do
+Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: asturiasmundial.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 [Dominicanos en EE.UU.] Europa Press: texto leído 5883 letras -> https://www.europapress.es/comunicados/empresas-00908/noticia-comunicado-catenon-impulsa-division-turismo-estados-unidos-mexico-republica-dominicana-caribe-20261202134144.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Catenon impulsa su división de turismo en Estados Unidos, México, República Dominicana y el Caribe
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta es una nota de prensa remitida por la empresa ("Información remitida por la empresa firmante"), que promueve la contratación de un directivo y una alianza comercial. Es contenido p')
+Fuente no confiable, se salta: tierramarillano.cl
+Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: noticentro.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: labazuca.com
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: elpregonerord.com
 [Internacionales] The White House (.gov): texto leído 2813 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the 203rd Anniversary of the Monroe Doctrine
-[Internacionales] The White House (.gov): texto leído 1244 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/
+[Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
 Fuente oficial encontrada: The White House (.gov) 
-Revisión: corregida (se quitó la frase "No hay una relación directa para la comunidad dominicana" del campo IMPORTA? No: se mantuv
+La IA la descartó (no es noticia, rumor, opinión o publicidad): White House 2026 Advent Calendar
+[Internacionales] The White House (.gov): texto leído 3588 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-bilateral-meeting-with-the-president-of-azerbaijan/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la página de video del sitio oficial de la Casa Blanca (whitehouse.gov). Contiene navegación, menús y listados de otros videos, pero no describe en prosa qué se dij')
+[Famosos] CDN: texto leído 4649 letras -> https://cdn.com.do/internacionales/la-unica-pastora-trans-de-colombia-parecia-que-personas-como-yo-no-tenian-cabida/
+Cambiada de sección: Famosos -> Dominicanos en EE.UU.: La única pastora trans de Colombia: "Parecía que personas como yo no tenían cabida"
+Revisión: corregida (eliminé "Se trata de"/"Todo ocurrió" y redacción genérica; corregí "dirige una iglesia" a "oficia como pastor
 Fuente no confiable, se salta: brujuladigital.net
+[Famosos] El Nacional — La voz de todos: texto leído 4023 letras -> https://elnacional.com.do/deportes/lado-emocional-beisbol-ganar-perder-afecta-esperado_587747_amp.html
+Cambiada de sección: Famosos -> Deportes: El lado emocional del béisbol: cuando ganar o perder afecta más de lo esperado
+Revisión: corregida (título cambiado de "cuando perder pesa más de lo esperado" a la versión fiel a la fuente, "cuando ganar o per
 Fuente no confiable, se salta: freim.tv
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: superregional.com
-[Famosos] N Digital: texto leído 2005 letras -> https://n.com.do/2026/12/02/juan-luis-guerra-celebra-alcance-de-su-musica-en-spotify-gracias-por-cada-vez-que-nos-escuchan/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Juan Luis Guerra celebra alcance de su música en Spotify: "Gracias por cada vez que nos escuchan"
 Fuente no confiable, se salta: cibercuba.com
-[Famosos] El Nuevo Diario: texto leído 940 letras -> https://elnuevodiario.com.do/haraca-kiko-llega-al-pais-deportado-de-ee-uu-y-pide-apoyo-para-entrar-a-la-casa-de-alofoke-3/
-Revisión: corregida (se ajustó "Hasta el momento, la nota no informa..." para atribuir la fuente y se sustituyó "Kiko" por el nomb
-Fuente no confiable, se salta: youtu.be
 Fuente no confiable, se salta: cuballama.com
+[Famosos] De Último Minuto: texto leído 1633 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/modelo-colombiano-luis-vergel/
+Rechazada por la revisión: Modelo colombiano Luis Vergel entra a La Casa de Alofoke 3 -> cifras que no aparecen en las fuentes: 206000
 Fuente no confiable, se salta: tunota.com
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: oncenoticias.hn
@@ -84,36 +97,30 @@ Fuente no confiable, se salta: freim.tv
 Es opinión o editorial, se salta: La siembran y la cantan
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: rpp.pe
+[Famosos] De Último Minuto: texto leído 2350 letras -> https://deultimominuto.com/entretenimiento/acroarte-revela-dos-de-los/
+Revisión: corregida (se cambió "Sanabria" a "Sanabria" sin cambio; se corrigió el título y el texto en inglés de "Nelfa Núñez and 
 Fuente no confiable, se salta: ponferrada.org
-Fuente no confiable, se salta: farandula.co
-Fuente no confiable, se salta: hoy.com.py
 Fuente no confiable, se salta: brujuladigital.net
+Fuente no confiable, se salta: hoy.com.py
+Fuente no confiable, se salta: farandula.co
 Fuente no confiable, se salta: eldiariodetandil.com
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Famosos] El Nuevo Herald: texto leído 0 letras -> https://amp.elnuevoherald.com/entretenimiento/farandula/article318358214.html
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Famosos] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/entretenimiento/farandula/article318358214.html
-No se pudo leer el artículo; no se publica para no salir corta: Un cuarto de siglo de un ‘arca’ hecha de teatro
 Fuente no confiable, se salta: emisorasunidas.com
-Fuente no confiable, se salta: lasestrellas.tv
-[Famosos] Telemundo: texto leído 1988 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/isabella-castillo-recibe-romantica-propuesta-de-matrimonio-tras-revelar-que-esta-embarazada-tmvo13250459
-[Famosos] La Opinión: texto leído 639 letras -> https://laopinion.com/videos/asi-fue-la-romantica-propuesta-de-matrimonio-a-isabella-castillo-la-opinion/
-Revisión: corregida (quité "Según los reportes" y lo atribuí a Telemundo y La Opinión; ajusté "compromiso" a "propuesta" en el tit
-Video de YouTube agregado: Así fue la romántica propuesta de matrimonio a Isabella Castillo/ La Opinión
-[Deportes] MLB.com: texto leído 298 letras -> https://www.mlb.com/es/video/carlos-santana-impulsa-tres-con-hr
-No se pudo leer el artículo; no se publica para no salir corta: Carlos Santana impulsa tres con HR
-[Deportes] MLB.com: texto leído 6052 letras -> https://www.mlb.com/es/amp/news/numeros-retirados-en-cada-equipo-de-mlb.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los números retirados en cada equipo de MLB
-[Deportes] MLB.com: texto leído 294 letras -> https://www.mlb.com/es/video/brian-sabean-talks-place-on-contemporary-era-ballot
-No se pudo leer el artículo; no se publica para no salir corta: Brian Sabean talks place on Contemporary Era ballot
-[Deportes] MLB.com: texto leído 251 letras -> https://www.mlb.com/es/video/lidom-live-licey-vs-toros-251583
+[Famosos] MILENIO: texto leído 2505 letras -> https://www.milenio.com/comunidad/autos-que-si-circulan-hoy-miercoles-2-de-diciembre-2026-cdmx-edomex
+[Famosos] MARCA: texto leído 3232 letras -> https://www.marca.com/mx/actualidad/sociedad/2026/12/02/hoy-circula-miercoles-2-diciembre-2026-autos-aplica-contingencia-ambiental-cdmx-edomex.html
+Cambiada de sección: Famosos -> Internacionales: ¿Cuáles son los autos que SÍ circulan hoy miércoles 2 de diciembre en CdMx y Edomex?
+Revisión: corregida (eliminé el "De acuerdo con la información disponible" y la frase de cierre genérica, corregí la atribución de
 [Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851428?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: LIVE: Tigres del Licey @ Toros del Este | 02/12/2026
-[Deportes] MLB.com: texto leído 1533 letras -> https://www.mlb.com/es/player/445437
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Leonidas Calderon Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_04_00PM.pdf
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/02/26 04:00 PM
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Tigres del Licey vs Toros del Este
+[Deportes] MLB.com: texto leído 5629 letras -> https://www.mlb.com/es/news/numeros-retirados-en-cada-equipo-de-mlb
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los números retirados en cada equipo de MLB
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/gigantes-vs-leones/2026/12/02/851479/live
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Gigantes vs. Leones, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/estrellas-vs-aguilas/2026/12/02/851545/live
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Estrellas contra los Aguilas el 02/12/2026 gratis
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872059/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Carolina vs. Mayaguez, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/cardenales-vs-tigres/2026/12/02/869943/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Cardenales vs. Tigres, lanzadores probables, alineaciones, y más
 [Precios y combustibles] El Nuevo Diario: texto leído 2508 letras -> https://elnuevodiario.com.do/comunicador-afirma-a-leonel-fernandez-no-le-luce-criticar-aumento-de-canasta-familiar-en-gobierno-de-abinader/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Comunicador afirma a Leonel Fernández no le luce criticar aumento de canasta familiar en gobierno de Abinader
 Fuente no confiable, se salta: proceso.hn
@@ -122,42 +129,35 @@ Fuente no confiable, se salta: rccnoticias.com.do
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] Noticias SIN: texto leído 2318 letras -> https://noticiassin.com/mundo/2026/12/02/mas-de-35-paises-piden-a-la-onu-levantar-el-asedio-a-taiz-2181221/?amp=1
-[Precios y combustibles] www.abc.com.py: texto leído 1812 letras -> https://www.abc.com.py/internacionales/2026/12/02/mas-de-35-paises-instan-a-la-onu-a-exigir-el-levantamiento-del-asedio-huti-a-taiz-yemen/?outputType=amp
-Cambiada de sección: Precios y combustibles -> Internacionales: Más de 35 países instan a la ONU a exigir el levantamiento del asedio hutí a Taiz (Yemen)
-Revisión: corregida (se quitó "subrayó" y "según el representante" → "según el representante" se mantuvo; se corrigió "Al-Saadi" a
 [Videojuegos] Nintendo: texto leído 1132 letras -> https://www.nintendo.com/us/store/products/nintendo-switch-sports-resort-beltpouch-129818/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo Switch Sports Resort™ Beltpouch
 [Videojuegos] Nintendo: texto leído 612 letras -> https://www.nintendo.com/us/whatsnew/see-a-boulder-side-of-kirby-in-the-latest-trailer-for-kirby-and-the-world-beyond/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasaste es un anuncio promocional de Nintendo sobre el tráiler del juego Kirby and the World Beyond, con enlace para preordenar. Es publicidad de la propia empresa, no u')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond
 [Videojuegos] Nintendo: texto leído 3334 letras -> https://www.nintendo.com/en-gb/News/2026/December/The-next-Mario-Kart-World-European-online-event-is-a-real-knockout--3252643.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna\n\nLa fuente es una publicación promocional de Nintendo que anuncia un evento en línea de Mario Kart World. No es una noticia sobre hechos ocurridos, sino un anuncio de un')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): The next Mario Kart World European online event is a real knockout!
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Regulation Set M-D Is Now Live in Pokémon Champions
-[Videojuegos] Pokemon.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Check Out Every Pokémon TCG Product Release for December 2026
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna\n\nEl texto corresponde a un anuncio oficial de la empresa sobre cambios en el juego Pokémon Champions, incluyendo fechas de temporada y nuevos Pokémon disponibles. Es una')
 [Videojuegos] Pokemon.com: texto leído 7000 letras -> https://www.pokemon.com/us/features/pokemon-tcg-building-and-playing-iron-thorns-ex-with-mega-evolution-delta-reign
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Building and Playing Iron Thorns ex with Mega Evolution—Delta Reign
 [Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Titles For Your Favorite Pokemon (not just nicknames)
-[Videojuegos] Pokemon.com: texto leído 3092 letras -> https://www.pokemon.com/us/features/bring-fall-vibes-with-our-pokemon-tcg-binder-layout
+[Videojuegos] Pokemon.com: texto leído 663 letras -> https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/series/me06/98
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Bring Fall Vibes with Our Pokémon TCG Binder Layout
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Legendary Trench | Delta Reign | TCG Card Database
 [Videojuegos] Nintendo: texto leído 779 letras -> https://www.nintendo.com/es-co/store/products/colorful-golf-balls-11-70050000084014-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Colorful Golf Balls 11
-Traducidas al inglés: 1 (quedan 0 por traducir)
-Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 3.
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 3.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 14 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 101 · ya cubiertas: 31 · no confiables: 40 · opinión: 1 · con texto leído: 37 · sin texto: 8 · medios juntados: 4 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 1 · error IA: 3 · descartadas por la IA: 18 · cambiadas de sección: 4 · largas: 9 · ocultas (cortas): 5
-Para Instagram (tendencia 3): Cierre patronal de MLB pone en pausa las firmas internacionales de prospectos dominicanos
-Para Instagram (tendencia 3): Tatis Jr. brilla en su regreso a la LIDOM con victoria de las Estrellas
-Para Instagram (tendencia 2): Instituto Duartiano juramenta a 20 nuevos miembros y presenta obra póstuma de Tejada
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 78 · ya cubiertas: 32 · no confiables: 46 · opinión: 1 · con texto leído: 34 · sin texto: 8 · medios juntados: 4 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 4 · descartadas por la IA: 17 · cambiadas de sección: 5 · largas: 6 · ocultas (cortas): 8
+Para Instagram (tendencia 3): Alerta de seguridad de EE.UU. para ciudadanos en Arabia Saudita por ataques regionales
+Para Instagram (tendencia 2): Abinader dispone extradición de cuatro requeridos a EE.UU., Panamá y Países Bajos
+Para Instagram (tendencia 2): Caso Criptox: red vendía drogas por redes sociales bajo la marca "Glizzy Zaza
