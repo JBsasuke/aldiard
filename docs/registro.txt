@@ -1,45 +1,55 @@
-Corrida: 2026-12-03 12:48 AM (hora RD)
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4831 letras -> https://presidencia.gob.do/noticias/sns-exhibe-importantes-logros-y-avances-en-respuesta-al-vih
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (quité "en el país" repetido y frases de relleno como "para que las comunidades puedan recibir... más cerca de
+Corrida: 2026-12-03 02:48 AM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 5407 letras -> https://presidencia.gob.do/noticias/infotep-gradua-1838-tecnicos-en-el-cibao-y-amplia-oportunidades-de-desarrollo-para-las
 Fuente oficial encontrada: Presidencia de la República Dominicana 
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la suma de 1,838 a "1,838" en CLAVES/TITLE (ortografía del "1,838" con com
 Rechazada por la revisión: Infotep gradúa a 1,838 técnicos en el Cibao y amplía oportunidades de desarrollo para las familias -> cifras que no aparecen en las fuentes: 838
+No se pudo bajar la página: TimeoutError('The read operation timed out')
 [República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 2451 letras -> https://www.gob.do/servicios/atencion-de-quejas-denuncias-y-reclamaciones-dida?from=%2Fpuntos-gob%2Fpuntos-gob-sambil
 Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Atención de Quejas, Denuncias y Reclamaciones (DIDA)
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))
-[República Dominicana] Ministerio de Educación de la República Dominicana: texto leído 573 letras -> https://debate-plerd.minerd.gob.do/VCND-PRE-CND/participants/adjudicator/6289/
-Fuente oficial encontrada: Ministerio de Educación de la República Dominicana 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): V CND - PRE-CND | Registro para SAHONI DICENT
+[República Dominicana] Ministerio de Administración Pública: texto leído 5240 letras -> https://map.gob.do/transparencia/link-de-acceso-y-registro-al-portal-311-sobre-quejas-reclmaciones-sugerencias-y-denuncias/
+Fuente oficial encontrada: Ministerio de Administración Pública 
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar la noticia con estos datos. La única fuente que me pasaste es la página de navegación del portal del Ministerio de Administración Pública: un menú con enlaces e índices de secciones ')
 [República Dominicana] centralnoticias.gob.do: texto leído 2237 letras -> https://centralnoticias.gob.do/georgina-duluc-invita-a-descubrir-japon-el-destino-del-momento/
 [República Dominicana] El Nacional — La voz de todos: texto leído 2504 letras -> https://elnacional.com.do/fama-y-vida/quieres-conocer-japon-georgina-duluc-te-invita_587827.html
 Fuente oficial encontrada: centralnoticias.gob.do | para completar: El Nacional — La voz de todos
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Georgina Duluc invita a descubrir ‘Japón: El Destino del momento’
-[República Dominicana] Registro Inmobiliario: texto leído 0 letras -> https://ri.gob.do/wp-content/uploads/2026/12/16.-Acta-de-adjudicacion-1.pdf
-No se pudo leer el artículo; no se publica para no salir corta: llevado a cabo para el Suministro Mobiliario Distintos Órganos Del Registro Inmobiliario.
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-US&Country=DO&Theme=DGCP&Page=Login
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir del material que me enviaste. La única versión incluida es un listado de procesos de compra publicados en el portal de la Dirección General de C')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Buscar Proceso de Compra
 [República Dominicana] DGII: texto leído 948 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retencion-a-persona-fisica-con-actividad-economica-servicios-de-organizacion-de-eventos/6b10546c4175d10cff02327d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): RETENCION A PERSONA FISICA CON ACTIVIDAD ECONOMICA SERVICIOS DE ORGANIZACION DE EVENTOS
-[República Dominicana] De Último Minuto: texto leído 1706 letras -> https://deultimominuto.com/deportes/beisbol/licey-y-escogido-llegan-a-20-triunfos-y-las-aguilas-consiguen-dramatica-victoria-en-santiago/
-Cambiada de sección: República Dominicana -> Deportes: Licey y Escogido llegan a 20 triunfos y las Águilas consiguen dramática victoria en Santiago
-Revisión: corregida (quité "remontan" del título por no estar en la fuente, cambié "Águilas remontan" por "Águilas ganan" en españ
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] Instituto Nacional de Formación Técnico Profesional (INFOTEP) -: texto leído 0 letras -> https://infotep.gob.do/noticias/infotep-gradua-a-1838-tecnicos-en-el-cibao-y-amplia-oportunidades-de-empleo-y-desarrollo-para-las-familias/
-No se pudo leer el artículo; no se publica para no salir corta: INFOTEP gradúa a 1,838 técnicos en el Cibao y amplía oportunidades de empleo y desarrollo para las familias
+[República Dominicana] Consultoría Jurídica del Poder Ejecutivo: texto leído 0 letras -> https://consultoria.gov.do/api/document/3361323
+No se pudo leer el artículo; no se publica para no salir corta: CQLECCION DE LEYES. DECRETOS &.-1901 Dada en la sala de sesiones, B 10s 25 dias del mes de Fe- brero del afiio 1901; 579 de
+[República Dominicana] De Último Minuto: texto leído 1585 letras -> https://deultimominuto.com/uncategorized/bray-vargas-asume-la/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Bray Vargas asume la conducción de la gala “Miss Universe Alofoke” en La Casa de Alofoke 3
+[República Dominicana] De Último Minuto: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Ministerio Público ocupa US$82,500 durante allanamiento a propiedad vinculada a El Chey
+[Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 2073 letras -> https://noticias.mitur.gob.do/noticias/playas-dominicanas-obtienen-reconocimiento-mundial/
+Fuente oficial encontrada: Ministerio de Turismo de la República Dominicana 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Playas dominicanas obtienen reconocimiento mundial
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Canto de la Playa aparece en la fuente como #1 de América del Norte, no como #6 de
+Revisión: corregida (Canto de la Playa aparece en la fuente como #1 de América del Norte, no como #6 de la lista mundial que el bo
+[Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 3316 letras -> https://noticias.mitur.gob.do/noticias/republica-dominicana-encabeza-el-ranking-travellers-choice-destinations-best-of-the-best-del-caribe-de-tripadvisor/
+Fuente oficial encontrada: Ministerio de Turismo de la República Dominicana 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: República Dominicana encabeza el ranking Travellers’ Choice Destinations Best of the Best del Caribe de TripAdvisor
+Revisión: corregida (Quité el "Best of the Best" de "Tortuga Bay" y "Playa Bávaro"? No: corregí la frase de Tortuga Bay para ajust
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 1473 letras -> https://mx.usembassy.gov/security-alert-road-blockades-in-nayarit/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es una alerta de seguridad del Gobierno de EE.UU. para viajeros, no una noticia periodística con hechos verificados por un medio, y además no hay ninguna otra versión ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es una alerta de seguridad, pero no es una noticia periodística completa sobre hechos verificados por medios; es un aviso consular. Sin embargo, según las reglas, la respues')
+[Dominicanos en EE.UU.] Hoy Digital: texto leído 2106 letras -> https://hoy.com.do/economia/firman-acuerdo-busca-fortalecer-comercio-estados-unidos_1110685_amp.html
+Revisión: corregida (se quitó "Here are the details of the agreement" del gancho en inglés, que no tenía equivalente exacto en el 
 Fuente no confiable, se salta: crprensa.com
-Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: tierramarillano.cl
 Fuente no confiable, se salta: oncubanews.com
 Fuente no confiable, se salta: asturiasmundial.com
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 0 letras -> sin enlace
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/viettel-en-una-encrucijada-urgencia-economica-o-seguridad-nacional/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Viettel en una encrucijada: ¿urgencia económica o seguridad nacional?
+Revisión: corregida (quité la cifra de 500 millones de dólares que no aparece en las fuentes como dato de Viettel sino como expect
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: remolacha.net
@@ -47,12 +57,12 @@ Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: acb.com
+Fuente no confiable, se salta: elsoldelaflorida.com
 Fuente no confiable, se salta: pressdigital.es
 Fuente no confiable, se salta: democrata.es
-Fuente no confiable, se salta: agencianova.com
 [Dominicanos en EE.UU.] Infobae: texto leído 3803 letras -> https://www.infobae.com/republica-dominicana/2026/12/03/dominicano-podria-recibir-cadena-perpetua-tras-declararse-culpable-por-trafico-de-fentanilo-en-estados-unidos/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Solo recibí una versión (Infobae) y el texto está cortado al final, así que no hay suficiente material verificable para redactar ')
-Fuente no confiable, se salta: labazuca.com
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Solo me pasaste una versión (Infobae, PERIÓDICO) y el texto se corta antes de terminar, así que no hay una fuente oficial complet')
 [Internacionales] The White House (.gov): texto leído 2813 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the 203rd Anniversary of the Monroe Doctrine
@@ -61,19 +71,20 @@ Fuente oficial encontrada: The White House (.gov)
 La IA la descartó (no es noticia, rumor, opinión o publicidad): TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings
 [Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no es una noticia: es la página interactiva del calendario de Adviento 2026 de la Casa Blanca (sitio .gov), con instrucciones de navegación, puertas numeradas y un aviso de que el salón de')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): White House 2026 Advent Calendar
+[Famosos] Diario Libre: texto leído 3629 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/03/republica-dominicana-se-destaca-por-su-generosidad/3738240
+Cambiada de sección: Famosos -> República Dominicana: República Dominicana ocupa el puesto 21 entre los países más generosos de América Latina
+Revisión: corregida (se corrigió el dato de "disposición a ayudar a desconocidos" —la fuente no dice "puesto 25 a escala global" s
 Fuente no confiable, se salta: brujuladigital.net
-[Famosos] Diario Libre: texto leído 7000 letras -> https://www.diariolibre.com/revista/cine/2026/12/03/inversion-en-rodajes-de-cine-en-republica-dominicana-alcanza-cifras-re/3738223
-Cambiada de sección: Famosos -> República Dominicana: Cine en RD: 66 rodajes con inversión de más de RD$13 mil millones
-Revisión: corregida (corregí 'Esteban Martin' a 'Esteban Martin' sin cambio... ver abajo; quité el número de "31 producciones vali
+Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: freim.tv
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: superregional.com
-[Famosos] Diario Libre: texto leído 1013 letras -> https://www.diariolibre.com/amp/revista/musica/2026/12/02/artistas-de-merengue-se-presentan-en-merengueros-el-festival/3738361
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó "en el Faro a Colón" duplicado? no; se corrigió "Zulinka y Miguel" en ing
-Revisión: corregida (se quitó "en el Faro a Colón" duplicado? no; se corrigió "Zulinka y Miguel" en inglés, "Kukiká en la Calle" y
-Fuente no confiable, se salta: superregional.com
+[Famosos] Noticias SIN: texto leído 3458 letras -> https://noticiassin.com/pais/nacional/2026/12/03/gala-de-la-cultura-dominicana-reconoce-a-artistas-y-escritores-2181451/
+Cambiada de sección: Famosos -> República Dominicana: Gala de la Cultura Dominicana reconoce a artistas, escritores e investigadores
+Revisión: corregida (eliminé "es importante"/"en definitiva" no presentes; corregí "La enanamientras" no aplica en borrador; ajust
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: cuballama.com
@@ -81,61 +92,90 @@ Fuente no confiable, se salta: cuballama.com
 Rechazada por la revisión: Modelo colombiano Luis Vergel entra a La Casa de Alofoke 3 -> cifras que no aparecen en las fuentes: 206000
 Fuente no confiable, se salta: tunota.com
 Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: oncenoticias.hn
+Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: freim.tv
 Fuente no confiable, se salta: diarioeco.com.do
 Fuente no confiable, se salta: diaadia.com.pa
-Fuente no confiable, se salta: freim.tv
 Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: freim.tv
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: masvip.com.do
-[Famosos] Univision: texto leído 2718 letras -> https://www.univision.com/shows/cruzando-destinos-marruecos-en-el-corazon/daniela-romo-revela-como-fue-trabajar-con-otto-sirgo-en-su-ultima-telenovela-cruzando-destinos
-Revisión: corregida (se ajustó el gancho en español e inglés: en las fuentes el dolor de Romo se atribuye a la pérdida de Sirgo y 
-[Deportes] Lidom: texto leído 1954 letras -> https://lidom.com/noticias/ramon-santiago-pide-a-los-leones-recuperar-su-identidad-102296.html
-Revisión: corregida (la versión en español cambia "ocho de sus últimos diez partidos" por "2-8 en sus últimos diez partidos", que 
+Fuente no confiable, se salta: fomoera.com
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: vietnam.vn
+Fuente no confiable, se salta: theportugalnews.com
+Fuente no confiable, se salta: xataka.com.mx
+Fuente no confiable, se salta: forbesargentina.com
+Fuente no confiable, se salta: nacionflix.com
+Fuente no confiable, se salta: mundiario.com
+Fuente no confiable, se salta: espinof.com
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: latingrammy.com
+Fuente no confiable, se salta: news.iheart.com
+Fuente no confiable, se salta: diariolasamericas.com
+Fuente no confiable, se salta: oem.com.mx
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/sofia-carson-elegante-vestido-gala-unicef-12295469
+No se pudo leer el artículo; no se publica para no salir corta: Sofía Carson con elegante vestido corte de sirena en gala Unicef
+Fuente no confiable, se salta: elplural.com
+Fuente no confiable, se salta: diariopuntual.com
+Fuente no confiable, se salta: ellitoral.com
+Fuente no confiable, se salta: canariasenpleno.com
+Fuente no confiable, se salta: tvn.cl
+[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/actualidad/20261202938660/estrellas-redes-dan-cita-gala-premios-idolo-2026/
+[Famosos] Vanitatis: texto leído 4053 letras -> https://www.vanitatis.elconfidencial.com/estilo/moda/2026-12-02/marta-lozano-influencer-look-premios-idolo-detalles-mario-salafranca_4477045/
+[Famosos] Woman Madame Figaro: texto leído 3689 letras -> https://woman.elperiodico.com/moda/alfombra-roja-premios-idolo-2026-jardin-romantico-dulceida-chiara-ferragni-dress-code-influencers-137121449
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dulceida posa con Chiara Ferragni en la gran cita de los Premios Ídolo 2026: de Marta Lozano a Teresa Andrés Gonzalvo
+[Famosos] HOLA: texto leído 3656 letras -> https://www.hola.com/us-es/celebrities/20261202938674/lucero-hija-lucerito-mijares-yuri-concierto-auditorio-nacional-fotos-video/
+Revisión: corregida (se corrigió el crédito de la cita de Lucero, que las fuentes atribuyen a HOLA y no a la cantante como un hech
 [Deportes] MLB.com: texto leído 5629 letras -> https://www.mlb.com/es/news/numeros-retirados-en-cada-equipo-de-mlb
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Los números retirados en cada equipo de MLB
-[Deportes] MLB.com: texto leído 1533 letras -> https://www.mlb.com/es/player/445437
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Leonidas Calderon Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/lo-ultimo-sobre-las-negociaciones-del-pacto-colectivo-rumbo-al-1ro-de-diciembre
-Revisión: corregida (eliminé "Según MLB"/atribuciones ya correctas; ajusté el inicio para que la fecha y el cierre patronal coinci
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: surtidoreslatam.com
+[Deportes] MLB.com: texto leído 5028 letras -> https://www.mlb.com/es/amp/news/licey-vence-a-toros-y-se-acerca-a-un-juego-del-liderato-en-la-lidom.html
+[Deportes] Diario Libre: texto leído 3871 letras -> https://www.diariolibre.com/deportes/beisbol/2026/12/02/licey-vence-3-1-a-los-toros-y-asegura-la-serie-particular/3738563
+Revisión: corregida (se corrigió el récord del Licey a 20-16 según fuentes, se quitó la mención de "Ronny Mauricio dio un sencillo
+[Deportes] MLB.com: texto leído 6816 letras -> https://www.mlb.com/es/player/jaime-barria-642545
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Jaime Barria Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/jalisco-vs-los-mochis/2026/12/02/850357/live
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Jalisco at Los Mochis, Probable Pitchers, Lineups, and more
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/gigantes-vs-leones/2026/12/02/851479/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Gigantes at Leones, Probable Pitchers, Lineups, and more
+[Deportes] NBA.com: texto leído 562 letras -> https://www.nba.com/news/raptors-head-coach-darko-rajakovic-fined-25000
+[Deportes] NBA Communications: texto leído 372 letras -> https://pr.nba.com/darko-rajakovic-fined-12-2-26/
+[Deportes] La Nación: texto leído 2298 letras -> https://www.lanacion.com.ar/usa/raptors-coach-darko-rajakovic-criticizes-officiating-over-free-throw-disparity-against-the-rockets-nid02122026/
+Revisión: corregida (Se quitó la atribución a La Nación en la parte de la multa, porque la multa y la fecha las confirman NBA.com 
 [Precios y combustibles] El Nuevo Diario: texto leído 2508 letras -> https://elnuevodiario.com.do/comunicador-afirma-a-leonel-fernandez-no-le-luce-criticar-aumento-de-canasta-familiar-en-gobierno-de-abinader/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Comunicador afirma a Leonel Fernández no le luce criticar aumento de canasta familiar en gobierno de Abinader
 Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: rccnoticias.com.do
+Fuente no confiable, se salta: reddenoticias.online
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: surtidoreslatam.com
 [Videojuegos] Nintendo: texto leído 1132 letras -> https://www.nintendo.com/us/store/products/nintendo-switch-sports-resort-beltpouch-129818/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo Switch Sports Resort™ Beltpouch
 [Videojuegos] Nintendo: texto leído 3334 letras -> https://www.nintendo.com/en-gb/News/2026/December/The-next-Mario-Kart-World-European-online-event-is-a-real-knockout--3252643.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna\n\nSe trata de un anuncio promocional de Nintendo sobre un evento en línea de Mario Kart World, no de una noticia. No hay hechos noticiosos que publicar: solo fechas de un')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): The next Mario Kart World European online event is a real knockout!
 [Videojuegos] Nintendo: texto leído 612 letras -> https://www.nintendo.com/us/whatsnew/see-a-boulder-side-of-kirby-in-the-latest-trailer-for-kirby-and-the-world-beyond/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un anuncio promocional de Nintendo sobre un juego que aún no ha salido, no una noticia sobre un hecho concreto. Por las reglas, no corresponde publicar una nota a partir ')
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Regulation Set M-D Is Now Live in Pokémon Champions
 [Videojuegos] Pokemon.com: texto leído 7000 letras -> https://www.pokemon.com/us/features/pokemon-tcg-building-and-playing-iron-thorns-ex-with-mega-evolution-delta-reign
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Building and Playing Iron Thorns ex with Mega Evolution—Delta Reign
-[Videojuegos] Pokemon.com: texto leído 902 letras -> https://community.pokemon.com/en-us/discussion/27113/titles-for-your-favorite-pokemon-not-just-nicknames
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Titles For Your Favorite Pokemon (not just nicknames)
 [Videojuegos] Nintendo: texto leído 779 letras -> https://www.nintendo.com/es-co/store/products/colorful-golf-balls-11-70050000084014-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Colorful Golf Balls 11
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/the-rainbow-coalition-switch/
 Fuente oficial encontrada: Nintendo 
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Videojuegos] Nintendo: texto leído 328 letras -> https://www.nintendo.com/es-ar/store/products/ngolf-floral-par-pack-switch/dlc/
-No se pudo leer el artículo; no se publica para no salir corta: nGolf Floral Par Pack
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 98 · ya cubiertas: 25 · no confiables: 43 · opinión: 0 · con texto leído: 31 · sin texto: 3 · medios juntados: 0 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 15 · cambiadas de sección: 2 · largas: 7 · ocultas (cortas): 3
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 105 · ya cubiertas: 26 · no confiables: 63 · opinión: 0 · con texto leído: 38 · sin texto: 7 · medios juntados: 4 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 2 · error IA: 5 · descartadas por la IA: 17 · cambiadas de sección: 5 · largas: 9 · ocultas (cortas): 5
