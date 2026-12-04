@@ -1,5 +1,5 @@
-Corrida: 2026-12-03 09:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 3, 4, 6000, 6100')
+Corrida: 2026-12-03 10:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 3, 4, 6000')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 1942 letras -> https://presidencia.gob.do/noticias/reconocen-manejo-digital-de-la-presidencia-de-la-republica-dominicana-en-los-reed-latino
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Reconocen manejo digital de la Presidencia de la República Dominicana en los Reed Latino Awards 2026
@@ -21,15 +21,13 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): CA2030 ¿Qué 
 [República Dominicana] DGII: texto leído 1538 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/codigo-ciiu-por-actvividad-economica/6b11aa9b0626c86dce5cfa7f
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Codigo CIIU por actvividad economica.
-[República Dominicana] De Último Minuto: texto leído 3222 letras -> https://deultimominuto.com/deportes/beisbol/lanzadores-de-mlb-mantienen-su-preparacion-pese-al-cierre-patronal-y-la-incertidumbre-sobre-2027/
-Cambiada de sección: República Dominicana -> Deportes: Lanzadores de MLB mantienen su preparación pese al cierre patronal y la incertidumbre sobre 2027
-Revisión: corregida (quité "Por su parte" y el relleno, corregí "Logan Webb... por primera vez" a "en su primera sesión" y ajusté 
-[República Dominicana] De Último Minuto: texto leído 2393 letras -> https://deultimominuto.com/internacionales/estados-unidos-retirainmigrantes/
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[República Dominicana] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/noticias/estados-unidos/article318387300.html
-[República Dominicana] Primicias: texto leído 2602 letras -> https://www.primicias.ec/internacional/estados-unidos-licencias-camioneros-inmigrantes-accidentes-138621/
-Cambiada de sección: República Dominicana -> Internacionales: Estados Unidos retira las licencias comerciales a más de 5.000 camioneros inmigrantes
-Revisión: corregida (quité "cerró" y "más de 10.000 escuelas" por "al menos 10.000" para ajustarme a la fuente; atribuí la cifra d
+[República Dominicana] De Último Minuto: texto leído 4880 letras -> https://deultimominuto.com/estilo/premios-pluma-s/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Premios Pluma Sostenible celebra su segunda edición y reconoce el compromiso del periodismo con la sostenibilidad
+[República Dominicana] De Último Minuto: texto leído 3934 letras -> https://deultimominuto.com/nacionales/el-consejo-superior/
+No se pudo bajar la página: <HTTPError 470: ''>
+[República Dominicana] Procuraduría General de la República Dominicana: texto leído 0 letras -> https://pgr.gob.do/el-consejo-superior-del-ministerio-publico-escoge-a-37-nuevos-titulares-de-diferentes-dependencias/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó la frase "Los puestos estaban vacantes porque…" que no aparece en las fue
+Revisión: corregida (se quitó la frase "Los puestos estaban vacantes porque…" que no aparece en las fuentes; se ajustó "Segunda Re
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 546 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/ChangePagingStyle?mkey=8c4c5941_beb0_4164_a19f_9c400694b520
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
@@ -38,17 +36,17 @@ No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFI
 [Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 546 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/ChangePagingStyle?mkey=45649f87_8b7c_4ef0_bf39_88e1a2089b0c
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): - Dirección General de Contrataciones Públicas
-Fuente no confiable, se salta: lmb.com.mx
-Fuente no confiable, se salta: elpregonerord.com
+[Dominicanos en EE.UU.] U.S. Embassy & Consulates in Mexico (.gov): texto leído 1707 letras -> https://mx.usembassy.gov/weather-alert-flooding-in-tijuana-december-1-2026/
+Fuente oficial encontrada: U.S. Embassy & Consulates in Mexico (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Weather Alert: Flooding in Tijuana (December 1, 2026)
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 7000 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary of State Marco Rubio with Andrea Mitchell of NBC News
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 7000 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Fuente no confiable, se salta: comunicae.es
-[Dominicanos en EE.UU.] Univision: texto leído 4276 letras -> https://www.univision.com/shows/primer-impacto/dos-empleadas-intentaron-evitar-un-robo-y-terminaron-golpeadas-video-vertical
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. El material que me pasaste es una página agregada de varias noticias distintas (robo en Miami, deslave en California, un caso en ')
 Fuente no confiable, se salta: udgtv.com
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 3831 letras -> https://almomento.net/liderazgo-femenino-impulsa-la-moda-dominicana-en-boston/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Liderazgo femenino impulsa la moda dominicana en Boston
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2127 letras -> https://elnuevodiario.com.do/rafael-antonio-lantigua-realiza-lanzamiento-de-honor-en-partido-de-los-tigres-del-licey/
-Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Rafael Antonio Lantigua realiza lanzamiento de honor en partido de los Tigres del Licey
-Revisión: corregida (eliminé "en el Estadio Quisqueya" repetido y la frase "Lantigua es"... en realidad se mantuvo; corregí "en 20
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: remolacha.net
@@ -56,42 +54,53 @@ Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: lmb.com.mx
+Fuente no confiable, se salta: elpregonerord.com
+[Internacionales] The White House (.gov): texto leído 760 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Nominations Sent to the Senate
 [Internacionales] The White House (.gov): texto leído 648 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Congressional Bill H.R. 2347 Signed into Law
 [Internacionales] The White House (.gov): texto leído 2813 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the 203rd Anniversary of the Monroe Doctrine
-[Internacionales] The White House (.gov): texto leído 911 letras -> https://www.whitehouse.gov/advent/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que tengo es solo la página de un sitio web: el calendario de Adviento 2026 de la Casa Blanca, con sus 25 puertas interactivas, instrucciones de navegación y un aviso de que el salón de baile (Ball')
+[Famosos] Diario Libre: texto leído 2439 letras -> https://www.diariolibre.com/revista/cine/2026/12/03/la-nina-que-salvo-la-navidad-y-otros-estrenos-de-cine-en-rd/3739361
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La niña que salvó la Navidad encabeza los estrenos de cine en República Dominicana
 [Famosos] Diario Libre: texto leído 2896 letras -> https://www.diariolibre.com/revista/cultura/2026/12/03/daniel-sarcos-critica-medios-de-comunicacion-en-entretenimiento/3739220
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Daniel Sarcos cuestiona el entretenimiento que hace circo con las miserias humanas
-[Famosos] CDN: texto leído 2121 letras -> https://cdn.com.do/entretenimiento/cristiano-ronaldo-sigue-a-activate-con-el-negro-en-instagram/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cristiano Ronaldo sigue a cuenta dominicana “Actívate con el Negro” en Instagram
-[Famosos] CDN: texto leído 3254 letras -> https://cdn.com.do/entretenimiento/taylor-swift-vuelve-a-despertar-rumores-de-embarazo-en-una-gala/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Taylor Swift vuelve a despertar rumores de embarazo por su aparición pública
-Fuente no confiable, se salta: remolacha.net
-[Famosos] CDN: texto leído 3068 letras -> https://cdn.com.do/nacionales/arrestan-en-esperanza-a-acusado-de-robar-auto-a-medica-del-cabral-y-baez/
-Cambiada de sección: Famosos -> República Dominicana: Arrestan a hombre acusado de robar vehículo a médica en hospital de Santiago
-Revisión: corregida (se cambió "carro" por "vehículo" en el título y texto por precisión con las fuentes, y se corrigió "llevarse 
+[Famosos] El Nacional — La voz de todos: texto leído 2569 letras -> https://elnacional.com.do/fama-y-vida/farandula/cuanto-gano-casinos-digitales-abandono-negocio-yarlenys-vargas-explica_587890_amp.html
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo puedo generar una noticia a partir de esta versión. Es una publicación de El Nacional (PERIÓDICO) que, según el texto, relata un video de la influencer Yarlenys Vargas en el que expl')
+[Famosos] CDN: texto leído 3346 letras -> https://cdn.com.do/internacionales/eladio-carrion-recauda-us196000-para-causas-sociales-en-puerto-rico/
+[Famosos] Primera Hora: texto leído 2249 letras -> https://www.primerahora.com/entretenimiento/musica/notas/eladio-carrion-recauda-casi-200000-en-su-torneo-benefico-de-golf/
+Rechazada por la revisión: Eladio Carrión recauda más de 190 mil dólares en torneo benéfico de golf en Puerto Rico -> cifras que no aparecen en las fuentes: 196, 200
+[Famosos] CDN: texto leído 2925 letras -> https://cdn.com.do/internacionales/jensen-huang-comparece-en-el-senado-por-desvio-de-chips-a-china/
+[Famosos] El Universal: texto leído 3993 letras -> https://www.eluniversal.com.mx/mundo/jensen-huang-comparece-hoy-en-senado-por-presunto-desvio-de-chips-a-china-dice-que-seguridad-nacional-de-eu-es-primero/
+[Famosos] RTVE.es: texto leído 5620 letras -> https://www.rtve.es/noticias/20261203/jensen-huang-reconoce-se-han-introducido-chips-nvidia-china/17343642.shtml
+Cambiada de sección: Famosos -> Internacionales: Jensen Huang comparece en el Senado por desvío de chips a China
+Revisión: corregida (Se corrigió la atribución de la hora y del día de la comparecencia de Huang, que las fuentes sitúan en el Sen
 [Famosos] El Nacional — La voz de todos: texto leído 3512 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/sabado-corporan-campeon-television-conquisto-hogares-dominicanos_587873.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sábado de Corporán: El campeón de la televisión que conquistó los hogares dominicanos
-[Famosos] Hoy Digital: texto leído 7000 letras -> https://hoy.com.do/vivir/realidad-detras-sueno-verdaderamente-vivir-musica-republica-dominicana_1110758.html
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero solo tengo la primera versión (Hoy Digital), y el texto está cortado justo cuando empieza la entrevista con la profesora Yalim Cepeda. Con ese material no puedo escribir una noticia co')
-[Deportes] Lidom: texto leído 1391 letras -> https://lidom.com/gigantes-del-cibao/ferreras-no-dejes-que-nadie-te-diga-que-no-puedes-hacer-algo-102425.html
-Revisión: corregida (eliminé "Según sus palabras", "aunque eso no se entiende hasta que se juega" reformulado sin atribución extra
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869948/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Caribes 5, Cardenales 8 Resultado Final (03/12/2026)
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/amp/news/los-10-mejores-momentos-en-la-historia-de-los-dodgers.html
-Revisión: corregida (ajusté la frase de Freeman: la fuente dice que su grand slam fue el primero para dejar al rival en el terreno
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-tigres/2026/12/03/851447/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Tigres, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/toros-vs-gigantes/2026/12/03/851499/live
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Toros vs. Gigantes, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/carolina-vs-san-juan/2026/12/03/872025/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Carolina vs. San Juan, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-tiburones/2026/12/03/869949/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Tiburones, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869940/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Bravos vs. Navegantes, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 283 letras -> https://www.mlb.com/es/video/greg-amsinger-on-bruce-bochy-s-hof-candidacy
+No se pudo leer el artículo; no se publica para no salir corta: Greg Amsinger on Bruce Bochy's HOF candidacy
 [Precios y combustibles] Hoy Digital: texto leído 910 letras -> https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-3-diciembre-2026_1110752.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en República Dominicana: tasas de compra y venta para este 3 de diciembre de 2026
-[Precios y combustibles] AlMomento.net: texto leído 6053 letras -> https://almomento.net/carestia-y-la-inseguridad-son-mayor-preocupacion-en-la-rd/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Carestía y la inseguridad son mayor preocupación en la RD
-Revisión: corregida (eliminé "en definitiva" en el texto ya no está; corregí "Que el dinero no alcance" a "Que el dinero no alcanc
 Fuente no confiable, se salta: amp.larepublica.co
 Fuente no confiable, se salta: ciudadoriental.com
+[Precios y combustibles] CDN: texto leído 3804 letras -> https://cdn.com.do/nacionales/leonel-fernandez-preve-derrota-del-prm-en-2028-por-la-economia/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Por estas razones, el PRM perderá elecciones 2028, según Leonel en La Redacción
+Revisión: corregida (quité "El expresidente... pronostica" en GANCHO sin cambio de hecho; atribuí explícitamente el pronóstico, el
+Video de YouTube agregado: LA REDACCION | LEONEL FERNANDEZ
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: canalantigua.tv
 Fuente no confiable, se salta: bloomberglinea.com
@@ -108,24 +117,40 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): The Legend of 
 [Videojuegos] Nintendo: texto leído 2819 letras -> https://www.nintendo.com/us/whatsnew/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Show a passion for fashion with new features announced for Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations
+[Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
+[Videojuegos] Nintendo: texto leído 5270 letras -> https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/THE-ASCENT-ULTIMATE-EDITION-3194265.html
+Fuente oficial encontrada: Nintendo 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la ficha de producto de la tienda Nintendo eShop para el videojuego The Ascent Ultimate Edition, con la descripción del editor y avisos legales sobre compras y desc')
 [Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Esta noticia no encaja como nota periodística de Al Día RD: el texto es un comunicado oficial de Pokémon.com que anuncia la activación de una nueva temporada competitiva en el juego Pokémon Champions,')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material es un anuncio oficial de un juego (el texto del fabricante sobre una actualización de temporada), no una noticia periodística con hechos verificados por terceros, y además')
 [Videojuegos] Pokemon.com: texto leído 655 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/valentines-box
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Valentine’s Box
 [Videojuegos] Pokemon.com: texto leído 1056 letras -> https://community.pokemon.com/en-us/discussion/27142/pokemon-champions-title-and-badge-sorting-system
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokemon Champions: Title and Badge Sorting System
-[Videojuegos] Pokemon.com: texto leído 570 letras -> https://www.pokemon.com/uk/play-pokemon/regionals/2027/stuttgart/event-results
+[Videojuegos] Pokemon.com: texto leído 570 letras -> https://www.pokemon.com/us/play-pokemon/regionals/2027/stuttgart/event-results
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 2027 Pokémon Stuttgart Regional Championships Event Results
+[Videojuegos] Pokemon.com: texto leído 663 letras -> https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/series/me06/98
+Fuente oficial encontrada: Pokemon.com 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no corresponde a una noticia. Es una tarjeta de la base de datos de cartas del juego (TCG Card Database) de Pokémon.com, con el efecto de una carta ("Whenever a Pokémon... is')
+[Videojuegos] Nintendo: texto leído 974 letras -> https://www.nintendo.com/es-mx/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo - Sítio Oficial para Mexico: Juegos, Noticias y Mas
 [Videojuegos] Nintendo: texto leído 825 letras -> https://www.nintendo.com/es-es/Contenido-descargable/Personaje-adicional-Shadow-paquete-de-aspectos-adicionales-3257329.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Personaje adicional "Shadow" + paquete de aspectos adicionales
+[Videojuegos] Nintendo: texto leído 2262 letras -> https://www.nintendo.com/es-mx/store/products/console-archives-heavy-barrel-switch-2/
+[Videojuegos] PlayStation Store: texto leído 2262 letras -> https://store.playstation.com/en-hu/concept/10019227
+Fuente oficial encontrada: Nintendo, PlayStation Store 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Console Archives HEAVY BARREL
 [Videojuegos] Nintendo: texto leído 2645 letras -> https://www.nintendo.com/es-cl/store/products/my-cozy-room-ultra-deluxe-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): My Cozy Room Ultra Deluxe
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es la ficha de un producto (un juego de Nintendo Switch) publicada en la tienda oficial, con descripción, características y advertencias de salud, sin hech')
 [Videojuegos] Nintendo: texto leído 924 letras -> https://www.nintendo.com/es-ar/store/products/granblue-fantasy-relink-endless-ragnarok-character-outfit-seofon-70050000081758-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Atuendo de personaje de Granblue Fantasy: Relink - Endless Ragnarok: Seofon
@@ -136,8 +161,8 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Rayman Origins
 Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 3.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-8 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 75 · ya cubiertas: 27 · no confiables: 23 · opinión: 0 · con texto leído: 38 · sin texto: 4 · medios juntados: 2 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 4 · descartadas por la IA: 25 · cambiadas de sección: 5 · largas: 7 · ocultas (cortas): 1
-Para Instagram (tendencia 3): EE.UU. retira licencias comerciales a más de 5.000 camioneros inmigrantes
-Para Instagram (tendencia 3): Lanzadores de MLB siguen entrenando pese al cierre patronal y la duda sobre 2027
-Para Instagram (tendencia 2): Capturan en Esperanza a hombre acusado de robar vehículo a médica del Cabral y Báez
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 73 · ya cubiertas: 28 · no confiables: 22 · opinión: 0 · con texto leído: 44 · sin texto: 9 · medios juntados: 3 · con fuente oficial: 30 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 2 · con video: 1 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 29 · cambiadas de sección: 2 · largas: 3 · ocultas (cortas): 6
+Para Instagram (tendencia 3): Jensen Huang admite contrabando de chips de Nvidia a China ante el Senado
+Para Instagram (tendencia 2): CSMP escoge a 37 nuevos titulares de fiscalías y procuradurías en todo el país
+Para Instagram (tendencia 2): DNCD frustra envío de ocho láminas de presunta cocaína oculta en caja de hamacas hacia Miami
