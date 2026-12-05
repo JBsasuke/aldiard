@@ -1,122 +1,108 @@
-Corrida: 2026-12-05 12:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
+Corrida: 2026-12-05 01:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6200')
 [República Dominicana] En Salud Digital: texto leído 1883 letras -> https://ensaluddigital.gob.do/moscoso-puello-ha-asistido-mas-de-1500-personas-con-enfermedades-hepaticas/
 Fuente oficial encontrada: En Salud Digital 
 Rechazada por la revisión: Moscoso Puello ha asistido más de 1,500 personas con enfermedades hepáticas -> cifras que no aparecen en las fuentes: 530
-[República Dominicana] Fondo MARENA: texto leído 313 letras -> https://fondomarena.gob.do/transparencia/index.php/compras-y-contrataciones/compras-menores/category/1225-servicio-de-mantenimiento-preventivo-y-reparaciones-menores-en-las-oficinas-de-la-institucion-fondomarena-daf-cm-2026-0002
-No se pudo leer el artículo; no se publica para no salir corta: Compras Menores - SERVICIO DE MANTENIMIENTO PREVENTIVO Y REPARACIONES MENORES EN LAS OFICINAS DE LA INSTITUCION, FONDOMARENA-DAF-CM-2026-0002
 [República Dominicana] DGII: texto leído 849 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/inscripcin-al-rnc-como-registrado-error-en-solicitud/6b131189e31105f8894d90dd
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no es una noticia. Es un mensaje de un ciudadano a la DGII (la Dirección General de Impuestos Internos) pidiendo ayuda para cancelar una solicitud de inscripció')
-[República Dominicana] DGII: texto leído 1135 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/descargar-listado-de-todos-los-rnc/6b12eef00626c86dce768b1a
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Descargar Listado de todos los RNC:
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es un mensaje de un ciudadano que consulta a la DGII sobre un error en su solicitud de inscripción al RNC, por lo que no hay hechos noticiosos que redactar')
 [República Dominicana] DGII: texto leído 722 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/declaracion-tardia-de-ir17-otras-retenciones/6b13593a4175d10cff430a63
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Declaracion tardia de IR-17 Otras retenciones
 [República Dominicana] DGII: texto leído 736 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-transicin-a-facturacin-electrnica-y-reporte-de-ventas-noviembre/6b1309e90626c86dce78e645
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): CONSULTA SOBRE TRANSICIÓN A FACTURACIÓN ELECTRÓNICA Y REPORTE DE VENTAS – NOVIEMBRE
+[República Dominicana] DGII: texto leído 671 letras -> https://ayuda.dgii.gov.do/conversations/vehculos-de-motor-informacin-general/ca5468-pueden-las-personas-fsicas-con-licencias-de-vhm-asignar-placas-provisionales-a-travs-de-la-oficina-virtual/6b130efd4175d10cff3d18d6
+Fuente oficial encontrada: DGII 
+Rechazada por la revisión: CA5468 ¿Pueden las personas físicas con licencias de VHM asignar placas provisionales a través de la Oficina Virtual? -> cifras que no aparecen en las fuentes: 200, 600
 [República Dominicana] DGII: texto leído 826 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/uso-de-comprobantes-serie-b-por-contribuyentes-incorporados-a-la-facturacin-electrnica/6b130bde4175d10cff3cdc99
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Uso de comprobantes serie B por contribuyentes incorporados a la facturación electrónica
-[República Dominicana] De Último Minuto: texto leído 2077 letras -> https://deultimominuto.com/internacionales/tres-perros-atacan-mortalmente/
-Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Tres perros atacan mortalmente a una madre de 81 años y a su hijo en Virginia
-Revisión: corregida (eliminé "tan agresivos que" → ajusté redacción sobre los perros para que coincida con la fuente, cambié "tuvo
-[República Dominicana] De Último Minuto: texto leído 2032 letras -> https://deultimominuto.com/nacionales/residentes-piden-revisar-camaras/
-Revisión: corregida (quité "Charles de Gaulle" en el texto en inglés? No: solo ajusté detalles: "Villa Carmen" y cargos conservado
-[Dominicanos en EE.UU.] SISMAP: texto leído 0 letras -> https://www.sismap.gob.do/GestionPublica/uploads/evidencias/639235090591960017-ORDEN-DE-PAGO-2429.pdf
-No se pudo leer el artículo; no se publica para no salir corta: Entrada de Diario de Transacciones o F '% Sro * *
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1937 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/trump-administration-takes-home-major-wins-at-international-maritime-organization-ensures-no-global-carbon-tax
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Trump Administration Takes Home Major Wins at International Maritime Organization, Ensures No Global Carbon Tax
-Revisión: corregida (se quitó la frase no respaldada por la fuente sobre los precios que pagan los dominicanos en IMPORTA/WHY_EN, 
+[República Dominicana] De Último Minuto: texto leído 3770 letras -> https://deultimominuto.com/uncategorized/las-lluvias-vuelven-a-inundar/
+Cambiada de sección: República Dominicana -> Internacionales: Las lluvias vuelven a inundar las tiendas de campaña de los desplazados en Gaza
+Revisión: corregida (eliminé "en un mundo" no; ajusté "Israel bloquea desde hace más de un año" sin cambios de fondo; quité "cabe 
+[República Dominicana] De Último Minuto: texto leído 2779 letras -> https://deultimominuto.com/nacionales/salud-publica-confirma-primer/
+Revisión: corregida (en el párrafo de casos por provincia faltaba San Pedro de Macorís en el resumen de la sección CLAVES y decía 
+[República Dominicana] De Último Minuto: texto leído 2551 letras -> https://deultimominuto.com/nacionales/dncd-arresta-a-114-personas/
+Rechazada por la revisión: DNCD arresta a 114 personas y decomisa más de 35 mil gramos de drogas en el Cibao -> cifras que no aparecen en las fuentes: 3489, 35000, 638
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3682 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1859 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-4-2026/
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 4, 2026
-Fuente no confiable, se salta: sipiapa.org
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: hosteltur.com
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo hay noticia que redactar: el texto proporcionado es la página de inicio de subastas en línea del Departamento de Estado de EE.UU., con listados de fechas de cierre y apertura de suba')
 Fuente no confiable, se salta: legacy.com
+[Dominicanos en EE.UU.] Infobae: texto leído 4978 letras -> https://www.infobae.com/republica-dominicana/2026/12/05/republica-dominicana-suspende-las-exportaciones-de-mango-a-la-union-europea-hasta-febrero-de-2027/
+Cambiada de sección: Dominicanos en EE.UU. -> Precios y combustibles: República Dominicana suspende las exportaciones de mango a la Unión Europea hasta febrero de 2027
+Revisión: corregida (corregí la atribución de Gómez y la cita de Listín Diario, quité frases de relleno, aclaré que la fuente de l
 Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: resumenlatinoamericano.org
 [Dominicanos en EE.UU.] Infobae: texto leído 3349 letras -> https://www.infobae.com/republica-dominicana/2026/12/05/el-reconocimiento-a-abinader-y-el-lugar-de-republica-dominicana-en-la-defensa-internacional-del-estado-de-derecho/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): El reconocimiento a Abinader y el lugar de República Dominicana en la defensa internacional del Estado de derecho
 Fuente no confiable, se salta: masvip.com.do
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3474 letras -> https://www.diariolibre.com/amp/usa/actualidad/2026/12/05/muere-cocinero-chino-tras-recibir-golpiza-en-metro-de-ny/3740902
-[Dominicanos en EE.UU.] El Tiempo: texto leído 6204 letras -> https://www.eltiempo.com/mundo/eeuu-y-canada/murio-chef-chino-en-brooklyn-tras-ser-brutalmente-golpeado-por-tres-menores-en-el-metro-de-nueva-york-estados-unidos-todos-ya-fueron-capturados-3607185
-[Dominicanos en EE.UU.] El Universo: texto leído 2228 letras -> https://www.eluniverso.com/internacional/estados-unidos/muere-el-cocinero-chino-que-fue-brutalmente-golpeado-por-dos-menores-en-el-metro-de-nueva-york-nota/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Muere cocinero chino tras ser golpeado por menores de 12, 15 y 17 años en el metro de Nueva York
-Revisión: corregida (Corregí las edades de los menores, que en el borrador aparecían sin la correspondiente distinción de sexo seg
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: sipiapa.org
+Fuente no confiable, se salta: hosteltur.com
+[Dominicanos en EE.UU.] CDN: texto leído 1980 letras -> https://cdn.com.do/nacionales/clima/651258-2/
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Florida en estado de emergencia por fuertes lluvias de tormenta Colin
+Revisión: corregida (quité "Según CDN" del párrafo de lluvia, que la fuente atribuye a los meteorólogos, no a CDN; reemplacé "Segú
 [Internacionales] The White House (.gov): texto leído 1822 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on Hanukkah
+[Internacionales] U.S. Department of State (.gov): texto leído 1859 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-4-2026/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 4, 2026
 [Internacionales] CuidadoDeSalud.gov: texto leído 6590 letras -> https://www.cuidadodesalud.gov/es/small-businesses/learn-more/hra-guide/?ref=salusion.com
 Fuente oficial encontrada: CuidadoDeSalud.gov 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no contiene una noticia concreta. Es una página informativa de CuidadoDeSalud.gov que explica las diferencias entre tipos de cobertura de salud para pequeños negocios (HRA, ')
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[Internacionales] Utah.gov: texto leído 0 letras -> https://www.ulct.utah.gov/Retro-Pin-Up-De-Jessica-Rabbit-Para-Coser-O-Planchar-i-338693
-No se pudo leer el artículo; no se publica para no salir corta: Parche Bordado Retro Pin Up De Jessica Rabbit | Para Coser O Planchar
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de la Versión 1 es una página informativa de CuidadoDeSalud.gov, un sitio de orientación general sobre opciones de cobertura de salud (planes grupales y HRA), no una noticia co')
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: noticias247.hn
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: monitorlatino.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: agencianova.com
 [Famosos] El Nuevo Diario: texto leído 1062 letras -> https://elnuevodiario.com.do/jacqueline-familia-destaca-por-su-trabajo-como-directora-de-prensa-y-alfombra-de-premios-la-flor-2026/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Jacqueline Familia destaca por su trabajo como directora de prensa y alfombra de Premios La Flor 2026
-Fuente no confiable, se salta: facebook.com
-[Famosos] BioBioChile: texto leído 2013 letras -> https://www.biobiochile.cl/noticias/dopamina/2026/12/05/no-solo-alexitico-leo-rey-tambien-lanzo-polemico-mensaje-contra-productora-del-festival-de-vina.shtml
-La IA la descartó (no es noticia, rumor, opinión o publicidad): No solo Alexítico: Leo Rey también lanzó polémico mensaje contra productora del Festival de Viña
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: teleantioquia.co
-Fuente no confiable, se salta: ondabierzo.com
-Fuente no confiable, se salta: proceso.hn
-Fuente no confiable, se salta: emisorasunidas.com
-Fuente no confiable, se salta: newsdigitales.com
 [Famosos] Telemundo: texto leído 3677 letras -> https://www.telemundo.com/noticias/noticias-telemundo/video/las-noticias-de-la-manana-viernes-4-de-diciembre-de-2026-tmvo13251240
 [Famosos] Euronews.com: texto leído 644 letras -> https://es.euronews.com/video/2026/12/05/ultimas-noticias-05-diciembre-2026-manana
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Las noticias de la mañana, viernes 4 de diciembre de 2026
+[Famosos] Revista Semana: texto leído 2663 letras -> https://www.semana.com/gente/articulo/llore-mucho-diana-angel-confiesa-verdad-sobre-estar-en-la-casa-de-los-famosos/202644/
+Revisión: corregida (el borrador afirma que Diana Ángel "ganó popularidad" con Francisco y lo fue; ajusté el orden de las ideas en
+Video de YouTube agregado: Diana Ángel SE ABRE completamente en Sin Filtro | T4 E21
 Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: lasestrellas.tv
+Fuente no confiable, se salta: imdb.com
 Fuente no confiable, se salta: nvinoticias.com
-[Famosos] Infobae: texto leído 4979 letras -> https://www.infobae.com/mexico/2026/12/04/masad-defiende-a-yahir-de-las-acusaciones-de-tristan-fuiste-el-mejor-ejemplo-de-padre/
-Revisión: corregida (se corrigió "Massad" a "Masad" en el texto español para coincidir con el nombre usado en el titular y la fuen
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] AS México: texto leído 0 letras -> https://mexico.as.com/tikitakas/de-la-casa-de-los-famosos-a-exatlon-flor-vigna-llega-a-la-nueva-temporada-del-reality-show-f202612-n/
-No se pudo leer el artículo; no se publica para no salir corta: De La Casa de los Famosos a Exatlón: Flor Vigna llega a la nueva temporada del reality show
 Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: larazon.es
-[Famosos] El Nuevo Día: texto leído 3418 letras -> https://www.elnuevodia.com/entretenimiento/musica/notas/juez-federal-rechaza-reconsiderar-demanda-contra-bad-bunny-y-decenas-de-otros-artistas-por-infraccion-a-derechos-de-autor/
-Revisión: corregida (cambié "la decisión, emitida el 5 de diciembre de 2026, deja vigente una parte importante" por el dato de la 
-[Deportes] Lidom: texto leído 2494 letras -> https://lidom.com/lidom/victor-robles-celebra-con-extravagancia-su-jonron-ante-jefry-yan-102555.html
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "sus efusivas festejos" a "sus efusivas celebraciones" por concordancia y 
-Revisión: corregida (corregí "sus efusivas festejos" a "sus efusivas celebraciones" por concordancia y ajusté "un jonrón" a "un cu
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-navegantes/2026/12/08/869927/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Navegantes, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 238 letras -> https://www.mlb.com/es/video/will-riley-s-two-run-double
-No se pudo leer el artículo; no se publica para no salir corta: Will Riley's two-run double
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/red-sox-vs-angels/2027/06/01/853439/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Red Sox vs. Angels, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 1601 letras -> https://www.mlb.com/es/video/will-riley-s-rbi-double
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Will Riley's RBI double
-[Deportes] MLB.com: texto leído 4092 letras -> https://www.mlb.com/news/cito-gaston-hall-of-fame-case
-Rechazada por la revisión: Why Gaston, greatest manager in Blue Jays history, is worthy of HOF -> cifras que no aparecen en las fuentes: 1993
-Fuente no confiable, se salta: instagram.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/dinero/el-empleo-formal-supero-al-informal-en-2025/
-No se pudo leer el artículo; no se publica para no salir corta: El empleo formal superó al informal en 2025
-Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: kissfm.es
+Fuente no confiable, se salta: amp.europafm.com
+Fuente no confiable, se salta: elcomentario.ucol.mx
+Fuente no confiable, se salta: telecinco.es
+Fuente no confiable, se salta: agenciapi.co
+Fuente no confiable, se salta: minuto60.com
+[Famosos] AS Colombia: texto leído 4053 letras -> https://colombia.as.com/tikitakas/de-blessd-a-ovy-on-the-drums-los-artistas-colombianos-mas-escuchados-segun-el-spotify-wrapped-de-2026-f202612-n/?outputType=amp
+La IA la descartó (no es noticia, rumor, opinión o publicidad): De Blessd a Ovy On The Drums: los artistas colombianos más escuchados según el Spotify Wrapped de 2026
+Fuente no confiable, se salta: caracol.com.co
+Fuente no confiable, se salta: lacapital.com.ar
+[Famosos] Univision: texto leído 3499 letras -> https://www.univision.com/shows/el-gordo-y-la-flaca/eduardo-santamarina-reacciona-a-su-pasado-con-erika-buenfil-video
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Famosos] Infobae: texto leído 3856 letras -> https://www.infobae.com/mexico/2026/12/05/eduardo-santamarina-dedica-emotivo-mensaje-a-adamari-lopez-tras-recordar-la-famosa-telenovela-mexicana-en-la-que-trabajaron-hace-25-anos/
+Revisión: corregida (eliminé la frase "como ... sentido del humor" que no aparece en la fuente, precisé que el personaje de López 
+[Deportes] Lidom: texto leído 2470 letras -> https://lidom.com/lidom/dominicana-y-puerto-rico-renuevan-su-rivalidad-en-el-hiram-bithorn-102564.html
+Revisión: corregida (Puerto Rico: Gigantes de Carolina tiene seis jugadores, no el total mal sumado; cambié "Enrique Hernández dij
+[Deportes] Lidom: texto leído 1336 letras -> https://lidom.com/novedades-mlb/presidente-de-ee-uu-deja-abierta-su-participacion-en-las-negociaciones-de-mlb-102560.html
+Revisión: corregida (en el párrafo de la demanda se añadió que la acción fue presentada "para impedir posibles acciones legales re
+[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 0 letras -> https://micm.gob.do/wp-content/uploads/2026/12/AVISO-PRE.-SEM.CORTE-05-11-DIC-DE-2026.pdf
+No se pudo leer el artículo; no se publica para no salir corta: AVISO El Ministerio de Industria, Comercio y MiPymes
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: agencianova.com
-[Videojuegos] Nintendo: texto leído 2529 letras -> https://www.nintendo.com/us/whatsnew/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Xenoblade Chronicles 3 – Nintendo Switch 2 Edition is out now! Live to fight. Fight to live.
+Fuente no confiable, se salta: instagram.com
 [Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
@@ -131,10 +117,10 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): A Brand New Concept V4
 [Videojuegos] Pokemon.com: texto leído 808 letras -> https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-tin
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: 30th Celebration Tin
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna')
 [Videojuegos] Pokemon.com: texto leído 1214 letras -> https://community.pokemon.com/en-us/discussion/27157/my-love-for-pokemon
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: no es una noticia. Se trata de un mensaje personal publicado en el foro de Pokémon.com, con comentarios de otros usuarios y de moderadores, sin hechos de interés público ni dato')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): My love for pokemon
 [Videojuegos] Pokemon.com: texto leído 570 letras -> https://www.pokemon.com/us/play-pokemon/regionals/2027/stuttgart/event-results
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 2027 Pokémon Stuttgart Regional Championships Event Results
@@ -144,6 +130,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Play! Pokémon
 [Videojuegos] Pokemon.com: texto leído 927 letras -> https://community.pokemon.com/en-us/discussion/27161/winds-and-waves-legendary-bug-normal-types-pokemon
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): winds and waves legendary bug normal types pokemon
+[Videojuegos] Pokemon.com: texto leído 2395 letras -> https://community.pokemon.com/en-us/discussion/27165/the-forum-awards-2026
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): The Forum Awards 2026
 [Videojuegos] Nintendo: texto leído 1162 letras -> https://www.nintendo.com/es-ar/store/products/pendant-rolling-poogie-seasonal-70050000078629-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Colgante: Poogie rodante: Flores de temporada
@@ -153,9 +142,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Ropa de Alma: 
 [Videojuegos] Nintendo: texto leído 1129 letras -> https://www.nintendo.com/es-co/store/products/pendant-violet-flamefete-spirit-70050000078424-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Colgante: Espíritu chisparranda morado
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
+Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 101 · ya cubiertas: 26 · no confiables: 31 · opinión: 0 · con texto leído: 39 · sin texto: 8 · medios juntados: 2 · con fuente oficial: 24 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 3 · descartadas por la IA: 24 · cambiadas de sección: 3 · largas: 7 · ocultas (cortas): 8
-Para Instagram (tendencia 3): Muere cocinero chino golpeado por menores en el metro de Nueva York
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 96 · ya cubiertas: 32 · no confiables: 38 · opinión: 0 · con texto leído: 38 · sin texto: 1 · medios juntados: 0 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 21 · cambiadas de sección: 3 · largas: 8 · ocultas (cortas): 1
+Para Instagram (tendencia 3): Incendio de camión en túnel de China deja al menos 22 muertos
