@@ -1,16 +1,21 @@
-Corrida: 2026-12-04 11:48 PM (hora RD)
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://comunidad.comprasdominicana.gob.do/Public/Archive/RetrieveFile/Index?DocumentId=10808428&InCommunity=True&InPaymentGateway=False&DocUniqueIdentifier=
-No se pudo leer el artículo; no se publica para no salir corta: MATERIALES GASTABLES LIQUIDO NIVEL INICIAL
+Corrida: 2026-12-05 01:48 AM (hora RD)
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://www.dgcp.gob.do/foro/?wpfin=tag&wpfs=WA+0859+3970+0884+Kontraktor+Pemborong+Karpet+Lantai+Vinyl+Rumah+Kayu+Joglo+Sedayu+Bantul
+No se pudo leer el artículo; no se publica para no salir corta: Etiqueta del debate: WA 0859 3970 0884 Kontraktor Pemborong Karpet Lantai Vinyl Rumah Kayu Joglo Sedayu Bantul
+[República Dominicana] SISMAP: texto leído 0 letras -> https://www.sismap.gob.do/GestionPublica/uploads/evidencias/639235090592116263-ORDEN-DE-PAGO-2886.pdf
+No se pudo leer el artículo; no se publica para no salir corta: Entrada de Diario de Transacciones o o
 [República Dominicana] ARSSeNaSa: texto leído 3445 letras -> https://www.arssenasa.gob.do/index.php/servicios/servicios-regimen-subsidiado-2/solicitud-de-afiliacion-titular-al-regimen-subsidiado/
 Fuente oficial encontrada: ARSSeNaSa 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitud de Afiliación Titular al Régimen Subsidiado (RS)
+[República Dominicana] Datos.gob.do: texto leído 6388 letras -> https://datos.gob.do/es/organization/activity/cuerpo-especializado-en-seguridad-fronteriza-cesfront?after=1792587363.140563
+Fuente oficial encontrada: Datos.gob.do 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto recibido es la página de actividad del portal Datos.gob.do (una lista de actualizaciones de conjuntos de datos del CESFRONT), no una noticia concreta. No contiene hecho')
 [República Dominicana] DGII: texto leído 849 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/inscripcin-al-rnc-como-registrado-error-en-solicitud/6b131189e31105f8894d90dd
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que me has pasado no es una noticia. Es un mensaje de un ciudadano que consulta con la DGII (Dirección General de Impuestos Internos) sobre un error en su solicitud de inscripción al RNC, y pide qu')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con el material que me pasaste. La única versión incluida es una publicación de la DGII que parece ser un mensaje de un ciudadano sobre un error en su so')
 [República Dominicana] DGII: texto leído 1729 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retencin-isr-en-ecf-tipo-41-por-compra-de-bienes-a-persona-fsica-facturador-gratuito/6b12d4f5e31105f889470c1f
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Retención ISR en e-CF tipo 41 por compra de bienes a persona física – Facturador Gratuito
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia. Es una consulta de un contribuyente en un foro de la DGII, con preguntas sobre cómo aplicar retenciones de ISR en comprobantes fiscales electrónicos, sin ')
 [República Dominicana] DGII: texto leído 961 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retenciones-en-facturador-gratuito/6b12cb893a9daeeaeaa64381
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Retenciones en facturador gratuito
@@ -20,57 +25,51 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): facturacion el
 [República Dominicana] DGII: texto leído 1135 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/descargar-listado-de-todos-los-rnc/6b12eef00626c86dce768b1a
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Descargar Listado de todos los RNC:
-[República Dominicana] DGII: texto leído 736 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-transicin-a-facturacin-electrnica-y-reporte-de-ventas-noviembre/6b1309e90626c86dce78e645
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): CONSULTA SOBRE TRANSICIÓN A FACTURACIÓN ELECTRÓNICA Y REPORTE DE VENTAS – NOVIEMBRE
-[República Dominicana] De Último Minuto: texto leído 2640 letras -> https://deultimominuto.com/internacionales/china-acusa-a-ee-uu/
-Cambiada de sección: República Dominicana -> Internacionales: China acusa a EE. UU. de manipular políticamente conflicto por minería ilegal en Costa Rica
-Revisión: aprobada
 [Dominicanos en EE.UU.] U.S. Embassy in the Dominican Republic (.gov): texto leído 2281 letras -> https://do.usembassy.gov/es/news-es/
 Fuente oficial encontrada: U.S. Embassy in the Dominican Republic (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de un sitio web (la página de noticias y eventos de la Embajada de Estados Unidos), no una noticia concreta. Solo contiene encabezados sin hechos, así que no h')
-[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 3777 letras -> https://centralnoticias.gob.do/celebran-primera-gala-de-la-cultura-dominicana-para-exaltar-el-arte-la-literatura-y-el-patrimonio-nacional/
-Fuente oficial encontrada: centralnoticias.gob.do 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Celebran primera Gala de la Cultura Dominicana para exaltar el arte, la literatura y el patrimonio nacional
-Revisión: corregida (se corrigió el nombre del viceministro de Juventud, se aclaró que los premios de Literatura Joven 2025 y 2026
-[Dominicanos en EE.UU.] Palacio Nacional de la República Dominicana: texto leído 0 letras -> https://navidad.palacionacional.gob.do/
-No se pudo leer el artículo; no se publica para no salir corta: Navidad en el Palacio Nacional · MAPRE
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] Instituto Nacional de Formación Técnico Profesional (INFOTEP) -: texto leído 0 letras -> https://infotep.gob.do/noticias/infotep-certifica-a-414-participantes-formados-junto-a-aliados-comunitarios-de-la-region-sur/
-No se pudo leer el artículo; no se publica para no salir corta: INFOTEP certifica a 414 participantes formados junto a aliados comunitarios de la región Sur
+La IA la descartó (no es noticia, rumor, opinión o publicidad): News & Events-es - Embajada de Estados Unidos Santo Domingo - Read the latest news from the Mission
+[Dominicanos en EE.UU.] DGCINE: texto leído 3802 letras -> https://dgcine.gob.do/adopresci-premia-el-cine-dominicano-2025-en-su-vii-edicion/
+Fuente oficial encontrada: DGCINE 
+Revisión: corregida (quité "La crítica destacó" y lo atribuí a las fuentes solo donde corresponde; ajusté "Mejor Actor" a Manuel R
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 643 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-guyanese-president-ali-2
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Guyanese President Ali
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Secretary Rubio’s Call with Guyanese President Ali
+Revisión: aprobada
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1859 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-4-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 4, 2026
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de la fuente es una agenda diaria pública del Departamento de Estado de EE.UU. con listados de reuniones y viajes de funcionarios, sin una noticia concreta que desarrollar. Por')
+[Dominicanos en EE.UU.] Infobae: texto leído 3349 letras -> https://www.infobae.com/republica-dominicana/2026/12/05/el-reconocimiento-a-abinader-y-el-lugar-de-republica-dominicana-en-la-defensa-internacional-del-estado-de-derecho/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): El reconocimiento a Abinader y el lugar de República Dominicana en la defensa internacional del Estado de derecho
+Fuente no confiable, se salta: resumenlatinoamericano.org
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 4920 letras -> https://elnuevodiario.com.do/nagua-implementa-el-primer-sistema-de-salud-que-aprende-de-la-republica-dominicana/
+Error IA: ValueError('respuesta sin el formato esperado: La versión que me diste está cortada al final y solo trae un periódico (El Nuevo Diario), así que no puedo redactar la noticia completa con los estándares de Al Día RD. Te explico por qué y qué hace f')
 [Internacionales] The White House (.gov): texto leído 2848 letras -> https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/
 Fuente oficial encontrada: The White House (.gov) 
 No encaja en ninguna sección, se salta: Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways
 [Internacionales] The White House (.gov): texto leído 1822 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on Hanukkah
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Internacionales] U.S. Department of State (.gov): texto leído 0 letras -> https://www.state.gov/policy-issues/reports/page/834
-No se pudo leer el artículo; no se publica para no salir corta: Reports Archives - Page 834 of 834
+[Internacionales] The White House (.gov): texto leído 3859 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+[Internacionales] Wisconsin Department of Military Affairs (.gov): texto leído 109 letras -> https://dma.wi.gov/executive-order-308-flags-to-half-staff-in-honor-of-national-pearl-harbor-remembrance-day/
+[Internacionales] CT.GOV-Connecticut's Official State Website (.gov): texto leído 3946 letras -> https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-national-pearl-harbor-remembrance-day
+[Internacionales] Town of Boxborough-MA (.gov): texto leído 251 letras -> https://www.boxborough-ma.gov/Calendar.aspx?EID=459&month=12&year=2026&day=7&calType=0
+Fuente oficial encontrada: The White House (.gov), CT.GOV-Connecticut's Official State Website (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no corresponde a una noticia de Al Día RD. Son comunicados oficiales de la Casa Blanca y del gobierno de Connecticut con motivo del Día Nacional de Recuerdo de Pearl Harbor,')
 [Famosos] El Nacional — La voz de todos: texto leído 1387 letras -> https://elnacional.com.do/fama-y-vida/farandula/daniel-sarcos-critica-rumbo-entretenimiento-cuestiona-quienes-viven-escandalo_587932.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Daniel Sarcos critica el rumbo del entretenimiento y cuestiona a quienes viven del escándalo
-Fuente no confiable, se salta: facebook.com
-[Famosos] Diario Libre: texto leído 3306 letras -> https://www.diariolibre.com/revista/cultura/2026/12/04/de-que-trata-el-nuevo-libro-de-chiqui-vicioso/3740589
-Cambiada de sección: Famosos -> Dominicanos en EE.UU.: Chiqui Vicioso rescata la historia de la primera migración dominicana a Nueva York en nueva novela
-Revisión: corregida (eliminé "Dominican writer" no problemático; corregí "Chiqui Vicioso" sin cambios de nombre; ajusté el borrado
+[Famosos] CDN: texto leído 3027 letras -> https://cdn.com.do/internacionales/jensen-huang-volvera-a-declarar-ante-comite-por-nvidia-y-china/
+[Famosos] Infobae: texto leído 537 letras -> https://www.infobae.com/america/agencias/2026/12/04/jensen-huang-volvera-a-testificar-ante-el-congreso-de-eeuu-el-proximo-jueves/
+[Famosos] El Nacional: texto leído 3913 letras -> https://www.elnacional.com/2026/12/jensen-huang-comparecera-el-proximo-jueves-en-una-audiencia-clasificada-ante-el-comite-de-inteligencia-de-la-camara-de-representantes/
+No encaja en ninguna sección, se salta: Jensen Huang volverá a testificar ante el Congreso de EE. UU. el próximo jueves
 [Famosos] Diario Libre: texto leído 1635 letras -> https://www.diariolibre.com/revista/musica/2026/12/04/homenaje-a-victor-victor-en-galeria-360/3740311
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Víctor Víctor: las voces de un legado que sigue vivo
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: diariodigitalrd.com
 [Famosos] El Nacional — La voz de todos: texto leído 1458 letras -> https://elnacional.com.do/fama-y-vida/farandula/alofoke-aporta-12-millones-pesos-segunda-temporada-mansion-luinny_588005.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-Fuente no confiable, se salta: facebook.com
+Rechazada por la revisión: Alofoke aporta 12 millones de pesos por la segunda temporada de La Mansión de Luinny -> cifras que no aparecen en las fuentes: 200000
 Fuente no confiable, se salta: televicentro.com
-[Famosos] De Último Minuto: texto leído 2437 letras -> https://deultimominuto.com/entretenimiento/kika-se-une-como-participan/
-Revisión: corregida (se cambió "expareja" por "pareja" en el título y gancho porque la fuente dice que Kika "no saluda a su novio"
 Fuente no confiable, se salta: cubanosporelmundo.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: monitorlatino.com
@@ -79,27 +78,28 @@ Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: agencianova.com
 [Famosos] El Nuevo Diario: texto leído 1062 letras -> https://elnuevodiario.com.do/jacqueline-familia-destaca-por-su-trabajo-como-directora-de-prensa-y-alfombra-de-premios-la-flor-2026/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Jacqueline Familia destaca por su trabajo como directora de prensa y alfombra de Premios La Flor 2026
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851427?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Leones del Escogido vs Toros del Este
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tiburones-vs-tigres/2026/12/04/869951/final
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tiburones vs. Tigres, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869951/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tiburones 0, Tigres 9 Resultado Final (04/12/2026)
+Fuente no confiable, se salta: diariolasamericas.com
+Fuente no confiable, se salta: latingrammy.com
+[Famosos] El Español: texto leído 2090 letras -> https://www.elespanol.com/treintayseis/vivir/musica/20261205/yerai-cortes-llevara-vigo-disco-premiado-latin-grammy-unica-fecha-galicia/1003744465906_0.html
+Revisión: corregida (se corrigió "Alicante" a "alicantino" en el gancho no; se cambió "según su propio autor" por "en sus propias 
+[Deportes] MLB.com: texto leído 238 letras -> https://www.mlb.com/es/video/abl-live-perth-vs-sydney-251616
+No se pudo leer el artículo; no se publica para no salir corta: ABL LIVE: Perth @ Sydney | 05/12/2026
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/player/cal-quantrill-615698
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir de lo que me has pasado. La única versión que tengo es una página de estadísticas y perfil del pitcher Cal Quantrill en MLB.com. No describe nin')
+[Deportes] MLB.com: texto leído 3603 letras -> https://www.mlb.com/es/amp/news/yaquis-vencen-a-tomateros-con-bateo-de-largometraje.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Yaquis vencen a Tomateros con bateo de largometraje
 [Deportes] MLB.com: texto leído 1577 letras -> https://www.mlb.com/es/video/2026-fantasy-camp-recap
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 Fantasy Camp Recap
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es la página de navegación de MLB.com (menús de equipos, calendarios, estadísticas, opciones de boletos y de inicio de sesión) con un único anuncio de video: "202')
 [Deportes] MLB.com: texto leído 652 letras -> https://www.mlb.com/es/ligas-invernales/schedule/2026-12-07
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Calendario de las Ligas Invernales: Juegos de LIDOM, LVBP, LMP y LBPRC Hoy
-[Deportes] MLB.com: texto leído 5142 letras -> https://www.mlb.com/news/sandy-alderson-baseball-hall-of-fame-case
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nHay solo una versión y es un perfil/análisis de opinión sobre la candidatura de Sandy Alderson al Salón de la Fama, con juicios como "deserves a vote" y no un hecho noticioso concreto. ')
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: diarioeco.com.do
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: surtidoreslatam.com
+[Deportes] MLB.com: texto leído 4092 letras -> https://www.mlb.com/news/cito-gaston-hall-of-fame-case
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé la frase "Así lo describe MLB.com" del primer párrafo por ser redundante, 
+Rechazada por la revisión: Why Gaston, greatest manager in Blue Jays history, is worthy of HOF -> cifras que no aparecen en las fuentes: 1993
+[Precios y combustibles] Listín Diario: texto leído 5965 letras -> https://listindiario.com/la-republica/20261205/cena-nochebuena-pone-prueba-bolsillos-dominicanos_932661.html
+Revisión: corregida (se corrigió "Mercado de Duarte" a "Mercado Duarte" según fuente; se quitó "de Santo Domingo" no respaldado y 
 [Videojuegos] Nintendo: texto leído 2529 letras -> https://www.nintendo.com/us/whatsnew/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material es un anuncio de Nintendo sobre el lanzamiento de una edición de un videojuego, redactado como publicidad, por lo que no corresponde a una noticia concreta.')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Xenoblade Chronicles 3 – Nintendo Switch 2 Edition is out now! Live to fight. Fight to live.
 [Videojuegos] Nintendo: texto leído 2385 letras -> https://www.nintendo.com/us/whatsnew/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Watch the season’s best compete in the Mario Kart World Fall Cup 2026 tournament
@@ -109,10 +109,7 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo eShop
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
-[Videojuegos] Nintendo: texto leído 5270 letras -> https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/THE-ASCENT-ULTIMATE-EDITION-3194265.html
-Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es la ficha de producto de una tienda de videojuegos (Nintendo eShop), con descripción promocional y avisos legales de compra, no una noticia sobre un hecho concreto. Por e')
-[Videojuegos] Pokemon.com: texto leído 1657 letras -> https://community.pokemon.com/en-us/discussion/27153/a-brand-new-concept-v4
+[Videojuegos] Pokemon.com: texto leído 1742 letras -> https://community.pokemon.com/en-us/discussion/27153/a-brand-new-concept-v4
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): A Brand New Concept V4
 [Videojuegos] Pokemon.com: texto leído 808 letras -> https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-tin
@@ -126,10 +123,7 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Play! Pokémon Champions Gallery
 [Videojuegos] Pokemon.com: texto leído 851 letras -> https://community.pokemon.com/en-us/discussion/27161/winds-and-waves-legendary-bug-normal-types-pokemon
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: No hay una noticia concreta que redactar. El único texto que me pasas es una publicación de un foro de fans de Pokémon.com: un usuario propone un concepto propio ("Arachneigh", un Pokémon de tipo Bich')
-[Videojuegos] Pokemon.com: texto leído 2395 letras -> https://community.pokemon.com/en-us/discussion/27165/the-forum-awards-2026
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): The Forum Awards 2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): winds and waves legendary bug normal types pokemon
 [Videojuegos] Nintendo: texto leído 974 letras -> https://www.nintendo.com/es-mx/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo - Sítio Oficial para Mexico: Juegos, Noticias y Mas
@@ -139,11 +133,16 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Colgante: Poog
 [Videojuegos] Nintendo: texto leído 970 letras -> https://www.nintendo.com/es-pe/store/products/alma-outfit-new-world-commission-70050000078365-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ropa de Alma: Ropa del Nuevo Mundo
+[Videojuegos] Nintendo: texto leído 367 letras -> https://www.nintendo.com/es-mx/store/products/paint-for-kids-first-steps-edition-switch/dlc/
+No se pudo leer el artículo; no se publica para no salir corta: Paint For Kids First Steps Edition
 [Videojuegos] Nintendo: texto leído 1129 letras -> https://www.nintendo.com/es-co/store/products/pendant-violet-flamefete-spirit-70050000078424-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Colgante: Espíritu chisparranda morado
+[Videojuegos] Nintendo: texto leído 1297 letras -> https://www.nintendo.com/es-co/store/products/hunter-layered-armor-florescent-circlet-70050000078350-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Armadura superpuesta para cazadores: diadema fluorescente
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
-Marcadores: 29 juegos de LIDOM entre hace 3 días y dentro de 5
+Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 86 · ya cubiertas: 24 · no confiables: 19 · opinión: 0 · con texto leído: 38 · sin texto: 7 · medios juntados: 0 · con fuente oficial: 28 · aprobadas por la revisión: 1 · corregidas por la revisión: 3 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 1 · error IA: 8 · descartadas por la IA: 26 · cambiadas de sección: 3 · largas: 4 · ocultas (cortas): 7
+8 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 77 · ya cubiertas: 20 · no confiables: 14 · opinión: 0 · con texto leído: 45 · sin texto: 6 · medios juntados: 0 · con fuente oficial: 28 · aprobadas por la revisión: 1 · corregidas por la revisión: 3 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 2 · error IA: 8 · descartadas por la IA: 28 · cambiadas de sección: 1 · largas: 4 · ocultas (cortas): 4
