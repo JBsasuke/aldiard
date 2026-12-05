@@ -1,32 +1,37 @@
-Corrida: 2026-12-05 05:48 PM (hora RD)
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4793 letras -> https://presidencia.gob.do/noticias/llevabamos-anos-caminando-entre-lodo-y-polvo-comunitarios-agradecen-al-presidente-luis
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (eliminé "de la juventud"→ ajusté atribuciones; corregí "casi 20 años" de atribución a residentes a "según las
-[República Dominicana] Datos.gob.do: texto leído 5604 letras -> https://datos.gob.do/es/organization/activity/instituto-de-auxilio-y-viviendas?after=1754401334.064923
-Fuente oficial encontrada: Datos.gob.do 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Instituto de Auxilio y Viviendas (INAVI)-Organizaciones
-[República Dominicana] Datos.gob.do: texto leído 6392 letras -> https://datos.gob.do/es/organization/activity/cuerpo-especializado-en-seguridad-fronteriza-cesfront?after=1792587363.140563
-Fuente oficial encontrada: Datos.gob.do 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la única versión proporcionada es una página de listado del portal Datos.gob.do con registros de actualizaciones de conjuntos de datos (nombres de archivos como "Indocumentados ')
+Corrida: 2026-12-05 07:48 PM (hora RD)
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4673 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-entrega-moderno-edificio-de-estacionamiento-y-ampliacion-de-la
+[República Dominicana] AlMomento.net: texto leído 2332 letras -> https://almomento.net/inauguran-estacionamiento-con-capacidad-840-vehiculos-en-dgii/
+[República Dominicana] El Nuevo Diario: texto leído 4238 letras -> https://elnuevodiario.com.do/presidente-abinader-entrega-edificio-de-la-dgii-con-capacidad-para-840-vehiculos-en-gazcue/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+Revisión: corregida (eliminé "Según explicó" → mantuve; cambié "de más de 34,600 metros cuadrados" a "con más de 34,600 metros cua
+[República Dominicana] En Salud Digital: texto leído 1883 letras -> https://ensaluddigital.gob.do/moscoso-puello-ha-asistido-mas-de-1500-personas-con-enfermedades-hepaticas/
+Fuente oficial encontrada: En Salud Digital 
+Rechazada por la revisión: Moscoso Puello ha asistido más de 1,500 personas con enfermedades hepáticas -> cifras que no aparecen en las fuentes: 530
+No se pudo bajar la página: URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)'))
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://bd.bnphu.gob.do/items/843bf98f-2c8f-47ab-8e64-b89ee5285c3b
+No se pudo leer el artículo; no se publica para no salir corta: ¡Ahora! año VI, no. 198
 [República Dominicana] DGII: texto leído 1076 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/rectificativa-it1-presencial-en-proceso-cmo-declarar-los-perodos-siguientes/6b14662c4175d10cff55dbc7
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Rectificativa IT-1 presencial en proceso: ¿cómo declarar los períodos siguientes?
-[República Dominicana] De Último Minuto: texto leído 2198 letras -> https://deultimominuto.com/internacionales/machado-reacciona-a-los-choques/
-[República Dominicana] Noticias SIN: texto leído 2131 letras -> https://noticiassin.com/mundo/venezuela/2026/12/05/machado-denuncia-choques-en-guanare-y-habla-de-un-regimen-criminal-2183261/
-Cambiada de sección: República Dominicana -> Internacionales: Machado reacciona a los choques con chavistas: «Es un régimen criminal que se extingue»
-Revisión: corregida (corregí el título en inglés que tenía comilla sin cerrar; agregué la atribución a la propia Machado en los he
-[República Dominicana] De Último Minuto: texto leído 2810 letras -> https://deultimominuto.com/economia/mived-entrega-edificio/
-Rechazada por la revisión: MIVED entrega edificio de parqueos de la DGII con inversión de RD$2,900 millones -> cifras que no aparecen en las fuentes: 29, 34000
-[República Dominicana] De Último Minuto: texto leído 1829 letras -> https://deultimominuto.com/nacionales/incidente-con-manguera/
-Revisión: corregida (se quitó "de acuerdo con lo informado por la administración" redundante no; se atribuyó a la administración l
-[República Dominicana] De Último Minuto: texto leído 4937 letras -> https://deultimominuto.com/tecnologia/ia-y-redes-sociales-impulsan/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Comunicadores destacan el papel de la IA y las redes sociales para preservar la cultura dominicana
-[República Dominicana] De Último Minuto: texto leído 2825 letras -> https://deultimominuto.com/internacionales/ataque-a-mina-en-pakistan-deja/
-[República Dominicana] DW.com: texto leído 2881 letras -> https://www.dw.com/es/al-menos-5-muertos-y-14-heridos-en-ataque-a-mina-en-pakist%C3%A1n/a-80148170
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] France 24: texto leído 6497 letras -> https://www.france24.com/es/asia-pac%C3%ADfico/20261205-al-menos-ocho-muertos-en-un-asalto-a-un-complejo-minero-en-pakist%C3%A1n-reivindicado-por-separatistas
-Cambiada de sección: República Dominicana -> Internacionales: Al menos 16 muertos tras el ataque con toma de rehenes a una mina en Pakistán
-Rechazada por la revisión: Al menos 16 muertos tras el ataque con toma de rehenes a una mina en Pakistán -> cifras que no aparecen en las fuentes: 1000
+[República Dominicana] DGII: texto leído 722 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/declaracion-tardia-de-ir17-otras-retenciones/6b13593a4175d10cff430a63
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Declaracion tardia de IR-17 Otras retenciones
+[República Dominicana] De Último Minuto: texto leído 2028 letras -> https://deultimominuto.com/deportes/beisbol/licey-anuncia-contratacion-del-jardinero-cubano-lourdes-gurriel-jr/
+[República Dominicana] El Nacional — La voz de todos: texto leído 2010 letras -> https://elnacional.com.do/deportes/licey-refuerza-grandes-ligas-lourdes-gurriel-jr_588060.html
+Cambiada de sección: República Dominicana -> Deportes: Licey anuncia contratación del jardinero cubano Lourdes Gurriel Jr.
+Revisión: corregida (cambié "Azulejos" de "Diamondbacks" correctos; ajusté "Diamondbacks de Arizona" sin cambio, y corregí "Tigres
+[República Dominicana] De Último Minuto: texto leído 2288 letras -> https://deultimominuto.com/nacionales/politica/gustavo-lara-y-rafael-salazar/
+[República Dominicana] N Digital: texto leído 3481 letras -> https://n.com.do/2026/12/05/carolina-mejia-rafael-salazar-gustavo-lara-san-cristobal/
+Revisión: corregida (eliminé "Santo Domingo" como ciudad porque no aparece en las fuentes; atribuí el "400 líderes" y la fecha del
+[República Dominicana] De Último Minuto: texto leído 2951 letras -> https://deultimominuto.com/entretenimiento/chiky-bombom-16-2/
+Cambiada de sección: República Dominicana -> Famosos: Chiky Bombom se sincera y reconoce el error que está cometiendo en la crianza de su hijo
+Revisión: corregida (se quitó "vez" y se ajustó "Telemundo" al original; se eliminó la afirmación "no está actuando bien" por su r
+[República Dominicana] De Último Minuto: texto leído 3405 letras -> https://deultimominuto.com/internacionales/machado-pide-union-y-fe/
+[República Dominicana] Noticias SIN: texto leído 3098 letras -> https://noticiassin.com/mundo/venezuela/2026/12/05/machado-pide-union-y-paz-en-peregrinacion-religiosa-en-venezuela-2183003/
+[República Dominicana] Antena 3 Noticias: texto leído 3300 letras -> https://www.antena3.com/noticias/mundo/maria-corina-machado-edmundo-gonzalez-encabezan-multitudinaria-peregrinacion-esperanza-venezuela_202612056b142587cbdd9a279d92d931.html
+Cambiada de sección: República Dominicana -> Internacionales: Machado pide unión y fe para la «liberación» de Venezuela durante peregrinación religiosa
+Revisión: corregida (Se quitó la frase que atribuía a Antena 3 que "ambos dirigentes encabezan la movilización" y el "reúne a segu
+No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 1876 letras -> https://centralnoticias.gob.do/mapfre-refuerza-su-impacto-social-en-republica-dominicana-a-traves-del-voluntariado/
 Fuente oficial encontrada: centralnoticias.gob.do 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Mapfre refuerza su impacto social en República Dominicana a través del voluntariado
@@ -34,32 +39,45 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Mapfre refuerz
 Fuente oficial encontrada: centralnoticias.gob.do 
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Por primera vez RD celebra jueves inclusivos y participan 504 atletas
 Rechazada por la revisión: Por primera vez RD celebra jueves inclusivos y participan 504 atletas -> cifras que no aparecen en las fuentes: 21000, 21699, 3886
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: espaciodeprensa.com
-Fuente no confiable, se salta: lanaciondominicana.com
-Fuente no confiable, se salta: hosteltur.com
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3293 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Joint Statement from the International Contact Group for the Great Lakes Region
+Revisión: corregida (se corrigió "CIG" a "GCI"? No: se mantuvo la sigla; se quitó el adverbio "urgentemente" no sustentado y se aj
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 1144 letras -> https://almomento.net/jose-alberto-el-canario-celebrara-50-anos-de-carrera-en-florida/
+Cambiada de sección: Dominicanos en EE.UU. -> Famosos: José Alberto El Canario celebrará 50 años de carrera en Florida
+Revisión: corregida (se ajustó "pautado" sin cambios de fondo; se eliminó la frase "El concierto representa un reconocimiento a la
+[Dominicanos en EE.UU.] CDN: texto leído 2352 letras -> https://cdn.com.do/entretenimiento/el-poder-de-la-excelencia-2026-reune-a-once-figuras/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Once personalidades son seleccionadas para «El Poder de la Excelencia 2026»
+Fuente no confiable, se salta: tecnologiageek.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: newsinamerica.com
 Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: resumenlatinoamericano.org
 Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: cubainformacion.tv
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: lanaciondominicana.com
+Fuente no confiable, se salta: remolacha.net
 [Internacionales] The White House (.gov): texto leído 1822 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on Hanukkah
 [Internacionales] The White House (.gov): texto leído 3533 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-groundbreaking-ceremony-at-tsmc-in-phoenix-az/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. La única versión que me pasaste es una página de navegación de The White House (.gov), con menús, enlaces y el título de un vide')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota de control: El texto recibido corresponde a la página de navegación de whitehouse.gov (menús, enlaces y videos relacionados) y no contiene el contenido de la noticia sobre la cerem')
 [Internacionales] U.S. Department of State (.gov): texto leído 1859 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-4-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de la fuente es un cronograma público diario del Departamento de Estado de EE.UU. con agendas de funcionarios, sin una noticia concreta, sin contexto ni hechos sobre un suceso.')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto corresponde a la agenda pública diaria del Departamento de Estado de EE.UU. (una lista de reuniones y viajes de sus funcionarios), no a una noticia concreta. No hay un hecho ')
+[Famosos] CDN: texto leído 2960 letras -> https://cdn.com.do/internacionales/ee-uu-retoma-la-pena-capital-militar-al-ejecutar-a-nidal-hasan/
+[Famosos] El Universo: texto leído 2623 letras -> https://www.eluniverso.com/internacional/estados-unidos/ee-uu-ejecuta-por-fusilamiento-a-nidal-hasan-autor-del-ataque-armado-de-fort-hood-en-2009-nota/
+Cambiada de sección: Famosos -> Internacionales: Después de más de seis décadas, EE. UU. retoma pena capital con el fusilamiento de Nidal Hasan
+Revisión: corregida (eliminé la frase "sin lugar a dudas"-type no; corregí "e herir" a "y herir" en CLAVES, la hora 13:17 en inglé
+[Famosos] CDN: texto leído 4211 letras -> https://cdn.com.do/entretenimiento/karol-g-abre-en-bogota-las-ultimas-fechas-de-su-gira-en-2026/
+Revisión: corregida (la fuente dice que Juliana es "la artista bogotana" y no "telonera" de la noche sin más—se mantuvo; se corrig
 Fuente no confiable, se salta: prensa-latina.cu
-Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: cibercuba.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: noticias247.hn
@@ -73,39 +91,41 @@ Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: masvip.com.do
 [Famosos] El Nuevo Diario: texto leído 1062 letras -> https://elnuevodiario.com.do/jacqueline-familia-destaca-por-su-trabajo-como-directora-de-prensa-y-alfombra-de-premios-la-flor-2026/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Jacqueline Familia destaca por su trabajo como directora de prensa y alfombra de Premios La Flor 2026
-Fuente no confiable, se salta: latingrammy.com
-Fuente no confiable, se salta: papermag.com
-Fuente no confiable, se salta: imdb.com
-Fuente no confiable, se salta: latingrammy.com
-Fuente no confiable, se salta: europafm.com
-Fuente no confiable, se salta: cadena100.es
-Fuente no confiable, se salta: huffingtonpost.es
-[Famosos] HOLA: texto leído 3144 letras -> https://www.hola.com/us-es/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡HOLA! Américas: Celebridades, belleza, moda, realeza y más
-[Famosos] HOLA: texto leído 6582 letras -> https://www.hola.com/decoracion/20261205939114/casa-maria-luisa-merlo-carlos-larranaga-madrid-anyos-60/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Así era la casa familiar de María Luisa Merlo y Carlos Larrañaga en el Madrid de los años 60: un salón de película, una cocina de suelo damero y un vestidor de camerino clásico
-[Famosos] HOLA: texto leído 5738 letras -> https://www.hola.com/us-es/tags/dulce-maria/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar una noticia a partir de esta versión. El texto que me pasaste es una página de portada de HOLA (titulares y extractos de varios artículos sueltos sobre Dulce María, s')
-[Famosos] HOLA: texto leído 5605 letras -> https://www.hola.com/horoscopo/libra/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Libra hoy: predicción y características del signo
-[Famosos] HOLA: texto leído 5368 letras -> https://www.hola.com/horoscopo/leo/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Leo hoy: predicción y características del signo
-[Deportes] MLB.com: texto leído 6943 letras -> https://www.mlb.com/es/news/el-lanzador-que-fue-cambiado-por-60-cajas-de-cerveza
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nHay una razón para rechazarla: el texto es una nota de MLB.com tipo crónica o historia de fondo, sin un hecho noticioso reciente y concreto. Además la versión está cortada antes del des')
-[Deportes] MLB.com: texto leído 4092 letras -> https://www.mlb.com/news/cito-gaston-hall-of-fame-case
-Rechazada por la revisión: Why Gaston, greatest manager in Blue Jays history, is worthy of HOF -> cifras que no aparecen en las fuentes: 1993
-[Deportes] MLB.com: texto leído 3675 letras -> https://www.mlb.com/news/twins-double-a-affiliate-unveils-turbo-tubs-logos
-Revisión: corregida (quité "Los"/"ya tienen" sobrante? No; cambios: "ya tienen nueva identidad" a "ya tiene nueva identidad" por c
-[Deportes] MLB.com: texto leído 4405 letras -> https://www.mlb.com/news/eddie-mathews-greatest-career-moments
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 9 moments that cemented Mathews' place in baseball history
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/starting-5-december-5-2026
-Revisión: corregida (cambié "De Aaron Fox" por "De'Aaron Fox", corregí "Gafford" en el texto en español y en inglés según las fuen
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: prensa-latina.cu
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/larry-gomez-hombre-lobo-condicion-de-exceso-de-pelo-asi-es-su-vida-12295164
+No se pudo leer el artículo; no se publica para no salir corta: Larry Gómez, conocido como el “Hombre Lobo”, cuenta cómo vive su condición de exceso de pelo
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/llego-navidad-hogar-barbara-bermudo-12319187
+No se pudo leer el artículo; no se publica para no salir corta: ¡Entrevista! Llegó la Navidad al hogar de Bárbara Bermudo: “Aunque mis hijas han crecido en Estados Unidos, quiero que siempre se sientan orgullosas de sus raíces”
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/eva-daniela-estrena-segunda-temporada-contrato-de-corazones-12288665
+No se pudo leer el artículo; no se publica para no salir corta: Eva Daniela estrena segunda temporada Contrato de corazones
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/lidom-all-stars-vs-lbprc-all-stars/2026/12/05/874113/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: LIDOM All-Stars vs. LBPRC All-Stars, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869934/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Navegantes contra los Tiburones el 05/12/2026 gratis
+[Deportes] MLB.com: texto leído 293 letras -> https://www.mlb.com/es/video/joey-votto-on-career-in-cincinnati-i-m-grateful
+No se pudo leer el artículo; no se publica para no salir corta: Joey Votto on career in Cincinnati: 'I'm grateful'
+[Deportes] MLB.com: texto leído 1601 letras -> https://www.mlb.com/es/video/will-riley-s-rbi-double
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Will Riley's RBI double
+[Deportes] MLB.com: texto leído 6434 letras -> https://www.mlb.com/es/amp/news/fernando-valenzuela-fernandomania-se-adueno-del-mundo-del-beisbol-en-1981.html
+Revisión: corregida (corregí la atribución de la cita de Thorn, quitando "MLB Network" que no aparece en la fuente; corregí "domin
+[Deportes] MLB.com: texto leído 5566 letras -> https://www.mlb.com/es/news/los-meritos-de-bruce-bochy-para-ingresar-al-salon-de-la-fama-del-beisbol
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión está truncada: el texto se corta justo antes de terminar y solo hay una fuente (MLB.com, periódico). Aun así, no puedo redactar la noticia completa con confianza, porque falta el desenlac')
+Fuente no confiable, se salta: caracol.com.co
 Fuente no confiable, se salta: agencianova.com
-Fuente no confiable, se salta: instagram.com
-[Precios y combustibles] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/el-problema-de-la-caida-de-los-precios-del-petroleo-y-la-inflacion-dominicana/
-Revisión: corregida (eliminé "según el documento" por ser atribución vaga y reemplacé la última oración del párrafo de inflación/t
+Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: asturiasmundial.com
+[Precios y combustibles] El Dia.com.do: texto leído 1594 letras -> https://eldia.com.do/cap-cana-se-acerca-a-sus-25-anos-con-nuevas-apuestas-por-el-turismo-dominicano/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Cap Cana se acerca a sus 25 años con nuevas apuestas por el turismo dominicano
+Revisión: corregida (eliminé "según su CEO" del gancho en el sentido de que el dato del "primero de su tipo" lo dijo Subero según 
+Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] Ensegundos.do: texto leído 7000 letras -> https://ensegundos.do/2026/12/05/causas-de-las-quiebras-de-negocios-en-republica-dominicana/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Causas de las quiebras de negocios en República Dominicana
+Revisión: corregida (se corrigió "Tesorería de la Seguridad Social" según la fuente "TSS", se ajustaron cifras y se eliminó el "Au
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] www.elcaribe.com.do: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/vicepresidente-de-el-salvador-confirma-donacion-de-vehiculos-blindados-de-rd/
+No se pudo leer el artículo; no se publica para no salir corta: vicepresidente de El Salvador confirma donación de vehículos blindados de RD
 [Videojuegos] Nintendo: texto leído 925 letras -> https://www.nintendo.com/au/cyber-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cyber Deals Sale 2026 - Nintendo Australia
@@ -118,9 +138,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): A Brand New Co
 [Videojuegos] Pokemon.com: texto leído 808 letras -> https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-tin
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: 30th Celebration Tin
-[Videojuegos] Pokemon.com: texto leído 1214 letras -> https://community.pokemon.com/en-us/discussion/27157/my-love-for-pokemon
+[Videojuegos] Pokemon.com: texto leído 1273 letras -> https://community.pokemon.com/en-us/discussion/27157/my-love-for-pokemon
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): My love for pokemon
 [Videojuegos] Pokemon.com: texto leído 570 letras -> https://www.pokemon.com/us/play-pokemon/champions-gallery/2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Play! Pokémon Champions Gallery
@@ -142,10 +162,14 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Colgante: Esp�
 [Videojuegos] Nintendo: texto leído 1335 letras -> https://www.nintendo.com/es-cl/store/products/pendant-set-vol-1-70070000039588-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Set de colgantes vol. 1
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
+[Videojuegos] Nintendo: texto leído 1297 letras -> https://www.nintendo.com/es-co/store/products/hunter-layered-armor-florescent-circlet-70050000078350-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Armadura superpuesta para cazadores: diadema fluorescente
+Instagram: 29 usadas en 24 horas, quedan 13; esta corrida sube hasta 3.
 Marcadores: 25 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-6 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 5 · ya vistas: 96 · ya cubiertas: 26 · no confiables: 39 · opinión: 0 · con texto leído: 41 · sin texto: 0 · medios juntados: 1 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 22 · cambiadas de sección: 3 · largas: 6 · ocultas (cortas): 0
-Para Instagram (tendencia 3): EE.UU. fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009
-Para Instagram (tendencia 2): Detienen a hombre en Santiago con presunta cocaína, marihuana y balanza
+20 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 87 · ya cubiertas: 25 · no confiables: 31 · opinión: 0 · con texto leído: 44 · sin texto: 8 · medios juntados: 6 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 12 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 2 · error IA: 3 · descartadas por la IA: 20 · cambiadas de sección: 9 · largas: 12 · ocultas (cortas): 8
+Para Instagram (tendencia 3): Machado pide unión y fe para la «liberación» de Venezuela en peregrinación religiosa
+Para Instagram (tendencia 2): Lara y Salazar respaldan a Carolina Mejía en San Cristóbal de cara a la convención de 2027
+Para Instagram (tendencia 2): Abinader entrega edificio con 840 plazas de estacionamiento para la DGII en Gazcue
