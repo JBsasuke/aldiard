@@ -1,85 +1,80 @@
-Corrida: 2026-12-06 09:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
+Corrida: 2026-12-06 10:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6200')
 [República Dominicana] Municipalidad En Tus Manos: texto leído 3473 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-monte-plata/
 Fuente oficial encontrada: Municipalidad En Tus Manos 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ayuntamiento de Monte Plata
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://comunidad.comprasdominicana.gob.do/Public/Archive/RetrieveFile/Index?DocumentId=11726190&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier=
+No se pudo leer el artículo; no se publica para no salir corta: - Dirección General de Contrataciones Públicas
 [República Dominicana] DGII: texto leído 1132 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/descargar-certificado-raz-no-esta-disponible-paso-8/6b1575af3a9daeeaead832df
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Descargar certificado raíz - No esta disponible PASO 8
-[República Dominicana] De Último Minuto: texto leído 3552 letras -> https://deultimominuto.com/internacionales/belen-retoma-las-celebraciones/
-Cambiada de sección: República Dominicana -> Internacionales: Belén retoma las celebraciones navideñas después de dos años de guerra en Gaza
-Revisión: corregida (se corrigió "Plaza del Ayuntamiento" → "plaza del Ayuntamiento" no aplica; cambios: se atribuyó la cifra de f
+[República Dominicana] De Último Minuto: texto leído 4430 letras -> https://deultimominuto.com/internacionales/ninos-ucranianos-reciben-regalos/
+[República Dominicana] Primera Hora: texto leído 4365 letras -> https://www.primerahora.com/noticias/mundo/notas/quiero-que-mi-padre-vuelva-lo-que-piden-los-ninos-ucranianos-como-regalo-a-san-nicolas/
+[República Dominicana] ABC: texto leído 1954 letras -> https://www.abc.es/internacional/quiero-padre-vuelva-ninos-ucranianos-reciben-regalos-20261206165118-nt.html
+Cambiada de sección: República Dominicana -> Internacionales: “Quiero que mi padre vuelva”: niños ucranianos reciben regalos de San Nicolás
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "sumamente importante" → mantuve fiel a EFE; corregí "Vasyl Galamai" a "Vasi
+Rechazada por la revisión: “Quiero que mi padre vuelva”: niños ucranianos reciben regalos de San Nicolás -> cifras que no aparecen en las fuentes: 1000
+[República Dominicana] De Último Minuto: texto leído 1243 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/romeo-santos-comparte-participante/
+Cambiada de sección: República Dominicana -> Famosos: Romeo Santos comparte participantes de La Casa de Alofoke 3 cantando uno de sus éxitos
+Revisión: corregida (quité la frase "con mucho sentimiento" del texto en español? No: se mantuvo; se cambió "sentimiento" en la ve
 [República Dominicana] De Último Minuto: texto leído 1622 letras -> https://deultimominuto.com/deportes/beisbol/segun-fuentes-luis-pipe-urueta-sera-el-nuevo-dirigente-de-los-tigres-del-licey/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Según fuentes, Luis “Pipe” Urueta será el nuevo dirigente de los Tigres del Licey
-[República Dominicana] De Último Minuto: texto leído 4513 letras -> https://deultimominuto.com/internacionales/casa-blanca-advierte-a-machado/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] EL PAÍS: texto leído 0 letras -> https://elpais.com/america/2026-12-06/washington-advierte-a-machado-contra-cambios-en-los-acuerdos-petroleros-con-venezuela.html
-Cambiada de sección: República Dominicana -> Internacionales: Casa Blanca advierte a Machado que respete los acuerdos petroleros con EE. UU.
-Revisión: corregida (se corrigió "gobierno" a "Gobierno" en la primera mención institucional y se ajustó "Gobierno de Delcy Rodríg
+[República Dominicana] Diario Libre: texto leído 3720 letras -> https://www.diariolibre.com/deportes/beisbol/2026/12/06/sera-pipe-urueta-el-proximo-dirigente-del-licey/3741845
+Cambiada de sección: República Dominicana -> Deportes: Según fuentes, Luis “Pipe” Urueta será el nuevo dirigente de los Tigres del Licey
+Revisión: corregida (eliminé "según fuentes" duplicado de contexto no necesario? No; cambié: "Dirigirá" por "dirigirá" no aplica. 
 [República Dominicana] De Último Minuto: texto leído 2034 letras -> https://deultimominuto.com/nacionales/dncd-arresta-a-12-personas-3/
+[República Dominicana] Noticias SIN: texto leído 2225 letras -> https://noticiassin.com/pais/nacional/2026/12/06/dncd-ocupa-mas-de-4-kilos-de-drogas-y-arresta-12-en-boca-chica-2183522/
 [República Dominicana] CDN: texto leído 1984 letras -> https://cdn.com.do/nacionales/dncd-y-mp-incautan-mas-de-4-kilos-de-drogas-en-boca-chica/?amp=1
-Rechazada por la revisión: DNCD arresta a 12 personas y ocupa más de cuatro kilos de drogas en Boca Chica -> cifras que no aparecen en las fuentes: 128
-[República Dominicana] De Último Minuto: texto leído 1066 letras -> https://deultimominuto.com/en/world/new-york/documentary-on-the-career-of-adriano-espaillat-to-be-presented-this-sunday-in-new-york/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Documentary on the career of Adriano Espaillat to be presented this Sunday in New York
-[República Dominicana] Diario Libre: texto leído 1665 letras -> https://www.diariolibre.com/actualidad/sucesos/2026/12/06/sin-rastro-de-la-estudiante-de-medicina-francheska-peralta/3741673
-Revisión: corregida (se atribuyó a la familia la frase "no se tiene información" y se quitó "por su parte" sobre la Policía, que e
-[República Dominicana] Diario Libre: texto leído 2252 letras -> https://www.diariolibre.com/actualidad/sucesos/2026/12/06/danibel-lisanny-novas-y-el-feminicidio-en-azua-detalles-del-caso/3741645
-Revisión: corregida (se cambió "Hombre mata" por "Hombre mata a su expareja"; se eliminó "dejó dos personas muertas" de la introdu
+Revisión: corregida (agregué los nombres de los 12 detenidos que faltaban, incluí los sectores La 27 de Febrero, La Altagracia y L
+[República Dominicana] De Último Minuto: texto leído 2109 letras -> https://deultimominuto.com/tag/maria-victoria-bayo-martinez/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): María Victoria Bayo Martínez
+[República Dominicana] El Nuevo Diario: texto leído 6609 letras -> https://elnuevodiario.com.do/acoprovi-revela-luego-de-tragedia-jet-set-adquirientes-son-mas-exigentes-con-calidad-y-seguridad/
+[República Dominicana] Noticias SIN: texto leído 3606 letras -> https://noticiassin.com/pais/ciudad/2026/12/06/compradores-exigen-mas-seguridad-en-viviendas-tras-tragedia-jet-set-2183404/
+Rechazada por la revisión: Acoprovi revela luego de tragedia Jet Set adquirientes son más exigentes con calidad y seguridad -> cifras que no aparecen en las fuentes: 18
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [Dominicanos en EE.UU.] Ministerio de Educación de la República Dominicana: texto leído 7000 letras -> https://www.minerd.gob.do/comunicaciones/noticias/escuelas-y-universidades-dominicanas-acogen-a-mas-de-56-mil-estudiantes-haitianos
 Fuente oficial encontrada: Ministerio de Educación de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que has pegado está incompleto: la Versión 1 se corta a mitad de frase ("siendo conservadores, el nú"), y solo aparece una fuente. Además, la fecha que aparece es de 2015, por')
-[Dominicanos en EE.UU.] Municipalidad En Tus Manos: texto leído 2741 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-hondo-valle/
-Fuente oficial encontrada: Municipalidad En Tus Manos 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Ayuntamiento de Hondo Valle
-Rechazada por la revisión: Ayuntamiento de Hondo Valle -> cifras que no aparecen en las fuentes: 38
+Error IA: ValueError('respuesta sin el formato esperado: No puedo completar esto tal como está planteado. Solo tengo una versión de la noticia, y el texto está cortado justo antes de la parte sobre universidades y el Observatorio Dominico-Haitiano, así que ')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3466 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia. Es la página de inicio de un portal de subastas del Departamento de Estado de EE.UU., con listados de ciudades, fechas de cierre y apertura, sin ningún ')
-[Dominicanos en EE.UU.] USGS (.gov): texto leído 282 letras -> https://earthquake.usgs.gov/earthquakes/eventpage/pr71540928
-No se pudo leer el artículo; no se publica para no salir corta: M 3.4 - 59 km SSE of Boca de Yuma, Dominican Republic
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo hay noticia que redactar: el texto suministrado corresponde a la página de inicio de un sistema de subastas en línea del Departamento de Estado de EE.UU. (.gov), con listados de suba')
 Fuente no confiable, se salta: cibercuba.com
-Fuente no confiable, se salta: elperiodico.com.do
 Es opinión o editorial, se salta: Estados Unidos y el nuevo orden mundial: lo que está en juego para República Dominicana
 Fuente no confiable, se salta: comunidad.fan
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: labazuca.com
-Fuente no confiable, se salta: espaciodeprensa.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
 [Internacionales] The White House (.gov): texto leído 3311 letras -> https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de un sitio oficial, no una noticia concreta: es un resumen de apariciones en programas dominicales de funcionarios estadounidenses, y en su mayor parte consis')
 [Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es la portada de navegación de la Casa Blanca (menús, enlaces y listados de videos), no una noticia concreta. Solo menciona de forma breve el encendido del árbol ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la página de inicio y el listado de videos de whitehouse.gov (menús de navegación, enlaces y títulos de videos), no una noticia concreta. No hay hechos narrados que')
 [Internacionales] The White House (.gov): texto leído 3541 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-library-tour-dec-4-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la única versión disponible es la página de video de la Casa Blanca, cuyo texto consiste en menús de navegación y títulos de otros videos. No contiene una noticia concreta con h')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Participates in a Library Tour, Dec. 4, 2026
 Fuente no confiable, se salta: cuballama.com
 [Famosos] El Nacional — La voz de todos: texto leído 3412 letras -> https://elnacional.com.do/economia/ves-festival-presidente-miles-empleos-negocios-movimiento_588084.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Lo que no ves del Festival Presidente: miles de empleos y negocios en movimiento
-Fuente no confiable, se salta: cronicadexalapa.com.mx
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: meridiano.net
-[Famosos] CDN: texto leído 4934 letras -> https://cdn.com.do/nacionales/victimas-del-accidente-de-autobus-en-higuey-acudiran-a-la-cidh/
-Cambiada de sección: Famosos -> República Dominicana: Víctimas de accidente en Higüey llevarán su caso ante la Comisión Interamericana de Derechos Humanos
-Revisión: corregida (se quitó "junto con sus familiares" por redundancia y se ajustó "preparan una denuncia" a "llevarán su caso";
+Fuente no confiable, se salta: elseis.do
 [Famosos] Hoy Digital: texto leído 2163 letras -> https://hoy.com.do/vivir/ramon-oviedo-artistas-importantes-republica-dominicana_1094507.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ramón Oviedo: quién fue y por qué es uno de los artistas más importantes de República Dominicana
-[Famosos] Acento: texto leído 6049 letras -> https://acento.com.do/cultura/casandra-damiron-la-mujer-que-hizo-del-folclore-dominicano-una-bandera-ante-el-mundo-9802872.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Casandra Damirón: la mujer que hizo del folclore dominicano una bandera ante el mundo
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un perfil biográfico de un artista fallecido, sin un hecho noticioso concreto y verificable en el texto; además, el propio texto es confuso en su estructura y contiene fr')
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: beritajejaring.co.id
 Fuente no confiable, se salta: noticias247.hn
-Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: agencianova.com
-Fuente no confiable, se salta: reddenoticias.online
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: cuballama.com
 Fuente no confiable, se salta: laprensadecoahuila.com.mx
 Fuente no confiable, se salta: radiolv11.com.ar
@@ -88,31 +83,49 @@ Fuente no confiable, se salta: brujuladigital.net
 Fuente no confiable, se salta: trome.com
 Fuente no confiable, se salta: 2001online.com
 Fuente no confiable, se salta: es-us.vida-estilo.yahoo.com
+Fuente no confiable, se salta: imdb.com
 Fuente no confiable, se salta: lasestrellas.tv
 [Famosos] Infobae: texto leído 3834 letras -> https://www.infobae.com/peru/2026/12/06/valentino-critica-a-combate-nueva-generacion-y-pide-que-lo-llamen-a-el-gran-chef-famosos/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Valentino critica a ‘Combate Nueva Generación’ y pide que lo llamen a ‘El Gran Chef Famosos’
 Fuente no confiable, se salta: exitoina.perfil.com
 Fuente no confiable, se salta: tvazteca.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] Diario AS: texto leído 0 letras -> https://as.com/tikitakas/famosos/laura-matamoros-rota-por-las-secuelas-de-su-ultimo-retoque-estetico-lloro-al-mirarme-al-espejo-f202612-n/
-No se pudo leer el artículo; no se publica para no salir corta: Laura Matamoros, rota por las secuelas de su último retoque estético: “Lloro al mirarme al espejo”
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/cardenales-vs-aguilas/2026/12/06/869922/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Cardenales 5, Aguilas 9 Resultado Final (06/12/2026)
+Fuente no confiable, se salta: tn.com.ar
+[Famosos] El Espectador: texto leído 2970 letras -> https://www.elespectador.com/colombia/cali/petronio-alvarez-2026-programacion-artistas-y-fechas-de-la-edicion-especial-en-cali/
+No encaja en ninguna sección, se salta: Petronio Álvarez 2026: programación, artistas y fechas de la edición especial en Cali
+Fuente no confiable, se salta: diariodemexico.com
+Fuente no confiable, se salta: agenciapi.co
+Fuente no confiable, se salta: elhorizonte.mx
+[Famosos] MARCA: texto leído 1999 letras -> https://amp.marca.com/tiramillas/musica/2026/12/06/carlos-baute-carga-letras-explicitas-regueton-actual-ninas-me-gustaria-cantaran.html
+[Famosos] MARCA: texto leído 1999 letras -> https://www.marca.com/tiramillas/musica/2026/12/06/carlos-baute-carga-letras-explicitas-regueton-actual-ninas-me-gustaria-cantaran.html
+Revisión: corregida (corregí la atribución de la cita de "Tengo niñas" a El País, que es la fuente de la entrevista; eliminé "incr
+Fuente no confiable, se salta: caracol.com.co
+Fuente no confiable, se salta: minuto60.com
+[Famosos] Infobae: texto leído 5743 letras -> https://www.infobae.com/mexico/2026/12/07/la-mansion-vip-2-hotspanish-procedera-legalmente-contra-la-abogada-de-alejandra-gaxiola-por-acusaciones-de-retencion-ilegal/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La Mansión VIP 2: HotSpanish procederá legalmente contra la abogada de Alejandra Gaxiola por acusaciones de retención ilegal
 [Deportes] MLB.com: texto leído 1619 letras -> https://www.mlb.com/es/video/drew-davies-hits-a-double-in-the-2nd-inning
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero la versión que me pasaste no contiene una noticia que yo pueda redactar. El contenido es básicamente el menú de navegación de MLB.com y un pie de video de una sola línea: "Drew Davies ')
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es solo navegación de un sitio (menús, listas de equipos) más una frase de una jugada: "Drew Davies doubles to left field in the 2nd inning, putting himself in scoring position". No hay u')
 [Deportes] MLB.com: texto leído 1611 letras -> https://www.mlb.com/es/video/rashawn-pinder-hits-a-double-in-the-3rd
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Rashawn Pinder hits a double in the 3rd
 [Deportes] MLB.com: texto leído 1527 letras -> https://www.mlb.com/es/player/462137
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia: es la página de estadísticas y navegación de MLB.com dedicada al jugador Ryan Zimmerman, con menús de equipos, calendarios y enlaces, sin hechos sobre un suceso c')
-Fuente no confiable, se salta: momentodeportivord.com
-[Deportes] El Nacional — La voz de todos: texto leído 2449 letras -> https://elnacional.com.do/deportes/estrellas-anuncian-rotacion-semana-busca-clinchar_588126.html
-Revisión: corregida (corregí en el español que el jueves es el de descanso y el rival de De la Cruz es "los escarlatas" = Águilas;
-[Deportes] Acento: texto leído 3986 letras -> https://acento.com.do/deportes/republica-dominicana-y-puerto-rico-se-enfrentan-hoy-en-el-hiram-bithorn-hora-figuras-y-donde-ver-el-partido-9803013.html
-Revisión: corregida (quité "según informó Acento" del texto español e inglés para que la atribución sea precisa; corregí "de la ML
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ryan Zimmerman Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
+[Deportes] MLB.com: texto leído 4503 letras -> https://www.mlb.com/news/hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026
+Revisión: corregida (se corrigió "seis candidatos" a "seis de los ocho candidatos" no; se corrigió el número de títulos de Bochy c
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates
+Rechazada por la revisión: The case for each HOF Contemporary Era candidate -> cifras que no aparecen en las fuentes: 1989, 2012, 2014
+[Deportes] MLB.com: texto leído 4405 letras -> https://www.mlb.com/news/eddie-mathews-greatest-career-moments
+La IA la descartó (no es noticia, rumor, opinión o publicidad): 9 moments that cemented Mathews' place in baseball history
+[Precios y combustibles] Acento: texto leído 2009 letras -> https://acento.com.do/economia/the-banker-reconoce-a-banreservas-banco-del-ano-2026-9803264.html
+[Precios y combustibles] El Nuevo Diario: texto leído 2177 letras -> https://elnuevodiario.com.do/the-banker-reconoce-a-banreservas-como-banco-del-ano-de-la-republica-dominicana/
+[Precios y combustibles] Diario Libre: texto leído 2360 letras -> https://www.diariolibre.com/amp/economia/negocios/2026/12/06/reconocen-a-banreservas-como-el-banco-del-ano-de-rd/3741586
+No encaja en ninguna sección, se salta: The Banker reconoce a Banreservas como Banco del Año 2026 de RD
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/pais-3/haivanjoe-ng-cortinas-ingresado-en-un-centro-de-salud-por-neumonia/
+[Precios y combustibles] El Dia.com.do: texto leído 1093 letras -> https://eldia.com.do/haivanjoe-ng-cortinas-esta-hospitalizado-tras-presentar-un-cuadro-de-neumonia/
+[Precios y combustibles] El Nuevo Diario: texto leído 5743 letras -> https://elnuevodiario.com.do/economista-haivanjoe-ng-cortinas-esta-recluido-en-un-centro-de-salud/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Haivanjoe NG Cortiñas, ingresado en un centro de salud por neumonía
 [Precios y combustibles] AlMomento.net: texto leído 4416 letras -> https://almomento.net/roberto-rosario-descalifica-criticas-prm-a-marcha-del-pueblo/
 Cambiada de sección: Precios y combustibles -> República Dominicana: Roberto Rosario descalifica críticas PRM a Marcha del Pueblo
 Rechazada por la revisión: Roberto Rosario descalifica críticas PRM a Marcha del Pueblo -> cifras que no aparecen en las fuentes: 150000, 50000
-Fuente no confiable, se salta: ultimasnoticias.com.do
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
@@ -125,10 +138,9 @@ Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 [Videojuegos] Pokemon.com: texto leído 1864 letras -> https://community.pokemon.com/en-us/discussion/27187/i-want-to-try-something
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): I want to try something
-[Videojuegos] Nintendo: texto leído 822 letras -> https://www.nintendo.com/es-cl/store/products/my-servant-outfit-set-70050000082963-switch-2/
+[Videojuegos] Nintendo: texto leído 861 letras -> https://www.nintendo.com/es-co/store/products/my-servant-outfit-set-70050000082589-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): My Servant Outfit Set
-No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 1755 letras -> https://www.nintendo.com/es-mx/store/products/toro-2-recortes-dlc-70050000085673-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): TORO 2: RECORTES DLC
@@ -138,13 +150,11 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Solitaire Real
 [Videojuegos] Nintendo: texto leído 1160 letras -> https://www.nintendo.com/es-mx/store/products/fate-extra-arranged-bgm-pack-70050000082790-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Fate/EXTRA Arranged BGM Pack
-[Videojuegos] Nintendo: texto leído 361 letras -> https://www.nintendo.com/es-pe/store/products/magic-cats-pots-complete-edition-switch/dlc/
-No se pudo leer el artículo; no se publica para no salir corta: Magic Cats Pots Complete Edition
 Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 3.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 85 · ya cubiertas: 39 · no confiables: 36 · opinión: 1 · con texto leído: 35 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 16 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 17 · cambiadas de sección: 5 · largas: 7 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Dominicana y Puerto Rico se enfrentan este sábado en el Hiram Bithorn
-Para Instagram (tendencia 2): Familia busca a estudiante de Medicina de la UASD desaparecida hace cuatro días
-Para Instagram (tendencia 2): Familia de Francheska Peralta pide ayuda para localizarla tras desaparecer en Arroyo Hondo
+6 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 85 · ya cubiertas: 29 · no confiables: 41 · opinión: 1 · con texto leído: 46 · sin texto: 2 · medios juntados: 4 · con fuente oficial: 15 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 20 · cambiadas de sección: 4 · largas: 5 · ocultas (cortas): 1
+Para Instagram (tendencia 3): Doce arrestados y más de cuatro kilos de drogas ocupados en operativos en Boca Chica
+Para Instagram (tendencia 3): Romeo Santos comparte en Instagram a participantes de La Casa de Alofoke 3 cantando uno de sus éxitos
+Para Instagram (tendencia 2): Carlos Baute critica las letras explícitas del reguetón actual
