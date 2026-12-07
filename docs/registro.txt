@@ -1,96 +1,102 @@
-Corrida: 2026-12-07 12:48 PM (hora RD)
+Corrida: 2026-12-07 01:48 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6200')
+[República Dominicana] DIRECCION DE EPIDEMIOLOGIA: texto leído 185 letras -> https://viepi.epidemiologia.gob.do/dashboard
+No se pudo leer el artículo; no se publica para no salir corta: - DIRECCION DE EPIDEMIOLOGIA
 [República Dominicana] DGII: texto leído 877 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-declarar-un-mes-de-itbis-cuando-el-impuesto-ya-se-declar-y-pag-en-meses-posteriores/6b16c3843a9daeeaeaf28044
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[República Dominicana] DGII: texto leído 0 letras -> https://dgii.gov.do/servicios/Documents/RNC/TRA-RNC-Inscripcion-RNC-ISFLincorporadasLey122.pdf
-No se pudo leer el artículo; no se publica para no salir corta: Registro Nacional de Contribuyentes (RNC)
-[República Dominicana] De Último Minuto: texto leído 1892 letras -> https://deultimominuto.com/nacionales/cedeno-a-medina-los-reclamos/
-Revisión: corregida (quité "Ayer"... no aplica; corregí "Medida"→ no estaba en borrador; corregí atribución: la fuente dice que el
-[República Dominicana] De Último Minuto: texto leído 1971 letras -> https://deultimominuto.com/nacionales/alcalde-de-dajabon-rechaza/
-Revisión: corregida (el titular decía "a El Salvador para Haití", lo que no está en la fuente; se ajustó a "para combatir pandilla
-[República Dominicana] De Último Minuto: texto leído 1662 letras -> https://deultimominuto.com/nacionales/justicia/padre-de-melissa-medina-acude/
-[República Dominicana] N Digital: texto leído 6680 letras -> https://n.com.do/2026/12/07/el-chey-enfrenta-este-lunes-audiencia-de-coercion-por-muerte-de-melissa-medina/
-[República Dominicana] El Nuevo Diario: texto leído 1383 letras -> https://elnuevodiario.com.do/conducen-a-eliezer-salvador-al-tribunal-para-audiencia-de-coercion-por-muerte-de-melissa-medina/
-Revisión: corregida (eliminé "Según los reportes" y "Según N Digital" y las atribuciones redundantes en el texto en inglés; correg
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una consulta de un contribuyente en un foro de la DGII, no una noticia concreta. Por eso no se puede redactar una nota de Al Día RD a partir de él.')
+[República Dominicana] De Último Minuto: texto leído 1653 letras -> https://deultimominuto.com/nacionales/justicia/madre-de-pumarol-llora/
+Revisión: aprobada
+[República Dominicana] De Último Minuto: texto leído 2346 letras -> https://deultimominuto.com/nacionales/madre-de-ovanny-revela-hallazgos/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se cambió "mango" por "cabo" en el español del cuchillo para ajustarse a la fuente
+Revisión: corregida (se cambió "mango" por "cabo" en el español del cuchillo para ajustarse a la fuente; el resto coincide; se aju
+Video de YouTube agregado: MADRE DE MICHELLE QUEZADA ROMPE EL SILENCIO TRAS TRAGEDIA DOBLE EN LOS RIOS
+[República Dominicana] De Último Minuto: texto leído 2265 letras -> https://deultimominuto.com/economia/mango-hacia-europa/
+Revisión: corregida (el "Gobierno" del gancho cambiado a "Ministerio de Agricultura" para atribuir bien; se quitó "Estos son los d
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in India (.gov): texto leído 2447 letras -> https://in.usembassy.gov/u-s-ambassador-gor-highlights-security-cooperation-as-key-to-protecting-american-business-interests-in-india/
 Fuente oficial encontrada: U.S. Embassy & Consulates in India (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): U.S. Ambassador Gor Highlights Security Cooperation as Key to Protecting American Business Interests in India
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3021 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
-Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: cibercuba.com
-Fuente no confiable, se salta: noticentro.com.do
-[Dominicanos en EE.UU.] CDN: texto leído 4182 letras -> https://cdn.com.do/nacionales/republica-dominicana-tendria-ley-de-seguridad-privada-en-2026/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Legislador: el país tendría una ley de seguridad privada antes de finalizar el 2026
-Revisión: corregida (quité la referencia al "cóctel navideño" como dato no confirmado por la frase original? No: se conserva; camb
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 1252 letras -> https://eldia.com.do/sociedad-hispana-de-socorro-mutuo-celebra-asamblea-general-en-pensilvania-y-reconoce-gestion-de-esmelda-diaz/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "los miembros conocieron" y "la directiva saliente" sin cambios de hecho; 
 Rechazada por la revisión: Sociedad Hispana de Socorro Mutuo celebra asamblea general en Pensilvania y reconoce gestión de Esmelda Díaz -> cifras que no aparecen en las fuentes: 12000
 Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: asturiasmundial.com
-[Dominicanos en EE.UU.] Infobae: texto leído 6300 letras -> https://www.infobae.com/costa-rica/2026/12/07/dispositivos-medicos-la-apuesta-exportadora-de-costa-rica-y-republica-dominicana-ante-el-nuevo-orden-global/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Dispositivos médicos: La apuesta exportadora de Costa Rica y República Dominicana ante el nuevo orden global
-Revisión: corregida (eliminé "ha llevado a", "lo que conecta", "por encima de Panamá" se mantiene; quité "Changes/ha" fórmulas gen
 Fuente no confiable, se salta: primicias.net
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 2356 letras -> https://almomento.net/ny-detienen-dominicano-con-fentanilo-valorado-en-us3-mm/
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3229 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/07/detienen-a-dominicano-y-a-otros-tres-por-fentanilo-en-el-bronx/3742243
-Revisión: corregida (eliminé "Hansel Rodríguez... 47" en claves sin cambio; corregí atribución de "encabezaba el grupo" a la denun
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 3993 letras -> https://almomento.net/ny-resaltan-legado-politico-y-literario-de-juan-bosch/
+Revisión: corregida (se corrigió el "Instituto de Estudios Dominicano" a "Instituto de Estudios Dominicanos" en las menciones al C
+Fuente no confiable, se salta: noticentro.com.do
+Fuente no confiable, se salta: noticentro.com.do
+Fuente no confiable, se salta: noticentro.com.do
+Fuente no confiable, se salta: cibercuba.com
+[Dominicanos en EE.UU.] Hoy Digital: texto leído 1450 letras -> https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-06-12-2026-pegaste_1111092.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?
+Fuente no confiable, se salta: noticentro.com.do
+[Dominicanos en EE.UU.] CDN: texto leído 1338 letras -> https://cdn.com.do/nacionales/francheska-peralta-sigue-desaparecida-detienen-al-taxista/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Familiares siguen sin noticias de Francheska Peralta; taxista detenido
+Revisión: corregida (nombre de la joven corregido de "Peralta" a "Peral" según la fuente; eliminé la frase "crece la angustia", re
 [Internacionales] The White House (.gov): texto leído 1845 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Delivers Historic Investment in American Technological Dominance
+Rechazada por la revisión: President Trump Delivers Historic Investment in American Technological Dominance -> cifras que no aparecen en las fuentes: 365000
 [Internacionales] The White House (.gov): texto leído 3311 letras -> https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no contiene una noticia concreta con hechos verificables presentados de forma neutral: es un resumen de apariciones en programas dominicanos... perdón, estadounidenses de do')
 [Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): National Christmas Tree Lighting 2026
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es la portada/navegación de la página de la Casa Blanca con listados de videos y menús, no una noticia concreta. Solo aparecen títulos y fechas de videos (encendi')
 [Famosos] El Nacional — La voz de todos: texto leído 2996 letras -> https://elnacional.com.do/nacionales/farandula-politica-giro-reconocidos-net-activate-negro_588170.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto proporcionado es una nota de análisis o reportaje de opinión sobre el giro editorial de dos plataformas digitales, sin un hecho noticioso concreto y verificable que sir')
+Cambiada de sección: Famosos -> República Dominicana: De la farándula a la política: el giro de Reconocidos. Net y Actívate con El Negro
+Revisión: corregida (quité la atribución "según la información disponible" y "según el texto" y la reemplacé por atribución a El N
 Fuente no confiable, se salta: cuballama.com
-[Famosos] CDN: texto leído 2437 letras -> https://cdn.com.do/internacionales/rescatan-en-oklahoma-a-13-hermanos-maltratados-y-sin-supervision/
-Cambiada de sección: Famosos -> Internacionales: Rescatan a 13 hermanitos golpeados y viviendo de forma inhumana
-Revisión: corregida (se quitó "según medios locales" del primer párrafo porque la fuente lo atribuye a medios locales sin nombrarl
+[Famosos] Diario Libre: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Arnaldo González, pionero de la implantología dominicana, será distinguido en Brasil
+[Famosos] El Dia.com.do: texto leído 1771 letras -> https://eldia.com.do/karol-g-llora-de-emocion-al-escuchar-a-marco-antonio-solis-cantar-si-no-te-hubieras-ido/
+Revisión: corregida (se quitó la afirmación de que "las imágenes del momento" son de la gira; se atribuyó el hecho de la emoción y
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elpregonerord.com
-[Famosos] Hoy Digital: texto leído 2163 letras -> https://hoy.com.do/vivir/ramon-oviedo-artistas-importantes-republica-dominicana_1094507.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ramón Oviedo: quién fue y por qué es uno de los artistas más importantes de República Dominicana
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: azcentral.com
 Fuente no confiable, se salta: latinus.us
-Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elpregonerord.com
+[Famosos] El Dia.com.do: texto leído 2181 letras -> https://eldia.com.do/vakero-advierte-a-acroarte-y-premios-soberano-este-ano-no-me-pongan-un-huevo/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una publicación de Instagram de un artista sobre su propia obra y una queja personal, sin fuente oficial que la respalde. Aunque el hecho de que el artista hizo la publica')
 Fuente no confiable, se salta: robertocavada.com
-[Famosos] Listín Diario: texto leído 1307 letras -> https://listindiario.com/entretenimiento/tv/20261207/divertido-jochy-pospuso-participacion-nelfa-nunez-muerte-abuelo_932902.html
-Revisión: corregida (quité "la comunicadora" → "la presentadora" no aplica; cambié "figura conocida" por el dato de la fuente "pop
 [Famosos] El Nuevo Diario: texto leído 1273 letras -> https://elnuevodiario.com.do/iluminada-la-entrevista-celebra-tres-anos-en-cdn-canal-37/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Iluminada La Entrevista celebra tres años en CDN Canal 37
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: cuballama.com
-Fuente no confiable, se salta: hoy.com.py
-[Famosos] MILENIO: texto leído 2747 letras -> https://www.milenio.com/comunidad/que-autos-no-circulan-hoy-7-de-diciembre-2026-cdmx-edomex
-[Famosos] MARCA: texto leído 3178 letras -> https://www.marca.com/mx/actualidad/sociedad/2026/12/07/hoy-circula-lunes-7-diciembre-2026-autos-aplica-contingencia-ambiental-cdmx-edomex.html
-[Famosos] AS México: texto leído 4258 letras -> https://mexico.as.com/actualidad/hoy-no-circula-lunes-7-de-diciembre-del-2026-autos-que-no-circulan-en-cdmx-y-edomex-f202612-n/
-No encaja en ninguna sección, se salta: Hoy No Circula: ¿Qué autos NO circulan HOY lunes 7 de diciembre en CdMx y Edomex?
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851530?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Aguilas Cibaenas vs Estrellas Orientales
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-cardenales/2026/12/10/869933/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Cardenales, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/850332/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Obregon vs. Jalisco, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869929/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones vs. Bravos, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/vistazo-al-megacambio-de-miguel-cabrera-contado-por-los-involucrados
-Revisión: corregida (corregí las fechas y detalles que no coincidían con MLB.com y atribuí todo a esa fuente; quité la cifra de re
-[Deportes] MLB.com: texto leído 4819 letras -> https://www.mlb.com/es/news/cuantos-palillos-de-dientes-ha-masticado-dusty-baker
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cuántos palillos de dientes ha masticado Dusty Baker?
+Fuente no confiable, se salta: es-us.vida-estilo.yahoo.com
+[Famosos] Telemundo: texto leído 3671 letras -> https://www.telemundo.com/noticias/noticias-telemundo/video/las-noticias-de-la-manana-lunes-7-de-diciembre-de-2026-tmvo13251944
+[Famosos] Univision: texto leído 7000 letras -> https://www.univision.com/shows/la-voz-de-la-manana/lo-mejor-de-n-univision-de-la-manana-lunes-07-de-diciembre-2026-video
+[Famosos] Infobae: texto leído 4300 letras -> https://www.infobae.com/colombia/2026/12/07/dorado-manana-resultados-de-hoy-lunes-7-de-diciembre-ganadores-del-ultimo-sorteo/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsto no es una noticia concreta: las tres versiones son una portada de noticias de televisión con titulares sueltos, una transcripción automática de un noticiero y un resultado de loter')
+[Deportes] MLB.com: texto leído 296 letras -> https://www.mlb.com/es/video/bruce-bochy-reflects-on-his-career-after-hof-election
+No se pudo leer el artículo; no se publica para no salir corta: Bruce Bochy reflects on his career after HOF election
+[Deportes] MLB.com: texto leído 2938 letras -> https://www.mlb.com/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai
+Rechazada por la revisión: MLB’s first live event heads to India in MLBx: Mumbai all-access show -> cifras que no aparecen en las fuentes: 1500
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates
+Rechazada por la revisión: The case for each HOF Contemporary Era candidate -> cifras que no aparecen en las fuentes: 1989, 2012, 2014
+[Deportes] NBA.com: texto leído 3640 letras -> https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist
+Revisión: corregida (se eliminó "miembro del Salón de la Fama" → "Naismith Basketball Hall of Famer" está bien traducido como "mie
+[Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/0022601205?watchLive
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Phoenix Suns vs Houston Rockets Dec 6, 2026 Game Summary
+[Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/lal-vs-okc-0022601210/blueprint
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene una noticia. Es una página de navegación de NBA.com (menús, listas de equipos, tiendas, enlaces de boletos y fantasy) con el titular "Los Angeles La')
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/nba-hoy-7-diciembre-2026/
+No se pudo leer el artículo; no se publica para no salir corta: NBA hoy: Towns hace historia y supera marca de Jokić
+Fuente no confiable, se salta: informador.mx
+Fuente no confiable, se salta: telemetro.com
+Fuente no confiable, se salta: ciudadoriental.com
+Fuente no confiable, se salta: agencianova.com
+Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] N Digital: texto leído 3972 letras -> https://n.com.do/2026/12/07/alimentos-precios-republica-dominicana-insumos-importados-2027/
-Revisión: corregida (eliminé "Según el análisis citado por N Digital" y atribuí directamente; quité frases de relleno y ajusté el 
+[Precios y combustibles] El Dia.com.do: texto leído 4210 letras -> https://eldia.com.do/industria-cementera-advierte-sobre-presion-de-los-combustibles-y-costos-de-produccion-en-proximo-ano/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Industria cementera advierte sobre presión de los combustibles y costos de producción en próximo año
+Revisión: corregida (se cambió "Puede afectar" en GANCHO/IMPORTA sin cambios; se corrigió "Pérez noted" a "Pérez indicó" no aplica
+Fuente no confiable, se salta: surtidoreslatam.com
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle
@@ -112,6 +118,6 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Solitaire Real
 Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 81 · ya cubiertas: 19 · no confiables: 22 · opinión: 0 · con texto leído: 33 · sin texto: 5 · medios juntados: 3 · con fuente oficial: 12 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 2 · descartadas por la IA: 15 · cambiadas de sección: 3 · largas: 10 · ocultas (cortas): 5
-Para Instagram (tendencia 3): Audiencia de coerción contra El Chey por muerte de Melissa Medina se realiza este lunes
+13 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 98 · ya cubiertas: 26 · no confiables: 27 · opinión: 0 · con texto leído: 32 · sin texto: 4 · medios juntados: 0 · con fuente oficial: 12 · aprobadas por la revisión: 1 · corregidas por la revisión: 8 · rechazadas por la revisión: 4 · con video: 1 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 11 · cambiadas de sección: 3 · largas: 9 · ocultas (cortas): 4
+Para Instagram (tendencia 3): Familia de joven desaparecida sigue sin noticias; taxista está detenido
