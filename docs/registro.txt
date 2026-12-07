@@ -1,94 +1,101 @@
-Corrida: 2026-12-07 07:48 AM (hora RD)
+Corrida: 2026-12-07 08:48 AM (hora RD)
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3011 letras -> https://presidencia.gob.do/noticias/caasd-interviene-cinco-canadas-del-gran-santo-domingo-en-jornada-de-saneamiento-que
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Revisión: corregida (se cambió la atribución de "la institución informó" a "según la Presidencia de la República Dominicana", se c
 [República Dominicana] DGII: texto leído 1133 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/descargar-certificado-raz-no-esta-disponible-paso-8/6b1575af3a9daeeaead832df
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido no es una noticia periodística. Es un mensaje técnico de consulta sobre un problema en el proceso de certificación de emisores electrónicos de la DGII (un certificado ')
-[República Dominicana] De Último Minuto: texto leído 2777 letras -> https://deultimominuto.com/nacionales/ferreteria-debera-pagar-rd50/
-Revisión: corregida (eliminé "destacó" → "describió" no; cambié "Juzgado... Distrito Nacional" a "Juzgado de Primera Instancia del
-[República Dominicana] De Último Minuto: texto leído 1765 letras -> https://deultimominuto.com/nacionales/cortinas-permanece-hospitalizado/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Descargar certificado raíz - No esta disponible PASO 8
+[República Dominicana] De Último Minuto: texto leído 2117 letras -> https://deultimominuto.com/nacionales/camila-buscan-a-menor/
+Revisión: corregida (se eliminó "Camila fue reportada... en el sector La Torre" duplicado sin cambio de hecho; se quitó la frase "
+[República Dominicana] De Último Minuto: texto leído 5297 letras -> https://deultimominuto.com/entretenimiento/la-policia-katy-perry-16/
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/pais-3/haivanjoe-ng-cortinas-ingresado-en-un-centro-de-salud-por-neumonia/
-[República Dominicana] N Digital: texto leído 981 letras -> https://n.com.do/2026/12/06/haivanjoe-ng-cortinas-ingresado-neumonia-santo-domingo/
-Revisión: corregida (el titular y el gancho decían "por neumonía" como causa principal; las fuentes dicen faringoamigdalitis bacte
-[República Dominicana] De Último Minuto: texto leído 2398 letras -> https://deultimominuto.com/nacionales/galvan-apresan-a-dos-hombres/
-[República Dominicana] El Nuevo Diario: texto leído 1644 letras -> https://elnuevodiario.com.do/apresan-a-dos-hombres-por-doble-homicidio-en-galvan-vinculan-al-caso-pistola-ocupada/
-[República Dominicana] N Digital: texto leído 1396 letras -> https://n.com.do/2026/12/06/policia-arresta-dos-hombres-doble-homicidio-galvan-bahoruco/
-Revisión: corregida (se cambió "Arrestan" a "Apresan" en el título para coincidir con las fuentes; se atribuyó a la Policía la afi
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3298 letras -> https://online-auction.state.gov/
+[República Dominicana] EL PAÍS: texto leído 5206 letras -> https://elpais.com/gente/2026-12-07/la-policia-cierra-la-investigacion-por-la-presunta-agresion-sexual-de-katy-perry-a-ruby-rose.html
+[República Dominicana] La Vanguardia: texto leído 2921 letras -> https://www.lavanguardia.com/gente/20261207/11702725/policia-australiana-cierra-investigacion-presunta-agresion-sexual-katy-perry-acusaciones-ruby-rose.html
+Cambiada de sección: República Dominicana -> Famosos: La policía cierra la investigación por la presunta agresión sexual de Katy Perry a Ruby Rose
+Revisión: corregida (eliminé la frase de la policía sobre "un caso histórico" no presente... en realidad corregí: quité la atribuc
+[República Dominicana] De Último Minuto: texto leído 1731 letras -> https://deultimominuto.com/nacionales/fulvio-lora-perez-exsenador/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Fallece Fulvio Andrés Lora Pérez, exsenador y exsíndico de San Francisco de Macorís
+[República Dominicana] De Último Minuto: texto leído 4772 letras -> https://deultimominuto.com/internacionales/reconstruccion-de-gaza/
+[República Dominicana] El Nuevo Diario: texto leído 2602 letras -> https://elnuevodiario.com.do/comite-tecnocrata-de-gaza-espera-que-soplen-vientos-de-cambio-con-nuevo-gobierno-israeli/
+Cambiada de sección: República Dominicana -> Internacionales: Comité de Gaza espera iniciar reconstrucción con nuevo Gobierno israelí
+Revisión: corregida (eliminé "y que soplen vientos de cambio" no, sino: quité "Comité de Gaza"→ "Comité Nacional" sin cambios; pri
+[República Dominicana] De Último Minuto: texto leído 2068 letras -> https://deultimominuto.com/nacionales/parque-batey-chirino/
+Revisión: corregida (se quitó "según las informaciones ofrecidas"/"según lo informado" donde la fuente no lo atribuye; se corrigió
+[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 3455 letras -> https://centralnoticias.gob.do/representante-del-sector-empresarial-del-cibao-destaca-importancia-de-la-formacion-tecnica/
+[Dominicanos en EE.UU.] Listín Diario: texto leído 3773 letras -> https://listindiario.com/economia/empleo/20261206/representante-sector-empresarial-cibao-destaca-importancia-formacion-tecnica_932794.html
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2811 letras -> https://elnuevodiario.com.do/representante-del-sector-empresarial-del-cibao-destaca-importancia-de-la-formacion-tecnica/
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: Listín Diario
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Representante del sector empresarial del Cibao destaca importancia de la formación técnica
+Revisión: corregida (quité "Lo dijo durante" → mantuve; ajusté atribución de "Grupo M" sin cambios de datos; corregí "Infotep"→"IN
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3420 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLo que recibí es la página de inicio de un sitio de subastas del Departamento de Estado de EE.UU. (una lista de subastas activas y próximas por ciudad, con fechas de cierre y apertura),')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto corresponde a la página de inicio de un sitio de subastas del Departamento de Estado de EE.UU., que muestra listados de subastas activas y próximas por ciudad y fechas de cie')
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 5270 letras -> https://elnuevodiario.com.do/presentan-en-ny-documental-de-el-nuevo-diario-films-sobre-la-trayectoria-de-adriano-espaillat/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto disponible es una nota sobre un evento promocional de El Nuevo Diario Films, un documental producido por el mismo medio, con declaraciones de su director y de un excongresista.')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es un contenido promocional de El Nuevo Diario sobre un documental producido por el mismo medio, en un acto que funciona como homenaje. No es una noticia informativa con he')
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: asturiasmundial.com
 Es opinión o editorial, se salta: Un amigo en el Capitolio
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: comunidad.fan
 Fuente no confiable, se salta: asturiasmundial.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1499 letras -> https://elnuevodiario.com.do/hieren-dos-personas-a-tiros-en-alto-manhattan-presuntamente-victimas-son-dominicanos/
+Revisión: corregida (se atribuyó a El Nuevo Diario la cifra de 18 baleados y la muerte; se quitó la atribución a la policía de "de
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: labazuca.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: espaciodeprensa.com
 Fuente no confiable, se salta: cibercuba.com
 [Internacionales] The White House (.gov): texto leído 3311 letras -> https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia concreta: es una compilación de declaraciones y de un comunicado de la Casa Blanca sobre entrevistas dominicales, con tono de defensa de la administración. ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de entrada es la publicación de la propia Casa Blanca (The White House .gov) que resume apariciones en programas de entrevistas del domingo. Es material de comunicación oficial')
 [Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): National Christmas Tree Lighting 2026
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo preparar esta noticia a partir de la versión que me pasaste. El texto corresponde a la página de navegación de la Casa Blanca (menús, enlaces y listas de videos), y no contiene hec')
 [Internacionales] The White House (.gov): texto leído 3541 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-library-tour-dec-4-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada/navegación de un sitio (The White House) con el título de un video, sin un texto de noticia concreto que describa qué pasó. Solo se ve el nombre de un video ("')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es la portada/navegación de la página de videos de la Casa Blanca, con un único titular de un video ("President Trump Participates in a Library Tour, Dec. 4, 2026") y una l')
+[Famosos] Hoy Digital: texto leído 2163 letras -> https://hoy.com.do/vivir/ramon-oviedo-artistas-importantes-republica-dominicana_1094507.html
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un perfil biográfico y de homenaje publicado por Hoy Digital, sin una noticia concreta que informe de un hecho nuevo y verificable. Además, el texto contiene fragmentos q')
 [Famosos] El Nacional — La voz de todos: texto leído 3412 letras -> https://elnacional.com.do/economia/ves-festival-presidente-miles-empleos-negocios-movimiento_588084.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Lo que no ves del Festival Presidente: miles de empleos y negocios en movimiento
-[Famosos] Diario Libre: texto leído 3904 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/06/donacion-de-vehiculos-blindados-a-el-salvador-para-haiti/3741457
-[Famosos] AlMomento.net: texto leído 3467 letras -> https://almomento.net/rd-donara-cinco-vehiculos-blindados-a-el-salvador/
-[Famosos] Hoy Digital: texto leído 4893 letras -> https://hoy.com.do/el-pais/republica-dominicana-donara-vehiculos-blindados-despliegue-militar-haiti_1111019.html
-Cambiada de sección: Famosos -> Internacionales: RD donará cinco vehículos blindados a El Salvador para la misión militar en Haití
-Revisión: corregida (eliminé "Gobierno dominicano"/"aprobó" sin cambio de fondo, pero principalmente: atribuí la aprobación de la 
-Fuente no confiable, se salta: cuballama.com
-[Famosos] Hoy Digital: texto leído 2163 letras -> https://hoy.com.do/vivir/ramon-oviedo-artistas-importantes-republica-dominicana_1094507.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ramón Oviedo: quién fue y por qué es uno de los artistas más importantes de República Dominicana
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: beritajejaring.co.id
 Fuente no confiable, se salta: noticias247.hn
 Fuente no confiable, se salta: latinus.us
+Fuente no confiable, se salta: revistamercado.do
+[Famosos] Listín Diario: texto leído 1390 letras -> https://listindiario.com/entretenimiento/farandula/20261129/dominicanos-reciben-melissa-nunez-virreina-universal_931986.html
+Revisión: corregida (la fuente dice "primera finalista" y el borrador repite "primera finalista"; el título y el texto en inglés s
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: agencianova.com
-Fuente no confiable, se salta: reddenoticias.online
-Fuente no confiable, se salta: agencianova.com
-[Famosos] Billboard: texto leído 3009 letras -> https://www.billboard.com/espanol/noticias/bobby-pulido-gana-latin-grammy-tras-victoria-elecciones-eeuu-1236380708/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Congresista electo Bobby Pulido gana nuevo Latin Grammy
-[Famosos] Billboard: texto leído 5285 letras -> https://www.billboard.com/espanol/musica/daddy-yankee-persona-del-ano-2026-gala-1236379634/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Es la primera vez... según dijo Manuel Abud" y lo atribuí correctamente; Ya
-Revisión: corregida (quité "Es la primera vez... según dijo Manuel Abud" y lo atribuí correctamente; Yankee no es "homenajeado" co
 [Famosos] Univision: texto leído 1946 letras -> https://www.univision.com/horoscopos/leo-horoscopo-del-lunes-7-de-diciembre-de-2026
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no corresponde a una noticia concreta. Es un horóscopo de entretenimiento con predicciones generales, sin hechos verificables, fuente oficial ni suceso específico, por lo ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un horóscopo generado con inteligencia artificial, no una noticia concreta sobre hechos verificables, por lo que no puedo redactar una noticia a partir de ella.')
+[Famosos] Univision: texto leído 2034 letras -> https://www.univision.com/horoscopos/geminis-horoscopo-del-lunes-7-de-diciembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Géminis, horóscopo del lunes 7 de diciembre de 2026: escucha tu voz sin juzgarte
+[Famosos] Univision: texto leído 1864 letras -> https://www.univision.com/horoscopos/piscis-horoscopo-del-lunes-7-de-diciembre-de-2026
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] Lecturas: texto leído 0 letras -> https://www.lecturas.com/horoscopo/horoscopo-hoy-lunes-7-diciembre-consulta-prediccion-horoscopo-diario-tu-signo_202452
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Piscis, horóscopo del lunes 7 de diciembre de 2026: no intentes resolverlo todo hoy
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851498?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Leones del Escogido vs Gigantes del Cibao
 [Deportes] MLB.com: texto leído 1619 letras -> https://www.mlb.com/es/video/drew-davies-hits-a-double-in-the-2nd-inning
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Drew Davies hits a double in the 2nd inning
 [Deportes] MLB.com: texto leído 1611 letras -> https://www.mlb.com/es/video/rashawn-pinder-hits-a-double-in-the-3rd
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Rashawn Pinder hits a double in the 3rd
-[Deportes] MLB.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Ryan Zimmerman Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates
 Rechazada por la revisión: The case for each HOF Contemporary Era candidate -> cifras que no aparecen en las fuentes: 1989, 2012, 2014
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/06/26 04:15 PM
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/starting-5-december-6-2026
-Revisión: corregida (eliminé la cifra no confirmada "96-88?" de CLAVES; corregí "2-0" de Memphis, que no aparece en las fuentes; q
-[Precios y combustibles] AlMomento.net: texto leído 4416 letras -> https://almomento.net/roberto-rosario-descalifica-criticas-prm-a-marcha-del-pueblo/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Roberto Rosario descalifica críticas PRM a Marcha del Pueblo
-Rechazada por la revisión: Roberto Rosario descalifica críticas PRM a Marcha del Pueblo -> cifras que no aparecen en las fuentes: 150000, 50000
-Fuente no confiable, se salta: agencianova.com
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_15PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión 1 no contiene texto periodístico: es un PDF en crudo (un informe de lesiones de la NBA) con datos binarios, metadatos y flujos comprimidos que no se pueden leer. No hay hechos, nombres, c')
 Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: ciudadoriental.com
+Fuente no confiable, se salta: agencianova.com
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
-[Videojuegos] Pokemon.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: An Excerpt from my Pokemon fanfic, Detective of Justice
 [Videojuegos] Pokemon.com: texto leído 1864 letras -> https://community.pokemon.com/en-us/discussion/27187/i-want-to-try-something
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): I want to try something
@@ -101,6 +108,6 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Solitaire Real
 Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-8 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 83 · ya cubiertas: 20 · no confiables: 25 · opinión: 1 · con texto leído: 30 · sin texto: 3 · medios juntados: 6 · con fuente oficial: 9 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 11 · cambiadas de sección: 2 · largas: 6 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Apresan a dos hombres por doble homicidio en Galván, Bahoruco
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 5 · ya vistas: 80 · ya cubiertas: 21 · no confiables: 22 · opinión: 1 · con texto leído: 34 · sin texto: 2 · medios juntados: 4 · con fuente oficial: 11 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 2 · error IA: 8 · descartadas por la IA: 12 · cambiadas de sección: 3 · largas: 8 · ocultas (cortas): 1
+Para Instagram (tendencia 3): Haivanjoe NG Cortiñas permanece hospitalizado con faringoamigdalitis y neumonía en Santo Domingo
