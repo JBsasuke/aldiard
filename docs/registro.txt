@@ -1,101 +1,85 @@
-Corrida: 2026-12-07 01:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6200')
-[República Dominicana] DIRECCION DE EPIDEMIOLOGIA: texto leído 185 letras -> https://viepi.epidemiologia.gob.do/dashboard
-No se pudo leer el artículo; no se publica para no salir corta: - DIRECCION DE EPIDEMIOLOGIA
+Corrida: 2026-12-07 02:48 PM (hora RD)
+Noticia con datos propios: Dólar hoy en RD: dónde te pagan más y dónde compras más barato
 [República Dominicana] DGII: texto leído 877 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-declarar-un-mes-de-itbis-cuando-el-impuesto-ya-se-declar-y-pag-en-meses-posteriores/6b16c3843a9daeeaeaf28044
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una consulta de un contribuyente en un foro de la DGII, no una noticia concreta. Por eso no se puede redactar una nota de Al Día RD a partir de él.')
-[República Dominicana] De Último Minuto: texto leído 1653 letras -> https://deultimominuto.com/nacionales/justicia/madre-de-pumarol-llora/
-Revisión: aprobada
-[República Dominicana] De Último Minuto: texto leído 2346 letras -> https://deultimominuto.com/nacionales/madre-de-ovanny-revela-hallazgos/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se cambió "mango" por "cabo" en el español del cuchillo para ajustarse a la fuente
-Revisión: corregida (se cambió "mango" por "cabo" en el español del cuchillo para ajustarse a la fuente; el resto coincide; se aju
-Video de YouTube agregado: MADRE DE MICHELLE QUEZADA ROMPE EL SILENCIO TRAS TRAGEDIA DOBLE EN LOS RIOS
-[República Dominicana] De Último Minuto: texto leído 2265 letras -> https://deultimominuto.com/economia/mango-hacia-europa/
-Revisión: corregida (el "Gobierno" del gancho cambiado a "Ministerio de Agricultura" para atribuir bien; se quitó "Estos son los d
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo declarar un mes de ITBIS cuando el impuesto ya se declaró y pagó en meses posteriores?
+[República Dominicana] De Último Minuto: texto leído 1608 letras -> https://deultimominuto.com/nacionales/justicia/recesan-hasta-el-miercoles/
+Revisión: corregida (se cambió "Recesan hasta el miércoles juicio" a "Recesan hasta el miércoles el juicio" en el título, se ajust
+[República Dominicana] De Último Minuto: texto leído 5534 letras -> https://deultimominuto.com/economia/exportaciones-dominicanas-5/
+Rechazada por la revisión: Exportaciones dominicanas de bienes alcanzan US$13,304.1 millones entre enero y octubre -> cifras que no aparecen en las fuentes: 133
+[República Dominicana] De Último Minuto: texto leído 1780 letras -> https://deultimominuto.com/nacionales/entre-luces-villancicos/
+Revisión: corregida (eliminé "Según la información publicada" en ambos idiomas, que atribuía de forma vaga sin fuente clara, y aju
+[República Dominicana] De Último Minuto: texto leído 1595 letras -> https://deultimominuto.com/nacionales/uasd-desmiente-interrupcion/
+Revisión: corregida (cambié "Dirección General" a "dirección general" en minúscula según estilo; "no se registró" ajustado a la ci
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in India (.gov): texto leído 2447 letras -> https://in.usembassy.gov/u-s-ambassador-gor-highlights-security-cooperation-as-key-to-protecting-american-business-interests-in-india/
 Fuente oficial encontrada: U.S. Embassy & Consulates in India (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): U.S. Ambassador Gor Highlights Security Cooperation as Key to Protecting American Business Interests in India
+[Dominicanos en EE.UU.] U.S. Embassy & Consulates in Saudi Arabia (.gov): texto leído 3090 letras -> https://sa.usembassy.gov/susischolars/
+[Dominicanos en EE.UU.] U.S. Embassy in Kuwait (.gov): texto leído 2336 letras -> https://kw.usembassy.gov/study-of-the-u-s-institutes-for-scholars-susi/
+[Dominicanos en EE.UU.] U.S. Embassy in Armenia (.gov): texto leído 2912 letras -> https://am.usembassy.gov/2027-susi-scholars/
+Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov), U.S. Embassy in Kuwait (.gov), U.S. Embassy in Armenia (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Study of the U.S. Institutes (SUSI) for Scholars
+Revisión: corregida (se ajustó "Embajadas de EE.UU." a "Embajadas de Estados Unidos" en el título en español para mayor naturalida
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3021 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no corresponde a una noticia concreta. Es la página de inicio de subastas en línea del Departamento de Estado de EE.UU., con un listado de ciudades y fechas de cierre y apert')
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 1252 letras -> https://eldia.com.do/sociedad-hispana-de-socorro-mutuo-celebra-asamblea-general-en-pensilvania-y-reconoce-gestion-de-esmelda-diaz/
 Rechazada por la revisión: Sociedad Hispana de Socorro Mutuo celebra asamblea general en Pensilvania y reconoce gestión de Esmelda Díaz -> cifras que no aparecen en las fuentes: 12000
-Fuente no confiable, se salta: noticentro.com.do
+[Dominicanos en EE.UU.] Diario Libre: texto leído 2451 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/07/pasaporte-electronico-dominicano-disponible-en-miami/3742507
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2931 letras -> https://elnuevodiario.com.do/tony-dandrades-recibe-primer-pasaporte-electronico-emitida-en-el-consulado-general-de-rd-en-miami/
+[Dominicanos en EE.UU.] CDN: texto leído 3466 letras -> https://cdn.com.do/nacionales/dominicanos-del-sur-de-florida-ya-tramitan-pasaporte-electronico/
+Revisión: corregida (quité la atribución "según sus palabras... la institución prevé" que sí estaba en fuente pero con redacción m
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: primicias.net
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 3993 letras -> https://almomento.net/ny-resaltan-legado-politico-y-literario-de-juan-bosch/
-Revisión: corregida (se corrigió el "Instituto de Estudios Dominicano" a "Instituto de Estudios Dominicanos" en las menciones al C
-Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: noticentro.com.do
+Fuente no confiable, se salta: expressnews.com
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: cibercuba.com
 [Dominicanos en EE.UU.] Hoy Digital: texto leído 1450 letras -> https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-06-12-2026-pegaste_1111092.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?
-Fuente no confiable, se salta: noticentro.com.do
-[Dominicanos en EE.UU.] CDN: texto leído 1338 letras -> https://cdn.com.do/nacionales/francheska-peralta-sigue-desaparecida-detienen-al-taxista/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Familiares siguen sin noticias de Francheska Peralta; taxista detenido
-Revisión: corregida (nombre de la joven corregido de "Peralta" a "Peral" según la fuente; eliminé la frase "crece la angustia", re
 [Internacionales] The White House (.gov): texto leído 1845 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/
 Fuente oficial encontrada: The White House (.gov) 
 Rechazada por la revisión: President Trump Delivers Historic Investment in American Technological Dominance -> cifras que no aparecen en las fuentes: 365000
 [Internacionales] The White House (.gov): texto leído 3311 letras -> https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no contiene una noticia concreta con hechos verificables presentados de forma neutral: es un resumen de apariciones en programas dominicanos... perdón, estadounidenses de do')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo es una noticia sino un comunicado de la Casa Blanca que resume apariciones de funcionarios en programas dominicales. Contiene declaraciones políticas y valoraciones propias del gobie')
 [Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es la portada/navegación de la página de la Casa Blanca con listados de videos y menús, no una noticia concreta. Solo aparecen títulos y fechas de videos (encendi')
-[Famosos] El Nacional — La voz de todos: texto leído 2996 letras -> https://elnacional.com.do/nacionales/farandula-politica-giro-reconocidos-net-activate-negro_588170.html
-Cambiada de sección: Famosos -> República Dominicana: De la farándula a la política: el giro de Reconocidos. Net y Actívate con El Negro
-Revisión: corregida (quité la atribución "según la información disponible" y "según el texto" y la reemplacé por atribución a El N
-Fuente no confiable, se salta: cuballama.com
-[Famosos] Diario Libre: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Arnaldo González, pionero de la implantología dominicana, será distinguido en Brasil
-[Famosos] El Dia.com.do: texto leído 1771 letras -> https://eldia.com.do/karol-g-llora-de-emocion-al-escuchar-a-marco-antonio-solis-cantar-si-no-te-hubieras-ido/
-Revisión: corregida (se quitó la afirmación de que "las imágenes del momento" son de la gira; se atribuyó el hecho de la emoción y
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir de la versión que me pasaste. El texto corresponde a una página de navegación de whitehouse.gov (menús, enlaces y videos) y no contiene ningún h')
+[Famosos] El Nacional — La voz de todos: texto leído 1394 letras -> https://elnacional.com.do/fama-y-vida/farandula/prefieren-persona-sea-presidente-lapiz-consciente-cuestiona-estandares-politicos_578167.html
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Famosos] Diario Libre: texto leído 4860 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/07/clases-en-republica-dominicana-vuelven-a-la-normalidad/3742454
+Cambiada de sección: Famosos -> República Dominicana: ADP dispone retorno a clases, pero algunas seccionales mantienen protestas y horarios reducidos
+Revisión: corregida (se eliminó la afirmación de que la medida "no se cumple igual en todo el país" sin fuente directa de que sea 
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: oncenoticias.hn
+Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: azcentral.com
 Fuente no confiable, se salta: latinus.us
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elpregonerord.com
 [Famosos] El Dia.com.do: texto leído 2181 letras -> https://eldia.com.do/vakero-advierte-a-acroarte-y-premios-soberano-este-ano-no-me-pongan-un-huevo/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una publicación de Instagram de un artista sobre su propia obra y una queja personal, sin fuente oficial que la respalde. Aunque el hecho de que el artista hizo la publica')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una publicación de redes sociales del artista, sin fuente oficial que la respalde, y se trata en gran parte de un mensaje personal y de humor sobre premios. Según tus re')
 Fuente no confiable, se salta: robertocavada.com
-[Famosos] El Nuevo Diario: texto leído 1273 letras -> https://elnuevodiario.com.do/iluminada-la-entrevista-celebra-tres-anos-en-cdn-canal-37/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Iluminada La Entrevista celebra tres años en CDN Canal 37
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: es-us.vida-estilo.yahoo.com
-[Famosos] Telemundo: texto leído 3671 letras -> https://www.telemundo.com/noticias/noticias-telemundo/video/las-noticias-de-la-manana-lunes-7-de-diciembre-de-2026-tmvo13251944
-[Famosos] Univision: texto leído 7000 letras -> https://www.univision.com/shows/la-voz-de-la-manana/lo-mejor-de-n-univision-de-la-manana-lunes-07-de-diciembre-2026-video
-[Famosos] Infobae: texto leído 4300 letras -> https://www.infobae.com/colombia/2026/12/07/dorado-manana-resultados-de-hoy-lunes-7-de-diciembre-ganadores-del-ultimo-sorteo/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsto no es una noticia concreta: las tres versiones son una portada de noticias de televisión con titulares sueltos, una transcripción automática de un noticiero y un resultado de loter')
-[Deportes] MLB.com: texto leído 296 letras -> https://www.mlb.com/es/video/bruce-bochy-reflects-on-his-career-after-hof-election
-No se pudo leer el artículo; no se publica para no salir corta: Bruce Bochy reflects on his career after HOF election
-[Deportes] MLB.com: texto leído 2938 letras -> https://www.mlb.com/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai
-Rechazada por la revisión: MLB’s first live event heads to India in MLBx: Mumbai all-access show -> cifras que no aparecen en las fuentes: 1500
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates
-Rechazada por la revisión: The case for each HOF Contemporary Era candidate -> cifras que no aparecen en las fuentes: 1989, 2012, 2014
-[Deportes] NBA.com: texto leído 3640 letras -> https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist
-Revisión: corregida (se eliminó "miembro del Salón de la Fama" → "Naismith Basketball Hall of Famer" está bien traducido como "mie
-[Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/0022601205?watchLive
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Phoenix Suns vs Houston Rockets Dec 6, 2026 Game Summary
-[Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/lal-vs-okc-0022601210/blueprint
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene una noticia. Es una página de navegación de NBA.com (menús, listas de equipos, tiendas, enlaces de boletos y fantasy) con el titular "Los Angeles La')
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/nba-hoy-7-diciembre-2026/
-No se pudo leer el artículo; no se publica para no salir corta: NBA hoy: Towns hace historia y supera marca de Jokić
+[Famosos] MARCA: texto leído 2070 letras -> https://amp.marca.com/tiramillas/musica/2026/12/07/trump-indulta-anuel-aa-reguetonero-pidio-voto-pleno-mitin-todos-mis-puertorriquenos-votemos-trump.html
+Revisión: corregida (corregí el dato del año de la condena: las fuentes dicen junio de 2017, no 2017 sin precisar; cambié "Trump" 
+[Famosos] El Tiempo: texto leído 4967 letras -> https://www.eltiempo.com/amp/cultura/entretenimiento/que-tiene-que-ver-plan-b-con-malas-ideas-la-nueva-cancion-de-ozuna-y-de-la-rose-3607573
+Revisión: corregida (Quité la mención "según informó El Tiempo" del cuerpo en ambos idiomas porque las fuentes no atribuyen el tem
+[Deportes] Lidom: texto leído 2471 letras -> https://lidom.com/leones-del-escogido/matt-foster-y-art-warren-lanzaran-con-los-leones-102694.html
+Revisión: corregida (eliminé "Sobre Warren" sin cambio de hecho; corregí "Mayores"→ mantuve; cambié "Ambos" en inglés; ajusté "cue
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851446?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Toros del Este vs Tigres del Licey
+[Deportes] Lidom: texto leído 2357 letras -> https://lidom.com/toros-del-este/toros-incorporan-dos-jugadores-con-experiencia-de-grandes-ligas-102700.html
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se ajustó "Juntan"→ sin cambio de hechos; se corrigió "El conjunto" a "El equipo" 
+Revisión: corregida (se ajustó "Juntan"→ sin cambio de hechos; se corrigió "El conjunto" a "El equipo" para mayor naturalidad y se
 Fuente no confiable, se salta: informador.mx
 Fuente no confiable, se salta: telemetro.com
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] El Dia.com.do: texto leído 4210 letras -> https://eldia.com.do/industria-cementera-advierte-sobre-presion-de-los-combustibles-y-costos-de-produccion-en-proximo-ano/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Industria cementera advierte sobre presión de los combustibles y costos de producción en próximo año
-Revisión: corregida (se cambió "Puede afectar" en GANCHO/IMPORTA sin cambios; se corrigió "Pérez noted" a "Pérez indicó" no aplica
 Fuente no confiable, se salta: surtidoreslatam.com
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
@@ -109,15 +93,16 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games
 [Videojuegos] Pokemon.com: texto leído 1864 letras -> https://community.pokemon.com/en-us/discussion/27187/i-want-to-try-something
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): I want to try something
+No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 2712 letras -> https://www.nintendo.com/es-mx/store/products/gods-of-olympus-capture-and-date-mythical-lovers-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Gods of Olympus: Capture & Date Mythical Lovers
 [Videojuegos] Nintendo: texto leído 2498 letras -> https://www.nintendo.com/es-co/store/products/solitaire-realms-dragons-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solitaire Realms - Dragons
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
+Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 1.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 98 · ya cubiertas: 26 · no confiables: 27 · opinión: 0 · con texto leído: 32 · sin texto: 4 · medios juntados: 0 · con fuente oficial: 12 · aprobadas por la revisión: 1 · corregidas por la revisión: 8 · rechazadas por la revisión: 4 · con video: 1 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 11 · cambiadas de sección: 3 · largas: 9 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Familia de joven desaparecida sigue sin noticias; taxista está detenido
+12 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 76 · ya cubiertas: 22 · no confiables: 23 · opinión: 0 · con texto leído: 31 · sin texto: 1 · medios juntados: 4 · con fuente oficial: 13 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 5 · descartadas por la IA: 9 · cambiadas de sección: 2 · largas: 10 · ocultas (cortas): 1
+Para Instagram (tendencia 3): Dominicanos en Miami ya pueden tramitar el pasaporte electrónico sin viajar al país
