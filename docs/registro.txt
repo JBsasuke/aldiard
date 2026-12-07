@@ -1,28 +1,34 @@
-Corrida: 2026-12-07 01:48 AM (hora RD)
+Corrida: 2026-12-07 02:48 AM (hora RD)
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4835 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-entrega-escuela-en-pueblo-viejo-azua-una-obra-esperada-por-mas-de
+[República Dominicana] El Nuevo Diario: texto leído 2441 letras -> https://elnuevodiario.com.do/abinader-entrega-escuela-que-beneficiara-a-600-estudiantes-en-pueblo-viejo-azua/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+Revisión: corregida (eliminé la atribución de cifras del comunicado y la atribución de que el gobierno anunció el proyecto en un c
+[República Dominicana] calidadalimentaria.gob.do: texto leído 446 letras -> https://calidadalimentaria.gob.do/foro/historial/www-ydgdzawe-blogspot-cl-39386-euro-coinbase/
+No se pudo leer el artículo; no se publica para no salir corta: Historia de la publicación: www.ydgdzawe.blogspot.cl - 39386 EURO COINBASE
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://comunidad.comprasdominicana.gob.do/Public/Archive/RetrieveFile/Index?DocumentId=13021719&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier=
+No se pudo leer el artículo; no se publica para no salir corta: Superintendencia de Salud y Riesgos Laborales
 [República Dominicana] DGII: texto leído 1133 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/descargar-certificado-raz-no-esta-disponible-paso-8/6b1575af3a9daeeaead832df
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Descargar certificado raíz - No esta disponible PASO 8
-[República Dominicana] Noticias SIN: texto leído 1921 letras -> https://noticiassin.com/tag/cuarto-mandato-de-lula/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[República Dominicana] CDN: texto leído 1595 letras -> https://cdn.com.do/temas/segundo-tribunal-colegiado-del-distrito-nacional/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado no contiene una noticia concreta que pueda redactarse. Es un listado de titulares de la sección de tribunales de CDN (Segundo Tribunal Colegiado del Distrito Naci')
-[República Dominicana] CDN: texto leído 3587 letras -> https://cdn.com.do/en-desarrollo/diaz-canel-recibe-a-congresistas-colombianos-del-pacto-historico/
-Cambiada de sección: República Dominicana -> Internacionales: Díaz-Canel recibe a congresistas colombianos del partido izquierdista Pacto Histórico
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió "este sábado" a "este sábado" consistente con la fuente; se fijó la at
-Revisión: corregida (Se corrigió "este sábado" a "este sábado" consistente con la fuente; se fijó la atribución del embargo a Esta
+Error IA: ValueError('respuesta sin el formato esperado: Esta solicitud no contiene una noticia que pueda redactar: el texto es un ticket técnico enviado por un emisor de comprobantes electrónicos a la DGII. Describe un problema con el portal de certificaci')
+[República Dominicana] De Último Minuto: texto leído 1349 letras -> https://deultimominuto.com/nacionales/embajadora-de-ee-uu-celebrara/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Embajadora de EE.UU. celebrará su cumpleaños junto a Santiago Matías y Omar Fernández
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] elcaribe.com.do: texto leído 0 letras -> https://www.elcaribe.com.do/periodico-cultura/
-No se pudo leer el artículo; no se publica para no salir corta: Cultura - Edición Digital
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] www.elcaribe.com.do: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/rondon-saca-un-empate-para-moca-fc-en-la-casa/
-No se pudo leer el artículo; no se publica para no salir corta: Rondón saca un empate para Moca FC en la casa
+[República Dominicana] elcaribe.com.do: texto leído 0 letras -> https://www.elcaribe.com.do/tag/rafael-reyes-almonte/
+No se pudo leer el artículo; no se publica para no salir corta: Rafael Reyes Almonte archivos
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 Es opinión o editorial, se salta: El estrecho de Ormuz y Rubén Darío
-Es opinión o editorial, se salta: Cuando el fraude intenta tomar por desprevenida a la justicia social
-Es opinión o editorial, se salta: El Tribunal Constitucional nuevamente protege la libertad de expresión
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3482 letras -> https://online-auction.state.gov/
+Es opinión o editorial, se salta: Tres personas y una autopsia, caso complejo, ¿para qué?
+Es opinión o editorial, se salta: La banalidad en el mundo político
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 7000 letras -> https://centralnoticias.gob.do/un-iphone-antiguo-nuevas-posibilidades-como-entregarlo-a-otra-persona-de-forma-segura/
+Fuente oficial encontrada: centralnoticias.gob.do 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Un iPhone antiguo, nuevas posibilidades: cómo entregarlo a otra persona de forma segura
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó la atribución de la cifra del 9% a "Estados Unidos" en el gancho y se acl
+Revisión: corregida (se quitó la atribución de la cifra del 9% a "Estados Unidos" en el gancho y se aclaró la fuente; se corrigió 
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3449 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la página de inicio de un sitio oficial del Departamento de Estado de EE.UU., con un listado de subastas de bienes inmuebles en distintas ciudades y fechas de cierr')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
 Es opinión o editorial, se salta: Estados Unidos y el nuevo orden mundial: lo que está en juego para República Dominicana
 Es opinión o editorial, se salta: Un amigo en el Capitolio
 Fuente no confiable, se salta: comunidad.fan
@@ -34,17 +40,14 @@ Fuente no confiable, se salta: espaciodeprensa.com
 Fuente no confiable, se salta: cibercuba.com
 [Internacionales] The White House (.gov): texto leído 3311 letras -> https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLos textos corresponden a un comunicado oficial de la Casa Blanca que resume declaraciones de funcionarios en programas de televisión de domingo. Es una recopilación de elogios al presi')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia concreta: es una publicación de la Casa Blanca que recoge declaraciones de funcionarios en programas dominicales (presentadores de propaganda, sin nuevos he')
 [Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es la portada y menú de navegación de The White House (.gov), con una lista de videos y títulos. No contiene una noticia concreta con hechos verificables sobre un')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es la portada/navegación de la página de la Casa Blanca con una lista de videos, sin una noticia concreta que redactar. No hay hechos sustantivos sobre el encendido del árbol')
 [Internacionales] The White House (.gov): texto leído 3541 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-library-tour-dec-4-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasaste es la página de navegación de whitehouse.gov y de un video, pero no contiene el contenido de una noticia concreta. Solo aparecen menús, enlaces y títulos de vide')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Participates in a Library Tour, Dec. 4, 2026
 Fuente no confiable, se salta: cuballama.com
-[Famosos] Diario Libre: texto leído 1512 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/07/aumento-de-feminicidios-en-republica-dominicana-en-2026/3741945
-Cambiada de sección: Famosos -> República Dominicana: Feminicidios arrebatan la vida de al menos 90 mujeres en 2026
-Revisión: corregida (corregí "dejó" a "dejaron" en la frase de los 128 niños, lo que suena más natural; el resto de cifras, fechas
 [Famosos] El Nacional — La voz de todos: texto leído 3412 letras -> https://elnacional.com.do/economia/ves-festival-presidente-miles-empleos-negocios-movimiento_588084.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Lo que no ves del Festival Presidente: miles de empleos y negocios en movimiento
 [Famosos] Hoy Digital: texto leído 2163 letras -> https://hoy.com.do/vivir/ramon-oviedo-artistas-importantes-republica-dominicana_1094507.html
@@ -56,54 +59,56 @@ Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: beritajejaring.co.id
 Fuente no confiable, se salta: noticias247.hn
 Fuente no confiable, se salta: latinus.us
-Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: reddenoticias.online
-[Famosos] Infobae: texto leído 4901 letras -> https://www.infobae.com/mexico/2026/12/06/susana-zabaleta-se-burla-de-lucero-y-ninel-conde-al-confesar-que-actrices-de-televisa-tenian-intimidad-por-protagonicos/
-Revisión: corregida (se quitó la atribución implícita de la práctica a Lucero y Ninel Conde en el titular, gancho y claves en ingl
-Fuente no confiable, se salta: corporate.televisaunivision.com
-Fuente no confiable, se salta: tvynovelas.com
-[Famosos] TVNotas: texto leído 3477 letras -> https://www.tvnotas.com.mx/espectaculos-mexico/daniela-romo-envia-desgarrador-mensaje-a-otto-sirgo-tras-su-muerte-asi-lo-recordo-en-su-ultimo-proyecto-video
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Daniela Romo envía desgarrador mensaje a Otto Sirgo tras su muerte; así lo recordó en su último proyecto, VID
-Fuente no confiable, se salta: debate.com.mx
-[Famosos] TVNotas: texto leído 3608 letras -> https://www.tvnotas.com.mx/espectaculos-mexico/hija-de-actriz-mexicana-de-la-epoca-de-oro-del-cine-mexicano-regresara-a-los-escenarios-tras-ausencia-quien
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Hija de actriz mexicana de la época de oro del cine mexicano regresará a los escenarios tras ausencia: ¿Quién
+Fuente no confiable, se salta: agencianova.com
+Fuente no confiable, se salta: idnfinancials.com
+Fuente no confiable, se salta: latinus.us
+Fuente no confiable, se salta: mundiario.com
+Fuente no confiable, se salta: fotogramas.es
+Fuente no confiable, se salta: cinefilosoficial.com
+Fuente no confiable, se salta: metropolitano.gal
+Fuente no confiable, se salta: vietnam.vn
+[Famosos] elDiario.es: texto leído 7000 letras -> https://www.eldiario.es/cultura/cine/mano-dura-aulas-hollywood-sugiere-policias-militares-solucionaran-educacion_1_13711903.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Mano dura en las aulas: cuando Hollywood sugiere que policías y militares 'solucionarán' la educación
+[Famosos] ABC: texto leído 5578 letras -> https://www.abc.es/play/television/programacion-tv/hollywood/sabado-12-diciembre-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Programación de Hollywood del Sábado 12 de Diciembre del 2026
+[Famosos] La Nación: texto leído 7000 letras -> https://www.lanacion.com.ar/espectaculos/cine/por-primera-vez-una-miniserie-argentina-fue-nominada-para-los-premios-de-hollywood-en-los-que-nid06122026/
+Error IA: ValueError('respuesta sin el formato esperado: Antes de redactar, necesito las demás versiones: solo he recibido la de La Nación, y el texto está cortado al final. Por favor, pega el resto de las versiones (incluida la de FUENTE OFICIAL si existe)')
+Fuente no confiable, se salta: latingrammy.com
+Fuente no confiable, se salta: diariolasamericas.com
+[Famosos] EL PAÍS: texto leído 5682 letras -> https://elpais.com/america-colombia/branded/los-lideres-de-colombia/2026-12-06/yanila-varela-y-la-nueva-era-dorada-del-grupo-niche.html?outputType=amp
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Yanila Varela y la nueva era dorada del Grupo Niche
 [Deportes] MLB.com: texto leído 1628 letras -> https://www.mlb.com/es/video/bruce-bochy-elected-to-the-baseball-hall-of-fame
-[Deportes] La Nación: texto leído 4626 letras -> https://www.lanacion.com.ar/usa/managers-bruce-bochy-and-dusty-baker-elected-to-baseballs-hall-of-fame-nid06122026/
-Rechazada por la revisión: Bruce Bochy elected to the Baseball Hall of Fame -> cifras que no aparecen en las fuentes: 1987, 2012, 2014
+[Deportes] La Nación: texto leído 0 letras -> sin enlace
+Revisión: corregida (se quitó "según informó MLB.com" del ingreso a la clase 2027 y se atribuyó a MLB.com solo lo que dice el titu
 [Deportes] MLB.com: texto leído 1619 letras -> https://www.mlb.com/es/video/drew-davies-hits-a-double-in-the-2nd-inning
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Drew Davies hits a double in the 2nd inning
 [Deportes] MLB.com: texto leído 1611 letras -> https://www.mlb.com/es/video/rashawn-pinder-hits-a-double-in-the-3rd
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Rashawn Pinder hits a double in the 3rd
 [Deportes] MLB.com: texto leído 1527 letras -> https://www.mlb.com/es/player/462137
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ryan Zimmerman Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] MLB.com: texto leído 6890 letras -> https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee
-Revisión: corregida (eliminé "playoffs" por "postemporada" en el gancho, corregí "Mánager del Año" a "mánager del año" no aplica; 
-[Deportes] MLB.com: texto leído 5045 letras -> https://www.mlb.com/news/bruce-bochy-elected-to-national-baseball-hall-of-fame
-Revisión: corregida (se corrigió "Mánager del Año de la Liga Nacional" a "Mánager del Año de la Liga Nacional" sin cambio necesari
+[Deportes] MLB.com: texto leído 1931 letras -> https://www.mlb.com/es/amp/news/el-jardinero-lourdes-gurriel-jr-se-integra-como-refuerzo-de-los-tigres-del-licey.html
+Revisión: corregida (se añadió que Gurriel fue finalista al Guante de Oro; se corrigió "las Mayores" a "las Grandes Ligas" en la o
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 [Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/dinero/revista-the-banker-reconoce-a-banreservas/
 [Precios y combustibles] Hoy Digital: texto leído 937 letras -> https://hoy.com.do/economia/the-banker-reconoce-banreservas_1111041.html
 [Precios y combustibles] Acento: texto leído 2009 letras -> https://acento.com.do/economia/the-banker-reconoce-a-banreservas-banco-del-ano-2026-9803264.html
 No encaja en ninguna sección, se salta: Revista The Banker reconoce a Banreservas
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/dinero/superintendencia-busca-prevenir-el-excesivo-endeudamiento/
-No se pudo leer el artículo; no se publica para no salir corta: Superintendencia busca prevenir el excesivo endeudamiento
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/adp-dispone-retomar-horario-normal-de-clases-a-partir-de-hoy/
-No se pudo leer el artículo; no se publica para no salir corta: ADP dispone retomar horario normal de clases a partir de hoy
+[Precios y combustibles] AlMomento.net: texto leído 4416 letras -> https://almomento.net/roberto-rosario-descalifica-criticas-prm-a-marcha-del-pueblo/
+Error IA: ValueError('respuesta sin el formato esperado: Solo tengo una versión de la noticia (AlMomento.net, periódico), y el texto se corta justo al inicio de la parte sobre el proselitismo. Con una sola fuente, sin el texto completo y sin una fuente ofic')
+[Precios y combustibles] Acento: texto leído 2606 letras -> https://acento.com.do/economia/como-consultar-con-tu-cedula-la-tarjeta-superate-y-verificar-si-ya-depositaron-3-9735651.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Cómo consultar con tu cédula la tarjeta Supérate y verificar si ya depositaron
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
 [Videojuegos] Nintendo: texto leído 1331 letras -> https://ec.nintendo.com/AU/en/bundles/70070000041626
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Hokko World Bundle
-[Videojuegos] Nintendo: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Seikret Decoration: Phoenix Caparison
-[Videojuegos] Pokemon.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: If your favorite Pokemon had its own team??
+[Videojuegos] Nintendo: texto leído 311 letras -> https://www.nintendo.com/en-ca/store/products/musical-vibes-rx-total-vibes-vol-18-switch/dlc/
+No se pudo leer el artículo; no se publica para no salir corta: Musical Vibes RX: Total Vibes Vol. 18
 [Videojuegos] Pokemon.com: texto leído 2683 letras -> https://community.pokemon.com/en-us/discussion/27178/an-excerpt-from-my-pokemon-fanfic-detective-of-justice
 Fuente oficial encontrada: Pokemon.com 
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
@@ -119,11 +124,8 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): TORO 2: RECORT
 [Videojuegos] Nintendo: texto leído 2498 letras -> https://www.nintendo.com/es-co/store/products/solitaire-realms-dragons-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solitaire Realms - Dragons
-[Videojuegos] Nintendo: texto leído 1160 letras -> https://www.nintendo.com/es-mx/store/products/fate-extra-arranged-bgm-pack-70050000082790-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Fate/EXTRA Arranged BGM Pack
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 101 · ya cubiertas: 26 · no confiables: 23 · opinión: 5 · con texto leído: 31 · sin texto: 7 · medios juntados: 0 · con fuente oficial: 13 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 16 · cambiadas de sección: 2 · largas: 5 · ocultas (cortas): 6
+8 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 96 · ya cubiertas: 20 · no confiables: 29 · opinión: 5 · con texto leído: 31 · sin texto: 6 · medios juntados: 2 · con fuente oficial: 14 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 2 · error IA: 6 · descartadas por la IA: 19 · cambiadas de sección: 1 · largas: 4 · ocultas (cortas): 4
