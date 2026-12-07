@@ -1,68 +1,48 @@
-Corrida: 2026-12-07 04:48 PM (hora RD)
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Instituto Nacional de Formación Técnico Profesional (INFOTEP) -: texto leído 0 letras -> https://infotep.gob.do/noticias/infotep-promueve-soluciones-tecnologicas-e-inteligencia-artificial-para-resolver-problemas-reales-en-semana-de-la-innovacion/
-No se pudo leer el artículo; no se publica para no salir corta: Instituto Nacional de Formación Técnico Profesional (INFOTEP) -
+Corrida: 2026-12-07 05:48 PM (hora RD)
+[República Dominicana] En Salud Digital: texto leído 3582 letras -> https://ensaluddigital.gob.do/maternidad-de-los-mina-reconoce-aportes-de-enfermera-y-pediatra/
+Fuente oficial encontrada: En Salud Digital 
+Revisión: corregida (eliminé "Dominicana" redundante ya que el título y texto lo mantienen; ajusté "hospital de Santo Domingo" a l
+[República Dominicana] DGII: texto leído 137 letras -> https://dgii.gov.do/rst/indexrst.aspx
+No se pudo leer el artículo; no se publica para no salir corta: Régimen Simplificado de Tributación (RST)
 [República Dominicana] DGII: texto leído 877 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-declarar-un-mes-de-itbis-cuando-el-impuesto-ya-se-declar-y-pag-en-meses-posteriores/6b16c3843a9daeeaeaf28044
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo declarar un mes de ITBIS cuando el impuesto ya se declaró y pagó en meses posteriores?
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es una consulta de contribuyente publicada en el foro o portal de preguntas de la DGII, sin una noticia concreta: no describe un hecho noticioso ni trae una respuesta oficia')
 [República Dominicana] DGII: texto leído 726 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-urgente-de-recuperacin-de-rnc-extranjera-sin-cdula/6b1714733a9daeeaeaf8dbda
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitud urgente de recuperación de RNC – Extranjera sin cédula
-[República Dominicana] DGII: texto leído 633 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/servicio-musical-acojida-al-rst/6b17064d4175d10cff88cc53
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Servicio musical acojida al RST
-[República Dominicana] De Último Minuto: texto leído 979 letras -> https://deultimominuto.com/internacionales/fallece-empresaria-dominico/
-[República Dominicana] Acento: texto leído 666 letras -> https://acento.com.do/actualidad/fallece-en-atlanta-la-empresaria-dominico-estadounidense-joydi-maria-ovalle-cordero-9803885.html
-[República Dominicana] AlMomento.net: texto leído 983 letras -> https://almomento.net/atlanta-fallece-la-empresaria-dominicana-joydi-maria-ovalle/
-Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Fallece empresaria dominico-estadounidense Joydi María Ovalle Cordero
-Revisión: corregida (se quitó "a los 49 años" de la fuente AlMomento.net como dato no confirmado por las otras fuentes; se atribuy
-[República Dominicana] De Último Minuto: texto leído 3826 letras -> https://deultimominuto.com/nacionales/pagar-mas-para-recibir-menos/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la fecha/cargo y el orden de cifras; agregué atribución a Fernández en la 
-Revisión: corregida (corregí la fecha/cargo y el orden de cifras; agregué atribución a Fernández en la cifra de 2025 y la de "paga
-[República Dominicana] De Último Minuto: texto leído 1386 letras -> https://deultimominuto.com/nacionales/empresario-agricola-nando/
-[República Dominicana] El Nuevo Diario: texto leído 1418 letras -> https://elnuevodiario.com.do/fallece-nando-tejada-empresario-agricola-de-villa-tapia-suegro-de-victor-gomez-casanova/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se atribuyó la información de la nota de prensa a El Nuevo Diario y De Último Minu
-Revisión: corregida (se atribuyó la información de la nota de prensa a El Nuevo Diario y De Último Minuto no fue citado como fuent
-[República Dominicana] De Último Minuto: texto leído 3390 letras -> https://deultimominuto.com/internacionales/trump-retirar-tropas-gobierno/
-[República Dominicana] El Confidencial: texto leído 3078 letras -> https://www.elconfidencial.com/mundo/2026-12-07/trump-cierre-gobierno-retirada-tropas-1tps_4480053/
-[República Dominicana] Noticias SIN: texto leído 1103 letras -> https://noticiassin.com/estados-unidos/2026/12/07/trump-amenaza-con-retirar-tropas-de-europa-y-asia-por-cierre-del-gobierno-2184080/
-Cambiada de sección: República Dominicana -> Internacionales: Trump amenaza con retirar tropas de varias regiones si hay cierre del Gobierno
-Revisión: corregida (eliminé la cifra del 98 % atribuida a El Confidencial en el texto de Somalia, porque las fuentes no la sitúan
-[República Dominicana] De Último Minuto: texto leído 5174 letras -> https://deultimominuto.com/entretenimiento/sylvester-rocky-hollywood/
-[República Dominicana] Infobae: texto leído 3490 letras -> https://www.infobae.com/entretenimiento/2026/12/07/sylvester-stallone-asegura-que-rocky-no-podria-producirse-en-el-hollywood-de-hoy-los-jovenes-tienen-una-cultura-distinta/
-Cambiada de sección: República Dominicana -> Famosos: Sylvester Stallone afirma que hoy sería imposible hacer una película como Rocky
-Rechazada por la revisión: Sylvester Stallone afirma que hoy sería imposible hacer una película como Rocky -> cifras que no aparecen en las fuentes: 1940, 1970
+[República Dominicana] De Último Minuto: texto leído 3042 letras -> https://deultimominuto.com/nacionales/viettel-reunion-campos-mazara/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/embajadora-de-ee-uu-y-guido-gomez-mazara-se-reunen-tras-polemica-por-viettel/
+Revisión: corregida (se quitó la afirmación de que el encuentro ocurrió "en la sede del Indotel" y el "según una fuente" se mantuv
+[República Dominicana] De Último Minuto: texto leído 6976 letras -> https://deultimominuto.com/nacionales/unicaribe-designa/
+Revisión: corregida (Se eliminó la frase no respaldada "reconocida a nivel internacional" del IMPORTA/WHY, que las fuentes no dice
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in India (.gov): texto leído 2447 letras -> https://in.usembassy.gov/u-s-ambassador-gor-highlights-security-cooperation-as-key-to-protecting-american-business-interests-in-india/
 Fuente oficial encontrada: U.S. Embassy & Consulates in India (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): U.S. Ambassador Gor Highlights Security Cooperation as Key to Protecting American Business Interests in India
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3021 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
-Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: newstimes.com
-Fuente no confiable, se salta: expressnews.com
-Fuente no confiable, se salta: manisteenews.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] France 24: texto leído 3439 letras -> https://www.france24.com/es/minuto-a-minuto/20261207-grandeligas-dominicanos-clase-y-ortiz-culpables-por-ama%C3%B1o-de-lanzamientos
-[Dominicanos en EE.UU.] La Nación: texto leído 1493 letras -> https://www.lanacion.com.ar/estados-unidos/grandeligas-dominicanos-clase-y-ortiz-culpables-por-amano-de-lanzamientos-nid07122026/
-Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Grandeligas dominicanos Clase y Ortiz culpables por amaño de lanzamientos
-Revisión: corregida (eliminé "Ambos jugadores también afrontan prohibiciones de por vida de jugar béisbol" y su equivalente en ing
-[Dominicanos en EE.UU.] Telemundo New York: texto leído 2753 letras -> https://www.telemundo47.com/deportes/mlb-emmanuel-clase-luis-ortiz-condenados-conspiracion-apuestas/2669909/?amp=1
-Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Condenan a los lanzadores dominicanos Emmanuel Clase y Luis Ortiz por conspiración de apuestas
-Revisión: corregida (se corrigió "Declaran culpables" a "Condenan" no aplica; se ajustó el titular y el texto para que coincidan c
-Fuente no confiable, se salta: acb.com
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia. Es la página de inicio de un sitio de subastas del Departamento de Estado de EE.UU., con una lista de ciudades y fechas de apertura y cierre de subastas')
+Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: ntelemicro.com
 [Dominicanos en EE.UU.] Hoy Digital: texto leído 1450 letras -> https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-06-12-2026-pegaste_1111092.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?
 Fuente no confiable, se salta: revistamercado.do
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 1252 letras -> https://eldia.com.do/sociedad-hispana-de-socorro-mutuo-celebra-asamblea-general-en-pensilvania-y-reconoce-gestion-de-esmelda-diaz/
 Rechazada por la revisión: Sociedad Hispana de Socorro Mutuo celebra asamblea general en Pensilvania y reconoce gestión de Esmelda Díaz -> cifras que no aparecen en las fuentes: 12000
-[Internacionales] The White House (.gov): texto leído 1845 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/
-Fuente oficial encontrada: The White House (.gov) 
-Revisión: corregida (se atribuyeron a la Casa Blanca las afirmaciones de "inversión récord" y "seguridad nacional"; se cambió "fab
-Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: ahoramismo.com
 Fuente no confiable, se salta: diariodigitalrd.com
-Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: 7dias.com.do
+[Internacionales] The White House (.gov): texto leído 3311 letras -> https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows
+[Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): National Christmas Tree Lighting 2026
+[Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/bipartisan-american-affordability-and-jobs-act-of-2026-%F0%9F%87%BA%F0%9F%87%B8/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste es solo el menú de navegación y la lista de videos de la página de la Casa Blanca. No contiene la información de la noticia en sí: no dice qué contiene la ley, ')
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: newsinamerica.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: oncenoticias.hn
@@ -71,81 +51,61 @@ Fuente no confiable, se salta: lavozarizona.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): (VIDEO) La Insuperable se queja de las constantes peticiones que recibe en sus DM: las mujeres no quieren trabajar
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: robertocavada.com
 [Famosos] El Dia.com.do: texto leído 2181 letras -> https://eldia.com.do/vakero-advierte-a-acroarte-y-premios-soberano-este-ano-no-me-pongan-un-huevo/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión no puede convertirse en una noticia de Al Día RD. Es un mensaje de Vakeró publicado en su cuenta de Instagram, sin fuente oficial que lo respalde, y el texto del medio se l')
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: robertocavada.com
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia concreta sino una publicación de Instagram del artista reproducida por un periódico, con tono de comentario personal. Sin embargo, para cumplir el formato y')
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: es.hollywoodreporter.com
-Fuente no confiable, se salta: secretlosangeles.com
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: mundiario.com
-Fuente no confiable, se salta: nacionflix.com
-Fuente no confiable, se salta: fotogramas.es
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] EL PAÍS Uruguay: texto leído 0 letras -> https://www.elpais.com.uy/tvshow/cine/nolan-arrasa-espana-sorprende-y-hollywood-empieza-a-perfilar-sus-favoritos-para-la-noche-de-los-globos-de-oro
-No se pudo leer el artículo; no se publica para no salir corta: Nolan arrasa, España sorprende y Hollywood empieza a perfilar sus favoritos para la noche de los Globos de Oro
-Fuente no confiable, se salta: indiehoy.com
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: latingrammy.com
-[Famosos] El Universo: texto leído 3029 letras -> https://www.eluniverso.com/entretenimiento/gente/rosalia-encabeza-la-lista-de-los-personajes-mejor-vestidos-de-2026-del-the-new-york-times-nota/
-[Famosos] Noticias SIN: texto leído 3025 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/07/rosalia-lidera-la-lista-de-las-personas-mas-estilosas-del-nyt-2184117/?amp=1
-Revisión: corregida (eliminé "Lux" en la cita de Rosalía? no; cambié "Rosalía lidera" en el titular a "encabeza", "Jamie Ding... J
 Fuente no confiable, se salta: postingnoticias.com
 Fuente no confiable, se salta: tvazteca.com
 Fuente no confiable, se salta: yucatan.com.mx
 Fuente no confiable, se salta: tabascohoy.com
-[Famosos] Hoy Digital: texto leído 2017 letras -> https://hoy.com.do/vivir/alegria/mireya-ramos-obtiene-primera-nominacion-solista-grammy-flor-estrella_1111020_amp.html
-Revisión: corregida (quité la atribución errónea de "según informa Hoy Digital desde Nueva York" en la versión en inglés al manten
-[Deportes] Lidom: texto leído 1655 letras -> https://lidom.com/novedades-mlb/jugadores-y-duenos-de-mlb-se-preparan-para-una-larga-batalla-por-el-control-economico-de-mlb-102706.html
-Rechazada por la revisión: Jugadores y dueños de MLB se preparan para una larga batalla por el control económico de MLB -> cifras que no aparecen en las fuentes: 225
+Fuente no confiable, se salta: diariolasamericas.com
+Fuente no confiable, se salta: solarlatinclub.com
+[Famosos] HOLA: texto leído 5191 letras -> https://www.hola.com/cocina/noticias/20261207939073/juan-del-val-platos-favoritos-navidad-langostinos-vino/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Juan del Val y sus 2 ingredientes imprescindibles para sus cenas de Navidad: "Con ellos en la mesa soy feliz"
+[Famosos] HOLA: texto leído 2742 letras -> https://www.hola.com/decoracion/20261207938894/casa-bertin-osborne-sevilla-hacienda-san-jose/
+Revisión: corregida (eliminé la afirmación de "más de tres décadas" y "desde hace más de tres décadas" sin cambio de fondo porque 
+[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/viajes/20261207939110/ruta-belenes-espana-clasicos-singulares/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los belenes más bonitos y sorprendentes de España: auténticas joyas que mantienen viva una tradición de más de 800 años
+[Famosos] HOLA: texto leído 3799 letras -> https://www.hola.com/us-es/celebrities/20261207939429/lewis-hamilton-kim-kardashian-hijos-gran-premio-abu-dabi-fotos/
+Revisión: corregida (eliminé "Kim también pudo subirse... y Chicago hizo lo mismo" como afirmación no verificable sin atribución c
+[Deportes] Lidom: texto leído 2862 letras -> https://lidom.com/tigres-del-licey/pipe-urueta-regresa-al-licey-como-dirigente-para-el-resto-de-la-temporada-102717.html
+Revisión: corregida (Corregí "Gigantes del Cibao... 2021-22" aclarando que el título lo ganó como dirigente y no como gerente, sin
 [Deportes] MLB.com: texto leído 1548 letras -> https://www.mlb.com/es/video/happy-holidays-nyy-x8554
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Happy Holidays from the New York Yankees | 07/12/2026
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/leones-vs-gigantes/2026/12/07/851498/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones vs. Gigantes, lanzadores probables, alineaciones, y más
 [Deportes] MLB.com: texto leído 4819 letras -> https://www.mlb.com/es/news/cuantos-palillos-de-dientes-ha-masticado-dusty-baker
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cuántos palillos de dientes ha masticado Dusty Baker?
-[Deportes] MLB.com: texto leído 1858 letras -> https://www.mlb.com/es/news/cerveceros-organizacion-del-ano-de-baseball-america
-Revisión: corregida (se corrigió "4-0" a "cuatro juegos" en la Serie Divisional para coincidir con la fuente, que dice "en cuatro 
-[Deportes] MLB.com: texto leído 2938 letras -> https://www.mlb.com/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai
-Rechazada por la revisión: MLB’s first live event heads to India in MLBx: Mumbai all-access show -> cifras que no aparecen en las fuentes: 1500
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: instagram.com
-[Precios y combustibles] Acento: texto leído 2557 letras -> https://acento.com.do/economia/onpeco-pide-bajar-precios-de-las-gasolinas-y-revisar-cobro-a-usuarios-de-paneles-solares-9803893.html
-[Precios y combustibles] CDN: texto leído 3084 letras -> https://cdn.com.do/economicas/onpeco-ve-condiciones-para-reducir-el-precio-de-las-gasolinas/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Onpeco pide bajar precios de las gasolinas y revisar cobro a usuarios de paneles solares
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "La" de "La Onpeco", corregí la atribución de "dominicanos" a los consumid
-Revisión: corregida (eliminé "La" de "La Onpeco", corregí la atribución de "dominicanos" a los consumidores según la fuente, preci
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: informador.mx
-Fuente no confiable, se salta: telemetro.com
+Revisión: corregida (se quitó la afirmación de que Baker "tiene una imagen inseparable" y la de que es famoso, con la fuente de la
+Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: e-veracruz.mx
+[Precios y combustibles] Acento: texto leído 2606 letras -> https://acento.com.do/economia/como-consultar-con-tu-cedula-la-tarjeta-superate-y-verificar-si-ya-depositaron-3-9735651.html
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no corresponde a una noticia concreta. Es una guía de servicio o nota de utilidad práctica, sin un hecho noticioso, fuente oficial que anuncie algo nuevo ni declaraciones atr')
 [Precios y combustibles] Periódico elDinero: texto leído 5175 letras -> https://eldinero.com.do/391144/cuentas-de-ahorro-programado-crecen-6-1-en-monto-pero-solo-son-el-0-1-de-los-depositos-bancarios/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el material que pegaste está incompleto: la Versión 1 se corta a mitad de frase ("reduce la dependencia de la disponibilidad") y no aparecen las demás versiones ni una versión marcada ')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste quedó incompleto: la Versión 1 se corta a mitad de la frase ("reduce la dependencia de la disponibilidad") y no trae las demás versiones que mencionas. Con esa inf')
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: agencianova.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: proceso.hn
+Fuente no confiable, se salta: lapropuestadigital.com
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle
 [Videojuegos] Nintendo: texto leído 900 letras -> https://www.nintendo.com/us/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo - Official Site: Consoles, Games, News, and More
-[Videojuegos] Nintendo: texto leído 3950 letras -> https://www.nintendo.com/us/store/products/mouse-work-switch-2/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Mouse Work for Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 3498 letras -> https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games – December 2026
 [Videojuegos] Pokemon.com: texto leído 1864 letras -> https://community.pokemon.com/en-us/discussion/27187/i-want-to-try-something
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): I want to try something
-[Videojuegos] Nintendo: texto leído 2712 letras -> https://www.nintendo.com/es-mx/store/products/gods-of-olympus-capture-and-date-mythical-lovers-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Gods of Olympus: Capture & Date Mythical Lovers
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 2.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-14 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 99 · ya cubiertas: 25 · no confiables: 40 · opinión: 0 · con texto leído: 41 · sin texto: 3 · medios juntados: 8 · con fuente oficial: 12 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 2 · descartadas por la IA: 15 · cambiadas de sección: 6 · largas: 11 · ocultas (cortas): 3
-Para Instagram (tendencia 3): Trump amenaza con retirar tropas de varias regiones si hay cierre del Gobierno
+8 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 90 · ya cubiertas: 30 · no confiables: 33 · opinión: 0 · con texto leído: 27 · sin texto: 2 · medios juntados: 1 · con fuente oficial: 12 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 13 · cambiadas de sección: 0 · largas: 7 · ocultas (cortas): 1
 Para Instagram (tendencia 3): Muere en Atlanta la empresaria Joydi María Ovalle Cordero tras luchar contra el cáncer
+Para Instagram (tendencia 3): Muere la actriz mexicana Delia Casanova a los 78 años
