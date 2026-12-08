@@ -1,89 +1,85 @@
-Corrida: 2026-12-07 09:48 PM (hora RD)
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3728 letras -> https://presidencia.gob.do/noticias/gobierno-impulsa-indicador-de-inclusion-y-amplia-plan-de-ciudades-accesibles-exigiendo
-[República Dominicana] CDN: texto leído 3681 letras -> https://cdn.com.do/en-desarrollo/sismap-medira-inclusion-y-accesibilidad-en-182-entidades-publicas/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: CDN
-Revisión: corregida (eliminé "cabe destacar"-tipo relleno no presente; corregí atribución: el indicador y la herramienta son del G
-[República Dominicana] invi.gob.do: texto leído 450 letras -> https://invi.gob.do/?shopdetail/C78782165910/
-No se pudo leer el artículo; no se publica para no salir corta: Oficina de Ingenieros Supervisores de Obras del Estado | OISOE - home
+Corrida: 2026-12-07 10:48 PM (hora RD)
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [República Dominicana] Dirección General de Contrataciones Públicas: texto leído 546 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/ChangePagingStyle?mkey=e6f5268a_eba2_427f_9e81_6ce5c490d100
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cambiar el estilo de paginación
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no corresponde a una noticia. Es el texto de una página del portal de la Dirección General de Contrataciones Públicas que muestra un aviso de contenido expirado por inactividad, junto con')
+[República Dominicana] Datos.gob.do: texto leído 4926 letras -> https://datos.gob.do/es/organization/activity/ministerio-de-cultura-de-la-republica-dominicana?after=1558115991.761524
+Fuente oficial encontrada: Datos.gob.do 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Ministerio de Cultura de la República Dominicana-Organizaciones
 [República Dominicana] DGII: texto leído 1451 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-reflejar-un-descuento-global-en-el-comprobante-electrnico-para-pagos-al-exterior-ecf-47/6b174f1d3a9daeeaeafd6cbd
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo reflejar un descuento global en el Comprobante Electrónico para Pagos al Exterior (e-CF 47)?
 [República Dominicana] DGII: texto leído 877 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-declarar-un-mes-de-itbis-cuando-el-impuesto-ya-se-declar-y-pag-en-meses-posteriores/6b16c3843a9daeeaeaf28044
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo declarar un mes de ITBIS cuando el impuesto ya se declaró y pagó en meses posteriores?
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es una consulta de un contribuyente a la DGII sobre cómo corregir declaraciones de ITBIS, sin hechos noticiables ni un anuncio oficial. Por eso no se redac')
 [República Dominicana] DGII: texto leído 726 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-urgente-de-recuperacin-de-rnc-extranjera-sin-cdula/6b1714733a9daeeaeaf8dbda
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitud urgente de recuperación de RNC – Extranjera sin cédula
-[República Dominicana] De Último Minuto: texto leído 5276 letras -> https://deultimominuto.com/internacionales/jefe-de-la-cia-descarta-fin/
-Cambiada de sección: República Dominicana -> Internacionales: Jefe de la CIA descarta fin de la guerra en Ucrania este invierno y elogia a Trump por Irán
-Revisión: corregida (se quitó la frase "Ratcliffe... quien se reunió con el presidente Vladimir Putin" para ajustarse a la fuente 
-[República Dominicana] De Último Minuto: texto leído 4126 letras -> https://deultimominuto.com/internacionales/amnistia-internacional-bardem/
-[República Dominicana] El Nuevo Diario: texto leído 3510 letras -> https://elnuevodiario.com.do/amnistia-internacional-da-maximo-galardon-a-bardem-y-albanese-por-su-defensa-de-palestina/
-Cambiada de sección: República Dominicana -> Famosos: Amnistía Internacional premia a Javier Bardem y Francesca Albanese por su defensa de Palestina
-Revisión: corregida (eliminé "Amnistía" como atribución solo del periódico; corregí "Amnistía destacó" sin cambio; ajusté la cita 
-[República Dominicana] De Último Minuto: texto leído 4558 letras -> https://deultimominuto.com/internacionales/zelensky-afirmo-que-rusia/
-[República Dominicana] Infobae: texto leído 4026 letras -> https://www.infobae.com/america/mundo/2026/12/08/zelensky-afirmo-que-rusia-atraviesa-su-peor-momento-militar-en-anos-y-pidio-a-estados-unidos-que-presione-a-moscu/
-Error IA: ValueError('respuesta sin el formato esperado: Las dos versiones que me pasas son de medios periodísticos (De Último Minuto e Infobae), no de fuentes oficiales, y además el texto está cortado y no tiene información suficiente para armar una notici')
-[Dominicanos en EE.UU.] U.S. Embassy & Consulates in India (.gov): texto leído 2447 letras -> https://in.usembassy.gov/u-s-ambassador-gor-highlights-security-cooperation-as-key-to-protecting-american-business-interests-in-india/
-Fuente oficial encontrada: U.S. Embassy & Consulates in India (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: U.S. Ambassador Gor Highlights Security Cooperation as Key to Protecting American Business Interests in India
-Revisión: corregida (quité "Gor afirmó"→ se mantuvo; ajusté "conferencia" a "conferencia" sin cambio, y en el texto español precis
-Fuente no confiable, se salta: ntelemicro.com
+[República Dominicana] De Último Minuto: texto leído 3146 letras -> https://deultimominuto.com/internacionales/panama-soberania-canal-hegseth/
+[República Dominicana] www.abc.com.py: texto leído 2758 letras -> https://www.abc.com.py/internacionales/2026/12/07/panama-vuelve-a-insistir-en-que-el-canal-es-panameno-tras-unas-declaraciones-de-hegseth/?outputType=amp
+Cambiada de sección: República Dominicana -> Internacionales: Panamá vuelve a insistir en que el Canal “es panameño” tras unas declaraciones de Hegseth
+Revisión: corregida (ajusté la frase "Hegseth habló... según su discurso" para atribuir las afirmaciones a Hegseth; quité "aunque 
+[República Dominicana] De Último Minuto: texto leído 2322 letras -> https://deultimominuto.com/nacionales/alcaldia-de-sdn-lleva-cenas/
+Revisión: corregida (se ajustó "Alcaldía de SDN llevará" a "Alcaldía de Santo Domingo Norte" en el título y se quitó "Alcaldía de 
+[República Dominicana] De Último Minuto: texto leído 2904 letras -> https://deultimominuto.com/internacionales/pearl-harbor-85-aniversario/
+[República Dominicana] Telemundo Nueva Inglaterra: texto leído 1201 letras -> https://www.telemundonuevainglaterra.com/video/noticias/eeuu/ataque-pearl-harbor-85-aniversario-2026/2629145/
+[República Dominicana] Infobae: texto leído 4695 letras -> https://www.infobae.com/estados-unidos/2026/12/07/estados-unidos-conmemora-el-85-aniversario-del-ataque-a-pearl-harbor-que-llevo-al-pais-a-la-segunda-guerra-mundial/
+Cambiada de sección: República Dominicana -> Internacionales: EE.UU. conmemora el 85 aniversario del ataque a Pearl Harbor
+Revisión: corregida (corregí "cerca de 10" en el gancho/texto y el "minuto de silencio" repetido; quité relleno y ajusté "86 conju
+[República Dominicana] De Último Minuto: texto leído 2800 letras -> https://deultimominuto.com/entretenimiento/sujeto-record-casa-alofoke-3/
+Cambiada de sección: República Dominicana -> Famosos: El Sujeto hace historia con multitudinaria presentación en La Casa de Alofoke 3
+Revisión: corregida (quité "según los datos suministrados" del texto en español como atribución vaga, atribuí las cifras y la deci
 [Dominicanos en EE.UU.] Univision: texto leído 1917 letras -> https://www.univision.com/shows/primer-impacto/orgullo-de-primer-impacto-tony-dandrades-recibe-el-primer-pasaporte-electronico-dominicano-entregado-en-florida-video
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Orgullo de Primer Impacto: Tony Dandrades recibe pasaporte electrónico dominicano entregado en Florida
 Fuente no confiable, se salta: zonafranca.mx
 Fuente no confiable, se salta: informador.mx
-Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elsoldelaflorida.com
+Fuente no confiable, se salta: revistamercado.do
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 1252 letras -> https://eldia.com.do/sociedad-hispana-de-socorro-mutuo-celebra-asamblea-general-en-pensilvania-y-reconoce-gestion-de-esmelda-diaz/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se cambió "reconoció la labor" sin cambios de hecho; se quitó "transparencia" por 
 Rechazada por la revisión: Sociedad Hispana de Socorro Mutuo celebra asamblea general en Pensilvania y reconoce gestión de Esmelda Díaz -> cifras que no aparecen en las fuentes: 12000
 Fuente no confiable, se salta: ahoramismo.com
-Fuente no confiable, se salta: diariodigitalrd.com
-[Dominicanos en EE.UU.] Infobae: texto leído 3698 letras -> https://www.infobae.com/republica-dominicana/2026/12/07/el-premio-al-emigrante-dominicano-oscar-de-la-renta-entra-en-fase-de-verificacion-de-candidaturas/
-[Dominicanos en EE.UU.] Diario Libre: texto leído 2346 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/07/premio-oscar-de-la-renta-inicia-seleccion-de-sus-finalistas/3742136
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: El Premio al Emigrante Dominicano Oscar de la Renta entra en fase de verificación de candidaturas
-Revisión: corregida (se cambió el título y el texto en español e inglés para decir que el premio es "Oscar de la Renta" con el nom
+[Dominicanos en EE.UU.] Acento: texto leído 1734 letras -> https://acento.com.do/actualidad/poder-ejecutivo-dispone-extradicion-de-dominicano-a-estados-unidos-por-cargos-de-narcotrafico-9804029.html
+[Dominicanos en EE.UU.] Noticias SIN: texto leído 2038 letras -> https://noticiassin.com/pais/justicia/2026/12/07/poder-ejecutivo-autoriza-extradicion-de-dominicano-a-ee-uu-por-narcotrafico-2184233/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Poder Ejecutivo dispone extradición de dominicano a Estados Unidos por cargos de narcotráfico
+Revisión: corregida (corregí ortografía de "Noé"/"Sterling" sin cambios; eliminé nada de relleno porque no había; ajusté "ordena r
+Fuente no confiable, se salta: diarioextra.com
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: acb.com
 [Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEse texto es una página de navegación del sitio oficial de la Casa Blanca (menús, enlaces y una lista de videos), no una noticia concreta. No contiene un hecho periodístico que se pueda')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es la página de navegación y video de la Casa Blanca (The White House .gov), que consiste en menús, listados de videos y encabezados sin contenido informativo sob')
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-a-fraud-task-force-press-conference-dec-7-2026/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Holds a Fraud Task Force Press Conference, Dec. 7, 2026
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/bipartisan-american-affordability-and-jobs-act-of-2026-%F0%9F%87%BA%F0%9F%87%B8/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada y el menú de navegación del sitio oficial de la Casa Blanca, con títulos de videos y enlaces. No contiene una noticia concreta con hechos, cifras ni detalles s')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto proporcionado es el menú de navegación y la lista de videos de la portada de whitehouse.gov, no una noticia concreta. Solo aparecen un título de video ("Bipartisan Amer')
+[Famosos] Diario Libre: texto leído 2679 letras -> https://www.diariolibre.com/revista/musica/2026/12/07/luis-miguel-en-concierto-en-santo-domingo-con-tour-2027/3742614
+[Famosos] Listín Diario: texto leído 1126 letras -> https://listindiario.com/entretenimiento/conciertos/20261207/luis-miguel-presentara-23-octubre-2027-estadio-olimpico_932942/amp.html
+[Famosos] Noticias SIN: texto leído 1174 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/07/luis-miguel-cantara-el-23-de-octubre-de-2027-en-santo-domingo-2184160/
+Revisión: corregida (quité la atribución a Listín Diario de "los productores darán a conocer los detalles" y la dejé como dato de 
 [Famosos] Diario Libre: texto leído 3394 letras -> https://www.diariolibre.com/actualidad/educacion/2026/12/07/mas-de-21000-estudiantes-con-discapacidad-en-rd/3742776
 Cambiada de sección: Famosos -> República Dominicana: Más de 21,000 estudiantes con discapacidad están integrados al sistema educativo dominicano
-Rechazada por la revisión: Más de 21,000 estudiantes con discapacidad están integrados al sistema educativo dominicano -> cifras que no aparecen en las fuentes: 398, 635
-[Famosos] Diario Libre: texto leído 2595 letras -> https://www.diariolibre.com/revista/sociales/2026/12/07/educa-reconoce-a-claro-por-respaldo-a-congreso-aprendo/3742353
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Educa reconoce a Claro Dominicana por 15 años de respaldo al Congreso Aprendo
-Fuente no confiable, se salta: instagram.com
-[Famosos] Acento: texto leído 3000 letras -> https://acento.com.do/spk/yailin-tiene-el-angel-ahora-toca-construir-la-estrella-9803851.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Yailin tiene el ángel. Ahora toca construir la estrella
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: newsinamerica.com
-[Famosos] Acento: texto leído 3634 letras -> https://acento.com.do/cultura/plinio-chahin-y-jose-rafael-sosa-son-elegidos-para-los-premios-caonabo-de-oro-9804045.html
-Revisión: corregida (corregí "Chaín" a "Chahín" en el suplemento cultural; quité "Sin saber nada" y "Solemnidades" sin cambios; at
-[Famosos] CDN: texto leído 4555 letras -> https://cdn.com.do/nacionales/operacion-criptox-investigan-a-artistas-por-narcotrafico-digital/
-Cambiada de sección: Famosos -> República Dominicana: Artistas o delincuentes: la delgada línea entre la legalidad y la ilegalidad
-Revisión: corregida (se quitó "Un operativo con..." no; se corrigió "Huan 62 se entregó" sin cambios de hecho; se atribuyó a las f
-Video de YouTube agregado: Reporte Especial | Artistas o delincuentes: la delgada línea entre la legalidad y la ilegalidad
-Fuente no confiable, se salta: elseis.do
+Rechazada por la revisión: Más de 21,000 estudiantes con discapacidad están integrados al sistema educativo dominicano -> cifras que no aparecen en las fuentes: 635
+[Famosos] CDN: texto leído 1817 letras -> https://cdn.com.do/internacionales/leon-xiv-viajara-a-croacia-y-eslovenia-en-mayo-de-2027/
+[Famosos] Infobae: texto leído 3532 letras -> https://www.infobae.com/america/mundo/2026/12/07/leon-xiv-visitara-croacia-y-eslovenia-en-mayo-en-su-primer-viaje-confirmado-de-2027/
+Cambiada de sección: Famosos -> Internacionales: El papa León XIV visitará a Croacia y Eslovenia en mayo de 2027
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió la fecha de la visita a Croacia y Eslovenia en el texto en español e i
+Revisión: corregida (Se corrigió la fecha de la visita a Croacia y Eslovenia en el texto en español e inglés: el borrador decía "d
 [Famosos] El Nuevo Diario: texto leído 2056 letras -> https://elnuevodiario.com.do/dominicanos-primero-proyecto-politico-de-alofoke-completa-requisito-del-2-de-firmas-exigido-por-la-jce/
 Cambiada de sección: Famosos -> República Dominicana: Dominicanos Primero, proyecto político de "Alofoke" completa requisito del 2 % de firmas exigido por la JCE
 Rechazada por la revisión: Dominicanos Primero, proyecto político de "Alofoke" completa requisito del 2 % de firmas exigido por la JCE -> cifras que no aparecen en las fuentes: 85000
-[Deportes] MLB.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Watch highlights from MLBx: Mumbai, MLB's first live event in India
-[Deportes] MLB.com: texto leído 5244 letras -> https://www.mlb.com/news/bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career
-Revisión: corregida (Se quitó "Según el reporte" y se atribuyó correctamente; se corrigió "Bochy" en lugar de "Bochy y Dusty Baker
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/los-mochis-vs-hermosillo/2026/12/06/850338/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Los Mochis at Hermosillo, Probable Pitchers, Lineups, and more
-[Deportes] NBA.com: texto leído 1154 letras -> https://www.nba.com/news/nba-players-week-sengun-wagner-week-7
-Revisión: aprobada
+[Famosos] Infobae: texto leído 3939 letras -> https://www.infobae.com/colombia/2026/12/07/andrea-valdiri-revelo-que-se-gasto-400-millones-celebrando-su-cumpleanos-la-rumba-pa-todo-el-mundo-es-gratis/
+Revisión: corregida (corregí el número de la cifra en USD y su equivalencia; atribuí a Infobae la conversión y el dato de ~900 mil
+[Deportes] Lidom: texto leído 3252 letras -> https://lidom.com/leones-del-escogido/brito-da-jonron-y-escogido-blanquea-6-0-a-gigantes-con-labor-combinada-de-un-hit-102742.html
+Revisión: corregida (corregidas las cifras de Brito y Polanco en el texto, aclarado el dato del 4-4 y de las blanqueadas, quitado 
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872024/final/box
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Ponce vs. Carolina, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872023/final/box
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Santurce 4, Mayaguez 7 Resultado Final (07/12/2026)
+[Deportes] MLB.com: texto leído 6249 letras -> https://www.mlb.com/news/dusty-baker-lasting-impact-on-baseball
+Revisión: corregida (corregí la ortografía y el inglés; quité las menciones a la "galería de placas" atribuidas a "según el texto"
 [Precios y combustibles] Hoy Digital: texto leído 919 letras -> https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-7-diciembre-2026_1111094.html
 [Precios y combustibles] El Comercio Perú: texto leído 2562 letras -> https://elcomercio.pe/mag/respuestas/co/precio-del-dolar-en-colombia-hoy-lunes-7-de-diciembre-2026-trm-tipo-de-cambio-usd-a-cop-compra-y-venta-nnda-nnrt-noticia/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en República Dominicana: tasas de compra y venta para este 7 de diciembre de 2026
@@ -91,9 +87,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en Rep�
 La IA la descartó (no es noticia, rumor, opinión o publicidad): El dólar inicia la semana a la baja en S/3,47 en vísperas de las decisiones de tasas de la Fed y el BCR
 Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: jornada.com.mx
-Fuente no confiable, se salta: ciudadoriental.com
+Fuente no confiable, se salta: e-veracruz.mx
 Fuente no confiable, se salta: noticias247.hn
-Fuente no confiable, se salta: rccnoticias.com.do
+Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: proceso.hn
@@ -111,12 +107,12 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Upcoming Games
 [Videojuegos] Pokemon.com: texto leído 1864 letras -> https://community.pokemon.com/en-us/discussion/27187/i-want-to-try-something
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): I want to try something
-[Videojuegos] Nintendo: texto leído 2712 letras -> https://www.nintendo.com/es-mx/store/products/gods-of-olympus-capture-and-date-mythical-lovers-switch/
+[Videojuegos] Nintendo: texto leído 2837 letras -> https://www.nintendo.com/es-co/whatsnew/haz-un-recorrido-musical-por-el-2026-con-nintendo-music/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Gods of Olympus: Capture & Date Mythical Lovers
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Haz un recorrido musical por el 2026 con Nintendo Music – Noticias – Sitio web oficial de Nintendo
 [Videojuegos] Nintendo: texto leído 4262 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/Proximos-juegos-Diciembre-de-2026-3255475.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido es una página de catálogo de Nintendo con listados de próximos lanzamientos de videojuegos, sin una noticia concreta que cubrir. Por eso no se redacta una nota a pa')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Próximos juegos – Diciembre de 2026
 [Videojuegos] Nintendo: texto leído 1693 letras -> https://www.nintendo.com/es-ar/store/products/toro-2-recortes-dlc-70050000085673-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): TORO 2: RECORTES DLC
@@ -124,7 +120,7 @@ Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 3.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 12 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 96 · ya cubiertas: 21 · no confiables: 21 · opinión: 0 · con texto leído: 37 · sin texto: 3 · medios juntados: 3 · con fuente oficial: 16 · aprobadas por la revisión: 1 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 2 · error IA: 4 · descartadas por la IA: 16 · cambiadas de sección: 7 · largas: 9 · ocultas (cortas): 3
-Para Instagram (tendencia 2): Premio al Emigrante Dominicano Oscar de la Renta avanza a verificación de candidaturas
-Para Instagram (tendencia 2): Gobierno incorpora indicador para medir inclusión y accesibilidad en 182 instituciones estatales
-Para Instagram (tendencia 2): Detienen a dominicano con fentanilo valorado en US$3 millones en el Bronx
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 79 · ya cubiertas: 21 · no confiables: 18 · opinión: 0 · con texto leído: 39 · sin texto: 2 · medios juntados: 7 · con fuente oficial: 15 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 4 · descartadas por la IA: 14 · cambiadas de sección: 7 · largas: 10 · ocultas (cortas): 2
+Para Instagram (tendencia 3): Luis Miguel vuelve a República Dominicana con concierto en el Estadio Olímpico en 2027
+Para Instagram (tendencia 3): EE.UU. conmemora 85 años del ataque a Pearl Harbor con ceremonias en varias ciudades
+Para Instagram (tendencia 2): Gobierno autoriza extradición a EE.UU. de dominicano acusado por narcotráfico
