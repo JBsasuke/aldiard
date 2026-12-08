@@ -1,25 +1,37 @@
-Corrida: 2026-12-08 12:48 PM (hora RD)
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3893 letras -> https://presidencia.gob.do/noticias/infotep-y-senati-de-peru-fortalecen-cooperacion-con-programa-de-actualizacion-en
-[República Dominicana] El Nuevo Diario: texto leído 3295 letras -> https://elnuevodiario.com.do/infotep-y-senati-de-peru-fortalecen-cooperacion-en-ciberseguridad-e-infraestructura-tecnologica/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Revisión: corregida (quité "Según la información oficial" por no ser atribución exacta de la fuente, reemplacé "Asimismo"/"Por par
+Corrida: 2026-12-08 01:48 PM (hora RD)
 [República Dominicana] Ciudad Juan Bosch: texto leído 2570 letras -> https://ciudad-juan-bosch.vbc.gob.do/reportes-diarios/
 Fuente oficial encontrada: Ciudad Juan Bosch 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): PUBLICACIONES Y REPORTES DEL DÍA
 [República Dominicana] DGII: texto leído 1451 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-reflejar-un-descuento-global-en-el-comprobante-electrnico-para-pagos-al-exterior-ecf-47/6b174f1d3a9daeeaeafd6cbd
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no es una noticia: es una consulta técnica de un emisor a la DGII (un foro de preguntas sobre el Comprobante Electrónico para Pagos al Exterior, e-CF 47). Contiene preguntas, no hechos no')
+Error IA: ValueError('respuesta sin el formato esperado: Esta es una consulta de la comunidad de la DGII, no una noticia. Es un foro técnico donde un contribuyente pregunta cómo emitir un comprobante fiscal, sin hechos de interés público ni una respuesta of')
 [República Dominicana] DGII: texto leído 708 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/pago-comisiones-intermediacion-financiera-a-personas-fisicas-y-juridicas-residentes-fiscales-en-espaa/6b17f16172f6cacbc52d57a3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pago Comisiones intermediacion financiera a personas fisicas y juridicas residentes fiscales en españa
-[República Dominicana] DGII: texto leído 673 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/venta-en-el-mes-incorrecto/6b182961a26244d68695db1c
+[República Dominicana] DGII: texto leído 674 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/venta-en-el-mes-incorrecto/6b182961a26244d68695db1c
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Venta en el mes incorrecto
-[República Dominicana] De Último Minuto: texto leído 952 letras -> https://deultimominuto.com/nacionales/una-persona-fallece/
-[República Dominicana] El Nuevo Diario: texto leído 734 letras -> https://elnuevodiario.com.do/fallece-un-hombre-en-accidente-de-transito-en-la-circunvalacion-de-bani/
-Revisión: corregida (el titular y el gancho dicen "un hombre" y el texto no lo sustenta: las fuentes dicen "una persona" y, en el 
-[República Dominicana] De Último Minuto: texto leído 3883 letras -> https://deultimominuto.com/nacionales/medicos-legisladores-llaman/
-Revisión: corregida (eliminé la atribución a Atallah de "más casos graves" y "signos de alarma" para ajustarla a la fuente, que no
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es una consulta de un contribuyente a la DGII sobre una factura emitida en el mes incorrecto. No es una noticia: no describe un hecho público de interés general, sino un caso p')
+[República Dominicana] De Último Minuto: texto leído 5074 letras -> https://deultimominuto.com/nacionales/fabio-jorge-puras-acepta-acuerdo/
+[República Dominicana] N Digital: texto leído 4868 letras -> https://n.com.do/2026/12/08/exasesor-de-abinader-acuerda-declararse-culpable-por-narcotrafico-y-entregar-mas-de-us5-millones/
+Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Exasesor de Abinader acuerda declararse culpable de narcotráfico y acepta decomiso de US$5 millones
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó la discrepancia sin atribuir de fechas del DNCD y la acusación, se atribu
+Rechazada por la revisión: Exasesor de Abinader acuerda declararse culpable de narcotráfico y acepta decomiso de US$5 millones -> cifras que no aparecen en las fuentes: 51
+[República Dominicana] De Último Minuto: texto leído 2396 letras -> https://deultimominuto.com/nacionales/justicia/aumentan-a-23-las-posibles/
+Revisión: corregida (en el texto: "las investigaciones" → cifra de 23 aclarada como identificadas en total, y "Eliezer Salvador" →
+[República Dominicana] De Último Minuto: texto leído 1561 letras -> https://deultimominuto.com/nacionales/dominicanos-viven-atemorizados/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la única versión disponible es un texto de De Último Minuto que presenta denuncias anónimas y sin verificar, incluido el alegato de un homicidio cuyas circunstancias "aún no han')
+[República Dominicana] De Último Minuto: texto leído 3003 letras -> https://deultimominuto.com/deportes/marie-abreu-gana-5-medallas-de-oro-en-campeonato-nacional-de-gimnasia-2026/
+[República Dominicana] El Nuevo Diario: texto leído 2682 letras -> https://elnuevodiario.com.do/marie-abreu-gana-5-medallas-de-oro-en-campeonato-nacional-de-gimnasia-2026/
+Cambiada de sección: República Dominicana -> Deportes: Marie Abreu gana 5 medallas de oro en Campeonato Nacional de Gimnasia 2026
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí las cifras de Viga y Piso en inglés que estaban mal, quité el "Floor..." s
+Revisión: corregida (corregí las cifras de Viga y Piso en inglés que estaban mal, quité el "Floor..." sobrante en inglés, ajusté q
+[República Dominicana] De Último Minuto: texto leído 2022 letras -> https://deultimominuto.com/entretenimiento/masha-se-suma-a-la-casa-de/
+Cambiada de sección: República Dominicana -> Famosos: Masha se suma a La Casa de Alofoke 3 y sorprende con su llegada al reality
+Revisión: corregida (eliminé la atribución a De Último Minuto en "El espacio ha ganado notoriedad por sus transmisiones en vivo" y
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-do
+Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. La versión que me pasaste es únicamente un listado de procesos de compra publicados en el portal de la Dirección General de Contrataciones Públicas: ref')
 [Dominicanos en EE.UU.] Senado de la República Dominicana: texto leído 1437 letras -> https://www.senadord.gob.do/
 Fuente oficial encontrada: Senado de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sitio oficial del Senado de la República Dominicana
@@ -29,69 +41,64 @@ No encaja en ninguna sección, se salta: U.S. International Trade in Goods and S
 [Dominicanos en EE.UU.] Supreme Court of the United States (.gov): texto leído 7000 letras -> https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 [Dominicanos en EE.UU.] United States Courts (.gov): texto leído 0 letras -> https://ecf.ca8.uscourts.gov/opndir/26/12/251111P.pdf
 Fuente oficial encontrada: Supreme Court of the United States (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que me has pasado no es una noticia legible. La única versión marcada como fuente oficial (Supreme Court of the United States, .gov) contiene únicamente datos binarios corruptos y restos de un arch')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar la noticia a partir de este material. La única versión que me pasaste (la marcada como FUENTE OFICIAL, de supremecourt.gov) no contiene texto legible: son bytes binarios de un PDF co')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 6522 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-at-the-kennedy-center-honors-medallion-dinner
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary of State Marco Rubio at the Kennedy Center Honors Medallion Dinner
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1277 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-7-2026/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de la fuente es una transcripción de las palabras del Secretario de Estado de EE. UU., Marco Rubio, en una cena de condecoración de los Kennedy Center Honors, en Washington, D.')
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1220 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-8-2026
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-Fuente no confiable, se salta: elseis.do
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3168 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/08/dominicano-involucrado-en-accidente-mortal-con-detective-nypd/3743227
-Revisión: corregida (eliminé "Long Island" porque las fuentes dicen North Lindenhurst, Nueva York; atribuí la versión de la entrad
-[Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: El texto de la fuente oficial es solo navegación del sitio de la Casa Blanca y una lista de videos. No contiene la descripción de ningún evento concreto, fechas de un encendido del año 2026 con detall')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 8, 2026
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-a-fraud-task-force-press-conference-dec-7-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la página de video de la Casa Blanca (la portada del sitio con su menú de navegación y listados de otros videos). No contiene una noticia concreta: solo informa del')
-[Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/bipartisan-american-affordability-and-jobs-act-of-2026-%F0%9F%87%BA%F0%9F%87%B8/
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no es una noticia concreta: es una página de video del sitio oficial de la Casa Blanca (whitehouse.gov) con el título de una rueda de prensa del vicepresidente JD Vance sobre un grupo de t')
+[Internacionales] The White House (.gov): texto leído 3429 letras -> https://www.whitehouse.gov/videos/president-trump-hosts-a-trump-kennedy-center-honors-medallion-ceremony/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir del material que me pasaste. La única versión que trae la sustancia de la noticia es la de The White House (.gov), y su texto es casi todo menús')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero la única fuente que me pasaste es la página de la Casa Blanca, y su contenido es casi todo menú de navegación y enlaces. El único dato útil es el titular: "President Trump Hosts a Trum')
+[Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): National Christmas Tree Lighting 2026
 [Famosos] Diario Libre: texto leído 3625 letras -> https://www.diariolibre.com/revista/columnistas/2026/12/08/gastronomia-dominicana-celebrar-nuestra-historia-identidad-y-sabor/3743271
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Celebrar el Día Nacional de la Gastronomía Dominicana es honrar nuestras raíces
-[Famosos] CDN: texto leído 3662 letras -> https://cdn.com.do/internacionales/afd-dirigira-un-gobierno-regional-aleman-por-primera-vez-desde-1945/
-[Famosos] Listin Diario: texto leído 4271 letras -> https://listindiario.com/las-mundiales/20261208/extrema-derecha-dirigira-gobierno-region-alemana-primera-vez-1945_933034.html
-Cambiada de sección: Famosos -> Internacionales: La extrema derecha dirigirá el primer gobierno reginal de Alemania desde 1945
-Revisión: corregida (eliminé la atribución de "cinco votos de otros partidos" a CDN que solo la hace Listín, dejé el canciller Mer
-[Famosos] Diario Libre: texto leído 3900 letras -> https://www.diariolibre.com/revista/musica/2026/12/07/anuncian-fechas-de-ventas-de-boletas-para-concierto-de-luis-miguel/3742903
-[Famosos] Revista Semana: texto leído 2660 letras -> https://www.semana.com/gente/articulo/luis-miguel-en-bogota-2027-precios-de-boletas-preventa-y-fecha-de-su-unico-concierto-en-colombia/202611/
-Revisión: corregida (corregí la preventa/venta general, quité "Será su primera presentación desde 2024" pendiente de verificación,
+[Famosos] Diario Libre: texto leído 2669 letras -> https://www.diariolibre.com/actualidad/salud/2026/12/08/alerta-por-serotipo-2-dengue-en-republica-dominicana/3743387
+Cambiada de sección: Famosos -> República Dominicana: ¿Por qué el serotipo 2 del dengue representa un mayor riesgo?
+Revisión: corregida (el título y el texto en español y en inglés describían el serotipo 2 como "el regreso" y "vuelve a circular" 
 [Famosos] El Nacional — La voz de todos: texto leído 5670 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/jochy-sanchez-vitico-pensaria-valio-pena_588236.html
 Cambiada de sección: Famosos -> Deportes: Jochy Sánchez: “Vitico pensaría que valió la pena”
 Rechazada por la revisión: Jochy Sánchez: “Vitico pensaría que valió la pena” -> cifras que no aparecen en las fuentes: 1990
 Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: masvip.com.do
 [Famosos] Acento: texto leído 3000 letras -> https://acento.com.do/spk/yailin-tiene-el-angel-ahora-toca-construir-la-estrella-9803851.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Yailin tiene el ángel. Ahora toca construir la estrella
-[Famosos] El Nacional — La voz de todos: texto leído 3597 letras -> https://elnacional.com.do/nacionales/habilitan-transporte-gratuito-omsa-parqueos-festival-presidente-2026_588274.html
-Cambiada de sección: Famosos -> República Dominicana: Habilitan transporte gratuito de la OMSA y parqueos para el Festival Presidente 2026
-Revisión: corregida (quité "Te explicamos" del gancho y "Sin embargo" del texto; atribuí "la OMSA" y el servicio gratuito al Intra
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851546?ins=previa
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Toros del Este vs Aguilas Cibaenas
-[Deportes] Lidom: texto leído 165 letras -> https://lidom.com/videos/hit-productor-de-leody-taveras-102829.html
-No se pudo leer el artículo; no se publica para no salir corta: Hit productor de Leody Taveras
-[Deportes] Lidom: texto leído 165 letras -> https://lidom.com/videos/elier-produce-para-los-tigres-102826.html
-No se pudo leer el artículo; no se publica para no salir corta: Elier produce para los Tigres
-[Deportes] MLB.com: texto leído 6666 letras -> https://www.mlb.com/es/news/johnny-bench-y-tino-martinez-entre-los-mejores-jugadores-nacidos-un-7-de-diciembre
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. Según el texto que me pasaste, la versión de MLB.com es una lista subjetiva de jugadores nacidos un 7 de diciembre, en la que el')
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/how-yankees-found-core-players-for-1990s-dynasty
-Revisión: corregida (corregí el gancho que mezclaba Puerto Rico con la Liga Dominicana; quité "Mariano Rivera" porque en la fuente
+Fuente no confiable, se salta: elseis.do
+[Famosos] El Nuevo Diario: texto leído 2056 letras -> https://elnuevodiario.com.do/dominicanos-primero-proyecto-politico-de-alofoke-completa-requisito-del-2-de-firmas-exigido-por-la-jce/
+Cambiada de sección: Famosos -> República Dominicana: Dominicanos Primero, proyecto político de "Alofoke" completa requisito del 2 % de firmas exigido por la JCE
+Rechazada por la revisión: Dominicanos Primero, proyecto político de "Alofoke" completa requisito del 2 % de firmas exigido por la JCE -> cifras que no aparecen en las fuentes: 85000
+[Famosos] De Último Minuto: texto leído 1934 letras -> https://deultimominuto.com/nacionales/politica/alofoke-alcanza-un-20/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Freddy Aguasvivas asegura que Santiago Matías alcanza un 20 % de intención de voto
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851445?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Gigantes del Cibao vs Tigres del Licey
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-tigres/2026/12/11/851444/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Tigres, lanzadores probables, alineaciones, y más
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar una noticia a partir de esta versión, porque lo que recibí no es un texto periodístico sino el contenido binario bruto de un archivo PDF (encabezados como "%PDF-1.4", objetos, stream')
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: diario.elmundo.sv
-Fuente no confiable, se salta: identidadcorrentina.com.ar
-Fuente no confiable, se salta: proceso.hn
-Fuente no confiable, se salta: revistamercado.do
-[Precios y combustibles] Periódico elDinero: texto leído 1886 letras -> https://eldinero.com.do/391132/mexico-acumula-us4052-millones-en-subsidios-y-rebajas-fiscales-a-combustibles/
-Cambiada de sección: Precios y combustibles -> Internacionales: México acumula US$4,052 millones en subsidios y rebajas fiscales a combustibles
-Rechazada por la revisión: México acumula US$4,052 millones en subsidios y rebajas fiscales a combustibles -> cifras que no aparecen en las fuentes: 405
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: revistamercado.do
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia concreta. Es un informe de lesiones de la NBA en formato PDF binario, sin texto periodístico legible, que solo contiene metadatos, imágenes y codificación ')
+[Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/gsw-vs-nop-0022601215/blueprint
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 NBA Blueprint
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí es un volcado en bruto de un archivo PDF (estructura interna, objetos, flujos binarios comprimidos), no el texto de una noticia. Los datos que contiene son propios del documento (metadat')
+[Deportes] Listín Diario: texto leído 1281 letras -> https://listindiario.com/el-deporte/olimpismo/20261207/comision-electoral-cod-dara-conocer-martes-candidatos-elecciones_932972.html
+Revisión: corregida (cambié el título y el gancho para usar "dará a conocer" en lugar de "revelará", que suena más periodístico y 
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: latribuna.hn
+[Precios y combustibles] N Digital: texto leído 4943 letras -> https://n.com.do/2026/12/08/economia-dominicana-desafios-poder-adquisitivo-2027/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero solo tengo una versión del texto, y el texto se corta antes de terminar. Además, falta la segunda versión (la fuente oficial o un periódico distinto) para contrastar datos y definir la')
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: identidadcorrentina.com.ar
+Fuente no confiable, se salta: diario.elmundo.sv
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: proceso.hn
+Fuente no confiable, se salta: bloomberglinea.com
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle
@@ -103,7 +110,7 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): I want to try something
 [Videojuegos] Nintendo: texto leído 1668 letras -> https://www.nintendo.com/es-cl/store/products/speed-chase-police-pursuit-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Speed Chase: Police Pursuit
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es una página de producto de la tienda de Nintendo, no una noticia. Contiene una descripción del videojuego escrita por su propio desarrollador y datos de compra y compatibilidad, sin hec')
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-co/store/products/house-2-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): House 2 para Nintendo Switch - Sitio Oficial de Nintendo para Colombia
@@ -113,6 +120,6 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Haz un recorri
 Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 1.
 Marcadores: 29 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 83 · ya cubiertas: 17 · no confiables: 13 · opinión: 0 · con texto leído: 36 · sin texto: 4 · medios juntados: 4 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 8 · descartadas por la IA: 14 · cambiadas de sección: 4 · largas: 8 · ocultas (cortas): 3
-Para Instagram (tendencia 3): Transporte gratuito y parqueos habilitados para el Festival Presidente 2026
+7 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 87 · ya cubiertas: 14 · no confiables: 13 · opinión: 0 · con texto leído: 37 · sin texto: 3 · medios juntados: 1 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 12 · descartadas por la IA: 15 · cambiadas de sección: 6 · largas: 5 · ocultas (cortas): 2
+Para Instagram (tendencia 3): La canasta familiar supera los RD$50,500 en noviembre y sube 4.91 %
