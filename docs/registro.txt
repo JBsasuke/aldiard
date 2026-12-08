@@ -1,109 +1,98 @@
-Corrida: 2026-12-07 11:48 PM (hora RD)
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 546 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/ChangePagingStyle?mkey=e6f5268a_eba2_427f_9e81_6ce5c490d100
-Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cambiar el estilo de paginación
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Archive/RetrieveFile/Index?DocumentId=12797967&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier=
-Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir la noticia con este material, porque la única "versión" que me enviaste es el contenido binario bruto de un archivo PDF: flujos comprimidos, metadatos y estructura interna. No contie')
+Corrida: 2026-12-08 12:48 AM (hora RD)
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3426 letras -> http://www.presidencia.gob.do/noticias/ministerio-de-hacienda-y-economia-aclara-que-ampliacion-del-limite-de-emision-de-deuda
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Revisión: corregida (ajusté "Ley núm. 99-26 del 25 de noviembre de 2026" a "Ley núm. 99-26 de 25 de noviembre de 2026" sin cambio 
+[República Dominicana] Ayuntamiento Municipal Santo Domingo Oeste: texto leído 1434 letras -> https://ayuntamientosdo.gob.do/con-gran-entusiasmo-asistimos-a-la-ceremonia-inaugural-de-la-xxv-asamblea-general-de-municipios-y-la-xxiii-reunion-anual-red-global-cifal-de-unitar-encabezada-por-el-presidente-de-la-liga-municipal/
+Fuente oficial encontrada: Ayuntamiento Municipal Santo Domingo Oeste 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Con gran entusiasmo, asistimos a la ceremonia inaugural de la XXV Asamblea General de Municipios y la XXIII Reunión Anual Red Global CIFAL de UNITAR, encabezada por el presidente de la Liga Municipal Dominicana, Víctor D’ Aza y el presidente de @
+[República Dominicana] Ministerio de la Presidencia de la República Dominicana: texto leído 2108 letras -> https://minpre.gob.do/comunicacion/notas-de-prensa/rd-invita-a-postulantes-a-presentar-proyectos-al-fondo-coopera-de-cooperacion-internacional/
+Fuente oficial encontrada: Ministerio de la Presidencia de la República Dominicana 
+No encaja en ninguna sección, se salta: RD invita a postulantes a presentar proyectos al Fondo COOPERA de cooperación internacional
 [República Dominicana] DGII: texto leído 1451 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-reflejar-un-descuento-global-en-el-comprobante-electrnico-para-pagos-al-exterior-ecf-47/6b174f1d3a9daeeaeafd6cbd
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo reflejar un descuento global en el Comprobante Electrónico para Pagos al Exterior (e-CF 47)?
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna\n\nSegún la regla, la fuente disponible es una consulta publicada en un foro de la DGII sobre cómo reflejar descuentos en el Comprobante Electrónico para Pagos al Exterior')
 [República Dominicana] DGII: texto leído 877 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-declarar-un-mes-de-itbis-cuando-el-impuesto-ya-se-declar-y-pag-en-meses-posteriores/6b16c3843a9daeeaeaf28044
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo declarar un mes de ITBIS cuando el impuesto ya se declaró y pagó en meses posteriores?
 [República Dominicana] DGII: texto leído 726 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-urgente-de-recuperacin-de-rnc-extranjera-sin-cdula/6b1714733a9daeeaeaf8dbda
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitud urgente de recuperación de RNC – Extranjera sin cédula
-[República Dominicana] De Último Minuto: texto leído 4007 letras -> https://deultimominuto.com/internacionales/nicaragua-incauta-cocaina/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. La versión que me pasas corresponde a un artículo de Nicaragua, no tiene ninguna relación con la República Dominicana ni con dom')
-[República Dominicana] De Último Minuto: texto leído 2839 letras -> https://deultimominuto.com/deportes/messi-me-costo-mucho-volver/
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[República Dominicana] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/deportes/futbol/inter-miami/article318446914.html
-Cambiada de sección: República Dominicana -> Deportes: Messi: “Me costó mucho volver a encontrar la felicidad y alegría que siempre tuve jugando”
-Revisión: corregida (cambié "Gerardo Martino" por "Kily González" en CLAVES según las fuentes; corregí "deantero" de la fuente no 
-[República Dominicana] De Último Minuto: texto leído 2779 letras -> https://deultimominuto.com/nacionales/justicia/condena-de-15-anos-de-prision/
-[República Dominicana] Acento: texto leído 2091 letras -> https://acento.com.do/actualidad/condenan-a-15-anos-de-prision-a-hombre-por-violar-sexualmente-a-adolescente-en-el-cafe-de-herrera-9804084.html
-[República Dominicana] N Digital: texto leído 2457 letras -> https://n.com.do/2026/12/07/hombre-es-condenado-a-15-anos-de-prision-por-abusar-sexualmente-de-una-menor-de-edad-en-herrera/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se añadió atribución a fuentes oficiales en la línea del tribunal, se corrigió "de
-Revisión: corregida (se añadió atribución a fuentes oficiales en la línea del tribunal, se corrigió "derribó la puerta" sin cambio
-[República Dominicana] De Último Minuto: texto leído 2009 letras -> https://deultimominuto.com/entretenimiento/nesi-queda-eliminada-del/
-Cambiada de sección: República Dominicana -> Famosos: Nesi queda eliminada del reality show La Casa de Alofoke 3
-Revisión: corregida (se quitó "En definitiva" no presente; se atribuyó a Ronny Alca la frase de que "no quería que sacaran a Nesi"
+[República Dominicana] De Último Minuto: texto leído 2057 letras -> https://deultimominuto.com/deportes/beisbol/escogido-aguilas-y-licey-salen-airosos-en-la-jornada-del-lunes-en-lidom/
+Cambiada de sección: República Dominicana -> Deportes: Escogido, Águilas y Licey salen airosos en la jornada del lunes en LIDOM
+Revisión: corregida (corregí "Los Leones del Escogido" a "Leones del Escogido" en el inglés para coincidir con el español, quité "
+[República Dominicana] De Último Minuto: texto leído 2451 letras -> https://deultimominuto.com/deportes/beisbol/licey-vence-a-los-toros-y-se-mantiene-al-acecho-del-primer-lugar/
+Cambiada de sección: República Dominicana -> Deportes: Licey vence a los Toros y se mantiene al acecho del primer lugar
+Revisión: corregida (Se corrigió "Los Tigres del Licey" → "Licey"? No; se corrigió el texto para que el relevo "trabajó" y no "se 
+[República Dominicana] De Último Minuto: texto leído 2461 letras -> https://deultimominuto.com/deportes/beisbol/aguilas-derrotan-a-las-estrellas-y-se-acercan-a-dos-juegos-de-la-clasificacion/
+Cambiada de sección: República Dominicana -> Deportes: Águilas derrotan a las Estrellas y se acercan a dos juegos de la clasificación
+Revisión: corregida (quité "buena actuación" → "sólida actuación" según fuente; "siete imparables" y "seis carreras" se mantienen;
 [Dominicanos en EE.UU.] Supreme Court of the United States (.gov): texto leído 7000 letras -> https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 Fuente oficial encontrada: Supreme Court of the United States (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí no es una noticia legible. La "Versión 1" contiene únicamente datos binarios corruptos de un archivo PDF (fragmentos como "endstream", "endobj" y secuencias ilegibles), sin texto periodí')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar la noticia con lo que me has pasado. La única versión que aparece como fuente oficial (Supreme Court of the United States, .gov) no contiene texto legible: son bytes comprimidos de u')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1277 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-7-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 7, 2026
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 1252 letras -> https://eldia.com.do/sociedad-hispana-de-socorro-mutuo-celebra-asamblea-general-en-pensilvania-y-reconoce-gestion-de-esmelda-diaz/
 Rechazada por la revisión: Sociedad Hispana de Socorro Mutuo celebra asamblea general en Pensilvania y reconoce gestión de Esmelda Díaz -> cifras que no aparecen en las fuentes: 12000
 Fuente no confiable, se salta: ahoramismo.com
-Fuente no confiable, se salta: diarioextra.com
-Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: primicias.net
-Fuente no confiable, se salta: acb.com
+Fuente no confiable, se salta: diariodigitalrd.com
+Fuente no confiable, se salta: diariodigitalrd.com
+Fuente no confiable, se salta: ntelemicro.com
 [Dominicanos en EE.UU.] Univision: texto leído 1917 letras -> https://www.univision.com/shows/primer-impacto/orgullo-de-primer-impacto-tony-dandrades-recibe-el-primer-pasaporte-electronico-dominicano-entregado-en-florida-video
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Orgullo de Primer Impacto: Tony Dandrades recibe pasaporte electrónico dominicano entregado en Florida
-Fuente no confiable, se salta: elsoldelaflorida.com
-[Dominicanos en EE.UU.] Hoy Digital: texto leído 1450 letras -> https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-06-12-2026-pegaste_1111092.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?
+[Dominicanos en EE.UU.] CDN: texto leído 4198 letras -> https://cdn.com.do/internacionales/nasa-presenta-las-primeras-imagenes-del-universo-captadas-por-roman/
+[Dominicanos en EE.UU.] NASA (.gov): texto leído 7000 letras -> https://ciencia.nasa.gov/universo/primeras-imagenes-telescopio-roman-nasa/
+[Dominicanos en EE.UU.] elsalvador.com: texto leído 4280 letras -> https://www.elsalvador.com/noticias/internacional/nasa-revela-imagenes-ineditas-universo-telescopio-roman/1307544/2026/
+[Dominicanos en EE.UU.] El Confidencial: texto leído 5070 letras -> https://www.elconfidencial.com/tecnologia/2026-12-07/nasa-presenta-imagenes-telescopio-roman-1tps_4480069/
+Fuente oficial encontrada: NASA (.gov) | para completar: El Confidencial
+No encaja en ninguna sección, se salta: NASA presenta las primeras imágenes del universo captadas por el telescopio Roman
 [Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/national-christmas-tree-lighting-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es la portada/navegación del sitio whitehouse.gov con una lista de videos y su título, no una noticia concreta con hechos verificables sobre un evento (solo se mencionan fech')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es la página de navegación y el índice del sitio web de la Casa Blanca, con enlaces y listas de videos. No contiene una noticia concreta: solo menciona el encendi')
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-a-fraud-task-force-press-conference-dec-7-2026/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Holds a Fraud Task Force Press Conference, Dec. 7, 2026
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/bipartisan-american-affordability-and-jobs-act-of-2026-%F0%9F%87%BA%F0%9F%87%B8/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la página de navegación y el listado de videos de la Casa Blanca (whitehouse.gov). No contiene una noticia concreta: solo títulos de videos, menús y fechas sin desc')
-[Famosos] Diario Libre: texto leído 3963 letras -> https://www.diariolibre.com/revista/cultura/2026/12/07/la-isla-del-sabor-un-homenaje-a-la-gastronomia-dominicana/3742840
-Cambiada de sección: Famosos -> República Dominicana: La “Isla del Sabor”, un homenaje a la gastronomía dominicana y al legado de Esperanza Lithgow
-Revisión: corregida (se quitó "Entre las entidades" sin cambios de hecho; se corrigió "Sin cambios" no aplica; se ajustó "Aunque e
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: el texto suministrado es la página de navegación y el listado de videos de whitehouse.gov (menús, enlaces y títulos de videos), sin contenido informativo concreto sobre el conten')
 [Famosos] Acento: texto leído 3000 letras -> https://acento.com.do/spk/yailin-tiene-el-angel-ahora-toca-construir-la-estrella-9803851.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Yailin tiene el ángel. Ahora toca construir la estrella
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: elpregonerord.com
+[Famosos] Acento: texto leído 2757 letras -> https://acento.com.do/cultura/republica-dominicana-exhibira-nacimiento-inspirado-en-su-historia-en-la-plaza-de-san-pedro-del-vaticano-9803800.html
+Cambiada de sección: Famosos -> República Dominicana: República Dominicana exhibirá nacimiento inspirado en su historia en la Plaza de San Pedro del Vaticano
+Revisión: corregida (se añadió atribución del tiempo de la inauguración a la fuente, se corrigió el lugar de la pintura sobre los 
 [Famosos] El Nuevo Diario: texto leído 2056 letras -> https://elnuevodiario.com.do/dominicanos-primero-proyecto-politico-de-alofoke-completa-requisito-del-2-de-firmas-exigido-por-la-jce/
 Cambiada de sección: Famosos -> República Dominicana: Dominicanos Primero, proyecto político de "Alofoke" completa requisito del 2 % de firmas exigido por la JCE
 Rechazada por la revisión: Dominicanos Primero, proyecto político de "Alofoke" completa requisito del 2 % de firmas exigido por la JCE -> cifras que no aparecen en las fuentes: 85000
-Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: colombia.com
 Fuente no confiable, se salta: cubanosporelmundo.com
+[Famosos] Noticias SIN: texto leído 4051 letras -> https://noticiassin.com/pais/nacional/2026/12/07/dominicanos-primero-deposita-mas-de-85000-firmas-ante-la-jce-2184317/?amp=1
+[Famosos] Ensegundos.do: texto leído 0 letras -> sin enlace
+Cambiada de sección: Famosos -> República Dominicana: Dominicanos Primero deposita más de 85,000 firmas ante la JCE para su reconocimiento
+Revisión: corregida (se corrigió "volumes" a "books" en la versión inglesa del hook y las claves para coincidir con el español; se
+Fuente no confiable, se salta: colombia.com
+Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: lavozarizona.com
 Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: remolacha.net
 [Famosos] El Nuevo Diario: texto leído 746 letras -> https://elnuevodiario.com.do/video-la-insuperable-se-queja-de-las-constantes-peticiones-que-recibe-en-sus-dm-las-mujeres-no-quieren-trabajar/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): (VIDEO) La Insuperable se queja de las constantes peticiones que recibe en sus DM: las mujeres no quieren trabajar
 Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: remolacha.net
-[Famosos] El Nacional — La voz de todos: texto leído 1917 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/viene-luis-miguel-a-santo-domingo-si-eres-cliente-de-estos-bancos-la-boleta-te-saldra-mas-barata_588213.html
-Revisión: corregida (se quitó la frase "Los interesados en asistir..." no; se ajustó "confirmó" a la atribución explícita a El Nac
-Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: es-us.vida-estilo.yahoo.com
-[Famosos] Univision: texto leído 2843 letras -> https://www.univision.com/noticias/edicion-digital/latinos-destacan-en-nominaciones-a-los-globos-de-oro-con-inarritu-penelope-cruz-y-oscar-isaac-video
-Revisión: corregida (se corrigió "Digger" a "Tigger"? No: la fuente dice "Digger" en el texto y "tigger" en la transcripción autom
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/leones-vs-gigantes/2026/12/07/851498/live
-No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Leones contra los Gigantes el 07/12/2026 gratis
+Fuente no confiable, se salta: z1057atlanta.iheart.com
+[Famosos] Infobae: texto leído 6714 letras -> https://www.infobae.com/mexico/2026/12/08/el-malilla-hace-fila-en-macromodulo-de-la-cdmx-para-sacar-la-licencia-de-conducir-permanente/
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia para Al Día RD como la pides. El material fuente es de Infobae y trata de un hecho de México: un cantante mexicano haciendo fila para un trámite de licencia de conducir ')
+[Deportes] MLB.com: texto leído 1379 letras -> https://www.mlb.com/es/amp/news/jonron-de-areinamo-decide-triunfo-de-tiburones-antes-bravos-en-la-lvbp.html
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Deportes] AP News: texto leído 0 letras -> https://apnews.com/article/tiburones-bravos-liga-venezolana-puerto-rico-liga-dominicana-46db8d57f7f0375d094fe8dc7e63ba56
+Revisión: corregida (la fuente MLB.com dice que Areinamo sentenció en el quinto? No: dice "una entrada más tarde" tras el sexto, e
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/dusty-baker-and-bruce-bochy-reflect-on-hall-of-fame-election
 Rechazada por la revisión: Hall call renders Baker, Bochy speechless — and grateful -> cifras que no aparecen en las fuentes: 2012
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/07/26 05:30 PM
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/power-rankings-2026-27-week-8
-Revisión: corregida (se corrigió el récord de 19-5 a 19-5 se mantiene; se quitó "de Victor Wembanyama" sin cambio; se ajustó "Frid
-[Deportes] NBA.com: texto leído 5755 letras -> https://www.nba.com/news/larry-bird-33-stats-to-know-70th-birthday
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 33 Larry Bird stats to know on his 70th birthday
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: El texto que me pasaste no es una noticia. Es el contenido bruto de un archivo PDF (encabezados como %PDF-1.4, objetos, flujos comprimidos y metadatos de GemBox), y no contiene ningún párrafo legible ')
-Fuente no confiable, se salta: proceso.hn
-Fuente no confiable, se salta: jornada.com.mx
-[Precios y combustibles] Acento: texto leído 2606 letras -> https://acento.com.do/economia/como-consultar-con-tu-cedula-la-tarjeta-superate-y-verificar-si-ya-depositaron-3-9735651.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cómo consultar con tu cédula la tarjeta Supérate y verificar si ya depositaron
-Fuente no confiable, se salta: poresto.com
-Fuente no confiable, se salta: noticias247.hn
-Fuente no confiable, se salta: rccnoticias.com.do
-Fuente no confiable, se salta: agencianova.com
+Error IA: ValueError('respuesta sin el formato esperado: Lo que me pasaste es un PDF en crudo (código interno de un archivo, con objetos, streams comprimidos e imágenes binarias), no el texto de una noticia. No hay titulares, fechas, nombres ni declaracione')
+[Deportes] NBA.com: texto leído 2099 letras -> https://www.nba.com/news/stephen-curry-available-to-play-for-warriors-after-9-game-absence
+[Deportes] La Nación: texto leído 1014 letras -> https://www.lanacion.com.ar/usa/warriors-guard-stephen-curry-could-play-in-new-orleans-after-a-9-game-absence-nid07122026/
+Revisión: corregida (se mantuvo la historia; se quitó "histórica" del gancho por no estar en las fuentes, se corrigió "pies" a "pi
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: bloomberglinea.com
@@ -111,8 +100,12 @@ Fuente no confiable, se salta: surtidoreslatam.com
 [Precios y combustibles] Hoy Digital: texto leído 919 letras -> https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-7-diciembre-2026_1111094.html
 [Precios y combustibles] El Comercio Perú: texto leído 2562 letras -> https://elcomercio.pe/mag/respuestas/co/precio-del-dolar-en-colombia-hoy-lunes-7-de-diciembre-2026-trm-tipo-de-cambio-usd-a-cop-compra-y-venta-nnda-nnrt-noticia/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en República Dominicana: tasas de compra y venta para este 7 de diciembre de 2026
-[Precios y combustibles] El Comercio Perú: texto leído 2223 letras -> https://elcomercio.pe/economia/peru/el-dolar-inicia-la-semana-a-la-baja-en-s347-en-visperas-de-las-decisiones-de-tasas-de-la-fed-y-el-bcr-l-cotizacion-del-dolar-l-dolar-l-ultimas-noticia/?outputType=amp
-La IA la descartó (no es noticia, rumor, opinión o publicidad): El dólar inicia la semana a la baja en S/3,47 en vísperas de las decisiones de tasas de la Fed y el BCR
+[Precios y combustibles] CDN: texto leído 3201 letras -> https://cdn.com.do/internacionales/trump-preve-un-cambio-politico-en-cuba-antes-de-acabar-su-mandato/
+Cambiada de sección: Precios y combustibles -> Internacionales: Trump pronostica un cambio político en Cuba antes de finalizar su mandato
+Revisión: corregida (en el texto en inglés, "quite a good chance" → "a good chance" y "maybe much sooner" → "maybe much sooner" se
+[Precios y combustibles] Diario Libre: texto leído 2419 letras -> https://www.diariolibre.com/economia/macroeconomia/2026/12/08/aumento-de-la-canasta-familiar-superaria-los-rd2000-en-2026/3742699
+Cambiada de sección: Precios y combustibles -> República Dominicana: El costo de la canasta familiar nacional proyecta superar los RD$2,000 de aumento este 2026
+Revisión: corregida (se corrigió "RD$50,503.64 en noviembre de 2026" para mantener la fecha de cierre; se atribuyó a la fuente el 
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle
@@ -128,11 +121,8 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): I want to try 
 [Videojuegos] Nintendo: texto leído 2837 letras -> https://www.nintendo.com/es-co/whatsnew/haz-un-recorrido-musical-por-el-2026-con-nintendo-music/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Haz un recorrido musical por el 2026 con Nintendo Music – Noticias – Sitio web oficial de Nintendo
-[Videojuegos] Nintendo: texto leído 4262 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/Proximos-juegos-Diciembre-de-2026-3255475.html
-Fuente oficial encontrada: Nintendo 
-Revisión: corregida (corregido el título en inglés y el texto inglés de la parte de DRAGON QUEST MONSTERS y Rayman; eliminada la f
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
-Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
+Marcadores: 29 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 114 · ya cubiertas: 27 · no confiables: 28 · opinión: 0 · con texto leído: 40 · sin texto: 2 · medios juntados: 3 · con fuente oficial: 16 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 20 · cambiadas de sección: 4 · largas: 8 · ocultas (cortas): 1
+10 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 111 · ya cubiertas: 30 · no confiables: 19 · opinión: 0 · con texto leído: 40 · sin texto: 2 · medios juntados: 3 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 16 · cambiadas de sección: 8 · largas: 10 · ocultas (cortas): 0
