@@ -1,9 +1,7 @@
-Corrida: 2026-12-08 07:48 PM (hora RD)
+Corrida: 2026-12-08 08:48 PM (hora RD)
 [República Dominicana] Ciudad Juan Bosch: texto leído 2570 letras -> https://ciudad-juan-bosch.vbc.gob.do/reportes-diarios/
 Fuente oficial encontrada: Ciudad Juan Bosch 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. La única versión que me pasaste es un resumen de publicaciones y reportes semanales de Ciudad Juan Bosch (mantenimiento de áreas deportivas, un plan de drena')
-[República Dominicana] Ayuntamiento Municipal de San José de Ocoa: texto leído 405 letras -> https://ayuntamientoocoa.gob.do/hoy-celebramos-la-democracia/
-No se pudo leer el artículo; no se publica para no salir corta: HOY CELEBRAMOS LA DEMOCRACIA
+La IA la descartó (no es noticia, rumor, opinión o publicidad): PUBLICACIONES Y REPORTES DEL DÍA
 [República Dominicana] DGII: texto leído 634 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/gastos-de-viaje-institucional-al-extranjero/6b186776d8915102215ba73d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): GASTOS DE VIAJE INSTITUCIONAL AL EXTRANJERO
@@ -15,99 +13,108 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pago Comisiones intermediacion financiera a personas fisicas y juridicas residentes fiscales en españa
 [República Dominicana] DGII: texto leído 674 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/venta-en-el-mes-incorrecto/6b182961a26244d68695db1c
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una consulta de un contribuyente sobre un problema con una factura electrónica, no una noticia. No hay hechos periodísticos verificados ni una comunicación oficial de la D')
-[República Dominicana] De Último Minuto: texto leído 2766 letras -> https://deultimominuto.com/internacionales/ataques-lanchas-250-muertos/
-[República Dominicana] El Periódico: texto leído 2635 letras -> https://www.elperiodico.com/es/internacional/20261208/estados-unidos-mato-251-personas-137297947
-Cambiada de sección: República Dominicana -> Internacionales: Ataques contra lanchas en el Caribe y el Pacífico han dejado a más de 250 personas fallecidas
-Revisión: corregida (se cambió "Human Rights Watch" a "según la organización Human Rights Watch" y "Amnistía Internacional" a atri
-[República Dominicana] De Último Minuto: texto leído 3285 letras -> https://deultimominuto.com/estilo/datos-gestion-cultural-roberto/
-Revisión: corregida (eliminé "cabe destacar"-tipo relleno, ajusté "defendió" a "destacó" según la fuente, y "Dominican"→"Dominican
-[República Dominicana] De Último Minuto: texto leído 2560 letras -> https://deultimominuto.com/nacionales/ucsd-gradua-605-profesionales/
-Rechazada por la revisión: UCSD gradúa a 605 nuevos profesionales en su centésima investidura -> cifras que no aparecen en las fuentes: 100
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Venta en el mes incorrecto
+[República Dominicana] De Último Minuto: texto leído 2442 letras -> https://deultimominuto.com/internacionales/bid-aprueba-un-prestamo-2-870/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión no puede convertirse en una noticia confiable. Según el propio texto, el BID no quiso comentar el préstamo, la ficha individual del proyecto aparece en etapa de "Preparació')
+[República Dominicana] De Último Minuto: texto leído 2228 letras -> https://deultimominuto.com/estilo/dalinda-restaurant/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dalinda Restaurant inaugura nueva etapa con espacios renovados
+[República Dominicana] De Último Minuto: texto leído 2575 letras -> https://deultimominuto.com/estilo/cascanueces-ballet-nacional/
+Cambiada de sección: República Dominicana -> Famosos: Ballet Nacional Dominicano celebra la Navidad con gala de El Cascanueces en Bellas Artes
+Revisión: corregida (se corrigió "Plaza Iberoamericana" sin cambios; se ajustó "Pyotr Ilyich Tchaikovsky" a "Piotr Ilich Chaikovsk
+[República Dominicana] De Último Minuto: texto leído 2238 letras -> https://deultimominuto.com/entretenimiento/diomary-la-mala-y-martha-heredia/
+Cambiada de sección: República Dominicana -> Famosos: Diomary La Mala y Martha Heredia unen sus voces para rendir homenaje a las grandes mujeres del bolero
+Revisión: corregida (eliminé "¿Quiénes son?" del gancho en español y en inglés por ser pregunta retórica de relleno; corregí "a ad
 [Dominicanos en EE.UU.] Supreme Court of the United States (.gov): texto leído 7000 letras -> https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 Fuente oficial encontrada: Supreme Court of the United States (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "Versión 1" no es texto de una noticia: es el contenido binario comprimido de un archivo PDF (se ven marcas como `endobj`, `stream` y bloques de datos ilegibles), y solo aparece el ')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar la noticia con lo que me has pasado: la Versión 1 es un volcado binario de un PDF (texto como "endobj", "stream" y bytes comprimidos), no contiene ningún texto legible sobre un hecho')
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 2000 letras -> https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.
-[Dominicanos en EE.UU.] CDN: texto leído 2841 letras -> https://cdn.com.do/internacionales/resto-del-mundo/texas-prohibe-a-las-escuelas-publicas-que-exijan-el-uso-de-mascarilla/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Texas prohíbe a las escuelas públicas que exijan el uso de mascarilla
-Revisión: corregida (se quitó "Hay excepciones" y se ajustó "Texas Governor/Greg Abbott" sin cambios de hecho; se corrigió la fras
-[Dominicanos en EE.UU.] CDN: texto leído 5117 letras -> https://cdn.com.do/internacionales/brasil-propone-recortar-el-gasto-y-subir-impuestos-a-bancos-y-tecnologicas/
-[Dominicanos en EE.UU.] Infobae: texto leído 4253 letras -> https://www.infobae.com/america/america-latina/2026/12/08/lula-propone-una-enmienda-constitucional-para-recortar-el-gasto-y-gravar-a-bancos-y-empresas-tecnologicas/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Brasil anuncia nuevo paquete fiscal con recortes del gasto e impuestos a bancos y tecnológicas
-Rechazada por la revisión: Brasil anuncia nuevo paquete fiscal con recortes del gasto e impuestos a bancos y tecnológicas -> cifras que no aparecen en las fuentes: 100, 138, 39, 784
-Fuente no confiable, se salta: elseis.do
-[Dominicanos en EE.UU.] N Digital: texto leído 4902 letras -> https://n.com.do/2026/12/08/brecha-salarial-en-rd-extranjeros-cotizan-por-rd73-mil-frente-a-promedio-nacional-de-rd40-mil/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil
-Rechazada por la revisión: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil -> cifras que no aparecen en las fuentes: 40031, 73230
 Fuente no confiable, se salta: facebook.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 2910 letras -> https://www.diariolibre.com/economia/negocios/2026/12/08/grupo-rizek-presenta-empresa-remesadora/3743797
-Revisión: corregida (la fuente dice "capital criollo", no "capital dominicano" en el texto español; "Transi" en la fuente se descr
+Fuente no confiable, se salta: revistamercado.do
+[Dominicanos en EE.UU.] Periódico elDinero: texto leído 6486 letras -> https://eldinero.com.do/391242/grandes-ligas-se-hace-sentir-en-la-pelota-invernal-dominicana/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Grandes Ligas se hace sentir en la pelota invernal dominicana
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: elseis.do
+[Dominicanos en EE.UU.] CDN: texto leído 5117 letras -> https://cdn.com.do/internacionales/brasil-propone-recortar-el-gasto-y-subir-impuestos-a-bancos-y-tecnologicas/
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Dominicanos en EE.UU.] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/noticias/estados-unidos/article318454116.html
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Brasil anuncia nuevo paquete fiscal con recortes del gasto e impuestos a bancos y tecnológicas
+Rechazada por la revisión: Brasil anuncia nuevo paquete fiscal con recortes del gasto e impuestos a bancos y tecnológicas -> cifras que no aparecen en las fuentes: 100
+Fuente no confiable, se salta: elseis.do
+[Dominicanos en EE.UU.] CDN: texto leído 3371 letras -> https://cdn.com.do/entretenimiento/marcello-hernandez-nominado-a-los-globos-de-oro-por-su-especial/?amp=1
+Cambiada de sección: Dominicanos en EE.UU. -> Famosos: Marcello Hernández pone el sello dominicano en las nominaciones a los Globos de Oro
+Revisión: corregida (se quitó "actor y comediante" → el caso de "actor" está en fuentes, se mantuvo; se corrigió "comediante de as
+[Dominicanos en EE.UU.] Infobae: texto leído 6287 letras -> https://www.infobae.com/mexico/2026/12/09/capturan-en-sonora-a-mujer-dominicana-buscada-por-estados-unidos-es-acusada-de-trafico-de-fentanilo/
+Revisión: corregida (se corrigió la descripción de la detención: la fuente no menciona SEMAR como parte de la operación de Liza "N
+[Internacionales] The White House (.gov): texto leído 3985 letras -> https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-a-fraud-task-force-press-conference-dec-7-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no contiene una noticia concreta: es la página de video de la Casa Blanca (menú de navegación, enlaces y listado de videos). No describe qué dijo el vicepresidente ni qué an')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de la fuente es principalmente la página de navegación de la Casa Blanca y una lista de videos. No contiene el contenido concreto de la conferencia de prensa del vicepresidente')
 [Internacionales] The White House (.gov): texto leído 3429 letras -> https://www.whitehouse.gov/videos/president-trump-hosts-a-trump-kennedy-center-honors-medallion-ceremony/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony
-[Internacionales] The White House (.gov): texto leído 247 letras -> https://www.whitehouse.gov/biastips
-No se pudo leer el artículo; no se publica para no salir corta: - The White House (.gov)
+Error IA: ValueError('respuesta sin el formato esperado: Lamento decirte que no puedo redactar esta noticia tal como está planteada: la única fuente que me diste es una página de navegación de la Casa Blanca, sin contenido informativo, y no encuentro en el ')
+Fuente no confiable, se salta: remolacha.net
+[Famosos] Listín Diario: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Bad Bunny critica uso de su música para promover deportaciones del ICE
 [Famosos] Diario Libre: texto leído 3625 letras -> https://www.diariolibre.com/revista/columnistas/2026/12/08/gastronomia-dominicana-celebrar-nuestra-historia-identidad-y-sabor/3743271
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Celebrar el Día Nacional de la Gastronomía Dominicana es honrar nuestras raíces
-[Famosos] CDN: texto leído 6770 letras -> https://cdn.com.do/internacionales/relial-presenta-en-la-fil-antologia-sobre-el-legado-de-vargas-llosa/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/cultura/presentan-antologia-dedicada-al-legado-de-mario-vargas-llosa/
-Cambiada de sección: Famosos -> Dominicanos en EE.UU.: RELIAL presenta en la FIL Guadalajara antología sobre el legado de Mario Vargas Llosa
-Revisión: corregida (eliminé "Según los textos" y "según los textos" por atribución vaga y mantuve la atribución a la antología; c
-[Famosos] CDN: texto leído 2874 letras -> https://cdn.com.do/internacionales/lionel-messi-tendra-un-muneco-ken-de-barbie-signature/
-[Famosos] Infobae: texto leído 2872 letras -> https://www.infobae.com/deportes/2026/12/08/lanzaron-al-mercado-un-muneco-inspirado-en-lionel-messi-la-reaccion-del-jugador-al-verlo-y-cuanto-cuesta/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] MILENIO: texto leído 0 letras -> https://www.milenio.com/deportes/extra-cancha/messi-entra-en-el-universo-barbie-con-un-muneco-ken-donde-comprar
-Cambiada de sección: Famosos -> Deportes: Lionel Messi tendrá su propio muñeco Ken de la colección Barbie Signature
-Revisión: corregida (eliminé "Las fuentes consultadas coinciden" por no ser verificable como afirmación general, corregí "Mattel p
-Fuente no confiable, se salta: robertocavada.com
-[Famosos] Acento: texto leído 3775 letras -> https://acento.com.do/espectaculos/festival-presidente-2026-donde-comprar-las-boletas-y-cuanto-cuestan-9804631.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Festival Presidente 2026: ¿dónde comprar las boletas y cuánto cuestan?
+[Famosos] CDN: texto leído 2016 letras -> https://cdn.com.do/economicas/la-tasa-de-politica-monetaria-dominicana-quedo-detras-de-la-curva/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La tasa de política detrás de la curva | Jaime Aristy Escuder
+[Famosos] Listín Diario: texto leído 1240 letras -> https://listindiario.com/entretenimiento/conciertos/20261208/sujeto-oro-24-protagoniza-concierto-casa-alofoke-3_933115.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 protagoniza concierto en “La casa de Alofoke 3”
 [Famosos] El Nuevo Diario: texto leído 2302 letras -> https://elnuevodiario.com.do/sujeto-oro-24-conquista-con-su-talento-la-casa-de-alofoke-3-y-reafirma-su-trono-en-el-merengue-urbano/
 [Famosos] Noticias SIN: texto leído 2805 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/08/sujeto-oro-24-consolida-su-exito-en-el-merengue-urbano-en-2026-2184667/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 conquista con su talento “La Casa de Alofoke 3” y reafirma su trono en el merengue urbano
 [Famosos] De Último Minuto: texto leído 1934 letras -> https://deultimominuto.com/nacionales/politica/alofoke-alcanza-un-20/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Freddy Aguasvivas asegura que Santiago Matías alcanza un 20 % de intención de voto
-[Deportes] MLB.com: texto leído 1622 letras -> https://www.mlb.com/es/video/2026-pinstripe-bowl-press-conference
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 Pinstripe Bowl Press Conference
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/851547/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Gigantes vs. Aguilas, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 1769 letras -> https://www.mlb.com/video/lidom-live-toros-vs-aguilas-251639
-La IA la descartó (no es noticia, rumor, opinión o publicidad): LIVE: Toros del Este @ Águilas Cibaeñas | 12/08/2026
-[Deportes] MLB.com: texto leído 3899 letras -> https://www.mlb.com/news/kosei-hiroike-tours-yankee-stadium
-Revisión: corregida (ajusté "derecha/derecho" y "recta" a "lanzador derecho"; quité "por lo tanto"-tipo relleno; el texto de la fu
+[Deportes] MLB.com: texto leído 290 letras -> https://www.mlb.com/es/video/arencibia-pillar-snider-at-the-mlbpaa-roundtable
+No se pudo leer el artículo; no se publica para no salir corta: Arencibia, Pillar, Snider at the MLBPAA Roundtable
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872020
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Mayaguez contra los Caguas el 08/12/2026 gratis
+[Deportes] MLB.com: texto leído 247 letras -> https://www.mlb.com/video/lidom-live-gigantes-vs-licey-251643
+No se pudo leer el artículo; no se publica para no salir corta: LIVE: Gigantes del Cibao @ Tigres del Licey | 12/08/2026
+[Deportes] MLB.com: texto leído 1612 letras -> https://www.mlb.com/es/video/lidom-live-toros-vs-aguilas-251639
+La IA la descartó (no es noticia, rumor, opinión o publicidad): LIVE: Toros del Este @ Águilas Cibaeñas | 08/12/2026
+[Deportes] MLB.com: texto leído 4216 letras -> https://www.mlb.com/news/johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008
+Error IA: ValueError('respuesta sin el formato esperado: Me faltan los demás textos: en el mensaje solo llegó la VERSIÓN 1 (MLB.com) y el texto se corta a mitad de la frase "herculea". Con una sola versión, no puedo confirmar datos de otras fuentes ni compl')
 [Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/gsw-vs-nop-0022601215/play-by-play
 [Deportes] Diario AS: texto leído 514 letras -> https://as.com/resultados/baloncesto/nba/2026_2027/directo/regular_a_47_6b0ab4adda32a79/previa/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 Play-by-Play
-[Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/gsw-vs-nop-0022601215/blueprint
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 NBA Blueprint
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: 7dias.com.do
-Fuente no confiable, se salta: latribuna.hn
+Error IA: ValueError('respuesta sin el formato esperado: Los textos que me pasaste no contienen una noticia concreta. La Versión 1 es la página de navegación de NBA.com (menús, calendario y listas de equipos), y la Versión 2 es la página de Diario AS con un')
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: identidadcorrentina.com.ar
+Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: diario.elmundo.sv
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: 7dias.com.do
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle
+Error IA: ValueError('respuesta sin el formato esperado: Como la única versión que me pasaste es un comunicado oficial de Nintendo, en el que la empresa anuncia una oferta comercial, no un hecho noticioso, no puedo redactar una noticia de Al Día RD con esto')
+[Videojuegos] Nintendo: texto leído 2211 letras -> https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Listen back on 2026 with Nintendo Music – News – Nintendo Official Site
 [Videojuegos] Nintendo: texto leído 3848 letras -> https://www.nintendo.com/us/store/products/palia-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Palia for Nintendo Switch 2
+[Videojuegos] Nintendo: texto leído 900 letras -> https://www.nintendo.com/us/
+Fuente oficial encontrada: Nintendo 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl contenido recibido corresponde a la página principal del sitio oficial de Nintendo, con promociones de productos, cartas coleccionables digitales, paquetes de Nintendo Switch 2 y la ')
 [Videojuegos] Pokemon.com: texto leído 1128 letras -> https://www.pokemon.com/us/news/watch-the-new-teaser-trailer-for-pokemon-wild-card
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Watch the New Teaser Trailer for Pokémon: Wild Card
+[Videojuegos] Pokemon.com: texto leído 375 letras -> https://press.pokemon.com/en/
+No se pudo leer el artículo; no se publica para no salir corta: The Pokémon Company North America Official Press Site
 [Videojuegos] Pokemon.com: texto leído 2254 letras -> https://www.pokemon.com/us/news/crush-on-plush-with-pokemon-centers-plushpalooza
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Crush on Plush with Pokémon Center’s Plushpalooza
 [Videojuegos] Pokemon.com: texto leído 767 letras -> https://www.pokemon.com/us/news/new-pokemon-center-pokemon-pokopia-ditto-plush
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es una nota promocional de la tienda oficial de Pokémon sobre productos a la venta, sin un hecho noticioso concreto ni una fuente externa. Se trata de publicidad, por l')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es un anuncio de producto publicado por Pokemon.com sobre nuevos peluches de Ditto en el Pokémon Center. Es publicidad, no una noticia, por lo que no corresponde elaborar una n')
 No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 1668 letras -> https://www.nintendo.com/es-cl/store/products/speed-chase-police-pursuit-switch/
 Fuente oficial encontrada: Nintendo 
@@ -119,6 +126,8 @@ No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-co/store/products/house-2-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): House 2 para Nintendo Switch - Sitio Oficial de Nintendo para Colombia
+[Videojuegos] Nintendo: texto leído 459 letras -> https://www.nintendo.com/es-pe/whatsnew/diviertete-con-mario-y-sus-amigos-en-estos-juegos-2026/
+No se pudo leer el artículo; no se publica para no salir corta: Diviértete con Mario y sus amigos en estos juegos
 [Videojuegos] Nintendo: texto leído 2837 letras -> https://www.nintendo.com/es-co/whatsnew/haz-un-recorrido-musical-por-el-2026-con-nintendo-music/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Haz un recorrido musical por el 2026 con Nintendo Music – Noticias – Sitio web oficial de Nintendo
@@ -126,7 +135,7 @@ Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 3.
 Marcadores: 29 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 107 · ya cubiertas: 14 · no confiables: 10 · opinión: 0 · con texto leído: 41 · sin texto: 5 · medios juntados: 4 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 21 · cambiadas de sección: 6 · largas: 7 · ocultas (cortas): 3
-Para Instagram (tendencia 3): Messi tendrá su propio muñeco Ken en la colección Barbie Signature
-Para Instagram (tendencia 2): Ministro de Cultura resalta el uso de datos para transformar la gestión cultural del país
-Para Instagram (tendencia 2): Aeropuertos dominicanos se preparan para tres millones de viajeros en Navidad
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 103 · ya cubiertas: 14 · no confiables: 15 · opinión: 0 · con texto leído: 39 · sin texto: 7 · medios juntados: 0 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 9 · descartadas por la IA: 23 · cambiadas de sección: 4 · largas: 4 · ocultas (cortas): 6
+Para Instagram (tendencia 2): Tres dominicanos enviados a la justicia por traslado de haitianos en Valverde y Montecristi
+Para Instagram (tendencia 2): Abinader lanza operativo de Navidad con más de 23,000 policías y militares
+Para Instagram (tendencia 2): Antología sobre el legado de Mario Vargas Llosa se presenta en Guadalajara
