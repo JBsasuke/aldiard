@@ -1,112 +1,108 @@
-Corrida: 2026-12-09 12:48 AM (hora RD)
+Corrida: 2026-12-09 01:48 AM (hora RD)
 [República Dominicana] Ciudad Juan Bosch: texto leído 2570 letras -> https://ciudad-juan-bosch.vbc.gob.do/reportes-diarios/
 Fuente oficial encontrada: Ciudad Juan Bosch 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: la única versión disponible es una publicación institucional de resumen semanal de Ciudad Juan Bosch, compuesta por varios anuncios de mantenimiento, seguridad, actividades y pro')
+Error IA: ValueError('respuesta sin el formato esperado: No hay una noticia concreta que redactar en este material. Lo que se entrega es un resumen semanal de publicaciones y reportes de Ciudad Juan Bosch (mantenimiento del complejo deportivo, plan de drena')
 [República Dominicana] DGII: texto leído 634 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/gastos-de-viaje-institucional-al-extranjero/6b186776d8915102215ba73d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): GASTOS DE VIAJE INSTITUCIONAL AL EXTRANJERO
+[República Dominicana] Banco Central de la República Dominicana: texto leído 253 letras -> https://www.bancentral.gov.do/SectorExterno/HistoricoTasasConvertibles
+No se pudo leer el artículo; no se publica para no salir corta: Tasas de monedas convertibles
 [República Dominicana] DGII: texto leído 708 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/pago-comisiones-intermediacion-financiera-a-personas-fisicas-y-juridicas-residentes-fiscales-en-espaa/6b17f16172f6cacbc52d57a3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pago Comisiones intermediacion financiera a personas fisicas y juridicas residentes fiscales en españa
 [República Dominicana] DGII: texto leído 674 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/venta-en-el-mes-incorrecto/6b182961a26244d68695db1c
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es el mensaje de consulta de un contribuyente a la DGII sobre cómo declarar una venta registrada fuera de mes, sin ninguna información verificada ni fuente')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Venta en el mes incorrecto
 [República Dominicana] De Último Minuto: texto leído 2705 letras -> https://deultimominuto.com/entretenimiento/laury-saavedra-presenta-publicamente/
 [República Dominicana] Noticias SIN: texto leído 1355 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/09/laury-saavedra-presenta-a-emmaluna-hija-de-anuel-aa-2185238/
 Cambiada de sección: República Dominicana -> Famosos: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA
 Rechazada por la revisión: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA -> cifras que no aparecen en las fuentes: 19000
-[República Dominicana] De Último Minuto: texto leído 3574 letras -> https://deultimominuto.com/internacionales/extorsiones-barrio-18-el-salvador/
-[República Dominicana] Infobae: texto leído 3465 letras -> https://www.infobae.com/el-salvador/2026/12/08/mas-de-tres-millones-de-dolares-en-extorsiones-al-barrio-18-la-factura-que-una-distribuidora-salvadorena-pago-durante-trece-anos/
-Cambiada de sección: República Dominicana -> Internacionales: Empresa salvadoreña pagó más de US$3.8 millones en extorsiones al Barrio 18 durante 13 años
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se atribuyó a Infobae el dato de la denuncia y el relato del testigo que atribuía 
-Revisión: corregida (se atribuyó a Infobae el dato de la denuncia y el relato del testigo que atribuía a El Mundo; se corrigió "pa
-[República Dominicana] De Último Minuto: texto leído 4889 letras -> https://deultimominuto.com/estilo/sexo/ninfomania-deseo-sexual/
-Revisión: corregida (eliminé "Según los especialistas"/"According to specialists" no respaldado en fuentes como atribución directa
-[República Dominicana] De Último Minuto: texto leído 4413 letras -> https://deultimominuto.com/internacionales/pelosi-dice-adios-al-capitolio/
-[República Dominicana] El Universo: texto leído 4110 letras -> https://www.eluniverso.com/internacional/estados-unidos/nancy-pelosi-primera-mujer-presidenta-de-la-camara-de-representantes-dice-adios-al-capitolio-nota/
-Cambiada de sección: República Dominicana -> Internacionales: Pelosi, primera mujer presidenta de la Cámara de Representantes, dice adiós al Capitolio
-Revisión: corregida (se quitó la atribución "según la Casa Blanca/ministerio" no existente; se corrigió "tear up" y se ajustó la f
-[República Dominicana] De Último Minuto: texto leído 3194 letras -> https://deultimominuto.com/nacionales/selinee-mendez-propone/
-[República Dominicana] N Digital: texto leído 2401 letras -> https://n.com.do/2026/12/08/selinee-mendez-propone-incentivos-fiscales-para-producciones-artisticas-y-culturales-de-hasta-3000-personas/
-[República Dominicana] CDN: texto leído 7000 letras -> https://cdn.com.do/nacionales/selinee-mendez-propone-incentivos-fiscales-para-arte-y-cultura/
-Revisión: corregida (eliminé "ITBI" y "ITBIS" en inglés donde correspondía; corregí "30%" y "2%" faltantes en inglés; quité "(Domi
+[República Dominicana] De Último Minuto: texto leído 5074 letras -> https://deultimominuto.com/nacionales/fabio-jorge-puras-acepta-acuerdo/
+[República Dominicana] N Digital: texto leído 4868 letras -> https://n.com.do/2026/12/08/exasesor-del-gobierno-acuerda-declararse-culpable-por-narcotrafico-y-entregar-mas-de-us5-millones/
+[República Dominicana] El Nacional — La voz de todos: texto leído 1994 letras -> https://elnacional.com.do/nacionales/judicial/exasesor-de-abinader-pacta-con-fiscales-de-florida-y-entregara-mas-de-51-millones-de-dolares_588288.html
+Cambiada de sección: República Dominicana -> Internacionales: Exasesor de Abinader acuerda declararse culpable de narcotráfico y acepta decomiso de US$5 millones
+Revisión: corregida (ajusté el período de las operaciones según la DNCD, quité la mención a "Vecino" y "El Grande" que solo viene 
+[República Dominicana] De Último Minuto: texto leído 1093 letras -> https://deultimominuto.com/entretenimiento/sarah-pepen-pide-oraciones/
+[República Dominicana] El Nacional — La voz de todos: texto leído 1415 letras -> https://elnacional.com.do/fama-y-vida/llegara-ano-piden-cadena-oracion-salud-anibal-bravo_588297.html
+[República Dominicana] El Nuevo Diario: texto leído 1100 letras -> https://elnuevodiario.com.do/piden-cadenas-de-oracion-por-la-salud-del-merenguero-dominicano-anibal-bravo/
+Cambiada de sección: República Dominicana -> Famosos: Sarah Pepén pide oraciones por la salud del merenguero Aníbal Bravo
+Revisión: aprobada
+[República Dominicana] De Último Minuto: texto leído 586 letras -> https://deultimominuto.com/en/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material que me pasaste es la portada de un sitio de noticias (solo aparecen nombres de sección, titulares de otro medio y la firma repetida "Redacción De Último Minuto"), no una not')
 [Dominicanos en EE.UU.] Supreme Court of the United States (.gov): texto leído 7000 letras -> https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 Fuente oficial encontrada: Supreme Court of the United States (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "Versión 1" no es texto de una noticia: es un volcado binario y corrupto de un archivo PDF (fragmentos como "endstream", "endobj" y bytes ilegibles), y lo que aparece como título es')
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "Versión 1" no es un texto de noticia legible: es una cadena de datos binarios comprimidos (bytes de un archivo PDF o similar, con marcas como "endstream" y "endobj"). No contiene n')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 743 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Romania Foreign Minister Neculăescu
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 2000 letras -> https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: criptonoticias.com
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 891 letras -> https://eldia.com.do/lideres-comunitarias-se-reunen-en-nueva-york/
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Fuente no confiable, se salta: ecuador221.com.ec
-[Dominicanos en EE.UU.] Diario Libre: texto leído 5687 letras -> https://www.diariolibre.com/amp/usa/actualidad/2026/12/08/acusan-a-31-inmigrantes-de-millonario-fraude-al-obamacare/3743494
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Identidades falsas y vidas de lujo: acusan a 31 inmigrantes de millonario fraude al Obamacare
-Rechazada por la revisión: Identidades falsas y vidas de lujo: acusan a 31 inmigrantes de millonario fraude al Obamacare -> cifras que no aparecen en las fuentes: 169
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: elviajero.com.do
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 1773 letras -> https://eldia.com.do/nueva-york-espera-temperaturas-cercanas-al-punto-de-congelacion-y-posible-tormenta-invernal/
+[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 1954 letras -> https://elnacional.com.do/mundo/nyc-tendra-proximos-dias-temperaturas-cercanas-punto-congelacion_588246.html
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: New York espera temperaturas cercanas al punto de congelación y posible tormenta invernal
+Rechazada por la revisión: New York espera temperaturas cercanas al punto de congelación y posible tormenta invernal -> cifras que no aparecen en las fuentes: 800000
 Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: directoriocubano.info
+Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: diariolasamericas.com
+[Dominicanos en EE.UU.] CDN: texto leído 4879 letras -> https://cdn.com.do/internacionales/bolivia-activa-busqueda-tras-ataque-para-liberar-a-capo-brasileno/
+[Dominicanos en EE.UU.] El Universal: texto leído 2682 letras -> https://www.eluniversal.com.mx/mundo/bolivia-expulsa-a-capo-brasileno-tras-asalto-en-clinica-para-rescatarlo-mas-de-30-hombres-armados-intentaron-liberarlo/
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: 32 hombres armados asaltan clínica en Bolivia para rescatar a capo brasileño
+Revisión: corregida (cambié "Almeida" por "de Almeida" en el lead y corregí la ubicación de la custodia: el borrador decía que lle
 Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: labazuca.com
 [Dominicanos en EE.UU.] N Digital: texto leído 4902 letras -> https://n.com.do/2026/12/08/brecha-salarial-en-rd-extranjeros-cotizan-por-rd73-mil-frente-a-promedio-nacional-de-rd40-mil/
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil
-Rechazada por la revisión: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil -> cifras que no aparecen en las fuentes: 40000, 829
+Rechazada por la revisión: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil -> cifras que no aparecen en las fuentes: 40000
+[Internacionales] The White House (.gov): texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-a-fraud-task-force-press-conference-dec-7-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la página de video de la Casa Blanca (The White House, .gov), que solo muestra el título de una rueda de prensa, su fecha y una lista de otros videos. No contiene la info')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es una página de video del sitio oficial de la Casa Blanca con navegación, menús y listas de otros videos, sin el contenido real de una noticia. No hay hechos concretos, cif')
 [Internacionales] The White House (.gov): texto leído 3429 letras -> https://www.whitehouse.gov/videos/president-trump-hosts-a-trump-kennedy-center-honors-medallion-ceremony/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. El único texto que me pasaste como fuente oficial es la página de navegación de la Casa Blanca (menús, enlaces y títulos de vide')
-[Internacionales] The White House (.gov): texto leído 3506 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-attend-the-49th-annual-trump-kennedy-center-honors/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente es una página de navegación del sitio oficial de la Casa Blanca (whitehouse.gov) que contiene únicamente el título del video "President Trump and the First Lady Attend the 49th Annual Trum')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene una noticia redactable. Es únicamente la navegación y la página de videos de whitehouse.gov: los menús, los enlaces y los títulos de videos con sus ')
 [Famosos] Diario Libre: texto leído 3625 letras -> https://www.diariolibre.com/revista/columnistas/2026/12/08/gastronomia-dominicana-celebrar-nuestra-historia-identidad-y-sabor/3743271
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Celebrar el Día Nacional de la Gastronomía Dominicana es honrar nuestras raíces
 Fuente no confiable, se salta: remolacha.net
+[Famosos] CDN: texto leído 4047 letras -> https://cdn.com.do/entretenimiento/bad-bunny-critica-a-la-casa-blanca-por-usar-su-musica-en-videos-de-deportaciones/
+[Famosos] El Nacional — La voz de todos: texto leído 2278 letras -> https://elnacional.com.do/fama-y-vida/farandula/bad-bunny-casa-blanca-show-comedia-mundo-rie_588307_amp.html
+Revisión: corregida (quité "Famosos" no, sino: corregí "el Gobierno... en un show" a cita textual sin "puto" en versión limpia? No
 Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: revistamercado.do
 [Famosos] Listín Diario: texto leído 1240 letras -> https://listindiario.com/entretenimiento/conciertos/20261208/sujeto-oro-24-protagoniza-concierto-casa-alofoke-3_933115.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 protagoniza concierto en “La casa de Alofoke 3”
 [Famosos] El Nuevo Diario: texto leído 2302 letras -> https://elnuevodiario.com.do/sujeto-oro-24-conquista-con-su-talento-la-casa-de-alofoke-3-y-reafirma-su-trono-en-el-merengue-urbano/
 [Famosos] Noticias SIN: texto leído 2805 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/08/sujeto-oro-24-consolida-su-exito-en-el-merengue-urbano-en-2026-2184667/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 conquista con su talento “La Casa de Alofoke 3” y reafirma su trono en el merengue urbano
 Fuente no confiable, se salta: televicentro.com
-[Famosos] De Último Minuto: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Ely La Bella y Luis Vergel quedan fuera de La Casa de Alofoke 3
 [Famosos] De Último Minuto: texto leído 1934 letras -> https://deultimominuto.com/nacionales/politica/alofoke-alcanza-un-20/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Freddy Aguasvivas asegura que Santiago Matías alcanza un 20 % de intención de voto
-[Famosos] Listín Diario: texto leído 1991 letras -> https://listindiario.com/entretenimiento/urbano/20261208/jey-one-adentra-merengue-tipico-simpaticos-tipicos-ay-mami_933038.html
-Revisión: corregida (corregí "reguetonero" a "artista urbano" para coincidir con la fuente, añadí "según informó Listín Diario" al
-[Deportes] Lidom: texto leído 2398 letras -> https://lidom.com/tigres-del-licey/licey-vence-a-gigantes-y-asegura-la-serie-particular-102887.html
-[Deportes] Noticias SIN: texto leído 2863 letras -> https://noticiassin.com/deportes/beisbol/2026/12/09/licey-derrota-4-3-a-gigantes-y-queda-solo-segundo-2185226/
-[Deportes] El Nacional — La voz de todos: texto leído 2823 letras -> https://elnacional.com.do/deportes/licey-vence-gigantes-queda-segundo-lugar_588325.html
-Revisión: corregida (eliminé la mención de "en el marco de la Copa Banreservas" y "dedicada in memoriam" sin cambiar el sentido; c
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872020/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Mayaguez vs. Caguas, lanzadores probables, alineaciones, y más
+[Famosos] Hoy Digital: texto leído 3381 letras -> https://hoy.com.do/vivir/alegria/talento-dominicano-expande-conquista-grand-theft-auto_1111295.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Talento dominicano se expande y conquista Grand Theft Auto
 [Deportes] MLB.com: texto leído 4117 letras -> https://www.mlb.com/es/amp/news/cumpleanos-de-peloteros-del-8-de-diciembre.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Los mejores jugadores de Grandes Ligas nacidos un 8 de diciembre
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/video/lidom-live-toros-vs-aguilas-251639
-[Deportes] Hoy Digital: texto leído 2013 letras -> https://hoy.com.do/deportes/beisbol/licey-solo-en-2do-bauer-guia-triunfo-de-estrellas-orientales-toros-blanquea-aguilas-cibaenas_1111340.html
-Revisión: corregida (corregí la cuadrangular "de dos carreras" a "de dos vueltas" según Hoy Digital, eliminé "4-2" de Camargo que 
-Es opinión o editorial, se salta: El costo de la vida en Navidad
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: identidadcorrentina.com.ar
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: diario.elmundo.sv
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/nayarit-vs-los-mochis/2026/12/08/850349
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Nayarit at Los Mochis, Probable Pitchers, Lineups, and more
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview
+Revisión: corregida (agregué atribución a MLB.com en las cifras y el texto; cambié "el último gran evento" a "el último evento imp
+[Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/gsw-vs-nop-0022601215/play-by-play
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene una noticia sobre hechos concretos que pueda redactar. Es únicamente la navegación y el menú de la página de NBA.com (calendarios, tablas de posicio')
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/starting-5-december-8-2026
+Revisión: corregida (eliminé "Este"/"Grupo C del Este" no; cambié "7 p.m. ET" sin cambios; corregí "Oklahoma City" sin cambios; pr
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: 7dias.com.do
 Fuente no confiable, se salta: latribuna.hn
+Es opinión o editorial, se salta: El costo de la vida en Navidad
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: diario.elmundo.sv
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle
@@ -118,30 +114,27 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Palia for Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 900 letras -> https://www.nintendo.com/us/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo - Official Site: Consoles, Games, News, and More
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada del sitio oficial de Nintendo, no una noticia concreta. Solo contiene anuncios promocionales (cartas coleccionables digitales, bundles de Nintendo Switch 2 y u')
 [Videojuegos] Pokemon.com: texto leído 1128 letras -> https://www.pokemon.com/us/news/watch-the-new-teaser-trailer-for-pokemon-wild-card
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Watch the New Teaser Trailer for Pokémon: Wild Card
 [Videojuegos] Pokemon.com: texto leído 641 letras -> https://community.pokemon.com/en-us/discussion/27221/pokemon-game-of-the-year-2026
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no sirve para escribir una noticia. Es una página de foro de Pokémon.com donde un usuario pide votar por el mejor juego de 2026, con 11 votos registrados y un comentario que dice que Poko')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokemon Game of The Year 2026
 [Videojuegos] Pokemon.com: texto leído 2254 letras -> https://www.pokemon.com/us/news/crush-on-plush-with-pokemon-centers-plushpalooza
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Crush on Plush with Pokémon Center’s Plushpalooza
 [Videojuegos] Pokemon.com: texto leído 767 letras -> https://www.pokemon.com/us/news/new-pokemon-center-pokemon-pokopia-ditto-plush
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es una nota promocional de la propia tienda Pokémon Center sobre productos a la venta (peluches de Ditto), no una noticia periodística.')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): New Pokémon Center Pokémon Pokopia Ditto Plush
 [Videojuegos] Nintendo: texto leído 1668 letras -> https://www.nintendo.com/es-cl/store/products/speed-chase-police-pursuit-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Speed Chase: Police Pursuit
 [Videojuegos] Nintendo: texto leído 2223 letras -> https://www.nintendo.com/es-pe/store/products/family-chess-first-class-edition-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Family Chess First-Class Edition
-[Videojuegos] Nintendo: texto leído 2255 letras -> https://www.nintendo.com/es-pe/store/products/cozy-tiny-home-special-edition-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cozy Tiny Home Special Edition
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 112 · ya cubiertas: 14 · no confiables: 25 · opinión: 1 · con texto leído: 45 · sin texto: 3 · medios juntados: 7 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 9 · descartadas por la IA: 18 · cambiadas de sección: 5 · largas: 7 · ocultas (cortas): 2
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 128 · ya cubiertas: 12 · no confiables: 22 · opinión: 1 · con texto leído: 45 · sin texto: 3 · medios juntados: 6 · con fuente oficial: 18 · aprobadas por la revisión: 1 · corregidas por la revisión: 5 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 8 · descartadas por la IA: 19 · cambiadas de sección: 6 · largas: 6 · ocultas (cortas): 3
