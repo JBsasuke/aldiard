@@ -1,69 +1,79 @@
-Corrida: 2026-12-09 02:48 PM (hora RD)
+Corrida: 2026-12-09 03:48 PM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2559 letras -> https://presidencia.gob.do/noticias/gobierno-anuncia-totalidad-del-desembolso-del-sueldo-13-servidores-publicos
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Rechazada por la revisión: Gobierno anuncia totalidad del desembolso del sueldo 13 a servidores públicos -> cifras que no aparecen en las fuentes: 166, 1668457797659, 356, 35619
-[República Dominicana] Presidencia de la República Dominicana: texto leído 5032 letras -> https://presidencia.gob.do/noticias/infotep-gradua-mas-de-7200-tecnicos-en-las-ocho-regionales
-[República Dominicana] El Nuevo Diario: texto leído 4938 letras -> https://elnuevodiario.com.do/infotep-gradua-a-7263-nuevos-tecnicos-en-las-ocho-direcciones-regionales-del-pais/
+Rechazada por la revisión: Gobierno anuncia totalidad del desembolso del sueldo 13 a servidores públicos -> cifras que no aparecen en las fuentes: 1668457797659, 356, 35619
+[República Dominicana] Presidencia de la República Dominicana: texto leído 2969 letras -> https://presidencia.gob.do/noticias/indotel-gradua-mas-de-2000-participantes-de-talento-digital-en-santiago
+[República Dominicana] El Nuevo Diario: texto leído 2276 letras -> https://elnuevodiario.com.do/indotel-gradua-a-2500-participantes-de-talento-digital-en-santiago-y-anuncia-entregas-de-25000-nuevas-becas/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Revisión: corregida (corregí el título y el gancho al total nacional de 7,263 con cifra exacta; quité "Enfermería" por "Auxiliar d
+Rechazada por la revisión: Indotel gradúa más de 2,000 participantes de Talento Digital, en Santiago -> cifras que no aparecen en las fuentes: 0
 [República Dominicana] Presidencia de la República Dominicana: texto leído 3450 letras -> https://presidencia.gob.do/noticias/la-republica-dominicana-supera-los-11-millones-de-visitantes-hasta-noviembre
+[República Dominicana] Listín Diario: texto leído 3488 letras -> https://listindiario.com/economia/20261209/rd-supera-11-millones-visitantes-noviembre-establece-nuevo-record-turistico_933178.html
 [República Dominicana] Diario Libre: texto leído 5495 letras -> https://www.diariolibre.com/economia/turismo/2026/12/09/republica-dominicana-supera-la-llegada-de-11-millones-de-visitantes/3744343
-[República Dominicana] El Nuevo Diario: texto leído 3236 letras -> https://elnuevodiario.com.do/rd-supera-los-11-millones-de-visitantes-y-se-acerca-a-la-meta-de-125-millones-en-2026/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Diario Libre
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la cifra ",093,248" a 11,093,248 en claves español e inglés; quité la afir
 Rechazada por la revisión: La República Dominicana supera los 11 millones de visitantes hasta noviembre -> cifras que no aparecen en las fuentes: 93248
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2290 letras -> https://presidencia.gob.do/noticias/la-caasd-inicia-trabajos-para-el-mejoramiento-del-suministro-del-agua-potable-en-la-puya
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (eliminé "Estas son las cifras y lo que viene" del gancho por ser promesa no respaldada; cambié "Tres pozos co
-[República Dominicana] Punto Solidario: texto leído 1227 letras -> https://puntosolidario.gob.do/forum/pagina/postreport/?id=505eb51a-e9ae-40a2-95c0-b50100dfde17
-Fuente oficial encontrada: Punto Solidario 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Reportar Post De: karolaynramirez30@gmail.com
 [República Dominicana] Instituto Postal Dominicano - INPOSDOM: texto leído 1914 letras -> https://inposdom.gob.do/foro?view=topic&id=11733
 Fuente oficial encontrada: Instituto Postal Dominicano - INPOSDOM 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Exploring Goa Nightlife and Entertainment
 [República Dominicana] Ciudad Juan Bosch: texto leído 2570 letras -> https://ciudad-juan-bosch.vbc.gob.do/reportes-diarios/
 Fuente oficial encontrada: Ciudad Juan Bosch 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar una noticia a partir de estos textos. El material que me pasaste es una colección de publicaciones y reportes institucionales de Ciudad Juan Bosch, sin un hecho noticioso ')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo generar esta noticia. La versión que me pasaste es un conjunto de publicaciones y reportes institucionales de Ciudad Juan Bosch (mantenimiento de áreas deportivas, plan de dre')
 [República Dominicana] Instituto Postal Dominicano - INPOSDOM: texto leído 1813 letras -> https://inposdom.gob.do/foro?view=topic&id=11728
 Fuente oficial encontrada: Instituto Postal Dominicano - INPOSDOM 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es contenido publicitario o spam de un sitio de anuncios de servicios sexuales, incrustado en una página del Instituto Postal Dominicano. No describe un he')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no corresponde a una noticia. Es contenido publicitario o spam, con enlaces y frases promocionales de servicios de compañía, mezclado con avisos de seguridad del INPOSDOM que')
 [República Dominicana] DGII: texto leído 877 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cargo-por-uso-del-1-en-un-software-cuando-el-cliente-cobra-con-su-propia-pasarela-intermediacin-o-parte-del-software/6b197296d891510221768b8c
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cargo por uso del 1 % en un software cuando el cliente cobra con su propia pasarela: ¿intermediación o parte del software?
-[Dominicanos en EE.UU.] Department of Justice (.gov): texto leído 0 letras -> https://www.justice.gov/usao-edny/pr/two-cleveland-guardians-baseball-players-and-third-individual-convicted-sports-betting
-No se pudo leer el artículo; no se publica para no salir corta: Two Cleveland Guardians Baseball Players and a Third Individual Convicted in Sports Betting Scheme
+[República Dominicana] DGII: texto leído 704 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/migrar-al-facturador-gratuito/6b197e726fa1447b56864d6a
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Migrar al Facturador Gratuito
+[República Dominicana] DGII: texto leído 1044 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/lleva-itbis-la-suscripcin-a-un-software-en-la-nube/6b1971456fa1447b56831e7a
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Lleva ITBIS la suscripción a un software en la nube?
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Saudi Arabia (.gov): texto leído 1531 letras -> https://sa.usembassy.gov/susieducators/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Study of the United States Institutes (SUSI) for Secondary School Educators
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Saudi Arabia (.gov): texto leído 3090 letras -> https://sa.usembassy.gov/susischolars/
 [Dominicanos en EE.UU.] U.S. Embassy in Jordan (.gov): texto leído 2371 letras -> https://jo.usembassy.gov/study-of-the-u-s-institutes-for-scholars/
-Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov), U.S. Embassy in Jordan (.gov) 
-No encaja en ninguna sección, se salta: Study of the U.S. Institutes (SUSI) for Scholars
+[Dominicanos en EE.UU.] U.S. Embassy & Consulate in Thailand (.gov): texto leído 5476 letras -> https://th.usembassy.gov/susi-announcement-2027-for-scholars/
+Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov), U.S. Embassy in Jordan (.gov), U.S. Embassy & Consulate in Thailand (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Study of the U.S. Institutes (SUSI) for Scholars
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 743 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Romania Foreign Minister Neculăescu
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 848 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-turkish-foreign-minister-fidan-3
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un comunicado oficial de readout (resumen de una llamada) sin una noticia concreta más allá de que la conversación ocurrió; no contiene un suceso con desarrollo ni d')
-Fuente no confiable, se salta: diariodigitalrd.com
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un comunicado oficial de readout (resumen de una llamada) que no describe un hecho noticioso concreto más allá de que se produjo una conversación entre dos canciller')
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1874 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/fostering-the-future-together-at-the-g20-from-commitments-to-the-classroom-g20-leaders-spouses-program
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Fostering the Future Together at the G20: From Commitments to the Classroom – G20 Leaders’ Spouses Program
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: wapa.tv
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 891 letras -> https://eldia.com.do/lideres-comunitarias-se-reunen-en-nueva-york/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Líderes comunitarias se reúnen en Nueva York
+[Dominicanos en EE.UU.] Z Digital: texto leído 3977 letras -> https://z101digital.com/banco-central-proyecta-remesas-superiores-a-us12600-millones-al-cierre-de-2026/
+[Dominicanos en EE.UU.] Acento: texto leído 3903 letras -> https://acento.com.do/economia/bcrd-proyecta-crecimiento-superior-al-4-5-y-remesas-por-mas-de-us-12600-millones-en-2026-9805042.html
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Banco Central proyecta remesas superiores a US$12,600 millones al cierre de 2026
+Rechazada por la revisión: Banco Central proyecta remesas superiores a US$12,600 millones al cierre de 2026 -> cifras que no aparecen en las fuentes: 126, 53
 [Internacionales] The White House (.gov): texto leído 3429 letras -> https://www.whitehouse.gov/videos/president-trump-hosts-a-trump-kennedy-center-honors-medallion-ceremony/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente es una página de video de la Casa Blanca. El texto no contiene ningún dato sobre la noticia más allá del título del video: no dice quiénes fueron homenajeados, qué se entregó ni en qué con')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony
 [Internacionales] The White House (.gov): texto leído 3506 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-attend-the-49th-annual-trump-kennedy-center-honors/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste no contiene una noticia con hechos que pueda redactar. Es únicamente la página de navegación y la lista de videos de la Casa Blanca: aparece el título "President T')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste es solo el menú de navegación, la lista de videos y los encabezados de la página oficial de la Casa Blanca. No contiene la información de la noticia en sí: no d')
 [Internacionales] The White House (.gov): texto leído 3507 letras -> https://www.whitehouse.gov/videos/president-trump-delivers-remarks-at-the-national-defense-forum/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene la noticia en sí. Es solo la página de navegación de whitehouse.gov con el título "President Trump Delivers Remarks at the National Defense Forum" y')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Delivers Remarks at the National Defense Forum
 Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: infopuertos.com
 [Famosos] Acento: texto leído 6407 letras -> https://acento.com.do/cultura/cifras-y-decisiones-para-la-cultura-dominicana-i-9805056.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cifras y decisiones para la cultura dominicana (I)
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: revistamercado.do
+[Famosos] El Nuevo Diario: texto leído 2262 letras -> https://elnuevodiario.com.do/la-onda-reconoce-la-trayectoria-de-los-destacados-musicos-luis-ruiz-y-hector-rafael-payan/
+[Famosos] Acento: texto leído 2214 letras -> https://acento.com.do/cultura/luis-ruiz-y-hector-rafael-payan-son-reconocidos-por-la-ond-por-sus-aportes-a-la-musica-9805046.html
+Cambiada de sección: Famosos -> República Dominicana: La ONDA reconoce la trayectoria de los destacados músicos Luis Ruiz y Héctor Rafael Payán
+Revisión: corregida (eliminé "y legendaria" de la descripción de Los Paymasí en el titular y el texto, ya que la fuente lo dice pe
+Fuente no confiable, se salta: elcentineladigital.com.do
 Fuente no confiable, se salta: cibercuba.com
 [Famosos] Listín Diario: texto leído 1240 letras -> https://listindiario.com/entretenimiento/conciertos/20261208/sujeto-oro-24-protagoniza-concierto-casa-alofoke-3_933115.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 protagoniza concierto en “La casa de Alofoke 3”
@@ -71,44 +81,53 @@ Fuente no confiable, se salta: televicentro.com
 [Famosos] CDN: texto leído 4936 letras -> https://cdn.com.do/entretenimiento/la-casa-de-alofoke-3-y-la-mansion-vip-2-compiten-en-youtube/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): La Casa de Alofoke 3 y La Mansión VIP 2 compiten por la audiencia en YouTube
 Fuente no confiable, se salta: revistamercado.do
+[Famosos] Noticias SIN: texto leído 1029 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/09/laury-saavedra-presenta-a-emmaluna-hija-de-anuel-aa-2185238/?amp=1
+[Famosos] El Nuevo Diario: texto leído 988 letras -> https://elnuevodiario.com.do/ternura-anuel-aa-y-laury-saavedra-muestran-por-primera-vez-el-rostro-de-su-hija-emmaluna/
+[Famosos] De Último Minuto: texto leído 2705 letras -> https://deultimominuto.com/entretenimiento/laury-saavedra-presenta-publicamente/
+Rechazada por la revisión: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA -> cifras que no aparecen en las fuentes: 19000
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: z1057atlanta.iheart.com
-Fuente no confiable, se salta: eldiario.net
-Fuente no confiable, se salta: notimerica.com
-Fuente no confiable, se salta: caracol.com.co
-Fuente no confiable, se salta: elperiodicodearagon.com
-Fuente no confiable, se salta: parlante.cl
-[Famosos] El Financiero: texto leído 3235 letras -> https://www.elfinanciero.com.mx/espectaculos/2026/12/08/video-el-malilla-acudio-a-macromodulo-e-hizo-fila-para-sacar-su-licencia-para-conducir-permanente/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): (VIDEO) El Malilla acudió a macromódulo e hizo fila para sacar su licencia para conducir permanente
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/ana-brenda-comparte-primer-vistazo-nuevo-protagonico-telemundo-12359807
-No se pudo leer el artículo; no se publica para no salir corta: Ana Brenda Contreras comparte un primer vistazo a su nuevo protagónico en Telemundo
-Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: elmanana.com
+Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: viapais.com.ar
+Fuente no confiable, se salta: tvazteca.com
 Fuente no confiable, se salta: oem.com.mx
-[Famosos] El Universal: texto leído 3028 letras -> https://www.eluniversal.com.mx/espectaculos/sofia-castro-responde-a-criticas-sobre-su-rostro-defiende-los-arreglos-esteticos-y-pide-parar-el-hate/
-Revisión: corregida (se quitó "Usuarios la comparan" → se atribuyó a redes sociales sin cifras no verificadas; se corrigió "Hablan
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/leones-vs-estrellas/2026/12/08/851529/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones 2, Estrellas 7 Resultado Final (08/12/2026)
-[Deportes] MLB.com: texto leído 1550 letras -> https://www.mlb.com/es/video/2026-phillies-community-report
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 Phillies Community Report
+Fuente no confiable, se salta: diezminutos.es
+Fuente no confiable, se salta: heraldodemexico.com.mx
+Fuente no confiable, se salta: elmanana.com
+Fuente no confiable, se salta: es.jetss.com
+Fuente no confiable, se salta: heraldodemexico.com.mx
+Fuente no confiable, se salta: tunota.com
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: nacionflix.com
+[Famosos] Infobae: texto leído 6731 letras -> https://www.infobae.com/espana/cultura/2026/12/09/donde-estan-las-directoras-en-esta-temporada-de-premios-la-brecha-de-genero-que-sigue-dominando-hollywood-y-que-solo-olivia-wilde-ha-traspasado/
+Revisión: corregida (se añadió la aclaración de que Wilde fue nominada por "La invitación" y no por la comedia en la que también a
+[Deportes] Lidom: texto leído 1191 letras -> https://lidom.com/tigres-del-licey/korey-lee-llega-al-licey-con-experiencia-de-mlb-102974.html
+Revisión: corregida (en el español: "bateó 17 jonrones" en la clave ya coincidía; corregí "con Chicago" no cambió; cambié "tiene c
+[Deportes] MLB.com: texto leído 288 letras -> https://www.mlb.com/es/video/rockies-select-zach-messinger-in-rule-5-draft
+No se pudo leer el artículo; no se publica para no salir corta: Rockies select Zach Messinger in Rule 5 Draft
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/potential-opening-day-assignments-2026-draft-picks
 Rechazada por la revisión: Where will 2026's Top 10 Draft picks start next season? Experts weigh in -> cifras que no aparecen en las fuentes: 2029
+[Deportes] MLB.com: texto leído 2898 letras -> https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner
+Rechazada por la revisión: Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner -> cifras que no aparecen en las fuentes: 1959
 [Deportes] MLB.com: texto leído 3390 letras -> https://www.mlb.com/news/vince-coleman-tarp-injury-1985-nlcs
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: la versión única disponible es un texto de MLB.com que relata un hecho histórico del béisbol de 1985 (un accidente con la lona del Busch Stadium durante la Serie Nacional de 1985')
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/jalisco-vs-guasave/2026/12/08/850339
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Jalisco at Guasave, Probable Pitchers, Lineups, and more
-[Deportes] MLB.com: texto leído 4670 letras -> https://www.mlb.com/news/how-curtis-granderson-trade-tree-impacted-tigers
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material proporcionado es un artículo de MLB.com que, aunque contiene hechos históricos sobre una operación de 2009, es un texto retrospectivo de aniversario sin una noticia de actua')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: la única versión disponible es un artículo de MLB.com de tipo retrospectivo y de formato de historia o reportaje de archivo ("the infamous tarp mishap"), sin una noticia concreta')
+[Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/bos-vs-atl-0022601229/play-by-play
+Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir la noticia porque la única versión que me pasaste es la página de navegación de NBA.com (menús, listas de equipos, enlaces de tienda y entradas) y no contiene ningún hecho del partid')
+Fuente no confiable, se salta: 7dias.com.do
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: forbes.co
+Fuente no confiable, se salta: americaeconomica.com
+Fuente no confiable, se salta: pressdigital.es
+[Precios y combustibles] Z Digital: texto leído 7000 letras -> https://z101digital.com/combustibles-entre-la-voracidad-fiscal-y-la-prodigalidad-del-subsidio/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Combustibles: entre la voracidad fiscal y la prodigalidad del subsidio
+Es opinión o editorial, se salta: El costo de la vida en Navidad
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: bloomberglinea.com
 [Precios y combustibles] Hoy Digital: texto leído 913 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-9-diciembre_1111350.html
-[Precios y combustibles] El Comercio Perú: texto leído 2035 letras -> https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-miercoles-9-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/
-Rechazada por la revisión: ¿A cuánto se compra y se vende el dólar en República Dominicana este 9 de diciembre? -> cifras que no aparecen en las fuentes: 6161, 6205
-[Precios y combustibles] Acento: texto leído 7000 letras -> https://acento.com.do/economia/no-se-puede-administrar-el-dolar-de-hoy-con-las-herramientas-de-ayer-9804620.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es una respuesta de opinión firmada por un funcionario (un columnista o responsable del Banco Central) que defiende la gestión cambiaria y responde a un economista. Es ')
-[Precios y combustibles] CDN: texto leído 3092 letras -> https://cdn.com.do/internacionales/petro-celebra-fallo-de-la-onu-a-favor-de-rafael-correa/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia completa verificable: es una nota de CDN que reacciona a un dictamen de la ONU, con un texto generado por inteligencia artificial que incluye un aviso de p')
+[Precios y combustibles] El Comercio Perú: texto leído 4692 letras -> https://elcomercio.pe/mag/respuestas/precio-del-dolar-en-republica-dominicana-hoy-martes-8-de-diciembre-cuanto-cuesta-el-usd-a-dop-compra-y-venta-nnda-nnrt-noticia/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿A cuánto se compra y se vende el dólar en República Dominicana este 9 de diciembre?
 [Videojuegos] Nintendo: texto leído 2211 letras -> https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Listen back on 2026 with Nintendo Music – News – Nintendo Official Site
@@ -117,7 +136,7 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Palia for Nintendo Switch 2
 [Videojuegos] Pokemon.com: texto leído 767 letras -> https://www.pokemon.com/us/news/new-pokemon-center-pokemon-pokopia-ditto-plush
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un anuncio de producto de Pokemon.com sobre peluches nuevos de Ditto, no una noticia. Por las reglas del medio, no corresponde redactar una nota sobre ello.')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: el único texto es una nota promocional de producto (Pokémon Center) sobre peluches nuevos, es decir, publicidad, y no reporta un hecho noticioso verificable de interés periodísti')
 [Videojuegos] Pokemon.com: texto leído 1128 letras -> https://www.pokemon.com/us/news/watch-the-new-teaser-trailer-for-pokemon-wild-card
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Watch the New Teaser Trailer for Pokémon: Wild Card
@@ -126,19 +145,17 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Crush on Plush with Pokémon Center’s Plushpalooza
 [Videojuegos] Nintendo: texto leído 4907 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Sexy-Christmas-Santa-Boys-3253623.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. El texto que me pasas es la descripción comercial de un videojuego para adultos (un juego erótico con contenido sexual de personajes), publicada por el distr')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. La única versión disponible es la ficha de un videojuego para adultos (un juego de citas con contenido sexual y erótico) publicada en la tienda de Nintendo: ')
 [Videojuegos] Nintendo: texto leído 5289 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Mi-rancho-de-unicornios-3253542.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Mi rancho de unicornios
 [Videojuegos] Nintendo: texto leído 5897 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Royal-Secret-Love-A-Crown-Between-Us-Boys-3253679.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Royal Secret Love: A Crown Between Us Boys
-[Videojuegos] Nintendo: texto leído 361 letras -> https://www.nintendo.com/es-cl/store/products/family-chess-first-class-edition-switch/dlc/
-No se pudo leer el artículo; no se publica para no salir corta: Family Chess First-Class Edition
-Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 2.
+Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
 Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-8 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 96 · ya cubiertas: 22 · no confiables: 22 · opinión: 0 · con texto leído: 42 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 24 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 2 · error IA: 12 · descartadas por la IA: 18 · cambiadas de sección: 0 · largas: 3 · ocultas (cortas): 5
-Para Instagram (tendencia 2): Infotep gradúa a 7,263 nuevos técnicos en las ocho regionales del país
-Para Instagram (tendencia 2): Abinader recibe cartas credenciales de ocho nuevos embajadores en el Palacio Nacional
+4 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 92 · ya cubiertas: 17 · no confiables: 34 · opinión: 1 · con texto leído: 49 · sin texto: 1 · medios juntados: 1 · con fuente oficial: 25 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 7 · con video: 0 · con foto oficial: 0 · error IA: 8 · descartadas por la IA: 21 · cambiadas de sección: 2 · largas: 3 · ocultas (cortas): 1
+Para Instagram (tendencia 2): La ONDA reconoce a Luis Ruiz y Los Paymasí por su aporte a la música dominicana
+Para Instagram (tendencia 2): Pimentel denuncia caída del poder adquisitivo y alto costo de la canasta familiar
