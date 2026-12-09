@@ -1,12 +1,7 @@
-Corrida: 2026-12-09 02:48 AM (hora RD)
+Corrida: 2026-12-09 03:48 AM (hora RD)
 [República Dominicana] Ciudad Juan Bosch: texto leído 2570 letras -> https://ciudad-juan-bosch.vbc.gob.do/reportes-diarios/
 Fuente oficial encontrada: Ciudad Juan Bosch 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar una noticia a partir de estos textos. Son publicaciones institucionales de la Ciudad Juan Bosch sobre mantenimiento, drenaje, seguridad, actividades recreativas y programa')
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] Ministerio de Educación de la República Dominicana: texto leído 0 letras -> https://sigerd.minerd.gob.do/ModuloReportes/Estudiantes/reporte-estudiantes-matricula
-No se pudo leer el artículo; no se publica para no salir corta: - Ministerio de Educación de la República Dominicana
-[República Dominicana] DGII: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: GASTOS DE VIAJE INSTITUCIONAL AL EXTRANJERO
+Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir esta noticia con la información proporcionada. Las versiones que me pasaste son una única fuente oficial (publicaciones y reportes del propio Ciudad Juan Bosch), y son un resumen de ')
 [República Dominicana] DGII: texto leído 708 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/pago-comisiones-intermediacion-financiera-a-personas-fisicas-y-juridicas-residentes-fiscales-en-espaa/6b17f16172f6cacbc52d57a3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pago Comisiones intermediacion financiera a personas fisicas y juridicas residentes fiscales en españa
@@ -18,57 +13,54 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Venta en el me
 Cambiada de sección: República Dominicana -> Famosos: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA
 Rechazada por la revisión: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA -> cifras que no aparecen en las fuentes: 19000
 [República Dominicana] De Último Minuto: texto leído 586 letras -> https://deultimominuto.com/en/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo puedo escribir una noticia a partir de esta versión. El texto que recibí es una portada de sitio web con el nombre "De Último Minuto" repetido, un titular en inglés sobre propuestas ')
-[República Dominicana] De Último Minuto: texto leído 5116 letras -> https://deultimominuto.com/internacionales/ice-mantiene-menores-carcel-14/
-Cambiada de sección: República Dominicana -> Internacionales: ICE mantiene a menores inmigrantes en cárcel para adultos en Florida
-Revisión: corregida (ajusté "Acuerdo Flores" a "Flores Settlement" en inglés para mantener consistencia con la fuente y el español
-[República Dominicana] De Último Minuto: texto leído 2186 letras -> https://deultimominuto.com/entretenimiento/karola-volveria-a-sin-filtro/
-Cambiada de sección: República Dominicana -> Famosos: Karola admite que desaprovechó su etapa en Sin Filtro Radio Show y contempla su regreso para 2027
-Revisión: corregida (se quitó "Según el medio De Último Minuto" del primer párrafo para que la atribución sea clara y se mantuvo; 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la versión proporcionada es una portada de sitio (encabezados repetidos con la firma "Redacción De Último Minuto" y un único titular sin desarrollo) y no contiene una noticia co')
+[República Dominicana] De Último Minuto: texto leído 1610 letras -> https://deultimominuto.com/deportes/menard-conquista-sfl-japan-2026/
+Cambiada de sección: República Dominicana -> Videojuegos: MenaRD conquista el primer lugar de la División S en la SFL Japan 2026
+Revisión: aprobada
+[República Dominicana] De Último Minuto: texto leído 4644 letras -> https://deultimominuto.com/historia/biografias/ratcliffe-quien-es-el-director/
+Cambiada de sección: República Dominicana -> Internacionales: ¿Quién es John Ratcliffe, el director de la CIA y hombre de confianza de Trump?
+Revisión: corregida (eliminé la referencia a la captura de Maduro y la visita a Venezuela, que no aparecen de forma verificable en
+[República Dominicana] De Último Minuto: texto leído 2402 letras -> https://deultimominuto.com/author/thaiscarreras/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[República Dominicana] De Último Minuto: texto leído 3111 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/delitos-metro-nueva-york-2026/
+Cambiada de sección: República Dominicana -> Internacionales: NYPD reporta aumento de delitos graves en el metro de Nueva York durante 2026
+Revisión: corregida (se ajustó "delitos graves" a la fuente en el gancho/título sin cambiar el sentido; se corrigió "con tres o má
 [Dominicanos en EE.UU.] Municipalidad En Tus Manos: texto leído 872 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-el-llano/
 Fuente oficial encontrada: Municipalidad En Tus Manos 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ayuntamiento de El Llano
 [Dominicanos en EE.UU.] Supreme Court of the United States (.gov): texto leído 7000 letras -> https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 Fuente oficial encontrada: Supreme Court of the United States (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lamento decirte que no puedo redactar la noticia con lo que me enviaste. La "Versión 1" es basura binaria: un volcado de datos comprimidos de un PDF (objetos "stream", "endobj", bytes ilegibles), no t')
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "Versión 1" no es texto de una noticia: es el contenido binario de un archivo PDF (streams comprimidos, objetos y bytes ilegibles), probablemente un documento de la Corte Suprema de')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 743 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Romania Foreign Minister Neculăescu
-Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: criptonoticias.com
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 891 letras -> https://eldia.com.do/lideres-comunitarias-se-reunen-en-nueva-york/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: revistamercado.do
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 1773 letras -> https://eldia.com.do/nueva-york-espera-temperaturas-cercanas-al-punto-de-congelacion-y-posible-tormenta-invernal/
-[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 1954 letras -> https://elnacional.com.do/mundo/nyc-tendra-proximos-dias-temperaturas-cercanas-punto-congelacion_588246.html
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: New York espera temperaturas cercanas al punto de congelación y posible tormenta invernal
-Rechazada por la revisión: New York espera temperaturas cercanas al punto de congelación y posible tormenta invernal -> cifras que no aparecen en las fuentes: 800000
 Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: labazuca.com
 [Dominicanos en EE.UU.] N Digital: texto leído 4902 letras -> https://n.com.do/2026/12/08/brecha-salarial-en-rd-extranjeros-cotizan-por-rd73-mil-frente-a-promedio-nacional-de-rd40-mil/
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil
-Rechazada por la revisión: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil -> cifras que no aparecen en las fuentes: 40031, 73230
+Rechazada por la revisión: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil -> cifras que no aparecen en las fuentes: 73230
+Fuente no confiable, se salta: diariolasamericas.com
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: criptonoticias.com
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 891 letras -> https://eldia.com.do/lideres-comunitarias-se-reunen-en-nueva-york/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Líderes comunitarias se reúnen en Nueva York
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-a-fraud-task-force-press-conference-dec-7-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado como "Versión 1" es la página de navegación de la Casa Blanca (menús, enlaces y listados de otros videos). Contiene un título de un video de una conferencia de pr')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no contiene una noticia concreta: es la página de un video de una conferencia de prensa (con menú de navegación y enlaces a otros videos), sin texto informativo sobre qué se')
 [Internacionales] The White House (.gov): texto leído 3429 letras -> https://www.whitehouse.gov/videos/president-trump-hosts-a-trump-kennedy-center-honors-medallion-ceremony/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es solo una página de navegación de whitehouse.gov con menús, enlaces y una lista de videos, sin ningún texto que describa qué ocurrió en la ceremonia. Lo único concreto es el título de u')
 [Internacionales] The White House (.gov): texto leído 3506 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-attend-the-49th-annual-trump-kennedy-center-honors/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente es únicamente la página de navegación del sitio oficial de la Casa Blanca, con menús, enlaces y un video titulado "President Trump and the First Lady Attend the 49th Annual Trump Kennedy C')
-[Famosos] Diario Libre: texto leído 3431 letras -> https://www.diariolibre.com/actualidad/salud/2026/12/08/desigualdad-en-acceso-a-medicos-en-republica-dominicana/3743829
-Cambiada de sección: Famosos -> República Dominicana: RD tiene acceso a 1.3 médicos por cada mil habitantes, por debajo del parámetro de la OCDE
-Rechazada por la revisión: RD tiene acceso a 1.3 médicos por cada mil habitantes, por debajo del parámetro de la OCDE -> cifras que no aparecen en las fuentes: 1000
-[Famosos] Diario Libre: texto leído 3625 letras -> https://www.diariolibre.com/revista/columnistas/2026/12/08/gastronomia-dominicana-celebrar-nuestra-historia-identidad-y-sabor/3743271
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Celebrar el Día Nacional de la Gastronomía Dominicana es honrar nuestras raíces
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump and the First Lady Attend the 49th Annual Trump Kennedy Center Honors
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: elcentineladigital.com.do
 [Famosos] Listín Diario: texto leído 1240 letras -> https://listindiario.com/entretenimiento/conciertos/20261208/sujeto-oro-24-protagoniza-concierto-casa-alofoke-3_933115.html
@@ -79,28 +71,37 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 
 Fuente no confiable, se salta: televicentro.com
 [Famosos] De Último Minuto: texto leído 1934 letras -> https://deultimominuto.com/nacionales/politica/alofoke-alcanza-un-20/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Freddy Aguasvivas asegura que Santiago Matías alcanza un 20 % de intención de voto
-[Famosos] Hoy Digital: texto leído 3381 letras -> https://hoy.com.do/vivir/alegria/talento-dominicano-expande-conquista-grand-theft-auto_1111295.html
-Cambiada de sección: Famosos -> Videojuegos: Talento dominicano se expande y conquista Grand Theft Auto
-Revisión: corregida (quité "Así llegaron al juego" del gancho por ser relleno y ajusté el gancho en inglés; atribuí a Peguero la e
+[Famosos] Periódico elDinero: texto leído 2956 letras -> https://eldinero.com.do/391234/banco-popular-celebra-con-las-familias-dominicanas-una-nueva-edicion-de-el-milagro-de-la-navidad/
+[Famosos] AlMomento.net: texto leído 1332 letras -> https://almomento.net/banco-popular-presenta-nueva-edicion-milagro-de-la-navidad/
+[Famosos] Acento: texto leído 1948 letras -> https://acento.com.do/cultura/banco-popular-celebrara-la-trigesimo-sexta-edicion-de-el-milagro-de-la-navidad-9804472.html
+Cambiada de sección: Famosos -> República Dominicana: Banco Popular celebra con las familias dominicanas una nueva edición de “El Milagro de la Navidad”
+Revisión: corregida (Se quitó "gratuitas" del gancho y de la sección IMPORTA y "Las funciones son gratuitas" no aparece en elDiner
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: rccnoticias.com.do
+[Famosos] Diario Libre: texto leído 1449 letras -> https://www.diariolibre.com/revista/cultura/2026/12/08/premios-soberano-nuevos-presentadores-de-la-alfombra-roja/3743651
+Revisión: corregida (eliminé "según informa Diario Libre" del cuerpo y lo mantuve solo como atribución; ajusté "Jessica Pereira" y
+[Famosos] El Nuevo Diario: texto leído 2296 letras -> https://elnuevodiario.com.do/acroarte-avanza-en-evaluacion-de-nominados-a-premios-soberano-2027/
+Revisión: corregida (se cambió "sus jurados" por "los jurados", se quitó "Comité Ejecutivo" como "del Comité Ejecutivo" sin cambio
 [Deportes] MLB.com: texto leído 1622 letras -> https://www.mlb.com/es/video/2026-pinstripe-bowl-press-conference
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 Pinstripe Bowl Press Conference
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esta noticia. La única versión que recibí es una página de navegación de MLB.com con el título "2026 Pinstripe Bowl Press Conference", y el texto consiste en menús, equipo')
 [Deportes] MLB.com: texto leído 4117 letras -> https://www.mlb.com/es/amp/news/cumpleanos-de-peloteros-del-8-de-diciembre.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Los mejores jugadores de Grandes Ligas nacidos un 8 de diciembre
-[Deportes] NBA.com: texto leído 6577 letras -> https://www.nba.com/news/4-takeaways-celtics-hawks-emirates-nba-cup-semifinals
-Revisión: corregida (eliminé "Tatum fue la figura de la noche" y "Ha ayudado a compensar..." no; quité "es un trofeo distinto" por
 [Deportes] Official NBA: texto leído 527 letras -> https://official.nba.com/pool-report-from-tonights-san-antonio-at-memphis-game/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo es una noticia concreta que podamos publicar: el texto es una transcripción de una entrevista de pool (Drew Hill, Daily Memphian) con el árbitro jefe Tony Brothers sobre dos decision')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nTu material no sirve para una noticia de Al Día RD. Es una transcripción de declaraciones del crew chief Tony Brothers sobre un partido de la NBA (Spurs contra Grizzlies), publicada por')
+[Deportes] NBA.com: texto leído 524 letras -> https://www.nba.com/news/ty-jerome-hamstring-strain-ruled-out-nba-cup-semifinals
+Revisión: corregida (se precisó que la baja de Jerome fue anunciada por el equipo y se atribuyó a la fuente; se cambió "pieza clav
 [Deportes] NBA.com: texto leído 1796 letras -> https://www.nba.com/game/gsw-vs-nop-0022601215/play-by-play
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no hay ninguna noticia en el texto que me pasaste. La única versión que incluiste es la página de navegación de NBA.com (menús, listas de equipos, tiendas y enlaces) y el encabezado de')
-[Deportes] MLB.com: texto leído 1327 letras -> https://www.mlb.com/es/news/mlb-y-la-asociacion-de-jugadores-se-reuniran-el-jueves
-Revisión: corregida (se corrigió "tras el inicio" en el texto de cierre patronal: el draft dice "hace cinco años, las partes no se
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene una noticia que pueda redactar. Es únicamente el menú de navegación de NBA.com, con la lista de equipos, calendarios y enlaces de la tienda, sin nin')
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Deportes] AP News: texto leído 0 letras -> https://apnews.com/article/spurs-grizzlies-copa-nba-wembanyama-final-eac2bad27529565a3c5c04bcea4cf08a
+No se pudo leer el artículo; no se publica para no salir corta: Wembanyama aporta 35 puntos y 14 rebotes a Spurs, que vencen a Grizzlies y van a final de Copa NBA
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: 7dias.com.do
 Fuente no confiable, se salta: latribuna.hn
 Es opinión o editorial, se salta: El costo de la vida en Navidad
 Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: diario.elmundo.sv
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle
@@ -110,24 +111,18 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Listen back on
 [Videojuegos] Nintendo: texto leído 3848 letras -> https://www.nintendo.com/us/store/products/palia-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Palia for Nintendo Switch 2
-[Videojuegos] Nintendo: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Nintendo - Official Site: Consoles, Games, News, and More
 [Videojuegos] Pokemon.com: texto leído 1128 letras -> https://www.pokemon.com/us/news/watch-the-new-teaser-trailer-for-pokemon-wild-card
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Watch the New Teaser Trailer for Pokémon: Wild Card
-[Videojuegos] Pokemon.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Pokemon Game of The Year 2026
 [Videojuegos] Pokemon.com: texto leído 2254 letras -> https://www.pokemon.com/us/news/crush-on-plush-with-pokemon-centers-plushpalooza
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Crush on Plush with Pokémon Center’s Plushpalooza
 [Videojuegos] Pokemon.com: texto leído 767 letras -> https://www.pokemon.com/us/news/new-pokemon-center-pokemon-pokopia-ditto-plush
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un anuncio de producto publicado por Pokemon.com para promocionar peluches de Ditto en su tienda oficial. No es una noticia sobre hechos de interés público, sino pub')
-No se pudo bajar la página: TimeoutError('The read operation timed out')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: el único texto disponible es una nota de producto de la tienda oficial de Pokémon (Pokemon.com) que promociona peluches. Es publicidad, no una noticia.\n\nNo se escribe la nota por')
 [Videojuegos] Nintendo: texto leído 1668 letras -> https://www.nintendo.com/es-cl/store/products/speed-chase-police-pursuit-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Speed Chase: Police Pursuit
-No se pudo bajar la página: TimeoutError('The read operation timed out')
+Error IA: ValueError('respuesta sin el formato esperado: Esta es una página de producto de tienda (Nintendo eShop), no una noticia. No hay hechos noticiosos: no sucede nada concreto, ni hay fecha de un acontecimiento, ni declaraciones ni actores. Es descrip')
 [Videojuegos] Nintendo: texto leído 2223 letras -> https://www.nintendo.com/es-pe/store/products/family-chess-first-class-edition-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Family Chess First-Class Edition
@@ -137,5 +132,5 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Vida en la ciu
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 144 · ya cubiertas: 14 · no confiables: 21 · opinión: 1 · con texto leído: 40 · sin texto: 4 · medios juntados: 0 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 0 · error IA: 9 · descartadas por la IA: 19 · cambiadas de sección: 7 · largas: 5 · ocultas (cortas): 4
+8 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 161 · ya cubiertas: 18 · no confiables: 24 · opinión: 1 · con texto leído: 41 · sin texto: 1 · medios juntados: 2 · con fuente oficial: 18 · aprobadas por la revisión: 1 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 11 · descartadas por la IA: 17 · cambiadas de sección: 6 · largas: 7 · ocultas (cortas): 1
