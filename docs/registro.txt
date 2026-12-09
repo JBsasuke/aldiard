@@ -1,115 +1,119 @@
-Corrida: 2026-12-09 04:48 AM (hora RD)
-No se pudo bajar la página: TimeoutError('The read operation timed out')
+Corrida: 2026-12-09 05:48 AM (hora RD)
+[República Dominicana] Instituto Postal Dominicano - INPOSDOM: texto leído 1914 letras -> https://inposdom.gob.do/foro?view=topic&id=11733
+Fuente oficial encontrada: Instituto Postal Dominicano - INPOSDOM 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Exploring Goa Nightlife and Entertainment
 [República Dominicana] Ciudad Juan Bosch: texto leído 2570 letras -> https://ciudad-juan-bosch.vbc.gob.do/reportes-diarios/
 Fuente oficial encontrada: Ciudad Juan Bosch 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo generar esta noticia. La única versión que me pasaste es un conjunto de publicaciones y reportes semanales de la Ciudad Juan Bosch (mantenimiento de áreas deportivas, control ')
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 4334 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/OpportunityDetail/Index?noticeUID=DO1.NTC.1814515
-Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido corresponde a un registro del portal de contrataciones públicas, no a una noticia periodística. No hay una nota redactada con hechos, declaraciones ni contexto que pue')
-[República Dominicana] Instituto Postal Dominicano - INPOSDOM: texto leído 3146 letras -> https://inposdom.gob.do/foro/?view=topic&id=11743
-Fuente oficial encontrada: Instituto Postal Dominicano - INPOSDOM 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido no es una noticia: es un texto de consejos de gestión de inventario para talleres mecánicos, con una mención promocional a un software (Torque360), y además contien')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): PUBLICACIONES Y REPORTES DEL DÍA
 [República Dominicana] DGII: texto leído 708 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/pago-comisiones-intermediacion-financiera-a-personas-fisicas-y-juridicas-residentes-fiscales-en-espaa/6b17f16172f6cacbc52d57a3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pago Comisiones intermediacion financiera a personas fisicas y juridicas residentes fiscales en españa
 [República Dominicana] DGII: texto leído 674 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/venta-en-el-mes-incorrecto/6b182961a26244d68695db1c
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Venta en el mes incorrecto
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia: es un mensaje de un contribuyente consultando sobre una factura electrónica emitida fuera de mes, sin respuesta oficial. No hay hechos verificables de una')
 [República Dominicana] De Último Minuto: texto leído 2705 letras -> https://deultimominuto.com/entretenimiento/laury-saavedra-presenta-publicamente/
 [República Dominicana] Noticias SIN: texto leído 1355 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/09/laury-saavedra-presenta-a-emmaluna-hija-de-anuel-aa-2185238/
 Cambiada de sección: República Dominicana -> Famosos: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA
 Rechazada por la revisión: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA -> cifras que no aparecen en las fuentes: 19000
 [República Dominicana] De Último Minuto: texto leído 586 letras -> https://deultimominuto.com/en/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el material recibido es la portada de un sitio (repite "Redacción De Último Minuto" y titulares sueltos), sin una noticia concreta, ni hechos verificables, ni fuente identificab')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la versión proporcionada es la portada de un sitio (encabezados repetidos con el nombre de la redacción) y no contiene una noticia concreta con hechos verificables. La única lín')
 [República Dominicana] De Último Minuto: texto leído 2402 letras -> https://deultimominuto.com/author/thaiscarreras/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es la portada de un sitio de noticias (una lista de titulares con sus extractos), no una noticia concreta, por lo que no se puede redactar una nota a partir de ella.')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la versión proporcionada es la portada de un sitio (lista de titulares y extractos de varias notas distintas, incluido un horóscopo), no una noticia concreta con hechos verifica')
 [República Dominicana] De Último Minuto: texto leído 2246 letras -> https://deultimominuto.com/author/moisessegura/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): - De Último Minuto
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] www.elcaribe.com.do: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/casos-de-apuestas-que-han-tocado-la-mlb-y-nba/
+No se pudo leer el artículo; no se publica para no salir corta: Casos de apuestas que han tocado la MLB y NBA
+[Dominicanos en EE.UU.] Municipalidad En Tus Manos: texto leído 872 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-el-llano/
+Fuente oficial encontrada: Municipalidad En Tus Manos 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ayuntamiento de El Llano
 [Dominicanos en EE.UU.] Supreme Court of the United States (.gov): texto leído 7000 letras -> https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 Fuente oficial encontrada: Supreme Court of the United States (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Court of Appeals for the Fifth Circuit
+Error IA: ValueError('respuesta sin el formato esperado: Lo que me has pasado no es una noticia. La "Versión 1" es el contenido binario sin procesar de un archivo PDF (con marcas como "endobj", "stream" y cadenas comprimidas), no un texto periodístico, así ')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 848 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-turkish-foreign-minister-fidan-3
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: el texto es un comunicado oficial de readout (resumen de una llamada) del Departamento de Estado de EE.UU., sin hechos noticiosos verificables más allá de que la llamada ocurrió.')
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 743 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Romania Foreign Minister Neculăescu
-Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: elviajero.com.do
-Fuente no confiable, se salta: directoriocubano.info
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Turkish Foreign Minister Fidan
+[Dominicanos en EE.UU.] U.S. Embassy in Uganda (.gov): texto leído 2610 letras -> https://ug.usembassy.gov/security-alert-u-s-embassy-kampala-ugandadecember-7-2026/
+Fuente oficial encontrada: U.S. Embassy in Uganda (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: U.S. Embassy Kampala, Uganda(December 7, 2026)
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: labazuca.com
 [Dominicanos en EE.UU.] CDN: texto leído 6139 letras -> https://cdn.com.do/nacionales/caso-eliezer-salvador-posibles-victimas-aumentan-de-17-a-23/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero solo tengo una versión del texto y está cortada justo cuando empiezan los detalles del informe forense. No hay versión de fuente oficial ni de otros medios que pueda cruzar, y no quier')
+Error IA: ValueError('respuesta sin el formato esperado: Lamentablemente, solo tengo una versión de la noticia, y el texto está incompleto: se corta justo cuando describe el informe forense. Además, no hay ninguna versión marcada como (FUENTE OFICIAL); lo q')
 [Dominicanos en EE.UU.] N Digital: texto leído 4902 letras -> https://n.com.do/2026/12/08/brecha-salarial-en-rd-extranjeros-cotizan-por-rd73-mil-frente-a-promedio-nacional-de-rd40-mil/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto de la versión 1 se corta antes de terminar, justo cuando empezaba a detallar la distribución por sectores. Con lo que aparece no alcanza para armar una noticia completa y conf')
-Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: criptonoticias.com
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 891 letras -> https://eldia.com.do/lideres-comunitarias-se-reunen-en-nueva-york/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Líderes comunitarias se reúnen en Nueva York
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil
+Revisión: corregida (se añadió atribución a la TSS en el título y gancho en ambos idiomas, se quitó "casi el doble" por ser inexac
 [Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-a-fraud-task-force-press-conference-dec-7-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es la portada/página de video de la Casa Blanca (menú de navegación y listado de videos), sin contenido informativo sobre el contenido de la conferencia: no describe qué an')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada/página de video de la Casa Blanca con menús, enlaces y listados de otros videos, sin contenido informativo concreto sobre lo que dijo el vicepresidente en la r')
 [Internacionales] The White House (.gov): texto leído 3429 letras -> https://www.whitehouse.gov/videos/president-trump-hosts-a-trump-kennedy-center-honors-medallion-ceremony/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony
 [Internacionales] The White House (.gov): texto leído 3506 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-attend-the-49th-annual-trump-kennedy-center-honors/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente es únicamente una página de navegación del sitio oficial de la Casa Blanca, con menús, listas de videos y títulos de eventos. No contiene una noticia con hechos verificables: no describe q')
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente es una página de navegación del sitio oficial de la Casa Blanca (whitehouse.gov): contiene solo menús, enlaces y un título de video con fecha (8 de diciembre de 2026), sin ningún texto de ')
 Fuente no confiable, se salta: remolacha.net
-[Famosos] CDN: texto leído 3600 letras -> https://cdn.com.do/nacionales/aumenta-el-dengue-y-circulan-influenza-covid-y-virus-sincitial/
-Cambiada de sección: Famosos -> República Dominicana: Dengue en aumento: infectóloga advierte que podría ser el inicio de un brote epidémico en RD
-Revisión: corregida (se quitó "en EE.UU." del IMPORTA porque la fuente no lo menciona; se corrigió "dengue cases" a "cases of deng
 Fuente no confiable, se salta: elcentineladigital.com.do
 Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: revistamercado.do
 [Famosos] Listín Diario: texto leído 1240 letras -> https://listindiario.com/entretenimiento/conciertos/20261208/sujeto-oro-24-protagoniza-concierto-casa-alofoke-3_933115.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 protagoniza concierto en “La casa de Alofoke 3”
-[Famosos] El Nuevo Diario: texto leído 2302 letras -> https://elnuevodiario.com.do/sujeto-oro-24-conquista-con-su-talento-la-casa-de-alofoke-3-y-reafirma-su-trono-en-el-merengue-urbano/
+[Famosos] El Nuevo Diario: texto leído 0 letras -> sin enlace
 [Famosos] Noticias SIN: texto leído 2805 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/08/sujeto-oro-24-consolida-su-exito-en-el-merengue-urbano-en-2026-2184667/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 conquista con su talento “La Casa de Alofoke 3” y reafirma su trono en el merengue urbano
 Fuente no confiable, se salta: televicentro.com
 [Famosos] De Último Minuto: texto leído 1934 letras -> https://deultimominuto.com/nacionales/politica/alofoke-alcanza-un-20/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Freddy Aguasvivas asegura que Santiago Matías alcanza un 20 % de intención de voto
+Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: masvip.com.do
-[Famosos] HOLA: texto leído 2869 letras -> https://www.hola.com/us-es/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡HOLA! Américas: Celebridades, belleza, moda, realeza y más
-[Famosos] HOLA: texto leído 3243 letras -> https://www.hola.com/us-es/celebrities/20261208939646/pink-carey-hart-confirman-separacion-ruptura-comunicado-divorcio/
-Revisión: corregida (se corrigió "Pink... su esposo" no hay error; se ajustó "ha sido mi compañero, mi sparring" omitido; se quitó
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/alicia-machado-se-pronuncia-tras-expulsion-juego-de-villanos-12355926
+No se pudo leer el artículo; no se publica para no salir corta: Alicia Machado se pronuncia tras expulsión Juego de villanos
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/carmen-villalobos-celebra-dia-de-las-velitas-12357060
+No se pudo leer el artículo; no se publica para no salir corta: Carmen Villalobos celebra la tradición navideña del Día de las Velitas, y otras fotos de famosos
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/encuentran-muerta-a-la-estrella-de-atletismo-frehiwot-gesese-de-20-anos-12357018
+[Famosos] Hoy Digital: texto leído 1607 letras -> https://hoy.com.do/el-mundo/encuentra-muerta-atleta-frehiwot-gesese-cree-victima-feminicidio_1111267.html
+Cambiada de sección: Famosos -> Deportes: Encuentran muerta a la estrella de atletismo Frehiwot Gesese, de 20 años
+Revisión: corregida (se cambió "medalla de bronce" por "medalla" en el gancho para no sugerir ventaja; se atribuyó la muerte del m
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/gigantes-vs-tigres/2026/12/08/851445/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Gigantes contra los Tigres el 08/12/2026 gratis
 [Deportes] MLB.com: texto leído 1622 letras -> https://www.mlb.com/es/video/2026-pinstripe-bowl-press-conference
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 Pinstripe Bowl Press Conference
 [Deportes] MLB.com: texto leído 4117 letras -> https://www.mlb.com/es/amp/news/cumpleanos-de-peloteros-del-8-de-diciembre.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto de MLB.com es un artículo de tipo listado de efemérides y aniversarios ("los mejores jugadores nacidos un 8 de diciembre"), es una clasificación subjetiva sin un hecho ')
-[Deportes] Official NBA: texto leído 527 letras -> https://official.nba.com/pool-report-from-tonights-san-antonio-at-memphis-game/
-Revisión: corregida (se cambió "fuente" implícita de la entrevista a Daily Memphian como reporte de pool y se corrigió "de la NBA"
-[Deportes] NBA.com: texto leído 137 letras -> https://www.nba.com/watch/video/game-recap-warriors-120-pelicans-119-dec-7
-No se pudo leer el artículo; no se publica para no salir corta: Game Recap: Warriors 120, Pelicans 119 (Dec. 7)
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los mejores jugadores de Grandes Ligas nacidos un 8 de diciembre
+[Deportes] MLB.com: texto leído 6366 letras -> https://www.mlb.com/es/news/ataque-y-pitcheo-de-estrellas-brillaron-para-imponerse-a-leones
+Revisión: corregida (eliminé "Eloy Jiménez —no, Castro—", que era un error de redacción con un nombre ajeno a las fuentes, y dejé 
+Fuente no confiable, se salta: timberwolves.com
 Fuente no confiable, se salta: sports.yahoo.com
 No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Deportes] UEFA.com: texto leído 4645 letras -> https://es.uefa.com/uefachampionsleague/news/02a8-21767f6df81a-a97aaf2bf581-1000--champions-league-2026-27-calendario-fechas-horarios-y-re/
-[Deportes] La Vanguardia: texto leído 0 letras -> sin enlace
-[Deportes] MARCA: texto leído 2608 letras -> https://www.marca.com/futbol/champions-league/2026/12/08/partidos-hoy-martes-8-diciembre-champions-league-horario-ver-tv.html
+[Deportes] Sporting News: texto leído 2024 letras -> https://www.sportingnews.com/us-es/futbol/news/copa-intercontinental-2026-equipos-partidos-resultados/f5552649d374ae5686bb5202
+[Deportes] La Vanguardia: texto leído 504 letras -> https://www.lavanguardia.com/deportes/futbol/20261209/0/champions-league-2026-2027-calendario-horario-partidos-ca-jornada-6-ctx.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Champions League 2026/27: calendario, fechas, horarios y resultados de los partidos de la fase liga
 Fuente no confiable, se salta: keyt.com
 Fuente no confiable, se salta: tudn.com
 Fuente no confiable, se salta: si.com
 [Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17616247/betis-vs-como-fase-liga-champions-equipo-fecha-hora-y-tv-en-vivo
+[Deportes] Infobae: texto leído 2041 letras -> https://www.infobae.com/mexico/deportes/2026/12/08/real-betis-vs-como-en-vivo-horario-y-donde-ver-en-mexico-la-jornada-6-de-la-champions-league-2026/
 [Deportes] Mundo Deportivo: texto leído 2432 letras -> https://www.mundodeportivo.com/horarios/futbol/20261208/1004260688/horario-canal-ver-tv-betis-1907-uefa-champions-league.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cuándo juegan Betis vs. Como por la UEFA Champions League 2026-27: equipo, fecha, hora y TV en vivo
-Es opinión o editorial, se salta: El costo de la vida en Navidad
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: elviajero.com.do
-Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: 7dias.com.do
 Fuente no confiable, se salta: latribuna.hn
+Es opinión o editorial, se salta: El costo de la vida en Navidad
+[Precios y combustibles] Europa Press: texto leído 4759 letras -> https://www.europapress.es/economia/energia-00341/noticia-sueldos-productividad-deseo-permanecer-muestran-moderada-alegria-trabajo-espana-20261209104918.html
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no sirve como base para una noticia nuestra: es un texto de Europa Press (PERIÓDICO) que trata de medidas energéticas en Iberoamérica y en la OCDE, pero no contiene hechos de República Do')
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: revistamercado.do
 [Videojuegos] Nintendo: texto leído 3603 letras -> https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia periodística: es un comunicado comercial de Nintendo sobre una oferta de temporada. Según las reglas de Al Día RD, un texto publicitario no es confiable como notic')
 [Videojuegos] Nintendo: texto leído 2211 letras -> https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Listen back on 2026 with Nintendo Music – News – Nintendo Official Site
@@ -124,7 +128,7 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Crush on Plush with Pokémon Center’s Plushpalooza
 [Videojuegos] Pokemon.com: texto leído 767 letras -> https://www.pokemon.com/us/news/new-pokemon-center-pokemon-pokopia-ditto-plush
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es una nota promocional de la propia tienda Pokémon Center sobre un producto (peluches de Ditto), no una noticia.')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es una publicación promocional de Pokemon.com sobre la disponibilidad de peluches de Ditto en el Pokémon Center. No describe un hecho noticioso, sino que funciona')
 [Videojuegos] Nintendo: texto leído 2223 letras -> https://www.nintendo.com/es-pe/store/products/family-chess-first-class-edition-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Family Chess First-Class Edition
@@ -133,9 +137,9 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Vida en la ciudad
 [Videojuegos] Nintendo: texto leído 2255 letras -> https://www.nintendo.com/es-cl/store/products/cozy-tiny-home-special-edition-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Este texto no es una noticia. Es la ficha de un producto publicada en la tienda de Nintendo: la descripción del juego Cozy Tiny Home Special Edition, un bundle de expansiones (DLC) que incluye paquete')
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia. Es la página de una tienda de Nintendo (Nintendo eShop) que describe el paquete del videojuego Cozy Tiny Home Special Edition: su descripción, los contenidos desca')
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-4 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 158 · ya cubiertas: 21 · no confiables: 26 · opinión: 1 · con texto leído: 41 · sin texto: 3 · medios juntados: 0 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 13 · descartadas por la IA: 21 · cambiadas de sección: 2 · largas: 3 · ocultas (cortas): 1
+7 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 146 · ya cubiertas: 18 · no confiables: 23 · opinión: 1 · con texto leído: 40 · sin texto: 7 · medios juntados: 1 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 11 · descartadas por la IA: 21 · cambiadas de sección: 3 · largas: 3 · ocultas (cortas): 4
