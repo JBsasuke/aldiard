@@ -1,14 +1,11 @@
-Corrida: 2026-12-08 10:43 PM (hora RD)
+Corrida: 2026-12-08 11:48 PM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 6029 letras -> https://presidencia.gob.do/noticias/ministerio-de-la-mujer-gradua-mas-de-mil-participantes-de-sus-programas-de-formacion-en
 [República Dominicana] Periódico elDinero: texto leído 5496 letras -> https://eldinero.com.do/391203/ministerio-de-la-mujer-gradua-mas-de-mil-participantes-de-sus-programas-de-formacion-en-igualdad-y-capacitaciones-especializadas/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Periódico elDinero
-Rechazada por la revisión: Ministerio de la Mujer gradúa más de mil participantes de sus programas de formación en igualdad y capacitaciones especializadas -> cifras que no aparecen en las fuentes: 41
+Revisión: corregida (quité la frase incompleta sobre el curso "Milagros Ortiz Bosch" y lo reemplacé por lo que sí dicen las fuente
 [República Dominicana] Ciudad Juan Bosch: texto leído 2570 letras -> https://ciudad-juan-bosch.vbc.gob.do/reportes-diarios/
 Fuente oficial encontrada: Ciudad Juan Bosch 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. La única versión que me pasaste es una publicación oficial de Ciudad Juan Bosch que reúne varios temas sin un hecho central claro: mantenimiento de un c')
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://comunidad.comprasdominicana.gob.do/Public/Areas/Archive/RetrieveFile.aspx?key=BD44A2C965F1817FC88672823224B9082400C0F41F52D9A3743B7817C9994369&filename=certificacion%20cuota%20a%20comprometer%20(3)%20(1)%20(Autoguardado).pdf
-No se pudo leer el artículo; no se publica para no salir corta: Periodo Fiscal: 2026 10 2026 DD MM AAAA 2.3.9.3.0.1 94,002.76 Monto Total proceso: 94,002.76 Moneda: PESOS DOMINICANOS Se ce
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. La única versión que me pasas es un conjunto de publicaciones oficiales de Ciudad Juan Bosch que cubren varias actividades distintas: mantenimiento de m')
 [República Dominicana] DGII: texto leído 634 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/gastos-de-viaje-institucional-al-extranjero/6b186776d8915102215ba73d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): GASTOS DE VIAJE INSTITUCIONAL AL EXTRANJERO
@@ -17,88 +14,90 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pago Comisiones intermediacion financiera a personas fisicas y juridicas residentes fiscales en españa
 [República Dominicana] DGII: texto leído 674 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/venta-en-el-mes-incorrecto/6b182961a26244d68695db1c
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es un mensaje de consulta de un contribuyente a la DGII sobre una factura emitida en el mes incorrecto, no una noticia concreta. No hay hechos periodísticos verificables que ')
-[República Dominicana] DGII: texto leído 408 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/servicio-de-electricidad-a-inquilinos/6b18b0c0d891510221612869
-No se pudo leer el artículo; no se publica para no salir corta: Servicio de electricidad a inquilinos
-[República Dominicana] De Último Minuto: texto leído 2246 letras -> https://deultimominuto.com/estilo/coro-de-la-junta-central/
-Revisión: corregida (eliminé la frase "sin lugar a dudas"-type filler; ajusté "reviving the spirit" a "strengthen the spirit" para
-[República Dominicana] De Último Minuto: texto leído 3243 letras -> https://deultimominuto.com/nacionales/bray-vargas-estalla-contra-pn/
-Revisión: corregida (se cambió "disolvió" por "interrumpió" en el titular y gancho para coincidir con la fuente; se atribuyó a Var
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Venta en el mes incorrecto
+[República Dominicana] De Último Minuto: texto leído 2630 letras -> https://deultimominuto.com/deportes/beisbol/toros-blanquean-4-0-a-las-aguilas-con-gran-labor-de-roansy-contreras-y-evan-grills/
+[República Dominicana] El Nuevo Diario: texto leído 2997 letras -> https://elnuevodiario.com.do/contreras-y-grills-pintan-de-blanco-a-las-aguilas-en-santiago/
+Cambiada de sección: República Dominicana -> Deportes: Toros blanquean 4-0 a las Águilas con gran labor de Roansy Contreras y Evan Grills
+Revisión: corregida (corregí "5-2" y "4-2" a formato correcto de bateo, "5-for-5"… pero en realidad el formato original es de 5 tu
+[República Dominicana] De Último Minuto: texto leído 2705 letras -> https://deultimominuto.com/entretenimiento/laury-saavedra-presenta-publicamente/
+Cambiada de sección: República Dominicana -> Famosos: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA
+Rechazada por la revisión: Laury Saavedra presenta públicamente a Emmaluna, su hija con Anuel AA -> cifras que no aparecen en las fuentes: 19000
+[República Dominicana] De Último Minuto: texto leído 2600 letras -> https://deultimominuto.com/deportes/beisbol/estrellas-vencen-7-2-al-escogido-con-gran-actuacion-de-bauer-y-jonron-de-castro/
+Cambiada de sección: República Dominicana -> Deportes: Estrellas vencen 7-2 al Escogido con gran actuación de Bauer y jonrón de Castro
+Revisión: corregida (se corrigió "desgastaron al abridor Sauryn Lao" a la versión de la fuente sobre el rally; se eliminó "Lao" co
+[República Dominicana] De Último Minuto: texto leído 1776 letras -> https://deultimominuto.com/entretenimiento/chaqueta-michael-jackson/
+[República Dominicana] Milenio: texto leído 2263 letras -> https://www.milenio.com/espectaculos/famosos/michael-jackson-chamarra-thriller-subasta-13-millones-dolares
+[República Dominicana] MARCA: texto leído 1543 letras -> https://www.marca.com/tiramillas/lujo/2026/12/08/chaqueta-thriller-michael-jackson-vende-13-3-millones-dolares-bate-records-historicos.html
+Cambiada de sección: República Dominicana -> Famosos: Chaqueta de Michael Jackson en «Thriller» se vende por US$13.3 millones
+Revisión: corregida (se quitó la atribución a CNN/Listín Diario por no aparecer como cita directa en las fuentes salvo en Último M
 [Dominicanos en EE.UU.] Supreme Court of the United States (.gov): texto leído 7000 letras -> https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 Fuente oficial encontrada: Supreme Court of the United States (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "Versión 1" no es texto de una noticia: es un volcado binario y corrupto de un archivo PDF (objetos "endobj", "stream" y bytes sin sentido), así que no contiene hechos que pueda ver')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar la noticia con este material. La única versión que me pasaste, la marcada como fuente oficial de la Corte Suprema de EE.UU., no contiene texto legible: son datos binarios y comprimid')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 743 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Romania Foreign Minister Neculăescu
-Fuente no confiable, se salta: diariolasamericas.com
-[Dominicanos en EE.UU.] CDN: texto leído 2641 letras -> https://cdn.com.do/internacionales/america-latina/argentina-prorroga-restricciones-ante-la-segunda-ola-de-covid-19/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Argentina prorroga restricciones ante la segunda ola de COVID-19
-Revisión: corregida (eliminé "Además" y "en un mundo" no aparecía; ajusté "Argentina's President" y dejé la frase de la prórroga a
-Fuente no confiable, se salta: elseis.do
 [Dominicanos en EE.UU.] N Digital: texto leído 4902 letras -> https://n.com.do/2026/12/08/brecha-salarial-en-rd-extranjeros-cotizan-por-rd73-mil-frente-a-promedio-nacional-de-rd40-mil/
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil
 Rechazada por la revisión: Brecha salarial en RD: extranjeros cotizan por RD$73 mil frente a promedio nacional de RD$40 mil -> cifras que no aparecen en las fuentes: 73230
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: facebook.com
+[Dominicanos en EE.UU.] Infobae: texto leído 3304 letras -> https://www.infobae.com/republica-dominicana/2026/12/08/republica-dominicana-desplegara-mas-de-23000-agentes-para-el-operativo-de-seguridad-durante-las-fiestas-de-navidad-y-fin-de-ano/
+[Dominicanos en EE.UU.] Noticias SIN: texto leído 1084 letras -> https://noticiassin.com/pais/nacional/2026/12/08/gobierno-despliega-mas-de-23-mil-agentes-en-navidad-segura-2027-2184805/?amp=1
+[Dominicanos en EE.UU.] CDN: texto leído 3551 letras -> https://cdn.com.do/nacionales/regionales/pn-despliega-1200-agentes-en-operativo-navideno-en-barahona/?amp=1
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: República Dominicana desplegará más de 23,000 agentes para el operativo de seguridad durante las fiestas de Navidad y fin de año
+Revisión: corregida (se quitó la afirmación de que el operativo es "en las 35 demarcaciones" sin atribuirla y se corrigió "120 nue
+Video de YouTube agregado: Gobierno desplegará más de 23 mil agentes en operativo “Navidad Segura 2027”
 Fuente no confiable, se salta: criptonoticias.com
-Fuente no confiable, se salta: ecuador221.com.ec
-[Dominicanos en EE.UU.] Diario Libre: texto leído 5687 letras -> https://www.diariolibre.com/amp/usa/actualidad/2026/12/08/acusan-a-31-inmigrantes-de-millonario-fraude-al-obamacare/3743494
-[Dominicanos en EE.UU.] Univision: texto leído 5890 letras -> https://www.univision.com/noticias/31-inmigrantes-acusados-de-fraude-millonario-con-obamacare-que-consecuencias-legales-y-migratorias-enfrentan-video
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Dominicanos en EE.UU.] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/noticias/crimen/article318454254.html
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Identidades falsas y vidas de lujo: acusan a 31 inmigrantes de millonario fraude al Obamacare
-Rechazada por la revisión: Identidades falsas y vidas de lujo: acusan a 31 inmigrantes de millonario fraude al Obamacare -> cifras que no aparecen en las fuentes: 169
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: revistamercado.do
 [Dominicanos en EE.UU.] Periódico elDinero: texto leído 6486 letras -> https://eldinero.com.do/391242/grandes-ligas-se-hace-sentir-en-la-pelota-invernal-dominicana/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Grandes Ligas se hace sentir en la pelota invernal dominicana
+Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Grandes Ligas se hace sentir en la pelota invernal dominicana
+Revisión: corregida (se agregó atribución a elDinero en el gancho/claves no necesaria; se corrigió "Joshua Báez... terminó su part
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: diariolasamericas.com
+Fuente no confiable, se salta: directoriocubano.info
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: diariolasamericas.com
+[Dominicanos en EE.UU.] CDN: texto leído 884 letras -> https://cdn.com.do/deportes/deportes-nacionales/boxeador-rodrigo-marte-recibido-hato-mayor-mucha-alegria/?amp=1
+Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Boxeador Rodrigo Marte es recibido en Hato Mayor con mucha alegría
+Revisión: corregida (quité "Según informa CDN" y "La noticia fue reportada por el periodista Honatan Caraballo" para no atribuir a
 [Internacionales] The White House (.gov): texto leído 2000 letras -> https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no sirve como noticia para Al Día RD. Es un comunicado político de la Casa Blanca que usa la muerte de un jefe de policía para atacar a los demócratas de Minnesota y defender')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es una publicación política de la Casa Blanca (whitehouse.gov) con un tono de opinión y ataque partidista ("Democrats are soft-on-crime", "hellbent", "highly incompetent"). Aun')
 [Internacionales] The White House (.gov): texto leído 3985 letras -> https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la única versión disponible es una publicación de propaganda de la Casa Blanca (.gov) que, además de anunciar una acusación, incluye declaraciones políticas y reproduce fragment')
-[Internacionales] The White House (.gov): texto leído 3532 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-a-fraud-task-force-press-conference-dec-7-2026/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es la portada de un video del sitio de la Casa Blanca, sin contenido informativo concreto (solo menús, títulos de otros videos y navegación). No hay hechos verificables sob')
-Fuente no confiable, se salta: remolacha.net
-[Famosos] Primera Hora: texto leído 1930 letras -> https://www.primerahora.com/entretenimiento/farandula/notas/critican-a-raphy-pina-por-decir-que-compro-con-dinero-a-natti-natasha/
-Revisión: corregida (se cambió "Al día" no; se atribuyó a Primera Hora el dato de que la pareja es prometida, el contrato y la pag
-Video de YouTube agregado: Polémica internacional: Raphy Pina genera comentarios por declaraciones sobre Natti Natasha.
+Revisión: corregida (se corrigió "Distrito Oeste de Missouri" a "Distrito Oeste de Missouri" sin cambio necesario; se atribuyó a B
 [Famosos] Diario Libre: texto leído 3431 letras -> https://www.diariolibre.com/actualidad/salud/2026/12/08/desigualdad-en-acceso-a-medicos-en-republica-dominicana/3743829
 Cambiada de sección: Famosos -> República Dominicana: RD tiene acceso a 1.3 médicos por cada mil habitantes, por debajo del parámetro de la OCDE
 Rechazada por la revisión: RD tiene acceso a 1.3 médicos por cada mil habitantes, por debajo del parámetro de la OCDE -> cifras que no aparecen en las fuentes: 1000
-[Famosos] CDN: texto leído 5414 letras -> https://cdn.com.do/internacionales/bukele-publica-video-de-barcos-sin-confirmar-rumbo-a-haiti/
-Cambiada de sección: Famosos -> Internacionales: Bukele difunde video naval mientras Haití refuerza su frontera con RD
-Revisión: corregida (corregí "Haití inició/comenzó un sistema" para atribuirlo a la fuente y precisé que el financiamiento lo repo
-Video de YouTube agregado: Bukele difunde video naval mientras avanza ofensiva antipandillas en Haití
-[Famosos] Diario Libre: texto leído 2553 letras -> https://www.diariolibre.com/actualidad/salud/2026/12/08/accidentes-de-transito-en-republica-dominicana-durante-navidad/3743689
-[Famosos] Noticias SIN: texto leído 2852 letras -> https://noticiassin.com/pais/nacional/2026/12/08/dario-contreras-lanza-campana-navidena-para-prevenir-accidentes-2184807/?amp=1
-Cambiada de sección: Famosos -> República Dominicana: “No tomes esta Navidad para visitar el Darío”: la campaña del hospital para prevenir accidentes de tránsito
-Revisión: corregida (se quitó la frase "el riesgo... puede afectar a cualquier familia" del campo IMPORTA por no estar en las fuen
-[Famosos] CDN: texto leído 7000 letras -> https://cdn.com.do/internacionales/rd-acogera-conferencia-regional-de-transformacion-digital-en-2028/
-[Famosos] El Nacional — La voz de todos: texto leído 3633 letras -> https://elnacional.com.do/nacionales/republica-dominicana-sera-sede-2028-conferencia-regional-sobre-transformacion-digital_588301.html
-[Famosos] El Dia.com.do: texto leído 3274 letras -> https://eldia.com.do/republica-dominicana-sera-sede-de-cumbre-regional-sobre-transformacion-digital-en-2028/
-Cambiada de sección: Famosos -> República Dominicana: RD será sede de conferencia regional sobre transformación digital en 2028
-Revisión: corregida (eliminé la mención a "reacciones" y "el país en Estados Unidos" en el gancho/por qué, que no están en las fue
 [Famosos] Diario Libre: texto leído 3625 letras -> https://www.diariolibre.com/revista/columnistas/2026/12/08/gastronomia-dominicana-celebrar-nuestra-historia-identidad-y-sabor/3743271
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Celebrar el Día Nacional de la Gastronomía Dominicana es honrar nuestras raíces
-[Deportes] Lidom: texto leído 3200 letras -> https://lidom.com/lidom/bauer-y-lao-en-duelo-estelar-en-el-este-102846.html
-Revisión: corregida (fecha del partido Gigantes-Licey: el artículo dice "sábado 28 de noviembre" y el Lidom lo dice igual; cambios
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/gigantes-vs-tigres/2026/12/08/851445/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Gigantes vs. Tigres, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/851546/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Toros vs. Aguilas, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/leones-vs-estrellas/2026/12/08/851529/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones vs. Estrellas, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869927/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Navegantes, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/leones-vs-caribes/2026/12/08/869935/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Leones contra los Caribes el 08/12/2026 gratis
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: latribuna.hn
+[Famosos] Acento: texto leído 3775 letras -> https://acento.com.do/espectaculos/festival-presidente-2026-donde-comprar-las-boletas-y-cuanto-cuestan-9804631.html
+Cambiada de sección: Famosos -> República Dominicana: Festival Presidente 2026: ¿dónde comprar las boletas y cuánto cuestan?
+Revisión: corregida (se añadió atribución a Acento en el texto de precios y se corrigió la afirmación de que las entradas dan acce
+[Famosos] Listín Diario: texto leído 1240 letras -> https://listindiario.com/entretenimiento/conciertos/20261208/sujeto-oro-24-protagoniza-concierto-casa-alofoke-3_933115.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 protagoniza concierto en “La casa de Alofoke 3”
+[Famosos] El Nuevo Diario: texto leído 2302 letras -> https://elnuevodiario.com.do/sujeto-oro-24-conquista-con-su-talento-la-casa-de-alofoke-3-y-reafirma-su-trono-en-el-merengue-urbano/
+[Famosos] Noticias SIN: texto leído 2805 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/08/sujeto-oro-24-consolida-su-exito-en-el-merengue-urbano-en-2026-2184667/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sujeto Oro 24 conquista con su talento “La Casa de Alofoke 3” y reafirma su trono en el merengue urbano
+Fuente no confiable, se salta: televicentro.com
+[Famosos] De Último Minuto: texto leído 3216 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/davis-flow/
+Revisión: corregida (se quitó "Honduran creator" repetido y "Davis Flow... Davis Flow" redundante; se corrigió "Honduran" en títul
+[Deportes] Lidom: texto leído 1571 letras -> https://lidom.com/gigantes-del-cibao/miguel-cairo-reconoce-inconsistencia-del-pitcheo-y-apuesta-a-su-profundidad-102863.html
+Revisión: corregida (se cambió "Liga Dominicana de Béisbol Profesional" por el nombre tal como aparece en la fuente, "Liga Dominic
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851510?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Gigantes del Cibao vs Estrellas Orientales
+[Deportes] MLB.com: texto leído 4117 letras -> https://www.mlb.com/es/amp/news/cumpleanos-de-peloteros-del-8-de-diciembre.html
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo generar esta noticia en el formato pedido. El texto de la Versión 1 es una lista de perfiles de jugadores de Grandes Ligas nacidos un 8 de diciembre, con datos de carrera de j')
+[Deportes] MLB.com: texto leído 1522 letras -> https://www.mlb.com/es/news/steve-kerr-felicita-a-bruce-bochy-y-dusty-baker-por-el-salon-de-la-fama
+Revisión: corregida (eliminé "Los entrenadores" y la frase "Según Kerr, hace años visitó…" quedó como cita directa resumida sin in
+Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: 7dias.com.do
+Fuente no confiable, se salta: latribuna.hn
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: identidadcorrentina.com.ar
 Fuente no confiable, se salta: revistamercado.do
@@ -114,7 +113,7 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Palia for Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 900 letras -> https://www.nintendo.com/us/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada del sitio oficial de Nintendo, no una noticia concreta. Contiene anuncios de productos y promociones, sin hechos noticiosos que se puedan redactar como nota.')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota interna para el equipo: el texto recibido es la portada del sitio oficial de Nintendo (promoción de cartas coleccionables, bundles de Switch 2 y membresías), no una noticia concret')
 [Videojuegos] Pokemon.com: texto leído 1128 letras -> https://www.pokemon.com/us/news/watch-the-new-teaser-trailer-for-pokemon-wild-card
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Watch the New Teaser Trailer for Pokémon: Wild Card
@@ -123,7 +122,7 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Crush on Plush with Pokémon Center’s Plushpalooza
 [Videojuegos] Pokemon.com: texto leído 767 letras -> https://www.pokemon.com/us/news/new-pokemon-center-pokemon-pokopia-ditto-plush
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un anuncio de producto publicado por Pokemon.com para promocionar peluches de Ditto, no una noticia periodística.')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLos textos son una publicidad de producto (un peluche de Ditto disponible en la tienda oficial de Pokémon Center), no una noticia. Según las reglas, debo responder CONFIABLE: no y no re')
 [Videojuegos] Nintendo: texto leído 1668 letras -> https://www.nintendo.com/es-cl/store/products/speed-chase-police-pursuit-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Speed Chase: Police Pursuit
@@ -136,11 +135,8 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): House 2 para N
 [Videojuegos] Nintendo: texto leído 612 letras -> https://share.music.nintendo.com/es-ES/ES/officialPlaylists/db973ff5-ea10-45e7-8f58-a4781006c97b
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Vida en la ciudad
-Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 3.
+Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 29 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 76 · ya cubiertas: 12 · no confiables: 17 · opinión: 0 · con texto leído: 39 · sin texto: 8 · medios juntados: 3 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 4 · con video: 2 · con foto oficial: 0 · error IA: 8 · descartadas por la IA: 14 · cambiadas de sección: 7 · largas: 8 · ocultas (cortas): 7
-Para Instagram (tendencia 3): RD será sede en 2028 de conferencia regional sobre transformación digital
-Para Instagram (tendencia 2): Hospital Darío Contreras pide evitar accidentes en Navidad y suspende cirugías electivas
-Para Instagram (tendencia 2): Antología sobre el legado de Mario Vargas Llosa se presenta en Guadalajara
+13 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 96 · ya cubiertas: 12 · no confiables: 22 · opinión: 0 · con texto leído: 44 · sin texto: 1 · medios juntados: 6 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 12 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 2 · error IA: 6 · descartadas por la IA: 16 · cambiadas de sección: 10 · largas: 12 · ocultas (cortas): 1
