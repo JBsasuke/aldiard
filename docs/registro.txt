@@ -1,112 +1,93 @@
-Corrida: 2026-12-09 11:48 PM (hora RD)
+Corrida: 2026-12-10 12:48 AM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 7000 letras -> https://www.presidencia.gob.do/la-brisita
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que enviaste está incompleto: termina en medio de la sección sobre Inespre y no incluye las demás versiones de la noticia. Con solo esta versión oficial no puedo redactar una ')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3450 letras -> https://www.presidencia.gob.do/noticias/la-republica-dominicana-supera-los-11-millones-de-visitantes-hasta-noviembre
-[República Dominicana] Acento: texto leído 2916 letras -> https://acento.com.do/turismo/republica-dominicana-supera-los-11-millones-de-visitantes-hasta-noviembre-9804960.html
-[República Dominicana] El Nuevo Diario: texto leído 3236 letras -> https://elnuevodiario.com.do/rd-supera-los-11-millones-de-visitantes-y-se-acerca-a-la-meta-de-125-millones-en-2026/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Revisión: corregida (quité "Collado dijo" del párrafo del crecimiento de noviembre sin cambio; corregí la atribución de la cifra d
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: el texto proporcionado es la portada y el material promocional de la Presidencia de la República Dominicana sobre el programa navideño "La Brisita viene a ti" 2026. No es una noti')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2559 letras -> https://presidencia.gob.do/noticias/gobierno-anuncia-totalidad-del-desembolso-del-sueldo-13-servidores-publicos
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Rechazada por la revisión: Gobierno anuncia totalidad del desembolso del sueldo 13 a servidores públicos -> cifras que no aparecen en las fuentes: 1668457797659
+Rechazada por la revisión: Gobierno anuncia totalidad del desembolso del sueldo 13 a servidores públicos -> cifras que no aparecen en las fuentes: 1668457797659, 35000, 356, 35619
 [República Dominicana] centralnoticias.gob.do: texto leído 6432 letras -> https://centralnoticias.gob.do/digeig-fortalece-mecanismos-de-prevencion-de-la-corrupcion-y-avanza-hacia-la-consolidacion-del-sistema-nacional-de-integridad-publica/
-[República Dominicana] Hoy Digital: texto leído 2289 letras -> https://hoy.com.do/el-pais/digeig-presenta-avances-alcanzados-pais-materia-prevencion-corrupcion_1111318.html
-Fuente oficial encontrada: centralnoticias.gob.do | para completar: Hoy Digital
+Fuente oficial encontrada: centralnoticias.gob.do 
 Rechazada por la revisión: DIGEIG fortalece mecanismos de prevención de la corrupción y avanza hacia la consolidación del Sistema Nacional de Integridad Pública -> cifras que no aparecen en las fuentes: 829
 [República Dominicana] Ciudad Juan Bosch: texto leído 2570 letras -> https://ciudad-juan-bosch.vbc.gob.do/reportes-diarios/
 Fuente oficial encontrada: Ciudad Juan Bosch 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. La única versión que me pasas es una página de publicaciones y reportes semanales de Ciudad Juan Bosch, no una noticia concreta: recoge varias actividad')
-No se pudo bajar la página: <HTTPError 470: ''>
-[República Dominicana] 911.gob.do: texto leído 0 letras -> https://911.gob.do/tags/interoperabilidad-de-sistemas/
-No se pudo leer el artículo; no se publica para no salir corta: interoperabilidad de sistemas Archivos
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar una noticia a partir de estos textos. Son publicaciones institucionales de Ciudad Juan Bosch (mantenimiento de áreas deportivas, control de malezas, drenaje pluvial, activ')
+[República Dominicana] DIRECCION DE EPIDEMIOLOGIA: texto leído 185 letras -> https://viepi.epidemiologia.gob.do/dashboard
+No se pudo leer el artículo; no se publica para no salir corta: - DIRECCION DE EPIDEMIOLOGIA
+[República Dominicana] DGII: texto leído 137 letras -> https://dgii.gov.do/rst/indexrst.aspx
+No se pudo leer el artículo; no se publica para no salir corta: Régimen Simplificado de Tributación (RST)
+[República Dominicana] DGII: texto leído 370 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/modificacin-de-comprobante-electrnico-a-persona-fsica-informal/6b1a1299d89151022189eade
+No se pudo leer el artículo; no se publica para no salir corta: Modificación de comprobante electrónico a persona física informal
 [República Dominicana] DGII: texto leído 857 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-obligatoriedad-de-las-secuencias-de-los-comprobantes-electrnicos/6b19abe36fa1447b568f5233
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre obligatoriedad de las secuencias de los comprobantes electrónicos.
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es una consulta de un contribuyente a la DGII sobre la emisión de comprobantes electrónicos con fechas anteriores, publicada en un foro o sección de consul')
 [República Dominicana] DGII: texto leído 877 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cargo-por-uso-del-1-en-un-software-cuando-el-cliente-cobra-con-su-propia-pasarela-intermediacin-o-parte-del-software/6b197296d891510221768b8c
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cargo por uso del 1 % en un software cuando el cliente cobra con su propia pasarela: ¿intermediación o parte del software?
-[República Dominicana] DGII: texto leído 704 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/migrar-al-facturador-gratuito/6b197e726fa1447b56864d6a
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Migrar al Facturador Gratuito
-[Dominicanos en EE.UU.] MIREX | Ministerio de Relaciones Exteriores: texto leído 3294 letras -> https://mirex.gob.do/noticias/
-Fuente oficial encontrada: MIREX | Ministerio de Relaciones Exteriores 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo producir esta noticia tal como está planteada. Las versiones que me pasaste no son una noticia única: son extractos sueltos de la página de archivo del MIREX (un Memorando con')
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 [Dominicanos en EE.UU.] Instituto Nacional de Formación Técnico Profesional (INFOTEP) -: texto leído 0 letras -> https://infotep.gob.do/noticias/infotep-gradua-a-7263-nuevos-tecnicos-en-las-ocho-direcciones-regionales-del-pais-1461-corresponden-a-la-region-este/
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [Dominicanos en EE.UU.] Inafocam: texto leído 1491 letras -> https://inafocam.gob.do/
 Fuente oficial encontrada: Inafocam 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no contiene una noticia concreta: es la portada institucional del sitio de INAFOCAM, con avisos de seguridad web, oferta de becas y titulares de actividades sin desarrollo. ')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Instituto Nacional de Formación Técnico Profesional (INFOTEP) -
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://comunidad.comprasdominicana.gob.do/Public/Areas/Archive/RetrieveFile.aspx?key=E54B71352D31DDAFEC7BEE2ECB44DC189FD40D6D51D42AC1451150BE3AE26013&filename=RmlybWFQdWJsaWNvLTE3OTY4MjQ3NjI0NDdMZGdmajVyLnBkZg==
+No se pudo leer el artículo; no se publica para no salir corta: CERTIFICADO DE APROPIACION PRESUPUESTARIA
+[Dominicanos en EE.UU.] U.S. Embassy in Jamaica (.gov): texto leído 3446 letras -> https://jm.usembassy.gov/
+Fuente oficial encontrada: U.S. Embassy in Jamaica (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Saudi Arabia (.gov): texto leído 1531 letras -> https://sa.usembassy.gov/susieducators/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Study of the United States Institutes (SUSI) for Secondary School Educators
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Saudi Arabia (.gov): texto leído 3090 letras -> https://sa.usembassy.gov/susischolars/
-[Dominicanos en EE.UU.] U.S. Embassy in Jordan (.gov): texto leído 2371 letras -> https://jo.usembassy.gov/study-of-the-u-s-institutes-for-scholars/
-Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov), U.S. Embassy in Jordan (.gov) 
-No encaja en ninguna sección, se salta: Study of the U.S. Institutes (SUSI) for Scholars
+Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Study of the U.S. Institutes (SUSI) for Scholars
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 848 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-turkish-foreign-minister-fidan-3
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un comunicado oficial de readout (resumen de una llamada) del Departamento de Estado de EE.UU. Es una nota institucional sin hechos noticiosos verificables más allá ')
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 3187 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es una orden ejecutiva de la Casa Blanca que establece el orden de sucesión dentro del Departamento de Justicia de Estados Unidos. Es un documento oficial, no una')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Turkish Foreign Minister Fidan
 [Internacionales] The White House (.gov): texto leído 2393 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un comunicado de propaganda de la Casa Blanca sobre un tema de política interna de EE.UU. (programas de contratación del SBA y políticas DEI), con afirmaciones de victori')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Ends Biden’s Race-Based Contracting Racket
+[Internacionales] The White House (.gov): texto leído 3187 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): PROVIDING AN ORDER OF SUCCESSION WITHIN THE DEPARTMENT OF JUSTICE
 [Internacionales] The White House (.gov): texto leído 3507 letras -> https://www.whitehouse.gov/videos/president-trump-delivers-remarks-at-the-national-defense-forum/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene la noticia en sí. Solo trae el menú, los enlaces y la lista de videos de la página de la Casa Blanca, junto con el título "President Trump Delivers ')
-[Internacionales] The White House (.gov): texto leído 3506 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-attend-the-49th-annual-trump-kennedy-center-honors/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión es solo una página de navegación del sitio de la Casa Blanca, con menús, listas de enlaces y un video titulado "President Trump and the First Lady Attend the 49th Annual Trump Kennedy Cen')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no contiene la noticia en sí. Solo trae el menú de navegación, los enlaces del sitio y un listado de videos del Foro Nacional de Defensa, con el título "Preside')
+[Famosos] CDN: texto leído 3404 letras -> https://cdn.com.do/internacionales/david-collado-lleva-la-promocion-turistica-al-metro-de-nueva-york/
+Cambiada de sección: Famosos -> Dominicanos en EE.UU.: David Collado promueve turismo dominicano en metro de Nueva York
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se añadió la cifra de 8 % al texto español y se completó el dato faltante en la cl
+Rechazada por la revisión: David Collado promueve turismo dominicano en metro de Nueva York -> cifras que no aparecen en las fuentes: 111
 [Famosos] Diario Libre: texto leído 5901 letras -> https://www.diariolibre.com/revista/buena-vida/2026/12/09/los-hoteles-una-apuesta-para-impulsar-la-gastronomia-dominicana/3744372
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión es una columna de opinión (Diario Libre, "oportunidad de país"), no una noticia concreta. Por las reglas, corresponde marcar CONFIABLE: no. No se redacta la noticia.\n\nCONFIABLE: no\n\nMotiv')
-[Famosos] CDN: texto leído 2562 letras -> https://cdn.com.do/internacionales/estados-unidos/huracan-irma-se-debilita-continua-golpeando-florida/
-Cambiada de sección: Famosos -> Internacionales: Huracán Irma se debilita pero continúa golpeando a Florida
-Rechazada por la revisión: Huracán Irma se debilita pero continúa golpeando a Florida -> cifras que no aparecen en las fuentes: 900
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los hoteles, la gastronomía dominicana y los 50 Best: una oportunidad de país
+[Famosos] CDN: texto leído 1163 letras -> https://cdn.com.do/internacionales/resto-del-mundo/sacrifican-segundo-cocodrilo-en-australia-en-busca-de-los-restos-de-hombre-desaparecido/
+Cambiada de sección: Famosos -> Internacionales: Sacrifican segundo cocodrilo en Australia en busca de los restos de hombre desaparecido
+Revisión: corregida (cambié "pescador" por "hombre" en el titular y el gancho, porque la fuente dice "hombre desaparecido" y no es
 [Famosos] CDN: texto leído 1206 letras -> https://cdn.com.do/internacionales/resto-del-mundo/furgoneta-atropella-varias-personas-espana/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Furgoneta atropella varias de personas en España
-[Famosos] CDN: texto leído 3395 letras -> https://cdn.com.do/entretenimiento/temas-de-santana-becky-g-y-maluma-favoritos-de-obama-en-2026/
-[Famosos] Infobae: texto leído 4205 letras -> https://www.infobae.com/colombia/2026/12/09/barack-obama-revelo-la-lista-de-sus-canciones-favoritas-del-2026-maluma-kapo-y-manuel-turizo-los-colombianos-dentro-del-listado/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Canciones de Santana, Becky G y Maluma figuran entre las favoritas de Obama en 2026
-Fuente no confiable, se salta: infopuertos.com
-[Famosos] Acento: texto leído 6407 letras -> https://acento.com.do/cultura/cifras-y-decisiones-para-la-cultura-dominicana-i-9805056.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cifras y decisiones para la cultura dominicana (I)
-Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: cibercuba.com
-Fuente no confiable, se salta: televicentro.com
-[Famosos] CDN: texto leído 4936 letras -> https://cdn.com.do/entretenimiento/la-casa-de-alofoke-3-y-la-mansion-vip-2-compiten-en-youtube/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La Casa de Alofoke 3 y La Mansión VIP 2 compiten por la audiencia en YouTube
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/851423/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Toros, lanzadores probables, alineaciones, y más
+[Famosos] CDN: texto leído 3557 letras -> https://cdn.com.do/nacionales/comision-de-ley-mirabal-recibe-a-grupos-feministas-y-comunitarios/
+Cambiada de sección: Famosos -> República Dominicana: Comisión que estudia Ley Mirabal recibe a grupos feministas y comunitarios
+Revisión: corregida (añadí atribución a CDN en las cifras de Galván, quité "cabe destacar"-tipo relleno y "en definitiva"-tipo fra
+[Famosos] CDN: texto leído 2731 letras -> https://cdn.com.do/entretenimiento/karen-yapoort-conducira-por-tercer-ano-la-alfombra-roja-de-premios-soberano-2027/
+[Famosos] N Digital: texto leído 2031 letras -> https://n.com.do/2026/12/09/karen-yapoort-regresa-como-presentadora-de-la-alfombra-roja-de-premios-soberano-2027/
+Revisión: corregida (eliminé la frase de cierre de "Según las publicaciones... 2 de diciembre" por no ser un hecho atribuible con 
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/estrellas-vs-leones/2026/12/09/851468/final/box
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Estrellas 11, Leones 8 Resultado Final (09/12/2026)
 [Deportes] MLB.com: texto leído 1864 letras -> https://www.mlb.com/es/news/tony-batista-interesante-cuadre-en-caja-de-bateo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): El cuadre de Tony Batista le dio nuevo significado a ‘enfrentar a un lanzador’
-[Deportes] MLB.com: texto leído 290 letras -> https://www.mlb.com/es/video/luis-liberato-remolca-tres-con-doble
-No se pudo leer el artículo; no se publica para no salir corta: Luis Liberato remolca tres con doble
 [Deportes] MLB.com: texto leído 2898 letras -> https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner
-Rechazada por la revisión: Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner -> cifras que no aparecen en las fuentes: 1959, 1964
+Rechazada por la revisión: Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner -> cifras que no aparecen en las fuentes: 1959
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/potential-opening-day-assignments-2026-draft-picks
 Rechazada por la revisión: Where will 2026's Top 10 Draft picks start next season? Experts weigh in -> cifras que no aparecen en las fuentes: 2029
-[Deportes] MLB.com: texto leído 2341 letras -> https://www.mlb.com/news/billy-rohr-red-sox-dies
-Revisión: corregida (se corrigió que Rohr fue cedido/vendido a los Indios de Cleveland, no "cedido"; se aclaró que la cita del Des
-[Precios y combustibles] Infobae: texto leído 7000 letras -> https://www.infobae.com/politica/2026/12/09/en-medio-del-cruce-entre-el-gobierno-y-la-uca-por-la-pobreza-un-politologo-advirtio-sobre-el-deterioro-social/
-Cambiada de sección: Precios y combustibles -> Internacionales: En medio del cruce entre el Gobierno y la UCA por la pobreza, un politólogo advirtió sobre el deterioro social
-Revisión: corregida (corregí la atribución de las cifras de la UCA y de la indigencia, que el borrador atribuía solo al Observator
-Fuente no confiable, se salta: vigilanteinformativo.com
-Fuente no confiable, se salta: lapropuestadigital.com
+[Deportes] MLB.com: texto leído 3919 letras -> https://www.mlb.com/news/brewers-community-foundation-record-fundraising-2026
+Revisión: corregida (ajusté "Serie Mundial" donde la fuente habla de recaudación "durante" la postemporada y el día del anuncio; q
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/kia-rookie-ladder-december-9-2026
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es una columna de clasificación semanal de rookies de la NBA ("Kia Rookie Ladder"), con estadísticas y opiniones sobre jugadores, sin una noticia concreta y puntual que repo')
 Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: americaeconomica.com
-[Precios y combustibles] Z Digital: texto leído 7000 letras -> https://z101digital.com/combustibles-entre-la-voracidad-fiscal-y-la-prodigalidad-del-subsidio/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Combustibles: entre la voracidad fiscal y la prodigalidad del subsidio
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: forbes.co
-Fuente no confiable, se salta: pressdigital.es
-Fuente no confiable, se salta: suelosolar.com
-[Precios y combustibles] Hoy Digital: texto leído 913 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-9-diciembre_1111350.html
-[Precios y combustibles] El Comercio Perú: texto leído 2030 letras -> https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-miercoles-9-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿A cuánto se compra y se vende el dólar en República Dominicana este 9 de diciembre?
+[Precios y combustibles] Infobae: texto leído 3918 letras -> https://www.infobae.com/republica-dominicana/2026/12/09/las-aerolineas-dominicanas-piden-eliminar-el-impuesto-del-16-sobre-los-seguros-aeronauticos-y-revisar-costos-operativos/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Las aerolíneas dominicanas piden eliminar el impuesto del 16% sobre los seguros aeronáuticos y revisar costos operativos
+Revisión: corregida (corregí la cifra de la semana de marzo que no coincide con la fuente —el galón en la semana del 14 al 20 de m
+[Precios y combustibles] AlMomento.net: texto leído 2625 letras -> https://almomento.net/petroleo-supera-us105-el-barril-ante-tensiones-oriente-medio/
+Revisión: corregida (se ajustó "Oriente Medio" a "Oriente Medio" sin cambios de fondo; se corrigieron "los ataques atribuidos a lo
 [Videojuegos] Nintendo: texto leído 3848 letras -> https://www.nintendo.com/us/store/products/palia-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Palia for Nintendo Switch 2
@@ -124,7 +105,7 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Rewind the Clock During the Pokémon GO December Community Day 2026
 [Videojuegos] Nintendo: texto leído 4907 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Sexy-Christmas-Santa-Boys-3253623.html
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Sexy Christmas: Santa Boys
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no voy a escribir esta noticia. El texto que me pasas es una descripción de un videojuego de Nintendo eShop con contenido sexual explícito (sugestivo y pensado para atraer a usuarios con fi')
 [Videojuegos] Nintendo: texto leído 5289 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Mi-rancho-de-unicornios-3253542.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Mi rancho de unicornios
@@ -135,7 +116,7 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Solitaire Real
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Royal Secret Love: A Crown Between Us Boys
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
-Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
+Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-6 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 66 · ya cubiertas: 17 · no confiables: 13 · opinión: 0 · con texto leído: 45 · sin texto: 4 · medios juntados: 1 · con fuente oficial: 26 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 1 · error IA: 10 · descartadas por la IA: 21 · cambiadas de sección: 2 · largas: 3 · ocultas (cortas): 3
+11 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 65 · ya cubiertas: 9 · no confiables: 1 · opinión: 0 · con texto leído: 37 · sin texto: 6 · medios juntados: 1 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 18 · cambiadas de sección: 4 · largas: 6 · ocultas (cortas): 5
