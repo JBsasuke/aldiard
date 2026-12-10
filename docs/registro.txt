@@ -1,50 +1,65 @@
-Corrida: 2026-12-10 10:48 AM (hora RD)
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité el relleno "cerró este jueves"→ sin cambio de hecho; corregí "Bonanza" no us
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
-[República Dominicana] Consejo Nacional para la Niñez y la Adolescencia: texto leído 1924 letras -> https://conani.gob.do/galeria/celebramos-el-compromiso-y-la-solidaridad-al-servicio-de-nuestra-ninez-y-adolescencia/
-Fuente oficial encontrada: Consejo Nacional para la Niñez y la Adolescencia 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Celebramos el compromiso y la solidaridad al servicio de nuestra niñez y adolescencia!
-[República Dominicana] De Último Minuto: texto leído 2267 letras -> https://deultimominuto.com/nacionales/enfermeras-denuncian-bajos/
-Revisión: corregida (eliminé "Según ASONAEN" repetido por "La organización reconoce", no hubo cambios de cifras; ajusté "Entre sus
-[República Dominicana] De Último Minuto: texto leído 4579 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/mercado-navideno-en-newark-diciembre-2026/
-Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Mercado navideño en Newark abre hoy con más de 30 vendedores
-Revisión: corregida (quité "Según el medio" por atribución innecesaria y corregí el título y el gancho para que coincidan con la n
-[República Dominicana] De Último Minuto: texto leído 2855 letras -> https://deultimominuto.com/nacionales/pablo-ulloa-pide-investigar/
-[República Dominicana] El Nuevo Diario: texto leído 2884 letras -> https://elnuevodiario.com.do/pablo-ulloa-pide-investigar-agresion-contra-equipo-de-rnn-y-esclarecer-su-retencion/
-Revisión: corregida (se corrigió el orden cronológico y la fecha del mensaje; se atribuyeron las denuncias de agresión a los perio
-[República Dominicana] De Último Minuto: texto leído 1703 letras -> https://deultimominuto.com/nacionales/justicia/juicio-del-jet-set-acordonan/
-Revisión: corregida (se suavizó "en medio de las expectativas... a la espera de justicia" para mantenerlo fiel a la fuente; se qui
-Fuente no confiable, se salta: primicias.net
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: momentodeportivord.com
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1822 letras -> https://elnuevodiario.com.do/aseguradoras-de-automoviles-ny-deberan-tener-autorizacion-para-aumentar-tarifas/
-Revisión: corregida (ajusté "Hochul... anunció" a lo que dice la fuente sobre la normativa definitiva; quité "según las autoridade
+Corrida: 2026-12-10 12:48 PM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigieron las entidades "más barato" y "más pagan" según fuentes: Bonanza Ban
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
+[República Dominicana] Dirección General de Ética e Integridad Gubernamental (DIGEIG): texto leído 1365 letras -> https://transparencia.digeig.gob.do/organization/activity/ministerio-de-vivienda-y-edificaciones?after=1796855310.728027
+Fuente oficial encontrada: Dirección General de Ética e Integridad Gubernamental (DIGEIG) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Ministerio de la Vivienda, Hábitat y Edificaciones MIVHED-Organizaciones
+[República Dominicana] centralnoticias.gob.do: texto leído 1650 letras -> https://centralnoticias.gob.do/desarrollo-de-la-comunidad-se-integra-a-campana-de-fumigacion-para-prevenir-el-dengue/
+[República Dominicana] El Nuevo Diario: texto leído 1724 letras -> https://elnuevodiario.com.do/desarrollo-de-la-comunidad-se-integra-a-campana-de-fumigacion-para-prevenir-el-dengue/
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: El Nuevo Diario
+Revisión: corregida (quité "destacó la importancia" y similares de relleno, cambié "Según la institución" por atribución exacta, a
+[República Dominicana] DGII: texto leído 275 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/certificado-digital-del-facturador-gratuito/6b1acbe372f6cacbc58211b1
+No se pudo leer el artículo; no se publica para no salir corta: Certificado digital del facturador gratuito
+[República Dominicana] DGII: texto leído 1132 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/tratamiento-fiscal-de-e41-emitidos-por-error-y-anulados-mediante-e34-en-perodos-fiscales-distintos/6b1aca22acc47ec112fa194a
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Tratamiento fiscal de E41 emitidos por error y anulados mediante E34 en períodos fiscales distintos
+[República Dominicana] DGII: texto leído 572 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/anulacion-de-comprobante-en-el-facturador-gratuito/6b1abee9ca35ab4cfb1b43f7
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Anulacion de comprobante en el facturador gratuito
+[República Dominicana] De Último Minuto: texto leído 2839 letras -> https://deultimominuto.com/nacionales/director-de-la-pn-justifica/
+Revisión: corregida (se atribuyó a De Último Minuto la entrevista y las declaraciones del director; se quitó "Horas después" y se 
+[República Dominicana] De Último Minuto: texto leído 4719 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/plan-fiscal-de-kathy-hochul-guarderias/
+[República Dominicana] El Diario NY: texto leído 6661 letras -> https://eldiariony.com/2026/12/09/empresarios-rechazan-plan-fiscal-de-hochul-para-financiar-guarderias-con-3000-millones/
+Cambiada de sección: República Dominicana -> Internacionales: Plan fiscal de Kathy Hochul abre debate por las guarderías
+Revisión: corregida (se quitó la afirmación de que el monto "es una estimación de ingresos" presentada como dato de la administrac
+[República Dominicana] De Último Minuto: texto leído 2785 letras -> https://deultimominuto.com/deportes/beisbol/juan-soto-no-descarta-jugar-con-el-licey-pero-asegura-que-primero-debe-preparar-su-cuerpo/
+Cambiada de sección: República Dominicana -> Deportes: Juan Soto no descarta jugar con el Licey, pero asegura que primero debe preparar su cuerpo
+Revisión: corregida (se cambió "cerveza" por "Presidente" en el texto inglés donde no aparecía; se corrigió "Licey" a "Tigres del 
+[República Dominicana] De Último Minuto: texto leído 1575 letras -> https://deultimominuto.com/nacionales/sdd-condena-y-ve-con/
+[República Dominicana] El Nuevo Diario: texto leído 1993 letras -> https://elnuevodiario.com.do/sdd-condena-y-ve-con-preocupacion-represalias-contra-reporteros-durante-coberturas/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/sdd-condena-y-ve-con-preocupacion-represalias-contra-reporteros/
+Revisión: corregida (se precisó que el atrincheramiento de Ecológica fue de tres hombres armados y que la cobertura en vivo fue in
+[Dominicanos en EE.UU.] U.S. Embassy in the Dominican Republic (.gov): texto leído 4007 letras -> https://do.usembassy.gov/
+Fuente oficial encontrada: U.S. Embassy in the Dominican Republic (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Homepage - U.S. Embassy in the Dominican Republic
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: cibercuba.com
+[Dominicanos en EE.UU.] Diario Libre: texto leído 3037 letras -> https://www.diariolibre.com/mundo/general/2026/12/10/vietnam-en-la-cumbre-g20-miami-con-to-lam/3745603
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump
+Rechazada por la revisión: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump -> cifras que no aparecen en las fuentes: 2255
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1518 letras -> https://elnuevodiario.com.do/manuel-valdez-expone-sobre-educacion-y-cultura-de-paz-en-asamblea-internacional-en-florida/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Manuel Valdez expone sobre educación y cultura de paz en asamblea internacional en Florida
-Fuente no confiable, se salta: martinoticias.com
 Fuente no confiable, se salta: tn.com.ar
+Fuente no confiable, se salta: martinoticias.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elsoldelaflorida.com
-[Dominicanos en EE.UU.] Hoy Digital: texto leído 2268 letras -> https://hoy.com.do/deportes/cerveceros-pegan-primero-dodgers-inicio-serie_1105258.html
-Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Cerveceros pegan primero a Dodgers en inicio de serie
-Revisión: corregida (corregí "Los Angeles" duplicado en el texto español, "la NLCS" de 2025 que en el borrador quedó como "año pas
-Fuente no confiable, se salta: elsoldelaflorida.com
 Fuente no confiable, se salta: ahoramismo.com
-[Dominicanos en EE.UU.] Noticias SIN: texto leído 1480 letras -> https://noticiassin.com/mundo/2026/12/09/pensilvania-lidera-el-sarampion-en-ee-uu-con-1-864-casos-2186012/?amp=1
-[Dominicanos en EE.UU.] Clarin.com: texto leído 1428 letras -> https://www.clarin.com/estados-unidos/pensilvania-lidera-los-contagios-de-sarampion-en-ee-uu-con-mas-de-1-800-casos-y-9-muertes_0_2wcpIzBVsC.html
-[Dominicanos en EE.UU.] Infobae: texto leído 1366 letras -> https://www.infobae.com/america/agencias/2026/12/09/pensilvania-lidera-los-contagios-de-sarampion-en-eeuu-con-mas-de-1800-casos-y-9-muertes/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Pensilvania lidera los contagios de sarampión en EE.UU. con más de 1.800 casos y 9 muertes
-Revisión: corregida (se completó la cifra de hospitalizados en Pensilvania que faltaba en CLAVES: 395; se atribuyó a las autoridad
 Fuente no confiable, se salta: primeraedicioncol.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2167 letras -> https://elnuevodiario.com.do/adriano-espaillat-expresa-elogios-a-equipo-realizo-documental-sobre-su-trayectoria/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Adriano Espaillat expresa elogios a equipo realizó documental sobre su trayectoria
 Fuente no confiable, se salta: holanews.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 1440 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/09/fernandito-villalona-lleva-el-sabor-dominicano-al-tren-de-ny/3745050
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Fernandito Villalona lleva el sabor dominicano al tren de Nueva York
-Revisión: corregida (corregí "Fernando" por "Fernandito" en el título y el texto, según la fuente; cambié "rutina acelerada" por "
+[Dominicanos en EE.UU.] N Digital: texto leído 1181 letras -> https://n.com.do/2026/12/10/dominicano-soy-fernandito-villalona-hace-resonar-el-merengue-dominicano-en-estacion-del-metro-de-ny/
+Cambiada de sección: Dominicanos en EE.UU. -> Famosos: “Dominicano Soy”: Fernandito Villalona hace resonar el merengue dominicano en estación del metro de NY
+Revisión: corregida (Villalona en las fuentes se escribe "Fernandito Villalona" en el titular y "Fernando Villalona" en el cuerpo;
 Fuente no confiable, se salta: prensa-latina.cu
-Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: elpregonerord.com
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 1649 letras -> https://eldia.com.do/alcalde-de-new-york-rechaza-ayuda-federal-ofrecida-por-trump-para-combatir-la-violencia-en-el-metro/
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Alcalde de New York rechaza ayuda federal ofrecida por Trump para combatir la violencia en el metro
+Revisión: corregida (corregí "Mamdani lo rechazó" para atribuir el rechazo a El Dia.com.do, quité "Su administración prefiere refo
 [Internacionales] U.S. Department of State (.gov): texto leído 743 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Romania Foreign Minister Neculăescu
@@ -53,66 +68,77 @@ Fuente oficial encontrada: U.S. Department of State (.gov)
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 9, 2026
 [Internacionales] U.S. Department of State (.gov): texto leído 5922 letras -> https://www.state.gov/policy-issues/bilateral-relations-and-engagement/page/121/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido es un fragmento de la página del Departamento de Estado de EE.UU. que contiene únicamente avisos de cookies, opciones de configuración y un formulario de satisfacci')
-[Famosos] CDN: texto leído 5112 letras -> https://cdn.com.do/internacionales/putin-no-fija-una-fecha-para-el-fin-de-la-guerra-en-ucrania/
-Cambiada de sección: Famosos -> Internacionales: Putin descarta poner posible fecha para el final del conflicto de Ucrania
-Revisión: corregida (se añadió atribución a la AFP en el gancho, claves y texto de la inflación no aplica; se ajustó "avance... se
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado no contiene una noticia concreta. Se trata de una página del sitio del Departamento de Estado de EE.UU. con avisos sobre cookies, opciones de privacidad y un form')
 [Famosos] CDN: texto leído 3639 letras -> https://cdn.com.do/internacionales/china-dice-desconocer-acusaciones-por-desvio-de-chips-nvidia/
 Cambiada de sección: Famosos -> Internacionales: China dice desconocer acusaciones de desvío ilegal de chips Nvidia hacia su territorio
 Rechazada por la revisión: China dice desconocer acusaciones de desvío ilegal de chips Nvidia hacia su territorio -> cifras que no aparecen en las fuentes: 25
+[Famosos] CDN: texto leído 5782 letras -> https://cdn.com.do/internacionales/bruselas-propone-eliminar-las-jaulas-para-gallinas-y-prohibir-la-matanza-de-pollitos-macho/
+[Famosos] Euronews.com: texto leído 5804 letras -> https://es.euronews.com/2026/12/10/bruselas-plantea-acabar-con-las-aves-enjauladas-y-con-el-sacrificio-de-pollitos-macho
+Cambiada de sección: Famosos -> Internacionales: Bruselas propone eliminar las jaulas para gallinas y prohibir la matanza de pollitos macho
+Revisión: corregida (corregí la cifra de pollitos macho según CDN, que dice 240 millones, y atribuí la cifra de 330 millones a Eur
+Fuente no confiable, se salta: informador.mx
+[Famosos] El Nuevo Diario: texto leído 2284 letras -> https://elnuevodiario.com.do/oscar-abreu-pinta-doce-obras-en-vivo-en-punta-cana-rumbo-a-sima-2027/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Oscar Abreu pinta doce obras en vivo en Punta Cana rumbo a SIMA 2027
 Fuente no confiable, se salta: infopuertos.com
-[Famosos] El Nacional — La voz de todos: texto leído 1135 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/ay-mami-jey-one-simpaticos-tipicos-ocupa-primer-lugar-youtube_588386.html
-Revisión: corregida (quité "Ay Mami" sobrante del título en español e inglés, cambié "Ambos trabajaron juntos a partir de una prop
-[Famosos] Acento: texto leído 5083 letras -> https://acento.com.do/cultura/un-gigante-de-107-mil-millones-financiado-con-migajas-fiscales-ii-9805060.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Un gigante de 107 mil millones financiado con migajas fiscales (II)
-Fuente no confiable, se salta: lanaciondominicana.com
-Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: masvip.com.do
+[Famosos] AlMomento.net: texto leído 2731 letras -> https://almomento.net/comienza-juicio-del-jet-set-espaillat-enfrentan-hasta-20-anos/
+Cambiada de sección: Famosos -> República Dominicana: Comienza juicio del Jet Set: Espaillat enfrentan hasta 20 años
+Revisión: corregida (la fuente dice que el juez modificó la calificación jurídica con "homicidio y lesiones voluntarias con dolo e
+Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: kienyke.com
 Fuente no confiable, se salta: publimetro.co
-Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: televicentro.com
-[Famosos] CDN: texto leído 2612 letras -> https://cdn.com.do/nacionales/tse-reserva-fallo-sobre-candidatura-presidencial-independiente/
-[Famosos] El Nacional — La voz de todos: texto leído 2223 letras -> https://elnacional.com.do/nacionales/judicial/tse-reserva-fallo-inscripcion-candidatura-presidencial-independiente-proxima-elecciones_588363.html
-Cambiada de sección: Famosos -> República Dominicana: TSE se reserva fallo sobre candidatura presidencial independiente
-Revisión: corregida (Se atribuyó a El Nacional y CDN la información del recurso y la declaratoria de incompetencia, y se eliminó "
-[Famosos] CDN: texto leído 2470 letras -> https://cdn.com.do/nacionales/padre-pide-ayuda-para-que-su-hijo-ingrese-a-lista-de-trasplante/
-Cambiada de sección: Famosos -> República Dominicana: Cuando ser joven no basta: Padre clama por auxilio para ingresar a su hijo en lista de trasplante
-Rechazada por la revisión: Cuando ser joven no basta: Padre clama por auxilio para ingresar a su hijo en lista de trasplante -> cifras que no aparecen en las fuentes: 25000, 30000
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851494?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Leones del Escogido vs Gigantes del Cibao
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851511?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Aguilas Cibaenas vs Estrellas Orientales
-[Deportes] Lidom: texto leído 2916 letras -> https://lidom.com/lidom/estrellas-mantienen-el-liderato-con-cuatro-juegos-de-ventaja-sobre-los-gigantes-103069.html
-Revisión: corregida (corregí "6-3" a "6-3" → en inglés "6-for-3" a "6-for-6"? No: la fuente dice 6-3, que es 6 turnos al bat y 3 i
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-toros/2026/12/09/851423/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Aguilas contra los Toros el 09/12/2026 gratis
-[Deportes] MLB.com: texto leído 1613 letras -> https://www.mlb.com/es/video/mitch-edwards-two-run-home-run
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Mitch Edwards' two-run home run
+[Famosos] El Nacional — La voz de todos: texto leído 2834 letras -> https://elnacional.com.do/fama-y-vida/farandula/vakero-llama-artistas-urbanos-promover-violencia-confundan-narrarla-promoverla_588446.html
+Revisión: corregida (quité "cabe destacar"-tipo relleno no presente; ajusté "alzó su voz" a "alzó la voz" y "Tendencias"-intacto; 
+[Famosos] Hoy Digital: texto leído 2243 letras -> https://hoy.com.do/vivir/alegria/festival-presidente-cuenta-regresiva_1111402.html
+Rechazada por la revisión: Festival Presidente en cuenta regresiva -> cifras que no aparecen en las fuentes: 100000, 50000
+[Deportes] MLB.com: texto leído 3256 letras -> https://www.mlb.com/es/news/el-equipo-coreano-sangmu-phoenix-sera-el-invitado-a-la-serie-del-caribe-2027
+[Deportes] El Dia.com.do: texto leído 2950 letras -> https://eldia.com.do/el-equipo-coreano-sangmu-phoenix-jugara-como-invitado-en-la-serie-del-caribe-hermosillo-2027/
+[Deportes] El Nacional — La voz de todos: texto leído 3203 letras -> https://elnacional.com.do/deportes/equipo-corea-jugara-invitado-serie-caribe-hermosillo-2027_588416.html
+Revisión: corregida (eliminé "de Corea del Sur" del gancho y ajusté "Liga ARCO Mexicana del Pacífico" según fuentes; el borrador d
 [Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/kia-rookie-ladder-december-9-2026
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Kia Rookie Ladder: Darius Acuff Jr. holds top spot, AJ Dybantsa climbs into Top 3
+[Deportes] NBA.com: texto leído 4962 letras -> https://www.nba.com/news/brad-stevens-hinkle-fieldhouse-nba-cup-championship
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la fecha de la final de la Copa, que en la fuente es el viernes sin fecha 
+Revisión: corregida (corregí la fecha de la final de la Copa, que en la fuente es el viernes sin fecha específica de otro dato err
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: suelosolar.com
+Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: forbes.co
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Es opinión o editorial, se salta: Auge sin movilidad, juventud en fuga
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: forbes.co
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: suelosolar.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: americaeconomica.com
-[Videojuegos] Pokemon.com: texto leído 2018 letras -> https://www.pokemon.com/us/news/transfer-pokemon-from-pokemon-go-to-pokemon-champions-for-fun-rewards
-Fuente oficial encontrada: Pokemon.com 
-Revisión: corregida (corregí "variocolor" a "shiny" para mantener la fidelidad a la fuente, que dice "Shiny Pokémon", y dejé la po
-[Videojuegos] Pokemon.com: texto leído 285 letras -> https://press.pokemon.com/en/products/Pokemon-Wild-Card
-No se pudo leer el artículo; no se publica para no salir corta: “Pokémon: Wild Card” - Assets
 [Videojuegos] Pokemon.com: texto leído 1310 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero solo se me ha compartido una versión de la noticia, y es un comunicado oficial de Pokemon.com sobre un mazo de cartas del juego Pokémon TCG. Aunque el texto es verificable y viene de l')
-[Videojuegos] PlayStation.Blog: texto leído 7000 letras -> https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
+[Videojuegos] PlayStation.Blog: texto leído 4531 letras -> https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/
 Fuente oficial encontrada: PlayStation.Blog 
-Revisión: corregida (cambié "cinco años después" por "cinco años después del lanzamiento" ya estaba; ajusté "Car Viewer" con ilumi
-Instagram: 36 usadas en 24 horas, quedan 6; esta corrida sube hasta 1.
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Salt and Sacrilege announced, coming to PS5 next year
+[Videojuegos] PlayStation.Blog: texto leído 6094 letras -> https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/
+Fuente oficial encontrada: PlayStation.Blog 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more
+[Videojuegos] Nintendo: texto leído 4262 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/Proximos-juegos-Diciembre-de-2026-3255475.html
+Fuente oficial encontrada: Nintendo 
+Revisión: corregida (se quitó "Hela" como título correcto? No; se corrigió el nombre de Rayman Legends Retold sin cambios, se corr
+[Videojuegos] Infobae: texto leído 6024 letras -> https://www.infobae.com/estados-unidos/2026/12/10/gta-vi-rompio-records-con-recaudaciones-multimillonarias-desde-su-lanzamiento-y-los-inversores-esperan-mas/
+Rechazada por la revisión: GTA VI rompió récords con recaudaciones multimillonarias desde su lanzamiento y los inversores esperan más -> cifras que no aparecen en las fuentes: 335, 35, 379, 80, 82
+Fuente no confiable, se salta: es.themirror.com
+Fuente no confiable, se salta: fomoera.com
+Fuente no confiable, se salta: chicmagazine.com.mx
+Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: larazon.es
+Fuente no confiable, se salta: eldesmarque.com
+Fuente no confiable, se salta: kopodo.com
+Fuente no confiable, se salta: notebookcheck.org
+[Videojuegos] SPORT: texto leído 3336 letras -> https://www.sport.es/es/noticias/videojuegos/lanzamiento-gta-6-provoca-caida-137340491
+Rechazada por la revisión: El lanzamiento de GTA 6 provoca una caída de Steam en ingresos: muchos usuarios de PC migran a otras consolas -> cifras que no aparecen en las fuentes: 159, 163, 1986, 1993
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 1.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-18 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 131 · ya cubiertas: 13 · no confiables: 31 · opinión: 1 · con texto leído: 29 · sin texto: 4 · medios juntados: 4 · con fuente oficial: 7 · aprobadas por la revisión: 0 · corregidas por la revisión: 14 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 2 · error IA: 2 · descartadas por la IA: 7 · cambiadas de sección: 8 · largas: 14 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Ay Mami", de Jey One y Los Simpáticos Típicos, lidera tendencias en YouTube
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 116 · ya cubiertas: 11 · no confiables: 39 · opinión: 1 · con texto leído: 38 · sin texto: 2 · medios juntados: 7 · con fuente oficial: 12 · aprobadas por la revisión: 0 · corregidas por la revisión: 13 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 13 · cambiadas de sección: 8 · largas: 13 · ocultas (cortas): 1
+Para Instagram (tendencia 3): SDD condena detención de periodistas de RNN durante cobertura en Santo Domingo Este
