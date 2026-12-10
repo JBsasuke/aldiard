@@ -1,24 +1,18 @@
-Corrida: 2026-12-10 03:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100, 6200')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 6188 letras -> https://presidencia.gob.do/noticias/gobierno-y-sector-privado-impulsan-talento-2036-para-vincular-la-educacion-con-las-metas
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (se corrigió el título, gancho, claves y texto en español e inglés: "Talento 2026" es el lema del encuentro, n
+Corrida: 2026-12-10 04:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?page=Login&Theme=DGCP&Country=DO&currentLanguage=es
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Buscar Proceso de Compra
-[República Dominicana] Datos.gob.do: texto leído 5428 letras -> https://datos.gob.do/group/activity/salud?after=1792602131.797774
-[República Dominicana] Dirección General de Ética e Integridad Gubernamental (DIGEIG): texto leído 6408 letras -> https://transparencia.digeig.gob.do/group/activity/medio-ambiente?after=1768866104.760158
-Fuente oficial encontrada: Datos.gob.do, Dirección General de Ética e Integridad Gubernamental (DIGEIG) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Salud-Organizaciones
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Policía Nacional de la República Dominicana: texto leído 0 letras -> https://www.policianacional.gob.do/policia-nacional-ocupa-93-bocinas-retiene-seis-vehiculos-e-incauta-dos-armas-de-fuego-durante-operativos-contra-el-ruido-excesivo-en-villa-duarte-y-la-avenida-espana/?replytocom=33606
+No se pudo leer el artículo; no se publica para no salir corta: - Policía Nacional de la República Dominicana
 [República Dominicana] Consejo Nacional para la Niñez y la Adolescencia: texto leído 1924 letras -> https://conani.gob.do/galeria/celebramos-el-compromiso-y-la-solidaridad-al-servicio-de-nuestra-ninez-y-adolescencia/
 Fuente oficial encontrada: Consejo Nacional para la Niñez y la Adolescencia 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Celebramos el compromiso y la solidaridad al servicio de nuestra niñez y adolescencia!
 [República Dominicana] Dirección General de Ética e Integridad Gubernamental (DIGEIG): texto leído 1365 letras -> https://transparencia.digeig.gob.do/organization/activity/ministerio-de-vivienda-y-edificaciones?after=1796855310.728027
 Fuente oficial encontrada: Dirección General de Ética e Integridad Gubernamental (DIGEIG) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Ministerio de la Vivienda, Hábitat y Edificaciones MIVHED-Organizaciones
-[República Dominicana] SISMAP: texto leído 0 letras -> https://www.sismap.gob.do/Municipal/uploads/evidencias/639323289960869676-Justificacin-de-aplicacin-de-los-fondos-segn-ley.pdf
-No se pudo leer el artículo; no se publica para no salir corta: INFORME DE RESULTADO DEL ANALISIS REALIZADO A LA EJECUCIÓN PRESUPUESTARIA CORRESPONDIENTE AL 3ER. TRIMESTRE 2026. AYUNTAMIENTO
 [República Dominicana] DGII: texto leído 1726 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/una-persona-fsica-debe-retener-el-15-art-3052-al-pagar-con-tarjeta-suscripciones-de-software-a-empresas-de-ee-uu/6b1aec01d8915102219f23c3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Una persona física debe retener el 15 % (art. 305-2) al pagar con tarjeta suscripciones de software a empresas de EE. UU.?
@@ -27,89 +21,99 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Tratamiento fiscal de E41 emitidos por error y anulados mediante E34 en períodos fiscales distintos
 [República Dominicana] DGII: texto leído 572 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/anulacion-de-comprobante-en-el-facturador-gratuito/6b1abee9ca35ab4cfb1b43f7
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia. Es una consulta técnica de un contribuyente en un foro de la DGII sobre cómo anular un comprobante electrónico (E43) y transmitir una nota de crédito (E')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Anulacion de comprobante en el facturador gratuito
+[República Dominicana] De Último Minuto: texto leído 1812 letras -> https://deultimominuto.com/nacionales/prensa-azua-encuentro-navideno/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Director regional de Educación en Azua destaca labor de la prensa durante encuentro navideño
+[República Dominicana] De Último Minuto: texto leído 6564 letras -> https://deultimominuto.com/economia/navieros-destacan-estabilidad/
+Revisión: corregida (Se corrigió "2026" a "2026" sin cambio; se ajustó "dentro de 20 o 30 años" por "en dos o tres décadas" en el 
+[Dominicanos en EE.UU.] propeep: texto leído 4142 letras -> https://propeep.gob.do/noticias/propeep-ilumina-el-emblematico-parque-duarte-de-la-romana-y-lleva-la-magia-de-la-navidad-a-las-familias-romanenses/
+Fuente oficial encontrada: propeep 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Propeep ilumina el emblemático parque Duarte de La Romana y lleva la magia de la Navidad a las familias romanenses - Sala De Prensa
+Revisión: corregida (Se eliminó la atribución a "según los organizadores" en el primer párrafo, pues la fuente no lo dice; se corr
+[Dominicanos en EE.UU.] tc.gob.do: texto leído 1704 letras -> https://www.tribunalconstitucional.gob.do/
+Fuente oficial encontrada: tc.gob.do 
+Error IA: ValueError('respuesta sin el formato esperado: Lo que tengo es solo la portada del sitio del Tribunal Constitucional, no una noticia concreta: lista expedientes y secciones institucionales, con un único párrafo informativo sobre 25 expedientes de ')
 [Dominicanos en EE.UU.] U.S. Embassy in the Dominican Republic (.gov): texto leído 4007 letras -> https://do.usembassy.gov/
 Fuente oficial encontrada: U.S. Embassy in the Dominican Republic (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Homepage - U.S. Embassy in the Dominican Republic
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 [Dominicanos en EE.UU.] Department of Justice (.gov): texto leído 7000 letras -> https://www.justice.gov/opa/pr/telemedicine-company-owner-convicted-784m-medicare-fraud-durable-medicine-equipment-scheme
 Fuente oficial encontrada: Department of Justice (.gov) 
 No encaja en ninguna sección, se salta: Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 4838 letras -> https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la única versión disponible es un comunicado oficial de la Casa Blanca (Fact Sheet) que anuncia una orden ejecutiva. Es una fuente oficial válida, pero el texto está incompleto ')
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 6781 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/
-Fuente oficial encontrada: The White House (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: ESTABLISHING THE NATIONAL COMPACT TO DEFEAT VIOLENT CRIME
-Revisión: corregida (corregí la fecha de la orden según la fuente, quité la afirmación de que la orden "crea" penas sin aclarar qu
+[Dominicanos en EE.UU.] CDN: texto leído 4342 letras -> https://cdn.com.do/internacionales/el-91-de-latinos-en-ee-uu-apoya-subir-impuestos-a-los-ricos/
+Revisión: corregida (corregí la atribución de la cifra de 80 % y 78 % que el borrador daba como de "participantes/encuestados" sin
 [Dominicanos en EE.UU.] Diario Libre: texto leído 1559 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/10/dominicano-en-boston-a-prision-por-reingreso-ilegal-a-ee-uu/3745734
 Rechazada por la revisión: Condenan a dominicano a casi tres años de prisión por reingresar a EE. UU. tras dos deportaciones -> cifras que no aparecen en las fuentes: 2022
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2167 letras -> https://elnuevodiario.com.do/adriano-espaillat-expresa-elogios-a-equipo-realizo-documental-sobre-su-trayectoria/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Adriano Espaillat expresa elogios a equipo realizó documental sobre su trayectoria
-[Internacionales] The White House (.gov): texto leído 247 letras -> https://www.whitehouse.gov/biastips
-No se pudo leer el artículo; no se publica para no salir corta: - The White House (.gov)
 [Internacionales] U.S. Department of State (.gov): texto leído 1523 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-9-2026
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 9, 2026
 [Internacionales] U.S. Department of State (.gov): texto leído 5922 letras -> https://www.state.gov/policy-issues/bilateral-relations-and-engagement/page/121/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Bilateral Relations and Engagement Archives - Page 121 of 121
-[Famosos] CDN: texto leído 3639 letras -> https://cdn.com.do/internacionales/china-dice-desconocer-acusaciones-por-desvio-de-chips-nvidia/
-Cambiada de sección: Famosos -> Internacionales: China dice desconocer acusaciones de desvío ilegal de chips Nvidia hacia su territorio
-Rechazada por la revisión: China dice desconocer acusaciones de desvío ilegal de chips Nvidia hacia su territorio -> cifras que no aparecen en las fuentes: 25
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado no es una noticia. Es el contenido técnico de una página del sitio del Departamento de Estado de EE.UU.: avisos de cookies, opciones de privacidad y el código de ')
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Internacionales] U.S. Department of State (.gov): texto leído 0 letras -> https://www.state.gov/j1/sponsor-directory/
+No se pudo leer el artículo; no se publica para no salir corta: Exchange Visitor Sponsor Directory
+[Famosos] CDN: texto leído 3135 letras -> https://cdn.com.do/internacionales/trump-recibe-titulo-de-agente-especial-honorario-del-fbi/
+[Famosos] Univision: texto leído 4626 letras -> https://www.univision.com/noticias/estados-unidos/voy-a-dejar-la-presidencia-donald-trump-bromea-tras-recibir-de-kash-patel-el-titulo-de-agente-especial-honorario-del-fbi
+[Famosos] El Financiero: texto leído 2400 letras -> https://www.elfinanciero.com.mx/mundo/2026/12/10/fbi-nombra-a-donald-trump-como-agente-especial-honorario-este-trabajo-me-gusta-mas/
+Cambiada de sección: Famosos -> Internacionales: Trump recibe reconocimiento como agente especial honorario del FBI durante graduación
+Revisión: corregida (quité "Trump recibe título honorario..." no; ajusté el título y el gancho en inglés al tono de las fuentes, y
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: informador.mx
 [Famosos] El Nuevo Diario: texto leído 2284 letras -> https://elnuevodiario.com.do/oscar-abreu-pinta-doce-obras-en-vivo-en-punta-cana-rumbo-a-sima-2027/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Oscar Abreu pinta doce obras en vivo en Punta Cana rumbo a SIMA 2027
-[Famosos] Infobae: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Juicio penal por tragedia de la discoteca dominicana Jet Set se pospone para 12 de febrero
+[Famosos] Infobae: texto leído 2360 letras -> https://www.infobae.com/america/agencias/2026/12/10/el-festival-presidente-regresa-con-juan-luis-guerra-calvin-harris-don-omar-y-katy-perry/
+Revisión: corregida (se cambió "ha reunido" por "ha reunido"... ver abajo; se quitó "según indican los organizadores" en la primer
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: elheraldo.co
-[Famosos] Noticias SIN: texto leído 2792 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/10/festival-presidente-2026-reunira-talento-dominicano-en-diciembre-2186368/
-Cambiada de sección: Famosos -> República Dominicana: Festival Presidente 2026: una vitrina del talento dominicano ante el mundo
-Revisión: corregida (se quitó "Don Omar" del listado de encabezados? No: se corrigió que "Don Omar" no figura como cabeza de carte
-[Famosos] Infobae: texto leído 4135 letras -> https://www.infobae.com/colombia/2026/12/10/andrea-valdiri-derribo-a-una-companera-en-la-casa-de-alofoke-3-se-fue-a-los-golpes-en-pleno-programa-en-vivo/
-Revisión: corregida (corregí el nombre de la protagonista argentina/colombiana: Valentina Cervantes es argentina, Andrea Valdiri e
+Fuente no confiable, se salta: eluniversaldigital.net
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: kienyke.com
 Fuente no confiable, se salta: instagram.com
+[Famosos] Diario Libre: texto leído 2275 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/10/el-rockefeller-center-escenario-de-una-fiesta-dominicana/3745701
+Cambiada de sección: Famosos -> Dominicanos en EE.UU.: Merengue, bachata y dembow convierten al Rockefeller Center en una fiesta dominicana
+Revisión: corregida (se quitó la atribución directa "En entrevista con Diario Libre" y se atribuyó la cita de Collado a Diario Lib
 [Famosos] Acento: texto leído 5403 letras -> https://acento.com.do/actualidad/nuevo-proyecto-editorial-para-redescubrir-la-riqueza-natural-de-las-regiones-dominicanas-9805449.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nuevo proyecto editorial redescubre riqueza natural de las regiones dominicanas
-[Deportes] Lidom: texto leído 248 letras -> https://lidom.com/videos/doblete-productor-de-jonathan-guzmn-103111.html
-No se pudo leer el artículo; no se publica para no salir corta: Doblete productor de Jonathan Guzmán
+[Famosos] Hoy Digital: texto leído 2243 letras -> https://hoy.com.do/vivir/alegria/festival-presidente-cuenta-regresiva_1111402.html
+Rechazada por la revisión: Festival Presidente en cuenta regresiva -> cifras que no aparecen en las fuentes: 100000, 50000
 [Deportes] Lidom: texto leído 1278 letras -> https://lidom.com/novedades-mlb/las-franquicias-mlb-superan-los-2900-usd-millones-de-valor-promedio-103083.html
 Rechazada por la revisión: Las franquicias MLB superan los 2,900 USD millones de valor promedio -> cifras que no aparecen en las fuentes: 29
-[Deportes] MLB.com: texto leído 3899 letras -> https://www.mlb.com/news/kosei-hiroike-tours-yankee-stadium
-Revisión: corregida (corregí "Este próximo año" a "Esta primavera", según la fuente; "derecho" y "gira" se mantienen; quité "Por s
+[Deportes] MLB.com: texto leído 4543 letras -> https://www.mlb.com/es/news/recuerdas-esta-joya-cuando-santana-se-vistio-de-heroe-y-salvo-a-los-mets-por-un-dia
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Recuerdas esta joya? Cuando Santana se vistió de héroe y salvó a los Mets… por un día
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_00PM.pdf
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/10/26 12:00 PM
 [Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/kia-rookie-ladder-december-9-2026
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Kia Rookie Ladder: Darius Acuff Jr. holds top spot, AJ Dybantsa climbs into Top 3
-[Deportes] NBA.com: texto leído 946 letras -> https://www.nba.com/news/jalen-brunson-named-time-2026-athlete-of-the-year
-Revisión: corregida (se atribuyó a TIME lo que dijo la revista y se corrigió la cita de Brunson para que coincida con la fuente, s
-Video de YouTube agregado: Jalen Brunson is TIME's 2026 Athlete of the Year
-Es opinión o editorial, se salta: Auge sin movilidad, juventud en fuga
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_07_00PM.pdf
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/09/26 07:00 PM
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_05_00PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia. Lo que se recibió es el contenido binario bruto de un archivo PDF (un informe de lesionados de la NBA), sin texto legible: solo aparecen objetos interno')
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: arecoa.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: suelosolar.com
+[Precios y combustibles] Periódico elDinero: texto leído 5490 letras -> https://eldinero.com.do/391472/reservas-netas-del-banco-central-dominicano-crecen-un-2-8-interanual/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Reservas netas del Banco Central dominicano crecen un 2.8% interanual
+Revisión: corregida (ajusté "Reservas internacionales del Banco Central" a "Reservas internacionales netas" en el título y la cifr
 Fuente no confiable, se salta: es-us.noticias.yahoo.com
 Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: forbes.co
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: arecoa.com
-Fuente no confiable, se salta: suelosolar.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: bloomberglinea.com
+Es opinión o editorial, se salta: Auge sin movilidad, juventud en fuga
+[Videojuegos] Pokemon.com: texto leído 1516 letras -> https://www.pokemon.com/us/news/every-pokemon-now-available-on-pokemon-centers-30th-celebration-character-t-shirts
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Every Pokémon Now Available on Pokémon Center’s 30th Celebration Character T-Shirts
 [Videojuegos] Pokemon.com: texto leído 1310 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
 [Videojuegos] Pokemon.com: texto leído 2347 letras -> https://www.pokemon.com/us/news/compete-in-the-2027-global-challenge-ii-online-competition
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Compete in the 2027 Global Challenge II Online Competition
-[Videojuegos] PlayStation.Blog: texto leído 4531 letras -> https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/
-Fuente oficial encontrada: PlayStation.Blog 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Salt and Sacrilege announced, coming to PS5 next year
-Traducidas al inglés: 1 (quedan 0 por traducir)
-Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 2.
+Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 103 · ya cubiertas: 11 · no confiables: 17 · opinión: 1 · con texto leído: 29 · sin texto: 4 · medios juntados: 0 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 2 · error IA: 2 · descartadas por la IA: 17 · cambiadas de sección: 3 · largas: 6 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Festival Presidente 2026 reunirá a más de 20 artistas en el Centro Olímpico
-Para Instagram (tendencia 3): Pensilvania lidera los contagios de sarampión en EE.UU. con más de 1.800 casos
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 104 · ya cubiertas: 12 · no confiables: 17 · opinión: 1 · con texto leído: 34 · sin texto: 2 · medios juntados: 2 · con fuente oficial: 15 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 4 · descartadas por la IA: 18 · cambiadas de sección: 4 · largas: 7 · ocultas (cortas): 2
+Para Instagram (tendencia 4): El Festival Presidente regresa tras diez años con Juan Luis Guerra, Calvin Harris y Katy Perry
+Para Instagram (tendencia 3): Trump recibe título honorario de agente del FBI en Quantico y pide cadena perpetua para menores
