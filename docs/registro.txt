@@ -1,13 +1,13 @@
-Corrida: 2026-12-10 05:48 AM (hora RD)
+Corrida: 2026-12-10 06:48 AM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 7000 letras -> https://www.presidencia.gob.do/la-brisita
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: la fuente proporcionada es la portada promocional de la Presidencia (un sitio institucional con banners, "Conocer más" y listados de programas), no una noticia concreta con hecho')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2559 letras -> https://presidencia.gob.do/noticias/gobierno-anuncia-totalidad-del-desembolso-del-sueldo-13-servidores-publicos
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Rechazada por la revisión: Gobierno anuncia totalidad del desembolso del sueldo 13 a servidores públicos -> cifras que no aparecen en las fuentes: 1668457797659, 35000, 356, 35619
-[República Dominicana] Vicepresidencia de la Republica Dominicana: texto leído 4227 letras -> https://vicepresidencia.gob.do/raquel-pena-exhorta-a-nuevos-profesionales-a-poner-sus-conocimientos-al-servicio-del-desarrollo-nacional/
-Fuente oficial encontrada: Vicepresidencia de la Republica Dominicana 
-Rechazada por la revisión: Raquel Peña exhorta a nuevos profesionales a poner sus conocimientos al servicio del desarrollo nacional -> cifras que no aparecen en las fuentes: 100
+Rechazada por la revisión: Gobierno anuncia totalidad del desembolso del sueldo 13 a servidores públicos -> cifras que no aparecen en las fuentes: 1668457797659, 356, 35600, 35619
+[República Dominicana] Hospital Materno Dr. Reynaldo Almánzar: texto leído 1749 letras -> https://hmra.gob.do/index.php/noticias/item/831-hmra-se-posiciona-como-primer-hospital-con-mayor-registro-de-declaraciones-de-nacimientos-entre-2024-y-agosto-2026
+Fuente oficial encontrada: Hospital Materno Dr. Reynaldo Almánzar 
+Rechazada por la revisión: HMRA se posiciona como primer hospital con mayor registro de declaraciones de nacimientos entre 2024 y agosto 2026 -> cifras que no aparecen en las fuentes: 10, 20000, 233, 244
 [República Dominicana] DGII: texto leído 857 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-obligatoriedad-de-las-secuencias-de-los-comprobantes-electrnicos/6b19abe36fa1447b568f5233
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre obligatoriedad de las secuencias de los comprobantes electrónicos.
@@ -19,18 +19,20 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Migrar al Facturador Gratuito
 [República Dominicana] DGII: texto leído 768 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-tratamiento-fiscal-de-pagos-a-jornaleros-agrcolas-ocasionales-sin-documentos-de-identidad/6b19f41d6fa1447b56982eaa
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Dado que solo se me ha pasado una versión, y es una consulta dirigida a la DGII (no una noticia publicada sobre un hecho), no puedo redactar una noticia confiable a partir de ella.\n\nCONFIABLE: no\n\nMot')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: La única versión disponible es una consulta fiscal dirigida a la DGII, no una noticia publicada. Es una pregunta de un contribuyente sobre cómo documentar pagos a jornaleros sin d')
 [República Dominicana] DGII: texto leído 1044 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/lleva-itbis-la-suscripcin-a-un-software-en-la-nube/6b1971456fa1447b56831e7a
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Lleva ITBIS la suscripción a un software en la nube?
-[República Dominicana] De Último Minuto: texto leído 2248 letras -> https://deultimominuto.com/nacionales/familiares-de-joven-rodeado/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Familiares de joven rodeado por agentes policiales denuncian presunto abuso policial
+[República Dominicana] De Último Minuto: texto leído 2867 letras -> https://deultimominuto.com/estilo/efemerides/dia-de-los-derechos-humanos/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Día de los Derechos Humanos: Un legado universal de justicia y dignidad
 [Dominicanos en EE.UU.] U.S. Embassy in Jamaica (.gov): texto leído 3446 letras -> https://jm.usembassy.gov/
 Fuente oficial encontrada: U.S. Embassy in Jamaica (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es la página de inicio de la Embajada de EE. UU. en Jamaica, con avisos de viaje, datos de contacto para emergencias, nombres de funcionarios y elementos de naveg')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Homepage - U.S. Embassy in Jamaica
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 7000 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste es un fragmento incompleto de una rueda de prensa del Secretario de Estado de EE.UU., Marco Rubio, y solo contiene la introducción y algunas cifras generales (2')
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Secretary of State Marco Rubio Remarks to the Press
+Revisión: corregida (se corrigió "bilateral health memoranda" a "bilateral health memorandums of understanding" en inglés, se prec
+Video de YouTube agregado: Secretary Rubio Delivers Remarks to the Press
 [Dominicanos en EE.UU.] U.S. Embassy & Consulates in Saudi Arabia (.gov): texto leído 1531 letras -> https://sa.usembassy.gov/susieducators/
 Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Study of the United States Institutes (SUSI) for Secondary School Educators
@@ -42,10 +44,10 @@ Fuente oficial encontrada: U.S. Embassy & Consulates in Saudi Arabia (.gov), U.S
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Study of the U.S. Institutes (SUSI) for Scholars
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 848 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-turkish-foreign-minister-fidan-3
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un comunicado oficial de readout (resumen de una llamada) sin hechos noticiosos concretos más allá de que hubo una conversación, y sin un suceso que cubrir; además, ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es un comunicado oficial del Departamento de Estado de EE.UU. sobre una llamada entre Marco Rubio y el canciller turco Hakan Fidan. No describe un hecho noticioso concreto más ')
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions
 Fuente oficial encontrada: Federal Register (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: el texto es una página del Federal Register (aviso de registro federal) con avisos sobre el propio sitio, enlaces y un aviso de reapertura de comentarios. No describe claramente ')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con el material que me pasaste. La única versión que recibí es un texto de Federal Register (.gov) que describe un prototipo de sitio web, avisos legales')
 [Internacionales] The White House (.gov): texto leído 2393 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Ends Biden’s Race-Based Contracting Racket
@@ -54,47 +56,49 @@ Fuente oficial encontrada: The White House (.gov)
 La IA la descartó (no es noticia, rumor, opinión o publicidad): PROVIDING AN ORDER OF SUCCESSION WITHIN THE DEPARTMENT OF JUSTICE
 [Internacionales] The White House (.gov): texto leído 3507 letras -> https://www.whitehouse.gov/videos/president-trump-delivers-remarks-at-the-national-defense-forum/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Mi respuesta no puede seguir, porque el texto que me pasaste es únicamente la página de navegación de la Casa Blanca: menús, enlaces y una lista de videos, sin contenido de la noticia. El único dato r')
+Error IA: ValueError('respuesta sin el formato esperado: La página de The White House solo contiene el encabezado, el menú del sitio y una lista de videos recientes. No incluye el contenido de las declaraciones que el presidente Trump dio en el National Def')
 [Famosos] CDN: texto leído 3404 letras -> https://cdn.com.do/internacionales/david-collado-lleva-la-promocion-turistica-al-metro-de-nueva-york/
 Cambiada de sección: Famosos -> Dominicanos en EE.UU.: David Collado promueve turismo dominicano en metro de Nueva York
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé la frase "Según explicó" sobre el papel del ministro, cambié "cabe destaca
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó "Con música y baile" redundante no; se corrigió la cifra faltante en ingl
 Rechazada por la revisión: David Collado promueve turismo dominicano en metro de Nueva York -> cifras que no aparecen en las fuentes: 111
 [Famosos] Diario Libre: texto leído 5901 letras -> https://www.diariolibre.com/revista/buena-vida/2026/12/09/los-hoteles-una-apuesta-para-impulsar-la-gastronomia-dominicana/3744372
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los hoteles, la gastronomía dominicana y los 50 Best: una oportunidad de país
-[Famosos] CDN: texto leído 3095 letras -> https://cdn.com.do/nacionales/detienen-a-tres-trabajadores-de-prensa-de-rnn-durante-cobertura/
-Cambiada de sección: Famosos -> República Dominicana: Tres trabajadores de la prensa detenidos tras incidente con policías durante cobertura
-Revisión: corregida (ajusté "Tres trabajadores de RNN" a "Tres trabajadores de la prensa" para coincidir con las fuentes, eliminé 
-[Famosos] CDN: texto leído 2145 letras -> https://cdn.com.do/nacionales/abaten-a-tres-hombres-tras-muerte-de-sargento-en-santo-domingo-este/
-Cambiada de sección: Famosos -> República Dominicana: Abaten a tres hombres que se atrincheraron en vivienda en la Ecológica
-Revisión: corregida (eliminé "próximo a la medianoche" por "cerca de la medianoche", ajusté "sargento mayor" a "sargento" según fu
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es un artículo de opinión (columna), no una noticia de hechos. Según las reglas, debo responder CONFIABLE: no.\n\nCONFIABLE: no')
 Fuente no confiable, se salta: infopuertos.com
 [Famosos] Acento: texto leído 6407 letras -> https://acento.com.do/cultura/cifras-y-decisiones-para-la-cultura-dominicana-i-9805056.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cifras y decisiones para la cultura dominicana (I)
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: lanaciondominicana.com
+[Famosos] Acento: texto leído 5083 letras -> https://acento.com.do/cultura/un-gigante-de-107-mil-millones-financiado-con-migajas-fiscales-ii-9805060.html
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. La versión que me pasaste es un texto de opinión y propuesta de políticas (un análisis fiscal con recomendaciones para negociar c')
 Fuente no confiable, se salta: cibercuba.com
 Es opinión o editorial, se salta: Cuatro libros para Santiago Matías
+Fuente no confiable, se salta: kienyke.com
+Fuente no confiable, se salta: publimetro.co
+Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: lanaciondominicana.com
+[Famosos] Acento: texto leído 5403 letras -> https://acento.com.do/actualidad/nuevo-proyecto-editorial-para-redescubrir-la-riqueza-natural-de-las-regiones-dominicanas-9805449.html
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es una nota de presentación de un libro promovida por el propio Banco Popular Dominicano (con declaraciones de su presidente y la entrega de ejemplares). Es material co')
+[Deportes] MLB.com: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres 7, Gigantes 8 Resultado Final (09/12/2026)
 [Deportes] MLB.com: texto leído 1614 letras -> https://www.mlb.com/es/video/abl-live-sydney-vs-brisbane-251650
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ABL LIVE: Sydney @ Brisbane | 10/12/2026
-[Deportes] MLB.com: texto leído 2966 letras -> https://www.mlb.com/es/news/jugadores-nacidos-el-9-de-diciembre
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Juan Samuel y Tony Batista entre las figuras nacidas un 9 de diciembre
+[Deportes] MLB.com: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Juan Samuel y Tony Batista entre las figuras nacidas un 9 de diciembre
 [Deportes] MLB.com: texto leído 1864 letras -> https://www.mlb.com/es/news/tony-batista-interesante-cuadre-en-caja-de-bateo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): El cuadre de Tony Batista le dio nuevo significado a ‘enfrentar a un lanzador’
-[Deportes] MLB.com: texto leído 2898 letras -> https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner
-Rechazada por la revisión: Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner -> cifras que no aparecen en las fuentes: 1959
+[Deportes] MLB.com: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/potential-opening-day-assignments-2026-draft-picks
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Where will 2026's Top 10 Draft picks start next season? Experts weigh in
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/kia-rookie-ladder-december-9-2026
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un ranking semanal de novatos de la NBA (Kia Rookie Ladder), no una noticia concreta de un hecho ocurrido. Es una clasificación de opinión y estadísticas acumuladas, y el')
 [Precios y combustibles] Hoy Digital: texto leído 913 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-9-diciembre_1111350.html
 [Precios y combustibles] Infobae: texto leído 3657 letras -> https://www.infobae.com/peru/2026/12/09/dolar-hoy-en-peru-cotizacion-de-apertura-del-9-de-diciembre/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿A cuánto se compra y se vende el dólar en República Dominicana este 9 de diciembre?
 Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Acento: texto leído 3622 letras -> https://acento.com.do/economia/cuanto-cuesta-llevar-electricidad-a-un-hogar-rural-en-republica-dominicana-9804997.html
-Cambiada de sección: Precios y combustibles -> República Dominicana: ¿Cuánto cuesta llevar electricidad a un hogar rural en República Dominicana?
-Rechazada por la revisión: ¿Cuánto cuesta llevar electricidad a un hogar rural en República Dominicana? -> cifras que no aparecen en las fuentes: 819
 Es opinión o editorial, se salta: Auge sin movilidad, juventud en fuga
+Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] Z Digital: texto leído 7000 letras -> https://z101digital.com/combustibles-entre-la-voracidad-fiscal-y-la-prodigalidad-del-subsidio/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Combustibles: entre la voracidad fiscal y la prodigalidad del subsidio
 [Videojuegos] Nintendo: texto leído 3519 letras -> https://www.nintendo.com/us/store/products/wish-upon-a-llama-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Wish Upon A Llama
@@ -109,7 +113,7 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Rewind the Clock During the Pokémon GO December Community Day 2026
 [Videojuegos] Nintendo: texto leído 4907 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Sexy-Christmas-Santa-Boys-3253623.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esta noticia. La única versión que has enviado es la página de tienda de un videojuego de Nintendo, que incluye publicidad y avisos legales, no una noticia sobre hechos. E')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. La única fuente disponible es una descripción de marketing de un videojuego para adultos ("Sexy Christmas: Santa Boys") publicada por Nintendo como fich')
 [Videojuegos] Nintendo: texto leído 1376 letras -> https://www.nintendo.com/es-cl/store/products/pinball-fx-williams-pinball-volume-11-70050000083632-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pinball FX - Williams™ Pinball Volume 11
@@ -127,9 +131,9 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Royal Secret Love: A Crown Between Us Boys
 [Videojuegos] Nintendo: texto leído 2025 letras -> https://www.nintendo.com/es-cl/store/products/nos-new-operating-system-ultra-ultimate-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia: es la ficha de un producto (una descarga para Nintendo Switch) publicada en la tienda de Nintendo, con descripción de marketing y advertencias de uso. No describe')
+Error IA: ValueError('respuesta sin el formato esperado: Eso que me pasaste no es una noticia. Es la ficha de un producto en la tienda de Nintendo (la página de un programa llamado "nOS New Operating System Ultra Ultimate", con su descripción, sus DLC y sus')
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-2 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 67 · ya cubiertas: 10 · no confiables: 6 · opinión: 2 · con texto leído: 46 · sin texto: 0 · medios juntados: 0 · con fuente oficial: 28 · aprobadas por la revisión: 0 · corregidas por la revisión: 2 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 0 · error IA: 10 · descartadas por la IA: 25 · cambiadas de sección: 4 · largas: 2 · ocultas (cortas): 0
+4 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 80 · ya cubiertas: 14 · no confiables: 11 · opinión: 2 · con texto leído: 43 · sin texto: 3 · medios juntados: 0 · con fuente oficial: 28 · aprobadas por la revisión: 0 · corregidas por la revisión: 1 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 1 · error IA: 10 · descartadas por la IA: 25 · cambiadas de sección: 2 · largas: 1 · ocultas (cortas): 3
