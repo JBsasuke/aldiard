@@ -1,65 +1,53 @@
-Corrida: 2026-12-10 12:48 PM (hora RD)
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigieron las entidades "más barato" y "más pagan" según fuentes: Bonanza Ban
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
+Corrida: 2026-12-10 01:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100, 6200')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 7000 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-reafirma-su-compromiso-de-construir-una-republica-dominicana
+[República Dominicana] AlMomento.net: texto leído 2664 letras -> https://almomento.net/abinader-reafirma-compromiso-con-los-derechos-humanos/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: AlMomento.net
+Revisión: corregida (se cambió "Para" por "Por su parte" y se ajustó la atribución de las cifras de salud y vivienda al presidente
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?page=Login&Theme=DGCP&Country=DO&currentLanguage=es
+Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Buscar Proceso de Compra
+[República Dominicana] Consejo Nacional para la Niñez y la Adolescencia: texto leído 1924 letras -> https://conani.gob.do/galeria/celebramos-el-compromiso-y-la-solidaridad-al-servicio-de-nuestra-ninez-y-adolescencia/
+Fuente oficial encontrada: Consejo Nacional para la Niñez y la Adolescencia 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Celebramos el compromiso y la solidaridad al servicio de nuestra niñez y adolescencia!
 [República Dominicana] Dirección General de Ética e Integridad Gubernamental (DIGEIG): texto leído 1365 letras -> https://transparencia.digeig.gob.do/organization/activity/ministerio-de-vivienda-y-edificaciones?after=1796855310.728027
 Fuente oficial encontrada: Dirección General de Ética e Integridad Gubernamental (DIGEIG) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Ministerio de la Vivienda, Hábitat y Edificaciones MIVHED-Organizaciones
-[República Dominicana] centralnoticias.gob.do: texto leído 1650 letras -> https://centralnoticias.gob.do/desarrollo-de-la-comunidad-se-integra-a-campana-de-fumigacion-para-prevenir-el-dengue/
-[República Dominicana] El Nuevo Diario: texto leído 1724 letras -> https://elnuevodiario.com.do/desarrollo-de-la-comunidad-se-integra-a-campana-de-fumigacion-para-prevenir-el-dengue/
-Fuente oficial encontrada: centralnoticias.gob.do | para completar: El Nuevo Diario
-Revisión: corregida (quité "destacó la importancia" y similares de relleno, cambié "Según la institución" por atribución exacta, a
-[República Dominicana] DGII: texto leído 275 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/certificado-digital-del-facturador-gratuito/6b1acbe372f6cacbc58211b1
-No se pudo leer el artículo; no se publica para no salir corta: Certificado digital del facturador gratuito
 [República Dominicana] DGII: texto leído 1132 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/tratamiento-fiscal-de-e41-emitidos-por-error-y-anulados-mediante-e34-en-perodos-fiscales-distintos/6b1aca22acc47ec112fa194a
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Tratamiento fiscal de E41 emitidos por error y anulados mediante E34 en períodos fiscales distintos
 [República Dominicana] DGII: texto leído 572 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/anulacion-de-comprobante-en-el-facturador-gratuito/6b1abee9ca35ab4cfb1b43f7
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Anulacion de comprobante en el facturador gratuito
-[República Dominicana] De Último Minuto: texto leído 2839 letras -> https://deultimominuto.com/nacionales/director-de-la-pn-justifica/
-Revisión: corregida (se atribuyó a De Último Minuto la entrevista y las declaraciones del director; se quitó "Horas después" y se 
-[República Dominicana] De Último Minuto: texto leído 4719 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/plan-fiscal-de-kathy-hochul-guarderias/
-[República Dominicana] El Diario NY: texto leído 6661 letras -> https://eldiariony.com/2026/12/09/empresarios-rechazan-plan-fiscal-de-hochul-para-financiar-guarderias-con-3000-millones/
-Cambiada de sección: República Dominicana -> Internacionales: Plan fiscal de Kathy Hochul abre debate por las guarderías
-Revisión: corregida (se quitó la afirmación de que el monto "es una estimación de ingresos" presentada como dato de la administrac
-[República Dominicana] De Último Minuto: texto leído 2785 letras -> https://deultimominuto.com/deportes/beisbol/juan-soto-no-descarta-jugar-con-el-licey-pero-asegura-que-primero-debe-preparar-su-cuerpo/
-Cambiada de sección: República Dominicana -> Deportes: Juan Soto no descarta jugar con el Licey, pero asegura que primero debe preparar su cuerpo
-Revisión: corregida (se cambió "cerveza" por "Presidente" en el texto inglés donde no aparecía; se corrigió "Licey" a "Tigres del 
-[República Dominicana] De Último Minuto: texto leído 1575 letras -> https://deultimominuto.com/nacionales/sdd-condena-y-ve-con/
-[República Dominicana] El Nuevo Diario: texto leído 1993 letras -> https://elnuevodiario.com.do/sdd-condena-y-ve-con-preocupacion-represalias-contra-reporteros-durante-coberturas/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/sdd-condena-y-ve-con-preocupacion-represalias-contra-reporteros/
-Revisión: corregida (se precisó que el atrincheramiento de Ecológica fue de tres hombres armados y que la cobertura en vivo fue in
+[República Dominicana] De Último Minuto: texto leído 1840 letras -> https://deultimominuto.com/nacionales/adriano-espaillat-destaca-labor/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Adriano Espaillat destaca labor del equipo detrás del documental sobre su trayectoria
+[República Dominicana] De Último Minuto: texto leído 1825 letras -> https://deultimominuto.com/nacionales/justicia/abogado-de-victimas-del-jet-set/
+Rechazada por la revisión: Abogado de víctimas del Jet Set rechaza aplazamiento del juicio contra hermanos Espaillat -> cifras que no aparecen en las fuentes: 100
+[República Dominicana] De Último Minuto: texto leído 4724 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/seguridad-del-metro-de-nueva-york-refuerzo-diciembre-2026/
+Cambiada de sección: República Dominicana -> Internacionales: Seguridad del metro de Nueva York tendrá 100 policías más
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió la atribución de la cifra de 200+ estaciones de la Guardia Nacional, q
+Revisión: corregida (se corrigió la atribución de la cifra de 200+ estaciones de la Guardia Nacional, que en la fuente es cobertur
+No se pudo bajar la página: <HTTPError 470: ''>
+[Dominicanos en EE.UU.] Procuraduría General de la República Dominicana: texto leído 0 letras -> https://pgr.gob.do/ministerio-publico-capacita-a-23-fiscales-para-fortalecer-la-persecucion-de-los-delitos-contra-la-propiedad-intelectual/
+No se pudo leer el artículo; no se publica para no salir corta: Ministerio Público capacita a 23 fiscales para fortalecer la persecución de los delitos contra la propiedad intelectual
 [Dominicanos en EE.UU.] U.S. Embassy in the Dominican Republic (.gov): texto leído 4007 letras -> https://do.usembassy.gov/
 Fuente oficial encontrada: U.S. Embassy in the Dominican Republic (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Homepage - U.S. Embassy in the Dominican Republic
-Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: cibercuba.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3037 letras -> https://www.diariolibre.com/mundo/general/2026/12/10/vietnam-en-la-cumbre-g20-miami-con-to-lam/3745603
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump
-Rechazada por la revisión: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump -> cifras que no aparecen en las fuentes: 2255
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1518 letras -> https://elnuevodiario.com.do/manuel-valdez-expone-sobre-educacion-y-cultura-de-paz-en-asamblea-internacional-en-florida/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Manuel Valdez expone sobre educación y cultura de paz en asamblea internacional en Florida
-Fuente no confiable, se salta: tn.com.ar
-Fuente no confiable, se salta: martinoticias.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: elsoldelaflorida.com
-Fuente no confiable, se salta: ahoramismo.com
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 6781 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esa noticia con el material que me pasaste. La versión 1 se corta a mitad de frase, y lo que muestra es solo el inicio de una orden ejecutiva del Presidente de Estado')
 Fuente no confiable, se salta: primeraedicioncol.com
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2167 letras -> https://elnuevodiario.com.do/adriano-espaillat-expresa-elogios-a-equipo-realizo-documental-sobre-su-trayectoria/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Adriano Espaillat expresa elogios a equipo realizó documental sobre su trayectoria
 Fuente no confiable, se salta: holanews.com
-[Dominicanos en EE.UU.] N Digital: texto leído 1181 letras -> https://n.com.do/2026/12/10/dominicano-soy-fernandito-villalona-hace-resonar-el-merengue-dominicano-en-estacion-del-metro-de-ny/
-Cambiada de sección: Dominicanos en EE.UU. -> Famosos: “Dominicano Soy”: Fernandito Villalona hace resonar el merengue dominicano en estación del metro de NY
-Revisión: corregida (Villalona en las fuentes se escribe "Fernandito Villalona" en el titular y "Fernando Villalona" en el cuerpo;
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: elpregonerord.com
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 1649 letras -> https://eldia.com.do/alcalde-de-new-york-rechaza-ayuda-federal-ofrecida-por-trump-para-combatir-la-violencia-en-el-metro/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Alcalde de New York rechaza ayuda federal ofrecida por Trump para combatir la violencia en el metro
-Revisión: corregida (corregí "Mamdani lo rechazó" para atribuir el rechazo a El Dia.com.do, quité "Su administración prefiere refo
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 1404 letras -> https://almomento.net/ny-consul-rd-habria-sufrido-episodio-cardiaco/
+Revisión: corregida (se quitó "Según el reporte" duplicado innecesario; se cambió "Aun así" por tono más natural; se ajustó la atr
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 0 letras -> https://almomento.net/ny-dominicano-figura-entre-3-golpearon-fatalmente-chef-chino/
+No se pudo leer el artículo; no se publica para no salir corta: NY: Dominicano figura entre 3 golpearon fatalmente chef chino
 [Internacionales] U.S. Department of State (.gov): texto leído 743 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Romania Foreign Minister Neculăescu
@@ -68,50 +56,43 @@ Fuente oficial encontrada: U.S. Department of State (.gov)
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 9, 2026
 [Internacionales] U.S. Department of State (.gov): texto leído 5922 letras -> https://www.state.gov/policy-issues/bilateral-relations-and-engagement/page/121/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado no contiene una noticia concreta. Se trata de una página del sitio del Departamento de Estado de EE.UU. con avisos sobre cookies, opciones de privacidad y un form')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido es una página de archivo de relaciones bilaterales del sitio del Departamento de Estado de EE.UU., junto con texto de banner de cookies, código y el formulario de u')
 [Famosos] CDN: texto leído 3639 letras -> https://cdn.com.do/internacionales/china-dice-desconocer-acusaciones-por-desvio-de-chips-nvidia/
 Cambiada de sección: Famosos -> Internacionales: China dice desconocer acusaciones de desvío ilegal de chips Nvidia hacia su territorio
 Rechazada por la revisión: China dice desconocer acusaciones de desvío ilegal de chips Nvidia hacia su territorio -> cifras que no aparecen en las fuentes: 25
-[Famosos] CDN: texto leído 5782 letras -> https://cdn.com.do/internacionales/bruselas-propone-eliminar-las-jaulas-para-gallinas-y-prohibir-la-matanza-de-pollitos-macho/
-[Famosos] Euronews.com: texto leído 5804 letras -> https://es.euronews.com/2026/12/10/bruselas-plantea-acabar-con-las-aves-enjauladas-y-con-el-sacrificio-de-pollitos-macho
-Cambiada de sección: Famosos -> Internacionales: Bruselas propone eliminar las jaulas para gallinas y prohibir la matanza de pollitos macho
-Revisión: corregida (corregí la cifra de pollitos macho según CDN, que dice 240 millones, y atribuí la cifra de 330 millones a Eur
-Fuente no confiable, se salta: informador.mx
-[Famosos] El Nuevo Diario: texto leído 2284 letras -> https://elnuevodiario.com.do/oscar-abreu-pinta-doce-obras-en-vivo-en-punta-cana-rumbo-a-sima-2027/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Oscar Abreu pinta doce obras en vivo en Punta Cana rumbo a SIMA 2027
-Fuente no confiable, se salta: infopuertos.com
-Fuente no confiable, se salta: masvip.com.do
-[Famosos] AlMomento.net: texto leído 2731 letras -> https://almomento.net/comienza-juicio-del-jet-set-espaillat-enfrentan-hasta-20-anos/
-Cambiada de sección: Famosos -> República Dominicana: Comienza juicio del Jet Set: Espaillat enfrentan hasta 20 años
-Revisión: corregida (la fuente dice que el juez modificó la calificación jurídica con "homicidio y lesiones voluntarias con dolo e
-Fuente no confiable, se salta: masvip.com.do
+[Famosos] CDN: texto leído 4767 letras -> https://cdn.com.do/nacionales/miguel-mejia-pide-respeto-a-la-soberania-dominicana-por-viettel/
+Cambiada de sección: Famosos -> República Dominicana: Miguel Mejía defiende a Viettel y reclama respeto a la soberanía dominicana
+Revisión: corregida (se eliminó la afirmación de que Mejía "defendió la entrada de Viettel" como hecho del titular y gancho sin at
+[Famosos] CDN: texto leído 2732 letras -> https://cdn.com.do/entretenimiento/natti-natasha-celebra-su-cumpleanos-con-dedicatoria-de-raphy-pina/
+Revisión: corregida (quité "de su vida" en la frase de Pina sobre la relación? no; cambios: ajusté "Pina dedicó" a "dedicó", elimi
+[Famosos] Infobae: texto leído 712 letras -> https://www.infobae.com/video/entretenimiento/andrea-valdiri-derriba-a-valentina-cervantes-durante-una-pelea-en-vivo-en-la-casa-de-alofoke-3/zUGLuyDf/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Andrea Valdiri derriba a Valentina Cervantes durante una pelea en vivo en La casa de Alofoke 3
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: kienyke.com
-Fuente no confiable, se salta: publimetro.co
-[Famosos] El Nacional — La voz de todos: texto leído 2834 letras -> https://elnacional.com.do/fama-y-vida/farandula/vakero-llama-artistas-urbanos-promover-violencia-confundan-narrarla-promoverla_588446.html
-Revisión: corregida (quité "cabe destacar"-tipo relleno no presente; ajusté "alzó su voz" a "alzó la voz" y "Tendencias"-intacto; 
-[Famosos] Hoy Digital: texto leído 2243 letras -> https://hoy.com.do/vivir/alegria/festival-presidente-cuenta-regresiva_1111402.html
-Rechazada por la revisión: Festival Presidente en cuenta regresiva -> cifras que no aparecen en las fuentes: 100000, 50000
-[Deportes] MLB.com: texto leído 3256 letras -> https://www.mlb.com/es/news/el-equipo-coreano-sangmu-phoenix-sera-el-invitado-a-la-serie-del-caribe-2027
-[Deportes] El Dia.com.do: texto leído 2950 letras -> https://eldia.com.do/el-equipo-coreano-sangmu-phoenix-jugara-como-invitado-en-la-serie-del-caribe-hermosillo-2027/
-[Deportes] El Nacional — La voz de todos: texto leído 3203 letras -> https://elnacional.com.do/deportes/equipo-corea-jugara-invitado-serie-caribe-hermosillo-2027_588416.html
-Revisión: corregida (eliminé "de Corea del Sur" del gancho y ajusté "Liga ARCO Mexicana del Pacífico" según fuentes; el borrador d
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/kia-rookie-ladder-december-9-2026
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Kia Rookie Ladder: Darius Acuff Jr. holds top spot, AJ Dybantsa climbs into Top 3
-[Deportes] NBA.com: texto leído 4962 letras -> https://www.nba.com/news/brad-stevens-hinkle-fieldhouse-nba-cup-championship
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la fecha de la final de la Copa, que en la fuente es el viernes sin fecha 
-Revisión: corregida (corregí la fecha de la final de la Copa, que en la fuente es el viernes sin fecha específica de otro dato err
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: suelosolar.com
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: forbes.co
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: bloomberglinea.com
+[Famosos] AlMomento.net: texto leído 1456 letras -> https://almomento.net/anuncian-conductores-de-la-alfombra-roja-de-los-soberano/
+Revisión: aprobada
+[Deportes] Lidom: texto leído 1278 letras -> https://lidom.com/novedades-mlb/las-franquicias-mlb-superan-los-2900-usd-millones-de-valor-promedio-103083.html
+Rechazada por la revisión: Las franquicias MLB superan los 2,900 USD millones de valor promedio -> cifras que no aparecen en las fuentes: 29
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/851417/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Toros, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872003/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Carolina vs. Mayaguez, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869909/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Cardenales, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 267 letras -> https://www.mlb.com/es/video/2026-world-series-first-game-certificate
+No se pudo leer el artículo; no se publica para no salir corta: 2026 World Series First Game Certificate
+[Deportes] MLB.com: texto leído 1609 letras -> https://www.mlb.com/es/video/rays-visit-friends-of-strays
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Rays visit Friends of Strays
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Es opinión o editorial, se salta: Auge sin movilidad, juventud en fuga
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
+Fuente no confiable, se salta: forbes.co
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: suelosolar.com
 [Videojuegos] Pokemon.com: texto leído 1310 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
@@ -121,24 +102,21 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Salt and Sacri
 [Videojuegos] PlayStation.Blog: texto leído 6094 letras -> https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/
 Fuente oficial encontrada: PlayStation.Blog 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more
-[Videojuegos] Nintendo: texto leído 4262 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/Proximos-juegos-Diciembre-de-2026-3255475.html
-Fuente oficial encontrada: Nintendo 
-Revisión: corregida (se quitó "Hela" como título correcto? No; se corrigió el nombre de Rayman Legends Retold sin cambios, se corr
-[Videojuegos] Infobae: texto leído 6024 letras -> https://www.infobae.com/estados-unidos/2026/12/10/gta-vi-rompio-records-con-recaudaciones-multimillonarias-desde-su-lanzamiento-y-los-inversores-esperan-mas/
-Rechazada por la revisión: GTA VI rompió récords con recaudaciones multimillonarias desde su lanzamiento y los inversores esperan más -> cifras que no aparecen en las fuentes: 335, 35, 379, 80, 82
-Fuente no confiable, se salta: es.themirror.com
-Fuente no confiable, se salta: fomoera.com
-Fuente no confiable, se salta: chicmagazine.com.mx
+[Videojuegos] Nintendo: texto leído 1581 letras -> https://www.nintendo.com/es-pe/store/products/danganronpa-2x2-digital-deluxe-app-switch-2/
+[Videojuegos] PlayStation Store: texto leído 3730 letras -> https://store.playstation.com/es-cl/product/UP4774-PPSA34562_00-0211058682825208
+[Videojuegos] XBOX: texto leído 2099 letras -> https://www.xbox.com/en-US/games/store/danganronpa-2x2-digital-deluxe-edition/9nzb7tnh73qt
+Fuente oficial encontrada: Nintendo, PlayStation Store, XBOX 
+Revisión: corregida (eliminé "Y" en claves inglés? no; cambié "Según las fichas" a fuentes precisas; corregí "sprites" y atribucio
+[Videojuegos] Nintendo: texto leído 379 letras -> https://www.nintendo.com/es-ar/store/products/memory-for-kids-cozy-menagerie-edition-switch/dlc/
+No se pudo leer el artículo; no se publica para no salir corta: Memory For Kids Cozy Menagerie Edition
 Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: larazon.es
-Fuente no confiable, se salta: eldesmarque.com
-Fuente no confiable, se salta: kopodo.com
-Fuente no confiable, se salta: notebookcheck.org
-[Videojuegos] SPORT: texto leído 3336 letras -> https://www.sport.es/es/noticias/videojuegos/lanzamiento-gta-6-provoca-caida-137340491
-Rechazada por la revisión: El lanzamiento de GTA 6 provoca una caída de Steam en ingresos: muchos usuarios de PC migran a otras consolas -> cifras que no aparecen en las fuentes: 159, 163, 1986, 1993
-Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 1.
+Fuente no confiable, se salta: datadiario.com
+[Videojuegos] LEVELUP: texto leído 4840 letras -> https://www.levelup.com/noticias/a-pesar-de-los-aumentos-de-precio-gta-6-impulso-el-salto-generacional-con-miles-de-jugadores-que-dejaron-su-ps4-para-comprar-un-ps5/
+Revisión: corregida (se eliminó la atribución incorrecta del dato de 2.1 millones de jugadores que el borrador presentaba como est
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 2.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-14 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 116 · ya cubiertas: 11 · no confiables: 39 · opinión: 1 · con texto leído: 38 · sin texto: 2 · medios juntados: 7 · con fuente oficial: 12 · aprobadas por la revisión: 0 · corregidas por la revisión: 13 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 13 · cambiadas de sección: 8 · largas: 13 · ocultas (cortas): 1
-Para Instagram (tendencia 3): SDD condena detención de periodistas de RNN durante cobertura en Santo Domingo Este
+15 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 104 · ya cubiertas: 11 · no confiables: 17 · opinión: 1 · con texto leído: 31 · sin texto: 7 · medios juntados: 3 · con fuente oficial: 15 · aprobadas por la revisión: 1 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 2 · error IA: 2 · descartadas por la IA: 15 · cambiadas de sección: 3 · largas: 8 · ocultas (cortas): 7
+Para Instagram (tendencia 3): Danganronpa 2x2 llega con edición Digital Deluxe y nuevos modos exclusivos
+Para Instagram (tendencia 3): Corea del Sur tendrá representante en la Serie del Caribe Hermosillo 2027
