@@ -1,23 +1,22 @@
-Corrida: 2026-12-11 03:48 PM (hora RD)
+Corrida: 2026-12-11 04:48 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 6560 letras -> https://presidencia.gob.do/noticias/infotep-cierra-innovatep-2026-con-proyectos-de-ia-y-ambiente
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4230 letras -> https://www.presidencia.gob.do/noticias/impulsan-consultas-nacionales-para-plan-de-accion-sobre-movilidad-climatica-en-el-pais
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (eliminé la frase "en un mundo..." no presente; ajusté "cerró"→"concluyó" no era necesario; quité atribución a
+Revisión: corregida (se atribuyó la cifra del 60% y las citas a sus voceros; se eliminó "en un país con movilidad humana triangula
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4104 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-agradece-la-confianza-de-inversionistas-extranjeros
 [República Dominicana] AlMomento.net: texto leído 3766 letras -> https://almomento.net/abinader-agradece-confianza-inversionistas-extranjeros/
 [República Dominicana] Diario Libre: texto leído 3972 letras -> https://www.diariolibre.com/economia/negocios/2026/12/11/abinader-se-reune-con-inversionistas-y-agradece-confianza-en-rd/3746705
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Diario Libre
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "Lo hizo durante" y "Por su parte" por fluidez; corregí "Diario Libre" no 
 Rechazada por la revisión: Presidente Luis Abinader agradece la confianza de inversionistas extranjeros -> cifras que no aparecen en las fuentes: 53
 [República Dominicana] DGII: texto leído 767 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/es-posible-emitir-comprobantes-tipo-b01-vigentes-hasta-2027-mientras-se-completa-la-firma-digital-del-facturador-gratuito/6b1bf227d891510221b416e5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Es posible emitir comprobantes tipo B01 vigentes hasta 2027 mientras se completa la firma digital del facturador gratuito?
 [República Dominicana] Banco Central de la República Dominicana: texto leído 1589 letras -> https://www.bancentral.gov.do/a/encuestadores-engih
 Fuente oficial encontrada: Banco Central de la República Dominicana 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Encuesta Nacional de Gastos e Ingresos de los Hogares (ENGIH)
+Error IA: ValueError('respuesta sin el formato esperado: El texto de la única versión que me pasas es la página de presentación de la Encuesta Nacional de Gastos e Ingresos de los Hogares (ENGIH) del Banco Central, con su menú de navegación y un bloque de v')
 [República Dominicana] DGII: texto leído 1288 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/certificado-digital-cargado-por-el-propio-contribuyente-en-un-software-en-la-nube-modelo-desarrollo-o-software-como-servicio-ca5198/6b1c26e1ada86fffac836b9d
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Un momento: la solicitud que describes es una consulta técnica dirigida a la DGII sobre cómo encaja un esquema de firma digital en la nube, y el texto pasado es solo una consulta de un contribuyente, ')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Certificado digital cargado por el propio contribuyente en un software en la nube: ¿modelo desarrollo o software como servicio? (CA5198)
 [República Dominicana] DGII: texto leído 1193 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/compra-de-local-en-plaza-comercial/6b1c47d036ab6e0dc2bcddff
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): COMPRA DE LOCAL EN PLAZA COMERCIAL
@@ -27,22 +26,24 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Software en la
 [República Dominicana] DGII: texto leído 988 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-la-vigencia-de-la-notificacin-y-los-plazos-para-la-fiscalizacin-del-itbis-perodo-2025/6b1bf8e172f6cacbc59addf5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre la vigencia de la notificación y los plazos para la fiscalización del ITBIS (período 2025).
-[República Dominicana] DGII: texto leído 366 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/pagare-que-compromete-a-el-contrubutente-asumir-el-monto-bono-primera-vivienda/6b1c4c975be15a72428fa8b6
-No se pudo leer el artículo; no se publica para no salir corta: Pagare que compromete a el contrubutente asumir el monto bono primera vivienda
+[República Dominicana] De Último Minuto: texto leído 2622 letras -> https://deultimominuto.com/nacionales/critica-gestion-de-alcaldia-sdo/
+Revisión: corregida (se corrigió "quinto municipio de mayor jerarquía" a la atribución exacta; se atribuyeron las afirmaciones a F
 [Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 0 letras -> https://www.mitur.gob.do/noticias/david-collado-lleva-la-promocion-turistica-dominicana-a-los-trenes-de-ny
-[Dominicanos en EE.UU.] Noticias SIN: texto leído 2305 letras -> https://noticiassin.com/pais/nacional/2026/12/10/david-collado-destaca-promocion-turistica-dominicana-en-nueva-york-2186888/?amp=1
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: David Collado lleva la promoción turística dominicana a los trenes de NY
+[Dominicanos en EE.UU.] Noticias SIN: texto leído 2333 letras -> https://noticiassin.com/pais/nacional/2026/12/10/david-collado-destaca-promocion-turistica-dominicana-en-nueva-york-2186888/
 Rechazada por la revisión: David Collado lleva la promoción turística dominicana a los trenes de NY -> cifras que no aparecen en las fuentes: 111
 [Dominicanos en EE.UU.] U.S. Embassy in Ukraine (.gov): texto leído 1160 letras -> https://ua.usembassy.gov/security-alert-maximum-telework-at-u-s-embassy-kyiv-ukraine-11-december-2026/
 Fuente oficial encontrada: U.S. Embassy in Ukraine (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna\n\nMotivo: el material es un aviso de seguridad consular emitido por la Embajada de EE.UU. en Ucrania (una instrucción de teletrabajo y recomendaciones de refugio), no una')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026]
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 7000 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-at-the-fox-nation-patriot-awards
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary of State Marco Rubio at the Fox Nation Patriot Awards
+[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the
+Fuente oficial encontrada: Federal Register (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un documento regulatorio de EE.UU. (una norma del Departamento de Trabajo sobre el programa H-2B) junto con avisos del sitio que lo publica. No es una noticia period')
 Fuente no confiable, se salta: elplaneta.com
 Fuente no confiable, se salta: impactomedia.com
-Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: robertocavada.com
 [Dominicanos en EE.UU.] Hoy Digital: texto leído 4089 letras -> https://hoy.com.do/economia/republica-dominicana-espera-superar-us-5-300-millones-inversion-extranjera_1111605.html
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: República Dominicana espera superar los US$5,300 millones en inversión extranjera
 Rechazada por la revisión: República Dominicana espera superar los US$5,300 millones en inversión extranjera -> cifras que no aparecen en las fuentes: 53
@@ -50,62 +51,70 @@ Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: elplaneta.com
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1905 letras -> https://elnuevodiario.com.do/estados-donde-se-espera-nieve-para-el-24-y-25-de-este-mes-residen-miles-de-dominicanos/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Estados donde se espera nieve para el 24 y 25 de este mes; residen miles de dominicanos
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 686 letras -> https://eldia.com.do/resultados-de-la-loteria-viernes-11-de-diciembre-2026/
-[Dominicanos en EE.UU.] Infobae: texto leído 3797 letras -> https://www.infobae.com/colombia/2026/12/11/dorado-manana-resultados-de-hoy-viernes-11-de-diciembre-ganadores-del-ultimo-sorteo/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] Diario AS: texto leído 2146 letras -> https://as.com/actualidad/sorteos/cuponazo-de-la-once-comprobar-los-resultados-del-sorteo-hoy-viernes-11-de-diciembre-f202612-n/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Resultados de la lotería, viernes 11 de diciembre 2026
+[Internacionales] The White House (.gov): texto leído 3488 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-host-the-congressional-ball/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump and the First Lady Host the Congressional Ball
+[Internacionales] The White House (.gov): texto leído 0 letras -> https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-H.-Con.-Res.-126.pdf
+No se pudo leer el artículo; no se publica para no salir corta: STATEMENT OF ADMINISTRATION POLICY
 [Internacionales] U.S. Department of State (.gov): texto leído 572 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Colombian President De La Espriella
-[Internacionales] NOAA (.gov): texto leído 920 letras -> https://www.ndbc.noaa.gov/station_page.php?station=44095
-Fuente oficial encontrada: NOAA (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Station 44095 - Oregon Inlet, NC (192)
-[Internacionales] USCIS (.gov): texto leído 6623 letras -> https://www.uscis.gov/es/noticias/comunicados-de-prensa/dhs-elimina-vacios-legales-en-la-migracion-en-cadena-que-facilitan-el-fraude-y-abuso-asi-como
-Fuente oficial encontrada: USCIS (.gov) 
-Revisión: corregida (se corrigió que el permiso de permanencia temporal "parole" no es un "permiso para entrar" sino permanencia t
-[Famosos] CDN: texto leído 3413 letras -> https://cdn.com.do/internacionales/eurocamara-cuestiona-medidas-de-tiktok-para-proteger-a-menores/
-Cambiada de sección: Famosos -> Internacionales: Eurocámara advierte a TikTok que no hace lo suficiente para proteger a los menores
-Rechazada por la revisión: Eurocámara advierte a TikTok que no hace lo suficiente para proteger a los menores -> cifras que no aparecen en las fuentes: 1000
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: robertocavada.com
 Es opinión o editorial, se salta: ¿Quién es Encarnación Mendoza?
 Fuente no confiable, se salta: telemedellin.tv
 Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: elperiodico.com.do
 [Famosos] Acento: texto leído 1946 letras -> https://acento.com.do/cultura/hoy-es-dia-de-la-bachata-y-la-sociedad-dominicana-de-estudios-de-la-musica-lo-celebra-9806315.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Hoy es Día de la Bachata, y la Sociedad Dominicana de Estudios de la Música lo celebra
 Fuente no confiable, se salta: colimdo.org
 Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: masvip.com.do
-[Famosos] Hoy Digital: texto leído 3183 letras -> https://hoy.com.do/economia/fundacion-rica-premia-proyectos-impacto-social_1111519.html
-Cambiada de sección: Famosos -> República Dominicana: Fundación Rica premia proyectos de impacto social
-Revisión: corregida (se corrigió "Fundación Rica entregó el Premio... a cuatro" sin cambios de hecho; se ajustó "Según la fundació
-[Famosos] HOLA: texto leído 3706 letras -> https://www.hola.com/realeza/20261210940246/cita-haakon-noruega-premio-nobel-paz/
-Cambiada de sección: Famosos -> Internacionales: La cita de Haakon de Noruega con el Premio Nobel de la Paz: sin Mette-Marit ni Ingrid en el banquete celebrado en el Grand Hotel de Oslo
-Revisión: corregida (se corrigió "Haakon VII" a "Haakon" en el gancho/título según fuente que lo menciona como Haakon; se quitó el
-Fuente no confiable, se salta: rccnoticias.com.do
-[Famosos] Univision: texto leído 1402 letras -> https://www.univision.com/shows/cruzando-destinos-marruecos-en-el-corazon/cruzando-destinos-marruecos-en-el-corazon-asi-puedes-ver-el-primer-capitulo-de-la-telenovela-de-rosy-ocampo
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cruzando Destinos: Marruecos en el Corazón: así puedes ver el primer capítulo de la telenovela de Rosy Ocampo
-[Deportes] Lidom: texto leído 2477 letras -> https://lidom.com/lidom/cuatro-dirigentes-han-dirigido-a-licey-y-aguilas-en-la-historia-de-lidom-103185.html
-Revisión: corregida (corregí la descripción de Acta: el borrador decía que "ganó la Serie del Caribe" como dato propio, pero la fu
-[Deportes] MLB.com: texto leído 282 letras -> https://www.mlb.com/es/video/rays-week-of-giving-feeding-tampa-bay
-No se pudo leer el artículo; no se publica para no salir corta: Rays Week of Giving: Feeding Tampa Bay
-[Deportes] MLB.com: texto leído 3146 letras -> https://www.mlb.com/es/news/fallece-leo-cardenas-cinco-veces-all-star-y-leyenda-de-los-rojos
-Revisión: corregida (se corrigió el cargo de Rick Walls a director ejecutivo según la fuente, se quitó "debutó en las Grandes Liga
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: nuevatribuna.es
+Fuente no confiable, se salta: twaslnews1.twaslnews.com
+Fuente no confiable, se salta: nacionflix.com
+Fuente no confiable, se salta: cronista.com
+Fuente no confiable, se salta: metropolitano.gal
+Fuente no confiable, se salta: vanidad.es
+Fuente no confiable, se salta: vietnam.vn
+Fuente no confiable, se salta: latingrammy.com
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: latingrammy.com
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: solarlatinclub.com
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: tvazteca.com
+[Famosos] HOLA: texto leído 3059 letras -> https://www.hola.com/us-es/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una página de portada de un sitio de entretenimiento (varios titulares de distintas notas, secciones de moda y publicidad) y no describe un hecho noticioso concreto. Por')
+[Famosos] HOLA: texto leído 4701 letras -> https://www.hola.com/actualidad/20261211940338/ana-obregon-y-alessandro-lequio-unidos-legado-hijo-aless/
+Revisión: corregida (eliminé "en honor a su hijo en común" por redundante con el resto; quité "una de las pocas ocasiones" que no 
+[Famosos] HOLA: texto leído 2396 letras -> https://www.hola.com/actualidad/20261211940351/georgina-rodriguez-causa-furor-con-sus-hijos-de-9-y-4-coreografias-navidad/
+Revisión: corregida (eliminé "La cuenta atrás para la Navidad ya comenzó" por ser relleno sin respaldo distinto; atribuí el dato d
+[Deportes] Lidom: texto leído 4296 letras -> https://lidom.com/lidom/romero-vs-blanco-rogers-vs-gutierrez-candelario-vs-cortney-103191.html
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es un anuncio de programación de partidos de la Lidom, con alineaciones, estadísticas y datos de transmisión, sin un hecho noticioso concreto. Solo describe encuentros prev')
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/mejores-campanas-debutantes-boleta-del-salon-de-la-fama-2027
+Revisión: corregida (corregí "pasó toda su carrera de 14 años" por "jugó sus 14 temporadas", eliminé "Ese año ganó" redundancia si
+[Deportes] MLB.com: texto leído 1556 letras -> https://www.mlb.com/es/video/happy-holidays-from-the-phillies-x8387
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Happy Holidays from the Phillies
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb
+Revisión: corregida (Ajusté el texto a las fuentes: Willis y Cabrera llegaron a Detroit, pero el borrador decía "Tigres" con los c
 [Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 1688 letras -> https://micm.gob.do/
 Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): MICM | Ministerio de Industria, Comercio y Mipymes
-[Precios y combustibles] Infobae: texto leído 5443 letras -> https://www.infobae.com/america/america-latina/2026/12/11/detuvieron-en-ecuador-a-un-ex-piloto-militar-acusado-de-transferir-conocimientos-de-combate-aereo-a-china/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste está cortado justo antes de la parte final de la versión 1, y solo tengo esa única versión. Sin el cierre de la información, no puedo completar la noticia con fide')
-[Precios y combustibles] El Nuevo Diario: texto leído 2791 letras -> https://elnuevodiario.com.do/juanita-y-el-precio-de-vivir-en-su-propia-tierra/
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión es una columna de opinión (sin hechos concretos, cifras ni fuente oficial), así que según las reglas no es una noticia confiable para publicar.\n\nCONFIABLE: no')
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es la portada de la sala de prensa del MICM: describe el portal, promociona un servicio (la ventanilla virtual para Mipymes) y muestra una tabla de precios de com')
+[Precios y combustibles] El Nuevo Diario: texto leído 2194 letras -> https://elnuevodiario.com.do/gobierno-congela-precios-de-principales-combustibles-2/
+Rechazada por la revisión: Gobierno congela precios de principales combustibles -> cifras que no aparecen en las fuentes: 15, 475
+Fuente no confiable, se salta: nlarenas.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: forbescentroamerica.com
+[Precios y combustibles] Periódico elDinero: texto leído 4145 letras -> https://eldinero.com.do/391564/alza-del-petroleo-presiona-las-finanzas-publicas-y-aumenta-el-gasto-en-subsidios/
+Rechazada por la revisión: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios -> cifras que no aparecen en las fuentes: 35, 47
 [Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pteromus, Keeper of the House of Night - The Duskbloods Series
 [Videojuegos] Nintendo: texto leído 1549 letras -> https://www.nintendo.com/us/store/products/the-simpsons-hit-and-run-switch-2/
 Fuente oficial encontrada: Nintendo 
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (ajusté la atribución de la fecha de lanzamiento y el año original, quité "Nintendo
-Rechazada por la revisión: The Simpsons™: Hit & Run -> cifras que no aparecen en las fuentes: 2003
+La IA la descartó (no es noticia, rumor, opinión o publicidad): The Simpsons™: Hit & Run
 [Videojuegos] Pokemon.com: texto leído 5219 letras -> https://community.pokemon.com/en-us/discussion/27253/letter-to-the-community-december-10-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Letter to the Community - December 10, 2026
@@ -127,17 +136,18 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Attack on Tita
 [Videojuegos] Nintendo: texto leído 1552 letras -> https://www.nintendo.com/es-mx/store/products/shard-squad-ice-character-pack-70050000081743-switch/
 [Videojuegos] XBOX: texto leído 940 letras -> https://www.xbox.com/ar-AE/games/store/shard-squad-ice-character-pack/9n3kx6c4nzrl
 Fuente oficial encontrada: Nintendo, XBOX 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Shard Squad - Ice Character Pack
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: Ambas versiones son fichas de producto de tienda digital (descripción de un DLC de videojuego, con texto de publicidad, requisitos y advertencias de compra), no una noticia concr')
+No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 860 letras -> https://www.nintendo.com/es-cl/store/products/damage-x2-alphadia-f-70050000084243-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Damage x2 - Alphadia F
 [Videojuegos] Nintendo: texto leído 3006 letras -> https://www.nintendo.com/es-co/store/products/soulburst-survivors-slayer-of-the-demons-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Soulburst Survivors: Slayer of the Demons
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 2.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-8 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 99 · ya cubiertas: 27 · no confiables: 14 · opinión: 1 · con texto leído: 43 · sin texto: 3 · medios juntados: 0 · con fuente oficial: 25 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 2 · error IA: 4 · descartadas por la IA: 23 · cambiadas de sección: 5 · largas: 6 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Peloteros y dueños de MLB sin acuerdo en reunión por el cierre patronal
-Para Instagram (tendencia 3): Museo de Chile compra el "vestido de la venganza" de Lady Di por 7,2 millones de dólares
+7 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 103 · ya cubiertas: 32 · no confiables: 32 · opinión: 1 · con texto leído: 42 · sin texto: 2 · medios juntados: 0 · con fuente oficial: 25 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 22 · cambiadas de sección: 1 · largas: 6 · ocultas (cortas): 1
+Para Instagram (tendencia 3): EE. UU. pone fin a programas de reunificación familiar para siete países latinoamericanos
+Para Instagram (tendencia 3): Inés Fernández-Ordóñez, primera mujer en dirigir la Real Academia Española
