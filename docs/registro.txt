@@ -1,50 +1,48 @@
-Corrida: 2026-12-11 07:48 AM (hora RD)
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?page=Login&Theme=DGCP&Country=DO&currentLanguage=es
-Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia con el material que me pasaste. Lo que recibí es una página de búsqueda del portal de la Dirección General de Contrataciones Públicas, con una lista de p')
-[República Dominicana] invi.gob.do: texto leído 450 letras -> https://invi.gob.do/?shopdetail/Q93954248920/
-No se pudo leer el artículo; no se publica para no salir corta: Oficina de Ingenieros Supervisores de Obras del Estado | OISOE - home
+Corrida: 2026-12-11 08:48 AM (hora RD)
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Buscar Proceso de Compra
 [República Dominicana] centralnoticias.gob.do: texto leído 2527 letras -> https://centralnoticias.gob.do/james-cameron-firma-un-acuerdo-con-skydance-para-dirigir-dos-grandes-producciones-de-cine/
 [República Dominicana] Clarin.com: texto leído 2632 letras -> https://www.clarin.com/estados-unidos/james-cameron-firma-un-acuerdo-con-skydance-para-dirigir-dos-grandes-producciones-de-cine_0_3kLCwqow7r.html
 [República Dominicana] Infobae: texto leído 4586 letras -> https://www.infobae.com/espana/cultura/2026/12/11/james-cameron-se-une-a-skydance-para-desarrollar-historias-originales-un-acuerdo-que-incluye-la-direccion-de-dos-peliculas-mas-alla-de-avatar/
 Fuente oficial encontrada: centralnoticias.gob.do | para completar: Infobae
 Cambiada de sección: República Dominicana -> Famosos: James Cameron firma un acuerdo con Skydance para dirigir dos grandes producciones de cine
-Rechazada por la revisión: James Cameron firma un acuerdo con Skydance para dirigir dos grandes producciones de cine -> cifras que no aparecen en las fuentes: 110
+Revisión: corregida (eliminé la atribución de "Según la compañía" a una frase que sí viene de la fuente; añadí atribución explícit
 [República Dominicana] DGII: texto leído 1726 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/una-persona-fsica-debe-retener-el-15-art-3052-al-pagar-con-tarjeta-suscripciones-de-software-a-empresas-de-ee-uu/6b1aec01d8915102219f23c3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Una persona física debe retener el 15 % (art. 305-2) al pagar con tarjeta suscripciones de software a empresas de EE. UU.?
 [República Dominicana] DGII: texto leído 1132 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/tratamiento-fiscal-de-e41-emitidos-por-error-y-anulados-mediante-e34-en-perodos-fiscales-distintos/6b1aca22acc47ec112fa194a
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: La fuente de esta noticia es un mensaje técnico y no una noticia de interés público: se trata de una consulta tributaria publicada por la DGII sobre cómo tratar comprobantes electrónicos emitidos por ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es un mensaje de consulta publicado en un foro de contribuyentes, en el que alguien plantea una duda sobre el tratamiento fiscal de comprobantes electrónic')
 [República Dominicana] DGII: texto leído 572 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/anulacion-de-comprobante-en-el-facturador-gratuito/6b1abee9ca35ab4cfb1b43f7
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Anulacion de comprobante en el facturador gratuito
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto corresponde a un foro de consultas técnicas (un usuario pregunta cómo anular un comprobante electrónico E43 usando el Facturador Gratuito de la DGII). No es una noticia concret')
 [República Dominicana] DGII: texto leído 1069 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/alquiler-local-factura-retencion/6b1ad114ca35ab4cfb1cc4d7
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ALQUILER LOCAL, FACTURA - RETENCION
-[República Dominicana] De Último Minuto: texto leído 1737 letras -> https://deultimominuto.com/nacionales/justicia/camacho-cuestiona-el-chey/
-[República Dominicana] El Nuevo Diario: texto leído 1498 letras -> https://elnuevodiario.com.do/wilson-camacho-califica-de-vergonzosa-y-despreciable-conducta-de-eliezer-salvador-el-chey-contra-las-mujeres/
-Revisión: corregida (se corrigió el cargo de Camacho según fuentes, se atribuyó la entrevista y las frases de "otras víctimas" y "
-Es opinión o editorial, se salta: Presupuesto 2027: ejecutar con responsabilidad
-[Dominicanos en EE.UU.] DGCINE: texto leído 2363 letras -> https://dgcine.gob.do/cipac-concluye-su-agenda-ordinaria-de-2026-con-resultados-que-reflejan-el-impacto-economico-de-la-industria-cinematografica/
-Fuente oficial encontrada: DGCINE 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: CIPAC concluye su agenda ordinaria de 2026 con resultados que reflejan el impacto económico de la industria cinematográfica.
-Rechazada por la revisión: CIPAC concluye su agenda ordinaria de 2026 con resultados que reflejan el impacto económico de la industria cinematográfica. -> cifras que no aparecen en las fuentes: 304
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 572 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Colombian President De La Espriella
+[República Dominicana] De Último Minuto: texto leído 3271 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/ministro-collado-recibe-muestras/
+Revisión: corregida (eliminé la frase de IA "Al respecto", quité "Y" sobrante; en la sección "IMPORTA" y "WHY" atribuí la idea de 
+[República Dominicana] De Último Minuto: texto leído 2029 letras -> https://deultimominuto.com/internacionales/ines-fernandez-ordonez/
+[República Dominicana] elDiario.es: texto leído 3987 letras -> https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] EL PAÍS: texto leído 0 letras -> https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html
+Cambiada de sección: República Dominicana -> Internacionales: Inés Fernández-Ordóñez se convierte en la primera mujer elegida para dirigir la RAE
+Revisión: corregida (eliminé "Según un comunicado" donde no aplica? No: cambié la atribución de la primera votación para no mezcla
+[República Dominicana] De Último Minuto: texto leído 1747 letras -> https://deultimominuto.com/internacionales/punch-muere-macaco-japones/
+[República Dominicana] elsalvador.com: texto leído 4126 letras -> https://www.elsalvador.com/noticias/internacional/muere-mono-punch-macaco-japones-viral-peluche/1308200/2026/
+[República Dominicana] El Tiempo: texto leído 4767 letras -> https://www.eltiempo.com/mundo/asia/murio-punch-el-mono-japones-que-conquisto-las-redes-sociales-con-su-inseparable-peluche-el-zoologico-de-ichikawa-confirmo-su-fallecimiento-3608549
+No encaja en ninguna sección, se salta: Muere Punch, el macaco japonés que conquistó las redes sociales con su peluche
 [Dominicanos en EE.UU.] U.S. Embassy in Ukraine (.gov): texto leído 1158 letras -> https://ua.usembassy.gov/security-alert-maximum-telework-at-u-s-embassy-kyiv-ukraine-11-december-2026/
 Fuente oficial encontrada: U.S. Embassy in Ukraine (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material es una alerta de seguridad publicada por la Embajada de EE.UU. en Ucrania, no una noticia periodística sobre hechos concretos, y además contiene instrucciones y datos de c')
-Fuente no confiable, se salta: rfi.fr
-Fuente no confiable, se salta: metrolibre.com
-Fuente no confiable, se salta: remolacha.net
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026]
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 572 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Colombian President De La Espriella
 Fuente no confiable, se salta: impactomedia.com
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: teleonce.com
 [Dominicanos en EE.UU.] AlMomento.net: texto leído 1614 letras -> https://almomento.net/toronto-vicecondsul-rd-recibe-galardon-honor-y-causa/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): TORONTO: Vicecóndsul RD recibe Galardón Honor y Causa
-Fuente no confiable, se salta: arecoa.com
+Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: labazuca.com
 [Dominicanos en EE.UU.] Revista Semana: texto leído 2167 letras -> https://www.semana.com/economia/capsulas/articulo/action-black-anuncia-su-expansion-a-ecuador-dominicana-y-londres-asi-avanza-el-plan-internacional-de-la-cadena-colombiana/202616/
 No encaja en ninguna sección, se salta: Action Black anuncia su expansión a Ecuador, Dominicana y Londres: así avanza el plan internacional de la cadena colombiana
@@ -52,88 +50,79 @@ Fuente no confiable, se salta: revistamercado.do
 [Dominicanos en EE.UU.] Diario Libre: texto leído 3037 letras -> https://www.diariolibre.com/mundo/general/2026/12/10/vietnam-en-la-cumbre-g20-miami-con-to-lam/3745603
 Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump
 Rechazada por la revisión: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump -> cifras que no aparecen en las fuentes: 2255
-[Internacionales] US Embassy Online Auction (.gov): texto leído 3420 letras -> https://online-auction.state.gov/
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: rfi.fr
+Fuente no confiable, se salta: metrolibre.com
+Fuente no confiable, se salta: remolacha.net
+[Internacionales] US Embassy Online Auction (.gov): texto leído 3438 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: US Embassy Online Auction (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es la página de inicio de una plataforma de subastas de la Embajada de EE.UU., con listados de ciudades y fechas de cierre y apertura, sin una noticia concreta. No hay hechos')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la portada de un sitio de subastas del gobierno de EE.UU., con listados de fechas de cierre y apertura de subastas en distintas ciudades del mundo. No describe un h')
 [Internacionales] U.S. Department of State (.gov): texto leído 974 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/burkina-faso-national-day-2/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Burkina Faso National Day
-[Internacionales] Chattanooga.gov: texto leído 2760 letras -> https://chattanooga.gov/es/stay-informed/latest-news/carver-community-center-stage-ahana-johnsons-ballet-journey
-Fuente oficial encontrada: Chattanooga.gov 
-Cambiada de sección: Internacionales -> Dominicanos en EE.UU.: Del Centro Comunitario Carver al Escenario: El Viaje de Ballet de Ahana Johnson
-Revisión: corregida (eliminé "Ahana Johnson, una joven bailarina de Chattanooga, Tennessee, se prepara..." ya no cambió; se corrig
-[Famosos] CDN: texto leído 3413 letras -> https://cdn.com.do/internacionales/eurocamara-cuestiona-medidas-de-tiktok-para-proteger-a-menores/
-Cambiada de sección: Famosos -> Internacionales: Eurocámara advierte a TikTok que no hace lo suficiente para proteger a los menores
-Rechazada por la revisión: Eurocámara advierte a TikTok que no hace lo suficiente para proteger a los menores -> cifras que no aparecen en las fuentes: 1000
-[Famosos] N Digital: texto leído 3605 letras -> https://n.com.do/2026/12/11/en-el-dia-de-la-bachata-el-genero-dominicano-que-conquisto-a-artistas-internacionales/
-[Famosos] De Último Minuto: texto leído 2959 letras -> https://deultimominuto.com/estilo/efemerides/dia-nacional-bachata/
-Revisión: corregida (eliminé frases de relleno; corregí "fue discriminada" a "fue discriminado" concordando con el género; aclaré 
+[Internacionales] NYC.gov: texto leído 3286 letras -> https://www.nyc.gov/site/doh/about/press/pr2026sp/new-data-show-decline-in-hepatitis-b-sp.page
+Fuente oficial encontrada: NYC.gov 
+Cambiada de sección: Internacionales -> Dominicanos en EE.UU.: Datos indican baja en casos de hepatitis B y se lanza oportunidad de financiación para mantener progreso – NYC Health
+Revisión: corregida (corregí la cifra de hepatitis B crónica a "primera disminución de este tipo en cinco años"; completé la frase
+[Famosos] CDN: texto leído 3612 letras -> https://cdn.com.do/internacionales/ee-uu-cancela-programas-de-reunificacion-para-siete-paises/
+[Famosos] La Tercera: texto leído 2469 letras -> https://www.latercera.com/mundo/noticia/estados-unidos-pone-fin-a-los-permisos-de-reunificacion-familiar-para-ciudadanos-de-siete-paises-latinoamericanos/
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Famosos] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/noticias/inmigracion/article318499018.html
+Cambiada de sección: Famosos -> Internacionales: EE. UU. pondrá fin a programas de reunificación familiar para siete países
+Revisión: corregida (se corrigió "de manera" a "de forma" en la traducción de "coherent", se cambió "Desde 2007 han ingresado" par
+[Famosos] CDN: texto leído 3703 letras -> https://cdn.com.do/internacionales/trump-insiste-en-que-aranceles-a-mexico-financian-el-muro/
+Cambiada de sección: Famosos -> Internacionales: Trump insiste en que México financia el muro fronterizo mediante aranceles
+Revisión: corregida (se corrigió "Trump insiste en que México financia el muro con aranceles" para indicar la fuente de la afirmac
+Es opinión o editorial, se salta: ¿Quién es Encarnación Mendoza?
 Fuente no confiable, se salta: robertocavada.com
-[Famosos] Acento: texto leído 1118 letras -> https://acento.com.do/entretenimientos/festival-presidente-2026-lista-de-personalidades-que-asistiran-9805982.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Festival Presidente 2026: lista de personalidades que asistirán
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: informador.mx
 Fuente no confiable, se salta: televicentro.com
 [Famosos] Diario Libre: texto leído 4653 letras -> https://www.diariolibre.com/revista/musica/2026/12/11/festival-presidente-2026-artistas-horarios-y-nuevas-experiencias/3745948
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Festival Presidente 2026: la gran cita del fin de semana
+Revisión: corregida (Se quitó "Famosos" no cambió; se corrigió el hecho de que Perro Negro Experience es "la propuesta nacida en M
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: colimdo.org
 [Famosos] Acento: texto leído 4981 letras -> https://acento.com.do/cultura/el-milagro-de-la-navidad-la-campana-del-banco-popular-que-marco-generaciones-9805835.html
 [Famosos] El Dia.com.do: texto leído 3009 letras -> https://eldia.com.do/el-banco-popular-celebra-el-milagro-de-la-navidad/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 'El Milagro de la Navidad', la tradición del Banco Popular que marcó generaciones
-Fuente no confiable, se salta: colimdo.org
-Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: rccnoticias.com.do
-[Famosos] Billboard: texto leído 2004 letras -> https://www.billboard.com/espanol/negocios/alex-ponce-firma-slang-music-exclusiva-1236400270/
-Revisión: corregida (se cambió "Ponce saltó a la fama"... no; se corrigió "Ponce, originario..." sin cambios de datos; se quitó "d
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/video/abl-live-sydney-vs-brisbane-251661
-No se pudo leer el artículo; no se publica para no salir corta: ABL LIVE: Sydney @ Brisbane | 11/12/2026
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/video/abl-live-perth-vs-adelaide-251655
-No se pudo leer el artículo; no se publica para no salir corta: ABL LIVE: Perth @ Adelaide | 11/12/2026
-[Deportes] MLB.com: texto leído 4188 letras -> https://www.mlb.com/es/news/santurce-domina-a-senadores-y-sale-del-bache-en-puerto-rico
-Revisión: corregida (corregí el orden de las carreras en la sexta entrada: el doble de Centeno empató 4-4 y luego Santurce tomó 7-
+[Famosos] CDN: texto leído 1954 letras -> https://cdn.com.do/entretenimiento/gta-vi-gana-ocho-premios-y-pone-en-valor-el-talento-humano/
+Cambiada de sección: Famosos -> Videojuegos: GTA VI arrasa en los Game Awards con ocho premios y destaca el valor del talento humano
+Revisión: corregida (eliminé la afirmación de que la actriz "es reconocida" como figura destacada de la gala en el gancho y el tít
+[Deportes] Lidom: texto leído 1225 letras -> https://lidom.com/estrellas-orientales/estrellas-contratan-a-nestor-cortes-heroe-de-su-campeonato-en-2019-103145.html
+Revisión: corregida (se cambió "Ganó dos partidos en el Round Robin" y el texto en inglés sin cambios sustanciales; ver abajo)
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851444?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Aguilas Cibaenas vs Tigres del Licey
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-aguilas/2026/12/13/851548/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Aguilas, lanzadores probables, alineaciones, y más
 [Deportes] MLB.com: texto leído 3636 letras -> https://www.mlb.com/news/lloyd-mcclendon-ejected-took-first-base-bag-with-him-in-2001
-Rechazada por la revisión: McClendon’s base-stealing ejection an epic part of Pirates lore -> cifras que no aparecen en las fuentes: 1994, 2005, 2020
-[Deportes] MLB.com: texto leído 3830 letras -> https://www.mlb.com/news/mark-whiten-four-homer-game
-La IA la descartó (no es noticia, rumor, opinión o publicidad): To make up for a mistake earlier that day, he hit 4 homers
-[Deportes] NBA.com: texto leído 2319 letras -> https://www.nba.com/news/warriors-jimmy-butler-moses-moody-progressing-surgeries
-[Deportes] La Nación: texto leído 2593 letras -> https://www.lanacion.com.ar/usa/warriors-jimmy-butler-moses-moody-making-strides-in-their-recoveries-from-knee-surgeries-this-year-nid10122026/
-Revisión: corregida (la fecha de la lesión de Butler cambió de 19 de enero a 19 de enero... ver nota; se corrigió "Butler se lesio
-Fuente no confiable, se salta: tradersunion.com
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: hch.tv
+Revisión: corregida (eliminé la frase "según el relato de MLB.com" repetida en el cuerpo de la nota para mayor fluidez... y correg
+Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: forbescentroamerica.com
 Fuente no confiable, se salta: bloomberglinea.com
 [Precios y combustibles] Periódico elDinero: texto leído 4145 letras -> https://eldinero.com.do/391564/alza-del-petroleo-presiona-las-finanzas-publicas-y-aumenta-el-gasto-en-subsidios/
 Rechazada por la revisión: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios -> cifras que no aparecen en las fuentes: 35, 47
-Fuente no confiable, se salta: arecoa.com
 [Precios y combustibles] Infobae: texto leído 5197 letras -> https://www.infobae.com/economia/2026/12/10/cuanto-cuesta-cargar-nafta-en-brasil-los-precios-del-verano-y-la-comparacion-con-argentina/
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia tal como está planteada, porque los textos que me pasaste no corresponden a un hecho dominicano ni a una noticia de República Dominicana o de la comunidad dominicana en ')
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Los textos que me pasaste son notas de Infobae sobre precios de combustible en Brasil y Argentina, y la instrucción es redactar u')
 Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: eluniversal.com
+Fuente no confiable, se salta: arecoa.com
+Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Clarin.com: texto leído 2122 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-viernes-11-de-diciembre-de-2026_0_JIN3RzTATy.html
-[Precios y combustibles] Infobae: texto leído 3868 letras -> https://www.infobae.com/noticias/2026/12/11/precio-del-dolar-hoy-en-chile-cotizacion-de-apertura-del-11-de-diciembre/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no contiene una noticia concreta que podamos reescribir como nota de Al Día RD. La Versión 1 es un resumen automatizado de cotizaciones diarias del euro en pesos dominicanos')
-[Videojuegos] Nintendo: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Nintendo Switch™ 2 - The Duskbloods - Limited Edition
-[Videojuegos] Nintendo: texto leído 943 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: tradersunion.com
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: hch.tv
+[Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pteromus, Keeper of the House of Night - Duskbloods Series
+La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pteromus, Keeper of the House of Night - The Duskbloods Series
 [Videojuegos] Nintendo: texto leído 3220 letras -> https://www.nintendo.com/us/whatsnew/spyro-a-realm-beyond-soars-april-2-on-nintendo-switch-2/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Spyro: A Realm Beyond soars April 2, 2027 on Nintendo Switch 2
-[Videojuegos] Nintendo: texto leído 891 letras -> https://www.nintendo.com/us/store/products/spyro-a-realm-beyond-10-handcrafted-spyro-skins-70050000082191-switch-2/
-[Videojuegos] XBOX: texto leído 4419 letras -> https://www.xbox.com/en-US/games/store/spyro-a-realm-beyond-digital-deluxe-edition/9pf15141cptg
 [Videojuegos] XBOX Wire: texto leído 7000 letras -> https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/
-[Videojuegos] PlayStation Store: texto leído 2722 letras -> https://store.playstation.com/en-nz/product/UP0002-PPSA26526_00-SPYROARBDELUXE00
-Fuente oficial encontrada: Nintendo, XBOX, XBOX Wire, PlayStation Store 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Spyro™: A Realm Beyond - 10 Handcrafted Spyro™ Skins
+Fuente oficial encontrada: Nintendo, XBOX Wire 
+Revisión: corregida (eliminé "Nintendo y Toys for Bob revelan" del gancho y lo reescribí para atribuir correctamente; corregí "sis
+Video de YouTube agregado: Spyro: A Realm Beyond – Pre-order Trailer – Nintendo Switch 2
 [Videojuegos] Pokemon.com: texto leído 5219 letras -> https://community.pokemon.com/en-us/discussion/27253/letter-to-the-community-december-10-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Letter to the Community - December 10, 2026
@@ -146,27 +135,19 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Every Pokémon
 [Videojuegos] Pokemon.com: texto leído 1310 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
-[Videojuegos] Nintendo: texto leído 2073 letras -> https://www.nintendo.com/es-co/store/products/tales-of-the-abyss-reprise-switch-2/
-[Videojuegos] PlayStation Store: texto leído 1394 letras -> https://store.playstation.com/concept/10017379
-[Videojuegos] PlayStation.Blog: texto leído 146 letras -> https://blog.playstation.com/tag/tales-of-the-abyss-reprise/
-[Videojuegos] Vandal: texto leído 1840 letras -> https://vandal.elespanol.com/noticia/2026345028/tales-of-the-abyss-uno-de-los-rpg-de-ps2-mas-aclamados-regresara-en-2027-con-un-espectacular-remake/
-Fuente oficial encontrada: Nintendo, PlayStation Store | para completar: Vandal
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Según la descripción oficial" y "Según la compañía" donde no había atribuci
-Revisión: corregida (quité "Según la descripción oficial" y "Según la compañía" donde no había atribución clara en la fuente, elim
-Video de YouTube agregado: Tales of the Abyss Reprise - Announcement Trailer
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-co/store/products/attack-on-titan-3-digital-deluxe-edition-upgrade-pack-70070000040974-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Attack on Titan 3 Digital Deluxe Edition Upgrade Pack para Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 1552 letras -> https://www.nintendo.com/es-mx/store/products/shard-squad-ice-character-pack-70050000081743-switch/
 [Videojuegos] XBOX: texto leído 940 letras -> https://www.xbox.com/ar-AE/games/store/shard-squad-ice-character-pack/9n3kx6c4nzrl
 Fuente oficial encontrada: Nintendo, XBOX 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es una ficha de producto de una tienda de videojuegos (una descripción de contenido descargable), no una noticia sobre un hecho concreto. Por eso no se redacta una nota a pa')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia. Es la ficha de producto de un DLC de videojuegos (contenido descargable para Shard Squad), con descripciones de marketing y datos de tienda. No hay un hec')
 [Videojuegos] Nintendo: texto leído 860 letras -> https://www.nintendo.com/es-cl/store/products/damage-x2-alphadia-f-70050000084243-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Damage x2 - Alphadia F
 Instagram: 28 usadas en 24 horas, quedan 14; esta corrida sube hasta 1.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 124 · ya cubiertas: 24 · no confiables: 29 · opinión: 1 · con texto leído: 53 · sin texto: 5 · medios juntados: 5 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 6 · con video: 1 · con foto oficial: 2 · error IA: 7 · descartadas por la IA: 20 · cambiadas de sección: 5 · largas: 7 · ocultas (cortas): 4
-Para Instagram (tendencia 5): Presidente Festival 2026: horarios de artistas por día en el Estadio Olímpico
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 4 · ya vistas: 118 · ya cubiertas: 26 · no confiables: 31 · opinión: 1 · con texto leído: 43 · sin texto: 5 · medios juntados: 6 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 2 · con video: 1 · con foto oficial: 2 · error IA: 5 · descartadas por la IA: 16 · cambiadas de sección: 7 · largas: 11 · ocultas (cortas): 3
+Para Instagram (tendencia 6): Festival Presidente 2026 reúne a Juan Luis Guerra, Calvin Harris, Katy Perry y Don Omar
