@@ -1,35 +1,32 @@
-Corrida: 2026-12-11 01:48 AM (hora RD)
+Corrida: 2026-12-11 02:48 AM (hora RD)
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?page=Login&Theme=DGCP&Country=DO&currentLanguage=es
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. El único texto que me pasaste es un listado de procesos de compra de la Dirección General de Contrataciones Públicas: referencia')
-[República Dominicana] Consejo Nacional para la Niñez y la Adolescencia: texto leído 1924 letras -> https://conani.gob.do/galeria/celebramos-el-compromiso-y-la-solidaridad-al-servicio-de-nuestra-ninez-y-adolescencia/
-Fuente oficial encontrada: Consejo Nacional para la Niñez y la Adolescencia 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Celebramos el compromiso y la solidaridad al servicio de nuestra niñez y adolescencia!
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Buscar Proceso de Compra
+[República Dominicana] Ministerio de Turismo de la República Dominicana: texto leído 41 letras -> https://www.mitur.gob.do/noticias/rd-recibio-306186-cruceristas-en-noviembre
+No se pudo leer el artículo; no se publica para no salir corta: RD recibió 306,186 cruceristas en noviembre
 [República Dominicana] DGII: texto leído 1726 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/una-persona-fsica-debe-retener-el-15-art-3052-al-pagar-con-tarjeta-suscripciones-de-software-a-empresas-de-ee-uu/6b1aec01d8915102219f23c3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Una persona física debe retener el 15 % (art. 305-2) al pagar con tarjeta suscripciones de software a empresas de EE. UU.?
 [República Dominicana] DGII: texto leído 1132 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/tratamiento-fiscal-de-e41-emitidos-por-error-y-anulados-mediante-e34-en-perodos-fiscales-distintos/6b1aca22acc47ec112fa194a
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es un mensaje de consulta publicado en el foro de la DGII, en el que un contribuyente pregunta sobre el tratamiento fiscal de comprobantes electrónicos emi')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Tratamiento fiscal de E41 emitidos por error y anulados mediante E34 en períodos fiscales distintos
 [República Dominicana] DGII: texto leído 572 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/anulacion-de-comprobante-en-el-facturador-gratuito/6b1abee9ca35ab4cfb1b43f7
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Anulacion de comprobante en el facturador gratuito
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es una consulta técnica de un usuario sobre cómo anular un comprobante electrónico (E43) y transmitir una nota de crédito (E34) en el Facturador Gratuito d')
 [República Dominicana] DGII: texto leído 1069 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/alquiler-local-factura-retencion/6b1ad114ca35ab4cfb1cc4d7
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ALQUILER LOCAL, FACTURA - RETENCION
-[República Dominicana] De Último Minuto: texto leído 2046 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/monchy-cadena-eliminado/
-Cambiada de sección: República Dominicana -> Famosos: Monchy Cadena queda eliminado de La Casa de Alofoke 3 por motivos de salud
-Revisión: corregida (se cambió "Dominican broadcaster Monchy Cadena" por "Monchy Cadena" en el inglés para mantener la misma infor
-[República Dominicana] De Último Minuto: texto leído 2402 letras -> https://deultimominuto.com/historia/biografias/jim-maelo-biografia-que-se-sabe-muerte/
-Cambiada de sección: República Dominicana -> Famosos: Jim Maelo: biografía y qué se sabe de su muerte
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé la frase "Según se informó"/"Según reports" no necesaria, quité "numerosas
-Revisión: corregida (eliminé la frase "Según se informó"/"Según reports" no necesaria, quité "numerosas reacciones" sin respaldo e
-[República Dominicana] De Último Minuto: texto leído 2763 letras -> https://deultimominuto.com/nacionales/matan-en-boca-chica-a-empresario/
-[República Dominicana] Listín Diario: texto leído 1654 letras -> https://listindiario.com/la-republica/20261210/muere-empresario-italiano-presunto-asalto-boca-chica_933304.html
-[República Dominicana] Acento: texto leído 1805 letras -> https://acento.com.do/actualidad/asesinan-a-empresario-italiano-de-82-anos-durante-presunto-asalto-en-boca-chica-9805766.html
-Cambiada de sección: República Dominicana -> Internacionales: Matan en Boca Chica a empresario italiano durante presunto intento de asalto
-Revisión: corregida (se atribuyó a Corriere della Sera, La Stampa y Quotidiano Nazionale solo lo que dicen las fuentes; se quitó "
+[República Dominicana] De Último Minuto: texto leído 2622 letras -> https://deultimominuto.com/historia/biografias/eamonn-holmes-biografia-presentador-britanico/
+[República Dominicana] El Periódico: texto leído 3559 letras -> https://www.elperiodico.com/es/ocio-y-cultura/20261210/muere-67-anos-eamonn-holmes-historico-presentador-bafta-honor-137365532
+Cambiada de sección: República Dominicana -> Famosos: Eamonn Holmes: biografía y carrera del presentador británico
+Revisión: corregida (corregí el dato de la fecha de muerte: las fuentes dicen 10 de diciembre de 2026 y el borrador no la menciona
+[República Dominicana] De Último Minuto: texto leído 818 letras -> https://deultimominuto.com/en/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: el texto proporcionado es la portada de un sitio (una lista de titulares y enlaces sin desarrollo), no una noticia concreta, por lo que no es posible redactar una noticia a partir')
+[República Dominicana] De Último Minuto: texto leído 4963 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/fdny/
+[República Dominicana] El Diario NY: texto leído 3770 letras -> https://eldiariony.com/2026/12/10/evacuan-por-segunda-vez-en-el-ano-el-antiguo-edificio-de-pfizer-en-manhattan/
+Cambiada de sección: República Dominicana -> Internacionales: Pfizer: evacúan antiguo edificio en Manhattan por incendio
+Revisión: corregida (eliminé la frase sobre el DOB que no está en la fuente de Último Minuto ni atribuida como tal, corregí "El FD
 [Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 1849 letras -> https://centralnoticias.gob.do/uasd-recibe-mas-de-15-mil-ciudadanos-en-centro-de-cedulacion-de-la-jce/
 [Dominicanos en EE.UU.] N Digital: texto leído 1833 letras -> https://n.com.do/2026/12/10/uasd-recibe-mas-de-15-mil-ciudadanos-en-centro-de-cedulacion-jce/
 Fuente oficial encontrada: centralnoticias.gob.do | para completar: N Digital
@@ -41,71 +38,77 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Homepage - U.S
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 572 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Colombian President De La Espriella
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 5470 letras -> https://almomento.net/p-rico-comunidad-guaynabo-condena-arresto-de-dominicano/
-Revisión: corregida (se corrigió "Puerto Rico" a "Guaynabo" en el lugar de la detención donde el borrador no coincidía; se atribuy
 Fuente no confiable, se salta: teleonce.com
-Fuente no confiable, se salta: diariodigitalrd.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 1559 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/10/dominicano-en-boston-a-prision-por-reingreso-ilegal-a-ee-uu/3745734
-Revisión: corregida (ajusté "dictó la sentencia" a "fue sentenciado"; quité "Esto dice la Fiscalía" del gancho para no repetir la 
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 1614 letras -> https://almomento.net/toronto-vicecondsul-rd-recibe-galardon-honor-y-causa/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): TORONTO: Vicecóndsul RD recibe Galardón Honor y Causa
+Fuente no confiable, se salta: holanews.com
+Fuente no confiable, se salta: momentodeportivord.com
+Fuente no confiable, se salta: labazuca.com
+[Dominicanos en EE.UU.] Infobae: texto leído 3339 letras -> https://www.infobae.com/republica-dominicana/2026/12/11/republica-dominicana-se-ubica-entre-los-destinos-con-mejor-atractivo-para-invertir-segun-el-indice-de-riesgo-regional/
+No encaja en ninguna sección, se salta: República Dominicana se ubica entre los destinos con mejor atractivo para invertir, según el índice de riesgo regional
+[Dominicanos en EE.UU.] Revista Semana: texto leído 2167 letras -> https://www.semana.com/economia/capsulas/articulo/action-black-anuncia-su-expansion-a-ecuador-dominicana-y-londres-asi-avanza-el-plan-internacional-de-la-cadena-colombiana/202616/
+No encaja en ninguna sección, se salta: Action Black anuncia su expansión a Ecuador, Dominicana y Londres: así avanza el plan internacional de la cadena colombiana
 [Internacionales] The White House (.gov): texto leído 544 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto corresponde a un comunicado oficial de la Casa Blanca que informa sobre la firma de una ley (H.R. 4624). Aunque es una noticia concreta, no hay detalles suficientes para redact')
+No encaja en ninguna sección, se salta: Congressional Bill H.R. 4624 Signed into Law
 [Internacionales] U.S. Department of State (.gov): texto leído 974 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/burkina-faso-national-day-2/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Burkina Faso National Day
 [Internacionales] U.S. Department of State (.gov): texto leído 2612 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-convenes-fourth-meeting-of-the-contact-group-on-countering-criminal-online-scams/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Convenes Fourth Meeting of the Contact Group on Countering Criminal Online Scams
+[Famosos] CDN: texto leído 2808 letras -> https://cdn.com.do/internacionales/jensen-huang-declara-por-tercera-vez-ante-el-congreso-por-chips-nvidia/
+Cambiada de sección: Famosos -> Internacionales: Jensen Huang declara por tercera vez en el Congreso por acusaciones contra Nvidia
+Revisión: corregida (ajusté "Comité de Banca del Senado" a "Comité de Banca del Senado" sin cambios reales; corregí la cifra de se
+[Famosos] CDN: texto leído 3413 letras -> https://cdn.com.do/internacionales/eurocamara-cuestiona-medidas-de-tiktok-para-proteger-a-menores/
+No encaja en ninguna sección, se salta: Eurocámara advierte a TikTok que no hace lo suficiente para proteger a los menores
+Fuente no confiable, se salta: elseis.do
 Es opinión o editorial, se salta: El valor de la ciguapa en su terreno natal
 Fuente no confiable, se salta: robertocavada.com
 [Famosos] El Nuevo Diario: texto leído 2284 letras -> https://elnuevodiario.com.do/oscar-abreu-pinta-doce-obras-en-vivo-en-punta-cana-rumbo-a-sima-2027/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Oscar Abreu pinta doce obras en vivo en Punta Cana rumbo a SIMA 2027
 Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: informador.mx
 Fuente no confiable, se salta: revistamercado.do
 [Famosos] Acento: texto leído 1118 letras -> https://acento.com.do/entretenimientos/festival-presidente-2026-lista-de-personalidades-que-asistiran-9805982.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Festival Presidente 2026: lista de personalidades que asistirán
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: masvip.com.do
-[Famosos] AlMomento.net: texto leído 1250 letras -> https://almomento.net/eddy-herrera-reafirma-su-conexion-musical-con-panama/
-Revisión: corregida (se atribuyó la información al artículo de AlMomento.net con la frase "Según informó AlMomento.net", se quitar
-Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: rccnoticias.com.do
-[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/us-es/entretenimiento/20261211940285/angelica-maria-regreso-telenovelas-cruzando-destinos-marruecos-corazon-estreno/
-Revisión: corregida (se cambió "según informó HOLA" por "según la entrevista con ¡HOLA! Américas" en ambas versiones, por atribuci
+[Famosos] Diario Libre: texto leído 4653 letras -> https://www.diariolibre.com/revista/musica/2026/12/11/festival-presidente-2026-artistas-horarios-y-nuevas-experiencias/3745948
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Festival Presidente 2026: la gran cita del fin de semana
 [Deportes] Lidom: texto leído 1278 letras -> https://lidom.com/novedades-mlb/las-franquicias-mlb-superan-los-2900-usd-millones-de-valor-promedio-103083.html
 Rechazada por la revisión: Las franquicias MLB superan los 2,900 USD millones de valor promedio -> cifras que no aparecen en las fuentes: 29
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/850320/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Nayarit 2, Los Mochis 9 Resultado Final (10/12/2026)
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/video/lmp-live-jaguares-vs-caneros-251658
-No se pudo leer el artículo; no se publica para no salir corta: LMP LIVE: Jaguares @ Cañeros | 10/12/2026
-[Deportes] MLB.com: texto leído 5224 letras -> https://www.mlb.com/es/news/grand-slam-de-ballesteros-deja-a-leones-en-solitario-en-la-cima-de-la-lvbp
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. El material que me pasaste es una nota de MLB.com (un periódico de otra empresa) y las instrucciones piden reescribirla como una ')
-[Deportes] MLB.com: texto leído 3830 letras -> https://www.mlb.com/news/mark-whiten-four-homer-game
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tiburones-vs-caribes/2026/12/10/869931/final
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tiburones vs. Caribes, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 1614 letras -> https://www.mlb.com/es/video/abl-live-sydney-vs-brisbane-251661
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ABL LIVE: Sydney @ Brisbane | 11/12/2026
+[Deportes] MLB.com: texto leído 1617 letras -> https://www.mlb.com/es/video/abl-live-perth-vs-adelaide-251655
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Deportes] MLB.com: texto leído 3636 letras -> https://www.mlb.com/news/lloyd-mcclendon-ejected-took-first-base-bag-with-him-in-2001
-Rechazada por la revisión: McClendon’s base-stealing ejection an epic part of Pirates lore -> cifras que no aparecen en las fuentes: 1994
+[Deportes] MLB.com: texto leído 5224 letras -> https://www.mlb.com/es/news/grand-slam-de-ballesteros-deja-a-leones-en-solitario-en-la-cima-de-la-lvbp
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (el texto estaba incompleto y no hay cuerpo que revisar; se completa el texto usand
+Rechazada por la revisión: Grand slam de Ballesteros deja a Leones en solitario en la cima de la LVBP -> cifras que no aparecen en las fuentes: 200, 350
+[Deportes] MLB.com: texto leído 3830 letras -> https://www.mlb.com/news/mark-whiten-four-homer-game
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. Las versiones que me pasaste son un texto deportivo en inglés de MLB.com sobre un juego de 1993, y la sección pedía que la nota se escriba como nota dom')
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: crprensa.com
 Fuente no confiable, se salta: tradersunion.com
 [Precios y combustibles] Infobae: texto leído 4085 letras -> https://www.infobae.com/economia/2026/12/10/cuanto-hay-que-ganar-para-ser-de-clase-media-en-la-ciudad-de-buenos-aires/
-No encaja en ninguna sección, se salta: Cuánto hay que ganar para ser de clase media en la Ciudad de Buenos Aires
+Cambiada de sección: Precios y combustibles -> Internacionales: Cuánto hay que ganar para ser de clase media en la Ciudad de Buenos Aires
+Rechazada por la revisión: Cuánto hay que ganar para ser de clase media en la Ciudad de Buenos Aires -> cifras que no aparecen en las fuentes: 275
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: hch.tv
 Fuente no confiable, se salta: forbescentroamerica.com
 Fuente no confiable, se salta: bloomberglinea.com
 [Precios y combustibles] Periódico elDinero: texto leído 4145 letras -> https://eldinero.com.do/391564/alza-del-petroleo-presiona-las-finanzas-publicas-y-aumenta-el-gasto-en-subsidios/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (ajusté el título y el texto en español para atribuir las cifras a Larraín y no al 
 Rechazada por la revisión: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios -> cifras que no aparecen en las fuentes: 35, 47
 Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: eluniversal.com
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
 Fuente no confiable, se salta: arecoa.com
 [Precios y combustibles] Infobae: texto leído 5197 letras -> https://www.infobae.com/economia/2026/12/10/cuanto-cuesta-cargar-nafta-en-brasil-los-precios-del-verano-y-la-comparacion-con-argentina/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siguiente no puedo hacerlo: el texto que me pasaste es un artículo de Infobae sobre precios de nafta en Brasil y Argentina, y no tiene relación con República Dominicana. Tampoco tengo las otras ver')
+Error IA: ValueError('respuesta sin el formato esperado: Hay un problema con la solicitud: solo tengo una versión de la noticia, y es de Infobae (PERIÓDICO). Y además el texto está cortado a mitad de frase ("La Toyota Hilux, con un tanque de"), así que no t')
 [Videojuegos] Pokemon.com: texto leído 5219 letras -> https://community.pokemon.com/en-us/discussion/27253/letter-to-the-community-december-10-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Letter to the Community - December 10, 2026
@@ -124,15 +127,15 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Attack on Tita
 [Videojuegos] Nintendo: texto leído 1552 letras -> https://www.nintendo.com/es-mx/store/products/shard-squad-ice-character-pack-70050000081743-switch/
 [Videojuegos] XBOX: texto leído 940 letras -> https://www.xbox.com/ar-AE/games/store/shard-squad-ice-character-pack/9n3kx6c4nzrl
 Fuente oficial encontrada: Nintendo, XBOX 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: las dos versiones son la ficha de un producto (un paquete de contenido descargable para un videojuego), con descripción comercial, precio y datos de compra. No es una noticia so')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLo que tengo son fichas de producto de tienda digital (Nintendo y Xbox) sobre un complemento para el juego Shard Squad. Son descripciones de un producto con lenguaje publicitario ("añad')
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 4048 letras -> https://www.nintendo.com/es-mx/store/products/terranigma-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el material que me pasaste no contiene una noticia concreta. Es una ficha de producto de la tienda oficial de Nintendo para México (la página de venta del juego Terranigma para Nintend')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esa noticia porque la única versión que me pasas es la página oficial de Nintendo para México sobre el lanzamiento de Terranigma en Nintendo Switch. No hay ningún hecho no')
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 104 · ya cubiertas: 16 · no confiables: 24 · opinión: 1 · con texto leído: 40 · sin texto: 2 · medios juntados: 2 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 0 · error IA: 8 · descartadas por la IA: 17 · cambiadas de sección: 4 · largas: 7 · ocultas (cortas): 2
+5 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 110 · ya cubiertas: 18 · no confiables: 23 · opinión: 1 · con texto leído: 42 · sin texto: 2 · medios juntados: 2 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 23 · cambiadas de sección: 5 · largas: 3 · ocultas (cortas): 2
