@@ -1,17 +1,10 @@
-Corrida: 2026-12-10 09:48 PM (hora RD)
+Corrida: 2026-12-10 10:47 PM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigieron cifras de venta de Motor Crédito y Banreservas en el texto español 
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100, 6200')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4009 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-encabeza-investidura-de-62-nuevos-oficiales-de-la-policia
-[República Dominicana] El Nuevo Diario: texto leído 3648 letras -> https://elnuevodiario.com.do/abinader-encabeza-investidura-de-62-nuevos-oficiales-de-la-policia-nacional-para-fortalecer-la-seguridad-ciudadana/
-[República Dominicana] De Último Minuto: texto leído 2780 letras -> https://deultimominuto.com/nacionales/investidura-62-oficiales-policia/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Revisión: corregida (se añadió "Ercilia Pepín" en el gancho y el título ya estaba bien; se corrigió "Cuadragésima Novena" no aplic
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?page=Login&Theme=DGCP&Country=DO&currentLanguage=es
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir del texto que me pasaste. La única versión disponible es un listado de procesos de compra de la Dirección General de Contrataciones Públicas: re')
-[República Dominicana] Empresa de Transmisión Eléctrica Dominicana: texto leído 3411 letras -> https://eted.gob.do/eted-impulsa-jornada-de-cirugias-de-cataratas-para-adultos-mayores-de-elias-pina/
-Fuente oficial encontrada: Empresa de Transmisión Eléctrica Dominicana 
-Revisión: corregida (quité "Cientos de" del gancho en ambos idiomas porque la fuente dice 300-400, que son cientos; lo mantuve per
+Error IA: ValueError('respuesta sin el formato esperado: No hay una noticia que redactar: la única versión que me pasaste es un listado de procesos de compra publicados en el portal de la Dirección General de Contrataciones Públicas, sin ningún hecho period')
 [República Dominicana] DGII: texto leído 1726 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/una-persona-fsica-debe-retener-el-15-art-3052-al-pagar-con-tarjeta-suscripciones-de-software-a-empresas-de-ee-uu/6b1aec01d8915102219f23c3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Una persona física debe retener el 15 % (art. 305-2) al pagar con tarjeta suscripciones de software a empresas de EE. UU.?
@@ -24,11 +17,21 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Anulacion de c
 [República Dominicana] DGII: texto leído 1069 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/alquiler-local-factura-retencion/6b1ad114ca35ab4cfb1cc4d7
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ALQUILER LOCAL, FACTURA - RETENCION
-[República Dominicana] De Último Minuto: texto leído 1862 letras -> https://deultimominuto.com/nacionales/hombre-amenaza-con-lanzarse/
-Revisión: corregida (se cambió "el joven" por "el hombre" en la frase del apuñalamiento? No: se corrigió "joven" → sin cambios de 
+[República Dominicana] De Último Minuto: texto leído 2444 letras -> https://deultimominuto.com/estilo/turismo/collado-turismo-nueva-york/
+Revisión: corregida (quité "cabe destacar"-type filler; el borrador ya era bastante limpio; ajusté "Collado busca impulsar" a "Col
+[República Dominicana] De Último Minuto: texto leído 1074 letras -> https://deultimominuto.com/nacionales/director-policia-procuradora/
+Revisión: corregida (corregí "Dirección Central de Investigación" a "Dirección Central de Investigación Criminal" según el borrado
+[República Dominicana] De Último Minuto: texto leído 3059 letras -> https://deultimominuto.com/entretenimiento/yubelkis-peralta-destaca/
+Cambiada de sección: República Dominicana -> Famosos: Yubelkis Peralta destaca las experiencias del Festival Presidente y recomienda al público llegar temprano
+Rechazada por la revisión: Yubelkis Peralta destaca las experiencias del Festival Presidente y recomienda al público llegar temprano -> cifras que no aparecen en las fuentes: 1000
+[República Dominicana] De Último Minuto: texto leído 1950 letras -> https://deultimominuto.com/internacionales/poderes-de-guerra-trump/
+[República Dominicana] El Nuevo Diario: texto leído 1664 letras -> https://elnuevodiario.com.do/cuatro-republicanos-de-la-camara-baja-votan-a-favor-de-limitar-poderes-de-guerra-de-trump/
+Cambiada de sección: República Dominicana -> Internacionales: Cuatro republicanos de la Cámara Baja votan a favor de limitar poderes de guerra de Trump
+Revisión: corregida (se ajustó "208 legisladores que votaron en contra" a "208 en contra" al verificar que los 209 demócratas suma
 [Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 5806 letras -> https://noticias.mitur.gob.do/ministro-noticias/rd-asistira-a-fitur-con-ambiciosa-agenda-de-promocion-en-busca-de-turistas-e-inversion/
 Fuente oficial encontrada: Ministerio de Turismo de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste está incompleto: termina en medio de una frase ("Turismo deportivo, con el lanzamie") y solo tengo una versión, la del Ministerio de Turismo. Para escribir la n')
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: RD asistirá a Fitur con ambiciosa agenda de promoción en busca de turistas e inversión
+Revisión: corregida (eliminé "CONFIABLE" de la salida? No: se mantienen las etiquetas. Cambios: se atribuyó a la fuente oficial la
 No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 1849 letras -> https://centralnoticias.gob.do/uasd-recibe-mas-de-15-mil-ciudadanos-en-centro-de-cedulacion-de-la-jce/
 [Dominicanos en EE.UU.] N Digital: texto leído 1833 letras -> https://n.com.do/2026/12/10/uasd-recibe-mas-de-15-mil-ciudadanos-en-centro-de-cedulacion-jce/
@@ -37,36 +40,34 @@ Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: UASD recib
 Rechazada por la revisión: UASD recibe más de 15 mil ciudadanos en Centro de Cedulación de la JCE -> cifras que no aparecen en las fuentes: 15000, 15234, 15740
 [Dominicanos en EE.UU.] U.S. Embassy in the Dominican Republic (.gov): texto leído 4007 letras -> https://do.usembassy.gov/
 Fuente oficial encontrada: U.S. Embassy in the Dominican Republic (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Este texto no contiene una noticia. Es la página de inicio de la Embajada de Estados Unidos en República Dominicana, con avisos de viaje genéricos (nivel 2, precaución por crimen), datos de contacto, ')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Homepage - U.S. Embassy in the Dominican Republic
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 572 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Colombian President De La Espriella
-Fuente no confiable, se salta: momentodeportivord.com
+Fuente no confiable, se salta: diariodigitalrd.com
 [Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 4151 letras -> https://elnacional.com.do/mundo/proyecto-cable-electrico-florida-puerto-rico-contempla-ruta-proxima-republica-dominicana_588494.html
-[Dominicanos en EE.UU.] Univision: texto leído 5200 letras -> https://www.univision.com/local/puerto-rico-wste/proponen-un-cable-submarino-entre-florida-y-puerto-rico-para-reducir-el-costo-de-la-luz
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Las versiones que me pasaste están incompletas: la versión 1 se corta a mitad de frase en el párrafo sobre el Proyecto Hostos, y ')
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2248 letras -> https://elnuevodiario.com.do/omar-fernandez-aborda-cooperacion-en-seguridad-y-economia-con-congresistas-en-washington/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Omar Fernández aborda cooperación en seguridad y economía con congresistas en Washington
-Revisión: corregida (se corrigió "Fuerza del Pueblo" en el inglés a "Fuerza del Pueblo" sin cambio de nombre de partido; se atribu
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Proyecto de cable eléctrico Florida-Puerto Rico contempla ruta próxima a República Dominicana
+Revisión: corregida (se quitó la frase de cierre que pide el resto del texto, se atribuyó la información del mapa y el dato de la 
+Fuente no confiable, se salta: revistamercado.do
+[Dominicanos en EE.UU.] Diario Libre: texto leído 3037 letras -> https://www.diariolibre.com/mundo/general/2026/12/10/vietnam-en-la-cumbre-g20-miami-con-to-lam/3745603
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump
+Rechazada por la revisión: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump -> cifras que no aparecen en las fuentes: 2255
 [Internacionales] The White House (.gov): texto leído 544 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un único comunicado breve de la Casa Blanca, sin tema que se pueda desarrollar en una noticia: anuncia la firma de la ley H.R. 4624 sin detalles adicionales, reacciones n')
-[Internacionales] The White House (.gov): texto leído 1835 letras -> https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto corresponde a una publicación de la Casa Blanca sobre la firma de una ley, pero solo incluye el titular, una breve descripción y un fragmento de navegación, sin detalles sufi')
+[Internacionales] The White House (.gov): texto leído 3472 letras -> https://www.whitehouse.gov/videos/white-house-press-secretary-mike-waltz/
 Fuente oficial encontrada: The White House (.gov) 
-Cambiada de sección: Internacionales -> Dominicanos en EE.UU.: Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief
-Revisión: corregida (corregí "Según la Casa Blanca" en CLAVES/TEXTO y en inglés donde el borrador presentaba cifras como hechos de
+La IA la descartó (no es noticia, rumor, opinión o publicidad): White House Press Secretary, Mike Waltz
+[Internacionales] U.S. Department of State (.gov): texto leído 1400 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+Revisión: corregida (se cambió "anunció que designará" por "anunció la designación", ya que la fuente dice que la designación se h
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: instagram.com
-[Famosos] El Dia.com.do: texto leído 2342 letras -> https://eldia.com.do/el-festival-presidente-inicia-este-viernes-con-con-una-cartelera-que-reunira-a-artistas-nacionales-e-internacionales/
-[Famosos] Listín Diario: texto leído 2323 letras -> https://listindiario.com/entretenimiento/conciertos/20261210/programacion-festival-presidente-2026-cartel-horarios-escenarios_933322.html
-[Famosos] CDN: texto leído 6600 letras -> https://cdn.com.do/entretenimiento/festival-presidente-2026-cartelera-y-horarios-de-conciertos/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "nueve/varios años" a diez años según El Día; "Dogout"/"Colmado" no se usa
-Revisión: corregida (corregí "nueve/varios años" a diez años según El Día; "Dogout"/"Colmado" no se usaron; quité "Katy Perry y Do
 [Famosos] Acento: texto leído 1118 letras -> https://acento.com.do/entretenimientos/festival-presidente-2026-lista-de-personalidades-que-asistiran-9805982.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Festival Presidente 2026: lista de personalidades que asistirán
 Fuente no confiable, se salta: robertocavada.com
 [Famosos] El Nuevo Diario: texto leído 2284 letras -> https://elnuevodiario.com.do/oscar-abreu-pinta-doce-obras-en-vivo-en-punta-cana-rumbo-a-sima-2027/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Oscar Abreu pinta doce obras en vivo en Punta Cana rumbo a SIMA 2027
-Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: televicentro.com
@@ -78,73 +79,75 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): 'El Milagro de
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: masvip.com.do
-[Famosos] CDN: texto leído 1720 letras -> https://cdn.com.do/entretenimiento/jose-la-isla-regresa-este-jueves-al-teatro-lope-de-vega/?amp=1
-Cambiada de sección: Famosos -> República Dominicana: «José, la isla» regresa a escena este jueves en el Teatro Lope de Vega
-Revisión: corregida (corregí la comilla de apertura del título en inglés, "José, la isla" en vez de "José, la isla"", y ajusté "HO
-[Famosos] La Opinión: texto leído 2309 letras -> https://laopinion.com/2026/12/10/la-casa-de-los-famosos-7-crecen-los-rumores-y-estos-nombres-se-posicionan-como-posibles-habitantes/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La Casa de los Famosos 7: Crecen los rumores y estos nombres se posicionan como posibles habitantes
+Fuente no confiable, se salta: rccnoticias.com.do
+[Famosos] Telemundo Puerto Rico: texto leído 1851 letras -> https://www.telemundopr.com/entretenimiento/el-museo-de-la-moda-de-chile-compra-el-vestido-de-la-venganza-de-lady-di/2868362/?amp=1
+[Famosos] EFE - Agencia de noticias: texto leído 1911 letras -> https://efe.com/cultura/2026-12-10/museo-de-la-moda-chile-compra-vestido-de-la-venganza-princesa-lady-di/
+[Famosos] EL PAÍS: texto leído 0 letras -> sin enlace
+Cambiada de sección: Famosos -> Internacionales: El Museo de la Moda de Chile compra el "vestido de la venganza" de Lady Di
+Rechazada por la revisión: El Museo de la Moda de Chile compra el "vestido de la venganza" de Lady Di -> cifras que no aparecen en las fuentes: 72
+Fuente no confiable, se salta: cronicadexalapa.com.mx
+Fuente no confiable, se salta: lacuarta.com
+Fuente no confiable, se salta: adnradio.cl
+Fuente no confiable, se salta: rpp.pe
+Fuente no confiable, se salta: laprensadecoahuila.com.mx
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] La Prensa Gráfica: texto leído 0 letras -> https://www.laprensagrafica.com/farandula/naomi-watts-asegura-que-la-intimidad-mejora-con-la-edad-tras-vivir-una-menopausia-precoz-a-sus-30-anos-20261210-0013.html
+No se pudo leer el artículo; no se publica para no salir corta: Naomi Watts sufrió menopausia precoz y revela la dura advertencia que recibió sobre envejecer: “A los 40 te vuelves indeseable”
+Fuente no confiable, se salta: proceso.hn
+Fuente no confiable, se salta: newsdigitales.com
+[Famosos] Univision: texto leído 4595 letras -> https://www.univision.com/shows/despierta-america/pamela-silva-y-mas-famosos-recuerdan-su-primera-navidad-en-eeuu-y-sin-su-familia-video
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es una transcripción automática, incompleta y con errores de un video de entretenimiento. Contiene testimonios de varias personas sin un hecho noticioso concreto ')
 [Deportes] Lidom: texto leído 1278 letras -> https://lidom.com/novedades-mlb/las-franquicias-mlb-superan-los-2900-usd-millones-de-valor-promedio-103083.html
 Rechazada por la revisión: Las franquicias MLB superan los 2,900 USD millones de valor promedio -> cifras que no aparecen en las fuentes: 29
-[Deportes] MLB.com: texto leído 296 letras -> https://www.mlb.com/es/video/mike-maddux-on-respect-for-dusty-baker-bruce-bochy
-No se pudo leer el artículo; no se publica para no salir corta: Mike Maddux on respect for Dusty Baker, Bruce Bochy
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_45PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí es un PDF codificado y comprimido (flujos FlateDecode, objetos binarios, metadatos de GemBox). No contiene texto legible del informe de lesiones de la NBA: no aparecen nombres de jugador')
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/kia-rookie-ladder-december-9-2026
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Kia Rookie Ladder: Darius Acuff Jr. holds top spot, AJ Dybantsa climbs into Top 3
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/qa-oscar-robertson-on-his-legacy-new-statue-and-indiana-hoops-heritage
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "partida final" por "juego final", "6 pies y 5 pulgadas" por "6-5" para ma
-Rechazada por la revisión: Q&A: Oscar Robertson on his legacy, new statue and Indiana hoops heritage -> cifras que no aparecen en las fuentes: 1956
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/starting-5-december-9-2026
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. La única versión que me pasaste es una newsletter de NBA.com con varias noticias mezcladas (un resumen de la Copa NBA, un recap d')
+[Deportes] Lidom: texto leído 2821 letras -> https://lidom.com/lidom/escogido-adquiere-a-samuel-basallo-y-envia-a-jimenez-y-pena-al-licey-103076.html
+[Deportes] Noticias SIN: texto leído 2716 letras -> https://noticiassin.com/deportes/beisbol/2026/12/10/escogido-adquiere-a-samuel-basallo-en-cambio-con-el-licey-2186671/
+[Deportes] El Nacional — La voz de todos: texto leído 1963 letras -> https://elnacional.com.do/deportes/leones-escogido-adquieren-receptor-samuel-basallo_588463.html
+Revisión: corregida (corregí la atribución de la cifra del bono de Basallo que no viene de las fuentes de Lidom/SIN sino de El Nac
+Salió corta (0 párrafos, 0 palabras, 7500 letras leídas); se oculta: Escogido adquiere a Samuel Basallo y envía a Jiménez y Peña al Licey
+[Deportes] MLB.com: texto leído 1505 letras -> https://www.mlb.com/es/news/mlb-y-la-asociacion-de-jugadores-se-reunen-para-una-sesion-de-negociaciones
+[Deportes] El Nuevo Diario: texto leído 1541 letras -> https://elnuevodiario.com.do/mlb-y-la-asociacion-de-jugadores-sostienen-primera-reunion-desde-el-cierre-patronal/
+Revisión: corregida (eliminé "a los jugadores dominicanos... millones de aficionados" sin respaldo en fuentes: el gancho y "IMPORT
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869933/final/box
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Cardenales, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-cardenales/2026/12/10/869933/live
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Tigres contra los Cardenales el 10/12/2026 gratis
+[Deportes] MLB.com: texto leído 1588 letras -> https://www.mlb.com/es/video/alex-wells-13-strikeouts
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Alex Wells' 13 strikeouts
 Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] CDN: texto leído 6102 letras -> https://cdn.com.do/internacionales/monedas-latinoamericanas-tienen-un-cierre-desigual-frente-al-dolar/
+[Precios y combustibles] EFE - Agencia de noticias: texto leído 5275 letras -> https://efe.com/economia/2026-12-10/monedas-latinoamericanas-pierden-terreno-dolar/
+Cambiada de sección: Precios y combustibles -> Internacionales: Monedas latinoamericanas pierden terreno frente al dólar en un cierre de año desigual
+Revisión: corregida (corregí "varios países latinoamericanas" a "varias monedas latinoamericanas"; quité "cada país tiene factores
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: tradersunion.com
 [Precios y combustibles] Infobae: texto leído 4085 letras -> https://www.infobae.com/economia/2026/12/10/cuanto-hay-que-ganar-para-ser-de-clase-media-en-la-ciudad-de-buenos-aires/
-Cambiada de sección: Precios y combustibles -> Internacionales: Cuánto hay que ganar para ser de clase media en la Ciudad de Buenos Aires
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la sección de "Internacionales" a "Economía"? No: la sección no está en la
-Rechazada por la revisión: Cuánto hay que ganar para ser de clase media en la Ciudad de Buenos Aires -> cifras que no aparecen en las fuentes: 27
+No encaja en ninguna sección, se salta: Cuánto hay que ganar para ser de clase media en la Ciudad de Buenos Aires
 Es opinión o editorial, se salta: Auge sin movilidad, juventud en fuga
-Fuente no confiable, se salta: hch.tv
-Fuente no confiable, se salta: forbescentroamerica.com
-Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Periódico elDinero: texto leído 4145 letras -> https://eldinero.com.do/391564/alza-del-petroleo-presiona-las-finanzas-publicas-y-aumenta-el-gasto-en-subsidios/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios
-Rechazada por la revisión: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios -> cifras que no aparecen en las fuentes: 35, 47
-[Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/bioshock-legacy-collection-switch/
-[Videojuegos] Hobbyconsolas: texto leído 3008 letras -> https://www.hobbyconsolas.com/videojuegos/2k-games-lanza-bioshock-legacy-collection-una-actualizacion-las-tres-entregas-saga-que-anade-mejoras-calidad-vida-nuevos-coleccionables_7071968_0.html
-Fuente oficial encontrada: Nintendo | para completar: Hobbyconsolas
-Revisión: corregida (se quitó "Según Hobbyconsolas" que atribuía a esa fuente el hecho de que no hubo renovación gráfica; se ajust
 [Videojuegos] Pokemon.com: texto leído 1516 letras -> https://www.pokemon.com/us/news/every-pokemon-now-available-on-pokemon-centers-30th-celebration-character-t-shirts
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Every Pokémon Now Available on Pokémon Center’s 30th Celebration Character T-Shirts
 [Videojuegos] Pokemon.com: texto leído 1310 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
-[Videojuegos] Pokemon.com: texto leído 2347 letras -> https://www.pokemon.com/us/news/compete-in-the-2027-global-challenge-ii-online-competition
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Compete in the 2027 Global Challenge II Online Competition
-[Videojuegos] PlayStation.Blog: texto leído 4531 letras -> https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/
+[Videojuegos] PlayStation.Blog: texto leído 3825 letras -> https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/
 Fuente oficial encontrada: PlayStation.Blog 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Salt and Sacrilege announced, coming to PS5 next year
-[Videojuegos] PlayStation.Blog: texto leído 6094 letras -> https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/
-Fuente oficial encontrada: PlayStation.Blog 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more
+Revisión: corregida (se cambió "Según la misma fuente" por "Según PlayStation.Blog" en el párrafo de Sekhmet y Begtse; se corrigió
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
-[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/attack-on-titan-3-digital-deluxe-edition-upgrade-pack-70070000040974-switch-2/
+[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/attack-on-titan-3-digital-deluxe-edition-upgrade-pack-70070000040974-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Attack on Titan 3 Digital Deluxe Edition Upgrade Pack para Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 4540 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Yummy-Girl-Honey-Bloom-3242048.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Yummy Girl: Honey Bloom
-Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 3.
+Traducidas al inglés: 1 (quedan 0 por traducir)
+Instagram: 29 usadas en 24 horas, quedan 13; esta corrida sube hasta 3.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 100 · ya cubiertas: 16 · no confiables: 20 · opinión: 1 · con texto leído: 46 · sin texto: 1 · medios juntados: 4 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 4 · error IA: 7 · descartadas por la IA: 18 · cambiadas de sección: 6 · largas: 8 · ocultas (cortas): 1
-Para Instagram (tendencia 6): Festival Presidente regresa al Estadio Olímpico con Katy Perry, Don Omar y Juan Luis Guerra
-Para Instagram (tendencia 3): Abinader encabeza graduación de 62 nuevos oficiales de la Policía Nacional
-Para Instagram (tendencia 3): Bailarines dominicanos sobre patines llevan los colores del país al Rockefeller Center con promoción turística
+13 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 84 · ya cubiertas: 19 · no confiables: 25 · opinión: 1 · con texto leído: 43 · sin texto: 4 · medios juntados: 5 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 3 · error IA: 3 · descartadas por la IA: 17 · cambiadas de sección: 8 · largas: 9 · ocultas (cortas): 4
+Para Instagram (tendencia 3): Gadi Eisenkot asume como primer ministro de Israel tras derrotar a Netanyahu en el Parlamento
+Para Instagram (tendencia 3): Petróleo de Texas cae casi US$4 en una semana y sigue a la baja
+Para Instagram (tendencia 3): Fernando Villalona pone a sonar el merengue dominicano en el metro de Nueva York
