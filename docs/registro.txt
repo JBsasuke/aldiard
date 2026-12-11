@@ -1,113 +1,113 @@
-Corrida: 2026-12-11 11:48 AM (hora RD)
-No se pudo hacer la noticia de nota_tasa: TimeoutError('The read operation timed out')
+Corrida: 2026-12-11 01:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6200')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4104 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-agradece-la-confianza-de-inversionistas-extranjeros
-[República Dominicana] El Nuevo Diario: texto leído 3556 letras -> https://elnuevodiario.com.do/abinader-agradece-confianza-de-inversionistas-extranjeros-y-proyecta-mas-de-us5300-millones-en-2026/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+[República Dominicana] AlMomento.net: texto leído 3766 letras -> https://almomento.net/abinader-agradece-confianza-inversionistas-extranjeros/
+[República Dominicana] Diario Libre: texto leído 3972 letras -> https://www.diariolibre.com/economia/negocios/2026/12/11/abinader-se-reune-con-inversionistas-y-agradece-confianza-en-rd/3746705
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Diario Libre
 Rechazada por la revisión: Presidente Luis Abinader agradece la confianza de inversionistas extranjeros -> cifras que no aparecen en las fuentes: 53
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2945 letras -> https://presidencia.gob.do/noticias/intrant-recomienda-utilizar-rutas-alternas-y-transporte-publico-por-la-celebracion-del
-[República Dominicana] El Nuevo Diario: texto leído 2589 letras -> https://elnuevodiario.com.do/intrant-activa-operativo-vial-por-festival-presidente-y-llama-a-evitar-el-entorno-del-centro-olimpico/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Revisión: corregida (corregí "Intrant" ya correcto; ajusté "pide evitar" por "recomienda evitar" en el título y gancho para reflej
-[República Dominicana] Tesorería Nacional: texto leído 298 letras -> https://www.tesoreria.gob.do/transparencia/index.php/base-legal/category/1562-noviembre
-No se pudo leer el artículo; no se publica para no salir corta: Base legal de la institución
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[República Dominicana] Ministerio de Educación de la República Dominicana: texto leído 0 letras -> https://sigerd.minerd.gob.do/modulo-registro/inscripcion/reinscripcion-estudiante
+No se pudo leer el artículo; no se publica para no salir corta: - Ministerio de Educación de la República Dominicana
 [República Dominicana] DGII: texto leído 1726 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/una-persona-fsica-debe-retener-el-15-art-3052-al-pagar-con-tarjeta-suscripciones-de-software-a-empresas-de-ee-uu/6b1aec01d8915102219f23c3
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Una persona física debe retener el 15 % (art. 305-2) al pagar con tarjeta suscripciones de software a empresas de EE. UU.?
 [República Dominicana] DGII: texto leído 767 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/es-posible-emitir-comprobantes-tipo-b01-vigentes-hasta-2027-mientras-se-completa-la-firma-digital-del-facturador-gratuito/6b1bf227d891510221b416e5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Es posible emitir comprobantes tipo B01 vigentes hasta 2027 mientras se completa la firma digital del facturador gratuito?
-[República Dominicana] DGII: texto leído 1132 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/tratamiento-fiscal-de-e41-emitidos-por-error-y-anulados-mediante-e34-en-perodos-fiscales-distintos/6b1aca22acc47ec112fa194a
+[República Dominicana] Banco Central de la República Dominicana: texto leído 1589 letras -> https://www.bancentral.gov.do/a/encuestadores-engih
+Fuente oficial encontrada: Banco Central de la República Dominicana 
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibo es la página de un organismo oficial, el Banco Central de la República Dominicana, con su menú de navegación y un formulario de verificación de encuestadores con campos sin llenar ({{vm.')
+[República Dominicana] DGII: texto leído 1287 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/certificado-digital-cargado-por-el-propio-contribuyente-en-un-software-en-la-nube-modelo-desarrollo-o-software-como-servicio-ca5198/6b1c26e1ada86fffac836b9d
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Tratamiento fiscal de E41 emitidos por error y anulados mediante E34 en períodos fiscales distintos
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Certificado digital cargado por el propio contribuyente en un software en la nube: ¿modelo desarrollo o software como servicio? (CA5198)
 [República Dominicana] DGII: texto leído 988 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-la-vigencia-de-la-notificacin-y-los-plazos-para-la-fiscalizacin-del-itbis-perodo-2025/6b1bf8e172f6cacbc59addf5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre la vigencia de la notificación y los plazos para la fiscalización del ITBIS (período 2025).
-[República Dominicana] DGII: texto leído 1069 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/alquiler-local-factura-retencion/6b1ad114ca35ab4cfb1cc4d7
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ALQUILER LOCAL, FACTURA - RETENCION
-[República Dominicana] DGII: texto leído 1409 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/ventas-sin-ncf-electronicos/6b1aee7df0cfe5d8932f014a
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ventas sin ncf electronicos
-[Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 41 letras -> https://www.mitur.gob.do/noticias/david-collado-lleva-la-promocion-turistica-dominicana-a-los-trenes-de-ny
-[Dominicanos en EE.UU.] Diario Libre: texto leído 1850 letras -> https://www.diariolibre.com/economia/turismo/2026/12/10/collado-al-promover-rd-en-ny-ningun-pais-habia-hecho-esto/3745739
-[Dominicanos en EE.UU.] Noticias SIN: texto leído 2333 letras -> https://noticiassin.com/pais/nacional/2026/12/10/david-collado-destaca-promocion-turistica-dominicana-en-nueva-york-2186888/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): David Collado lleva la promoción turística dominicana a los trenes de NY
-[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 1849 letras -> https://centralnoticias.gob.do/uasd-recibe-mas-de-15-mil-ciudadanos-en-centro-de-cedulacion-de-la-jce/
-[Dominicanos en EE.UU.] N Digital: texto leído 1833 letras -> https://n.com.do/2026/12/10/uasd-recibe-mas-de-15-mil-ciudadanos-en-centro-de-cedulacion-jce/
-Fuente oficial encontrada: centralnoticias.gob.do | para completar: N Digital
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: UASD recibe más de 15 mil ciudadanos en Centro de Cedulación de la JCE
-Rechazada por la revisión: UASD recibe más de 15 mil ciudadanos en Centro de Cedulación de la JCE -> cifras que no aparecen en las fuentes: 15000, 15234, 15740
-[Dominicanos en EE.UU.] U.S. Embassy in Ukraine (.gov): texto leído 1160 letras -> https://ua.usembassy.gov/security-alert-maximum-telework-at-u-s-embassy-kyiv-ukraine-11-december-2026/
-Fuente oficial encontrada: U.S. Embassy in Ukraine (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026]
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 572 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Colombian President De La Espriella
-Fuente no confiable, se salta: labazuca.com
-Fuente no confiable, se salta: noticia.do
+[República Dominicana] DGII: texto leído 3722 letras -> http://dgii.gov.do/noticias/Paginas/DGII-resalta-garantias-Gobierno-expansion-sector-automotriz-en-RD.aspx
+[República Dominicana] El Nuevo Diario: texto leído 3764 letras -> https://elnuevodiario.com.do/dgii-resalta-garantias-del-gobierno-para-la-expansion-del-sector-automotriz-en-rd/
+Fuente oficial encontrada: DGII | para completar: El Nuevo Diario
+Revisión: corregida (ajusté el título, el gancho y el primer párrafo para atribuir las medidas a lo que dijo el director, en lugar
+[República Dominicana] De Último Minuto: texto leído 1410 letras -> https://deultimominuto.com/nacionales/gimnasio-de-sabana-de-la-mar/
+Revisión: corregida (se cambió "Hato Mayor del Rey" sin cambios necesarios; se quitó "Dos hombres resultaron heridos de bala la no
+[Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 0 letras -> https://www.mitur.gob.do/noticias/david-collado-lleva-la-promocion-turistica-dominicana-a-los-trenes-de-ny
+[Dominicanos en EE.UU.] Noticias SIN: texto leído 2305 letras -> https://noticiassin.com/pais/nacional/2026/12/10/david-collado-destaca-promocion-turistica-dominicana-en-nueva-york-2186888/?amp=1
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: David Collado lleva la promoción turística dominicana a los trenes de NY
+Rechazada por la revisión: David Collado lleva la promoción turística dominicana a los trenes de NY -> cifras que no aparecen en las fuentes: 111
+[Dominicanos en EE.UU.] DGCINE: texto leído 3688 letras -> https://dgcine.gob.do/dgcine-invita-a-cineastas-dominicanos-a-postular-al-programa-internacional-dip-2027/
+Fuente oficial encontrada: DGCINE 
+Revisión: corregida (eliminé "cabe destacar"-tipo relleno no presente; ajusté la atribución de la residencia y del dato de "beca c
+[Dominicanos en EE.UU.] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Bibliografía de la literatura dominicana 1820-1990
+Fuente no confiable, se salta: elplaneta.com
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: rfi.fr
+Fuente no confiable, se salta: metrolibre.com
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 1190 letras -> https://eldia.com.do/ciberataques-hacen-blanco-en-portales-estatales-de-estados-unidos/
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Ciberataques hacen blanco en portales estatales de Estados Unidos
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se eliminó la frase "seguían caídos" por "remained down" sin cambio de sentido; se
+Revisión: corregida (se eliminó la frase "seguían caídos" por "remained down" sin cambio de sentido; se mantuvo la atribución; se 
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: elplaneta.com
+[Dominicanos en EE.UU.] Diario Libre: texto leído 3227 letras -> https://www.diariolibre.com/economia/turismo/2026/12/11/collado-destaca-resultados-de-turismo-y-proyeccion-al-cierre-del-ano/3746709
+Revisión: corregida (eliminé "Lo dijo durante..." y ajusté la atribución de la promoción; quité "Según el funcionario" y "tema de 
+[Internacionales] The White House (.gov): texto leído 1844 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/
+Fuente oficial encontrada: The White House (.gov) 
+Revisión: corregida (se cambió "robado en cheque" por "en cheque de papel que se perdió o robó" para seguir la fuente, se quitó "t
+[Famosos] CDN: texto leído 1648 letras -> https://cdn.com.do/internacionales/ataque-ruso-contra-un-minibus-deja-20-muertos-en-zaporiyia/
+[Famosos] Infobae: texto leído 2273 letras -> https://www.infobae.com/america/agencias/2026/12/11/ascienden-a-25-los-muertos-por-dos-ataques-rusos-contra-el-transporte-publico-de-la-ciudad-de-zaporiyia/
+Cambiada de sección: Famosos -> Internacionales: Más de 25 muertos en ataques ruso contra unidades de transporte en Kiev
+Revisión: corregida (corregí la cifra de Semikin a "al menos 20" en el ataque al minibús según CDN y el bus, quité la atribución a
 Fuente no confiable, se salta: robertocavada.com
-[Dominicanos en EE.UU.] Revista Semana: texto leído 2167 letras -> https://www.semana.com/economia/capsulas/articulo/action-black-anuncia-su-expansion-a-ecuador-dominicana-y-londres-asi-avanza-el-plan-internacional-de-la-cadena-colombiana/202616/
-No encaja en ninguna sección, se salta: Action Black anuncia su expansión a Ecuador, Dominicana y Londres: así avanza el plan internacional de la cadena colombiana
-Fuente no confiable, se salta: revistamercado.do
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3037 letras -> https://www.diariolibre.com/mundo/general/2026/12/10/vietnam-en-la-cumbre-g20-miami-con-to-lam/3745603
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió "primera vez... como miembro del foro" a "como invitado/no miembro": l
-Rechazada por la revisión: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump -> cifras que no aparecen en las fuentes: 2255
-[Internacionales] U.S. Department of State (.gov): texto leído 0 letras -> sin enlace
-[Internacionales] U.S. Embassy in Kenya (.gov): texto leído 7000 letras -> https://ke.usembassy.gov/joint-statement-for-the-fourth-session-of-the-kenya-united-states-bilateral-strategic-dialogue-bsd-iv/
-Fuente oficial encontrada: U.S. Embassy in Kenya (.gov) 
-Revisión: corregida (eliminé la frase "Ambas partes reafirmaron su asociación estratégica" por redundancia menor no; en realidad e
-Fuente no confiable, se salta: elseis.do
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/dia-nacional-de-la-bachata-que-seria-de-una-fiesta-dominicana-sin-este-ritmo/
-No se pudo leer el artículo; no se publica para no salir corta: Día Nacional de la Bachata: ¿qué sería de una fiesta dominicana sin este ritmo?
 Es opinión o editorial, se salta: ¿Quién es Encarnación Mendoza?
-Fuente no confiable, se salta: robertocavada.com
+[Famosos] Acento: texto leído 1118 letras -> https://acento.com.do/entretenimientos/festival-presidente-2026-lista-de-personalidades-que-asistiran-9805982.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Festival Presidente 2026: lista de personalidades que asistirán
+Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: telemedellin.tv
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: instagram.com
+[Famosos] Acento: texto leído 1946 letras -> https://acento.com.do/cultura/hoy-es-dia-de-la-bachata-y-la-sociedad-dominicana-de-estudios-de-la-musica-lo-celebra-9806315.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Hoy es Día de la Bachata, y la Sociedad Dominicana de Estudios de la Música lo celebra
 Fuente no confiable, se salta: colimdo.org
-[Famosos] Acento: texto leído 4981 letras -> https://acento.com.do/cultura/el-milagro-de-la-navidad-la-campana-del-banco-popular-que-marco-generaciones-9805835.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 'El Milagro de la Navidad', la tradición del Banco Popular que marcó generaciones
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: masvip.com.do
+[Famosos] De Último Minuto: texto leído 1722 letras -> https://deultimominuto.com/entretenimiento/fundacion-rincon-y-alcaldia/
+Cambiada de sección: Famosos -> República Dominicana: Fundación Rincón y Alcaldía de Las Galeras dan inicio a la Navidad con Martha Candela
+Revisión: corregida (eliminé "Con esta iniciativa... reiteraron su compromiso" en ambos idiomas por ser relleno institucional no v
 Fuente no confiable, se salta: rccnoticias.com.do
-[Famosos] La Opinión: texto leído 2309 letras -> https://laopinion.com/2026/12/10/la-casa-de-los-famosos-7-crecen-los-rumores-y-estos-nombres-se-posicionan-como-posibles-habitantes/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La Casa de los Famosos 7: Crecen los rumores y estos nombres se posicionan como posibles habitantes
-Fuente no confiable, se salta: hoy.com.py
-[Famosos] MILENIO: texto leído 2502 letras -> https://www.milenio.com/comunidad/autos-si-circulan-hoy-viernes-11-de-diciembre-2026-cdmx-edomex
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Qué autos SÍ circulan HOY viernes 11 de diciembre en CdMx y Edomex? Placas, engomados y hologramas permitidos
-[Famosos] Telemundo Puerto Rico: texto leído 1851 letras -> https://www.telemundopr.com/entretenimiento/el-museo-de-la-moda-de-chile-compra-el-vestido-de-la-venganza-de-lady-di/2868362/?amp=1
-[Famosos] EFE - Agencia de noticias: texto leído 1911 letras -> https://efe.com/cultura/2026-12-10/museo-de-la-moda-chile-compra-vestido-de-la-venganza-princesa-lady-di/
-[Famosos] Acento: texto leído 2205 letras -> https://acento.com.do/rfi/museo-chileno-compra-vestido-de-la-venganza-de-diana-para-que-no-caiga-en-manos-de-un-privado-9806476.html
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "con impuestos incluidos" del precio final porque la fuente dice "después de
-Revisión: corregida (quité "con impuestos incluidos" del precio final porque la fuente dice "después de impuestos" y ya cubre ese 
-[Deportes] Lidom: texto leído 1911 letras -> https://lidom.com/serie-del-caribe/hermosillo-2027-tendra-14-partidos-en-siete-jornadas-con-cinco-equipos-103171.html
-Revisión: corregida (quité "Hermosillo 2027:" del título? No; cambié "Los campeones... enfrentarán" a atribuir el calendario a la 
-[Deportes] MLB.com: texto leído 1596 letras -> https://www.mlb.com/es/video/roni-cabrera-s-leaping-grab
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Roni Cabrera's leaping grab
-[Deportes] MLB.com: texto leído 4931 letras -> https://www.mlb.com/es/amp/news/rockies-seleccionan-a-zach-messinger-en-la-fase-de-ligas-menores-del-draft-de-regla-5.html
-Revisión: corregida (Casey Yamauchi: se quitó "de 27 años, procedente de los Atléticos" → se mantiene edad y origen según fuente; 
+[Famosos] CDN: texto leído 1812 letras -> https://cdn.com.do/entretenimiento/tiktok-sera-la-plataforma-preferente-del-mundial-femenino-2027/
+Cambiada de sección: Famosos -> Deportes: TikTok será la plataforma preferente del Mundial Femenino de Brasil 2027
+Revisión: corregida (se corrigió el nombre del torneo para incluir "Copa Mundial Femenina" tal como aparece en las fuentes, se aña
+[Deportes] Lidom: texto leído 1550 letras -> https://lidom.com/novedades-mlb/peloteros-rechazan-propuesta-de-reducir-la-temporada-a-154-partidos-103139.html
+[Deportes] El Nacional — La voz de todos: texto leído 4915 letras -> https://elnacional.com.do/deportes/sindicato-peloteros-rechaza-plan-mlb-reducir-partidos-ampliar-playoffs_588569.html
+[Deportes] Diario Libre: texto leído 3510 letras -> https://www.diariolibre.com/deportes/beisbol/2026/12/10/peloteros-rechazan-propuesta-de-mlb-para-recortar-la-temporada-regular/3745823
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (cambié "ocho días" a "ocho días" sin cambio real en la cifra; ajusté la fecha de l
+Revisión: corregida (cambié "ocho días" a "ocho días" sin cambio real en la cifra; ajusté la fecha de la próxima reunión: las fuen
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851495?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Estrellas Orientales vs Gigantes del Cibao
+[Deportes] Lidom: texto leído 271 letras -> https://lidom.com/videos/francisco-meja-dispara-sencillo-de-lnea-al-bosque-derecho-103130.html
+No se pudo leer el artículo; no se publica para no salir corta: Francisco Mejía dispara sencillo de línea al bosque derecho
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/850304/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Mexicali vs. Culiacan, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/850311/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Nayarit vs. Guasave, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/ponce-vs-caguas/2026/12/14/872056/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Ponce vs. Caguas, lanzadores probables, alineaciones, y más
 [Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 1688 letras -> https://micm.gob.do/
 Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): MICM | Ministerio de Industria, Comercio y Mipymes
-Fuente no confiable, se salta: nuevarioja.com.ar
-Fuente no confiable, se salta: tradersunion.com
-Fuente no confiable, se salta: elseis.do
-[Precios y combustibles] De Último Minuto: texto leído 2703 letras -> https://deultimominuto.com/nacionales/comerciantes-y-ciudadanos/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Comerciantes y ciudadanos aseguran que el doble sueldo no se siente en las calles por la difícil situación económica
-Revisión: corregida (se añadió atribución a "De Último Minuto" en el texto, se eliminó la afirmación sin respaldo "en varios secto
-Fuente no confiable, se salta: hch.tv
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: nlarenas.com
-Fuente no confiable, se salta: forbescentroamerica.com
+[Precios y combustibles] Hoy Digital: texto leído 922 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-11-diciembre_1111579.html
+[Precios y combustibles] Infobae: texto leído 5211 letras -> https://www.infobae.com/colombia/2026/12/10/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-10-de-diciembre/
+Rechazada por la revisión: ¿A cuánto se compra y se vende el dólar en República Dominicana este 11 de diciembre? -> cifras que no aparecen en las fuentes: 6177, 6227
 Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Periódico elDinero: texto leído 4145 letras -> https://eldinero.com.do/391564/alza-del-petroleo-presiona-las-finanzas-publicas-y-aumenta-el-gasto-en-subsidios/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios
-Rechazada por la revisión: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios -> cifras que no aparecen en las fuentes: 35, 47
+[Precios y combustibles] Clarin.com: texto leído 2122 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-viernes-11-de-diciembre-de-2026_0_JIN3RzTATy.html
+[Precios y combustibles] Infobae: texto leído 5962 letras -> https://www.infobae.com/colombia/2026/12/11/dolar-hoy-en-colombia-cotizacion-de-apertura-del-11-de-diciembre/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este viernes 11 de diciembre de 2026
 [Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pteromus, Keeper of the House of Night - The Duskbloods Series
+[Videojuegos] Nintendo: texto leído 6140 letras -> https://www.nintendo.com/us/whatsnew/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027/
+Fuente oficial encontrada: Nintendo 
+Revisión: corregida (se eliminó "Bloodsworn of Dusk" como nombre y se ajustó "The Game Awards" a fuentes; se corrigió que el estud
 [Videojuegos] Nintendo: texto leído 1549 letras -> https://www.nintendo.com/us/store/products/the-simpsons-hit-and-run-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Simpsons™: Hit & Run
@@ -123,22 +123,26 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Every Pokémon
 [Videojuegos] Pokemon.com: texto leído 1310 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
+No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-co/store/products/attack-on-titan-3-digital-deluxe-edition-upgrade-pack-70070000040974-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Attack on Titan 3 Digital Deluxe Edition Upgrade Pack para Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 1552 letras -> https://www.nintendo.com/es-mx/store/products/shard-squad-ice-character-pack-70050000081743-switch/
 [Videojuegos] XBOX: texto leído 940 letras -> https://www.xbox.com/ar-AE/games/store/shard-squad-ice-character-pack/9n3kx6c4nzrl
 Fuente oficial encontrada: Nintendo, XBOX 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Shard Squad - Ice Character Pack
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es una ficha de producto de una tienda de videojuegos, no una noticia concreta. Contiene descripción de contenido descargable y datos de compra, sin hechos de actualidad que')
+No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 860 letras -> https://www.nintendo.com/es-cl/store/products/damage-x2-alphadia-f-70050000084243-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Damage x2 - Alphadia F
+No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 3006 letras -> https://www.nintendo.com/es-co/store/products/soulburst-survivors-slayer-of-the-demons-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Soulburst Survivors: Slayer of the Demons
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
+Instagram: 28 usadas en 24 horas, quedan 14; esta corrida sube hasta 2.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-8 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 91 · ya cubiertas: 26 · no confiables: 22 · opinión: 1 · con texto leído: 42 · sin texto: 4 · medios juntados: 3 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 2 · error IA: 0 · descartadas por la IA: 25 · cambiadas de sección: 4 · largas: 6 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Aplazan hasta febrero de 2027 el juicio por la tragedia del Jet Set
+18 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 5 · ya vistas: 55 · ya cubiertas: 22 · no confiables: 16 · opinión: 1 · con texto leído: 42 · sin texto: 8 · medios juntados: 4 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 3 · error IA: 2 · descartadas por la IA: 17 · cambiadas de sección: 5 · largas: 11 · ocultas (cortas): 7
+Para Instagram (tendencia 3): Tres meses de prisión preventiva para Eliezer Salvador por la muerte de Melissa Medina
+Para Instagram (tendencia 3): Condenan a dominicano a 35 meses de prisión por regresar ilegalmente a EE. UU.
