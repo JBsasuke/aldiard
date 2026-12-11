@@ -1,92 +1,89 @@
-Corrida: 2026-12-11 09:48 AM (hora RD)
+Corrida: 2026-12-11 10:48 AM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (ajusté "Asociación Peravia" a "Asociación Peravia de Ahorros y Préstamos" y el pro
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2921 letras -> https://www.presidencia.gob.do/noticias/gobierno-inicia-construccion-del-techado-multiuso-en-tamboril
-[República Dominicana] Listín Diario: texto leído 2956 letras -> https://listindiario.com/el-deporte/olimpismo/20261210/miderec-inicia-trabajos-construccion-techado-multiuso-tamboril_933374.html
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Listín Diario
-Revisión: corregida (corregí "dos años y tres meses de gestión" para atribuirlo a Cruz como afirmación suya, quité "según el funci
+[República Dominicana] Presidencia de la República Dominicana: texto leído 2610 letras -> https://presidencia.gob.do/noticias/edeeste-anuncia-trabajos-programados-en-subestacion-de-higuey-138kv
+[República Dominicana] El Nuevo Diario: texto leído 1872 letras -> https://elnuevodiario.com.do/edeeste-realizara-trabajos-en-subestacion-de-higuey-que-afectaran-varios-sectores-este-viernes/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+Revisión: corregida (quité "apagón" y "cortada" por lenguaje alarmista no sustentado y ajusté "cortará la luz" a "saldrán de servi
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4886 letras -> https://presidencia.gob.do/noticias/cnss-destaca-avances-en-salud-pensiones-y-riesgos-laborales-en-2026
 [República Dominicana] AlMomento.net: texto leído 2697 letras -> https://almomento.net/cnss-destaca-avances-en-salud-pensiones-y-riesgos-laborales/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: AlMomento.net
-Rechazada por la revisión: CNSS destaca avances en salud, pensiones y riesgos laborales en 2026 -> cifras que no aparecen en las fuentes: 0
-[República Dominicana] Presidencia de la República Dominicana: texto leído 1294 letras -> https://presidencia.gob.do/noticias/con-instalacion-de-nuevo-transformador-de-potencia-edesur-amplia-capacidad-de-subestacion
+Revisión: corregida (corregí el nombre del fondo a "FOMAC" según la fuente oficial, aclaré que las cifras de Inabima y capitalizac
+[República Dominicana] Presidencia de la República Dominicana: texto leído 1184 letras -> https://presidencia.gob.do/noticias/map-dispone-jornada-hasta-las-200-p-m-por-la-celebracion-del-festival-presidente-2026
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (eliminé "entre otros"→ mantenido pero corregido el listado para incluir Los Pinos de los Ríos, Paseo del Arro
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3637 letras -> https://presidencia.gob.do/noticias/informe-de-la-sb-destaca-sistema-financiero-dominicano-mantiene-condicion-de-estabilidad-y
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (corregí "crecieron 10.7 %" en el gancho para mantener la cifra de activos sin error de redacción; eliminé "La
-[Dominicanos en EE.UU.] DGCINE: texto leído 41 letras -> https://dgcine.gob.do/cipac-concluye-su-agenda-ordinaria-de-2026-con-resultados-que-reflejan-el-impacto-economico-de-la-industria-cinematografica/
-No se pudo leer el artículo; no se publica para no salir corta: CIPAC concluye su agenda ordinaria de 2026 con resultados que reflejan el impacto económico de la industria cinematográfica.
+Revisión: aprobada
+[Dominicanos en EE.UU.] Ministerio de Turismo de la República Dominicana: texto leído 0 letras -> https://www.mitur.gob.do/noticias/david-collado-lleva-la-promocion-turistica-dominicana-a-los-trenes-de-ny
+[Dominicanos en EE.UU.] Diario Libre: texto leído 1850 letras -> https://www.diariolibre.com/economia/turismo/2026/12/10/collado-al-promover-rd-en-ny-ningun-pais-habia-hecho-esto/3745739
+[Dominicanos en EE.UU.] Noticias SIN: texto leído 2333 letras -> https://noticiassin.com/pais/nacional/2026/12/10/david-collado-destaca-promocion-turistica-dominicana-en-nueva-york-2186888/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no puede convertirse en una noticia de Al Día RD. La versión oficial del Ministerio de Turismo es solo un titular y una descripción de portada, sin hechos verificables. Lo')
+[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 1849 letras -> https://centralnoticias.gob.do/uasd-recibe-mas-de-15-mil-ciudadanos-en-centro-de-cedulacion-de-la-jce/
+[Dominicanos en EE.UU.] N Digital: texto leído 1833 letras -> https://n.com.do/2026/12/10/uasd-recibe-mas-de-15-mil-ciudadanos-en-centro-de-cedulacion-jce/
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: N Digital
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: UASD recibe más de 15 mil ciudadanos en Centro de Cedulación de la JCE
+Rechazada por la revisión: UASD recibe más de 15 mil ciudadanos en Centro de Cedulación de la JCE -> cifras que no aparecen en las fuentes: 15234, 15740
 [Dominicanos en EE.UU.] U.S. Embassy in Ukraine (.gov): texto leído 1158 letras -> https://ua.usembassy.gov/security-alert-maximum-telework-at-u-s-embassy-kyiv-ukraine-11-december-2026/
 Fuente oficial encontrada: U.S. Embassy in Ukraine (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026]
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 572 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es una nota muy breve del Departamento de Estado de EE.UU. sobre una llamada entre Marco Rubio y el presidente colombiano Abelardo De La Espriella. No detalla temas tratados ni')
-Fuente no confiable, se salta: impactomedia.com
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: teleonce.com
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 1614 letras -> https://almomento.net/toronto-vicecondsul-rd-recibe-galardon-honor-y-causa/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): TORONTO: Vicecóndsul RD recibe Galardón Honor y Causa
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Colombian President De La Espriella
+Fuente no confiable, se salta: eljaya.com
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 1179 letras -> https://eldia.com.do/record-en-nyc-crece-el-miedo-en-el-metro-por-repunte-de-delitos-graves/
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1204 letras -> https://elnuevodiario.com.do/record-en-nyc-crece-el-miedo-en-el-metro-por-repunte-de-delitos-graves/
+Revisión: corregida (quité "Como señala el propio texto" y "As the original reporting notes", que atribuían al texto una frase que
+Fuente no confiable, se salta: arecoa.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: cachicha.com
 Fuente no confiable, se salta: labazuca.com
-Fuente no confiable, se salta: diariodigitalrd.com
+Fuente no confiable, se salta: noticia.do
 Fuente no confiable, se salta: robertocavada.com
 [Dominicanos en EE.UU.] Revista Semana: texto leído 2167 letras -> https://www.semana.com/economia/capsulas/articulo/action-black-anuncia-su-expansion-a-ecuador-dominicana-y-londres-asi-avanza-el-plan-internacional-de-la-cadena-colombiana/202616/
 No encaja en ninguna sección, se salta: Action Black anuncia su expansión a Ecuador, Dominicana y Londres: así avanza el plan internacional de la cadena colombiana
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3037 letras -> https://www.diariolibre.com/mundo/general/2026/12/10/vietnam-en-la-cumbre-g20-miami-con-to-lam/3745603
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump
-Rechazada por la revisión: Presidente de Vietnam asistirá a la cumbre del G20 por invitación de Trump -> cifras que no aparecen en las fuentes: 2255
 [Internacionales] US Embassy Online Auction (.gov): texto leído 3438 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: US Embassy Online Auction (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia. Es la página de inicio de un sistema de subastas en línea de la Embajada de EE.UU., que muestra una lista de subastas activas y programadas con fechas d')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia. Es la página de inicio de un sistema de subastas en línea de la Embajada de EE.UU., con listados de subastas activas y programadas en distintas ciudades d')
 [Internacionales] U.S. Department of State (.gov): texto leído 974 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/burkina-faso-national-day-2/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Burkina Faso National Day
 [Internacionales] USCIS (.gov): texto leído 6623 letras -> https://www.uscis.gov/es/noticias/comunicados-de-prensa/dhs-elimina-vacios-legales-en-la-migracion-en-cadena-que-facilitan-el-fraude-y-abuso-asi-como
 Fuente oficial encontrada: USCIS (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Hay un problema con la solicitud: la única versión que me pasaste es un comunicado oficial del USCIS (FUENTE OFICIAL) que se corta a mitad de la frase final, y no hay ninguna versión de periódico ni d')
-Es opinión o editorial, se salta: ¿Quién es Encarnación Mendoza?
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: instagram.com
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste está incompleto: termina en medio de una oración ("bajo esto") y solo incluye una versión, de USCIS (.gov), sin otros medios que la complementen. Además, la parte ')
+Fuente no confiable, se salta: remolacha.net
+[Famosos] CDN: texto leído 1678 letras -> https://cdn.com.do/internacionales/leon-xiv-saluda-a-george-clooney-antes-de-un-concierto-solidario-en-el-vaticano/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] EL PAÍS: texto leído 0 letras -> https://elpais.com/gente/2026-12-11/el-papa-recibe-a-los-clooney-y-susan-sarandon-invitados-a-un-concierto-solidario-en-el-vaticano.html
+Revisión: corregida (se quitó "Entre ellos" repetido y se ajustó el gancho a la cifra y fechas de las fuentes; se corrigió "Cloone
+[Famosos] CDN: texto leído 3413 letras -> https://cdn.com.do/internacionales/eurocamara-cuestiona-medidas-de-tiktok-para-proteger-a-menores/
+Cambiada de sección: Famosos -> Internacionales: Eurocámara advierte a TikTok que no hace lo suficiente para proteger a los menores
+Rechazada por la revisión: Eurocámara advierte a TikTok que no hace lo suficiente para proteger a los menores -> cifras que no aparecen en las fuentes: 1000
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: elperiodico.com.do
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: colimdo.org
-Fuente no confiable, se salta: superregional.com
 [Famosos] Acento: texto leído 4981 letras -> https://acento.com.do/cultura/el-milagro-de-la-navidad-la-campana-del-banco-popular-que-marco-generaciones-9805835.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 'El Milagro de la Navidad', la tradición del Banco Popular que marcó generaciones
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: rccnoticias.com.do
-[Famosos] Telemundo: texto leído 3879 letras -> https://www.telemundo.com/deportes/puesta-a-punto/video/diego-balado-el-mercado-en-inglaterra-esta-totalmente-inflado-puesta-a-punto-tmvo13253449
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia concreta: es una página de video de Telemundo con una lista de programas y un resumen de una sola línea sobre un comentario de Diego Balado. No hay hechos ')
-[Famosos] Telemundo: texto leído 3906 letras -> https://www.telemundo.com/deportes/puesta-a-punto/video/luis-romo-vamos-a-ser-campeones-y-pelearemos-hasta-el-final-puesta-a-punto-tmvo13253437
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia concreta. Es la página de un programa de televisión (Puesta a Punto, de Telemundo) con una lista de videos y títulos de otros programas, sin hechos verif')
-[Famosos] Telemundo: texto leído 2733 letras -> https://www.telemundo.com/deportes/us-soccer/la-uswnt-anuncia-su-proxima-gira-donde-jugara-contra-nigeria-y-uruguay-rcna613285
-Cambiada de sección: Famosos -> Deportes: La USWNT anuncia su próxima gira donde jugará contra Nigeria y Uruguay
-Revisión: corregida (eliminé "Son tres de cinco encuentros..." no, en realidad: corregí "Tampoco se ha dado la lista de jugadoras 
-[Famosos] Telemundo: texto leído 4333 letras -> https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/temporada-2026/capitulo-344/tve/noticias-telemundo-en-la-noche-12-10-tmvo13253511
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Noticias Telemundo en la Noche 12/10
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851443?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Toros del Este vs Tigres del Licey
+[Famosos] El Nuevo Diario: texto leído 5706 letras -> https://elnuevodiario.com.do/nathalie-pena-comas-cierra-2026-con-un-balance-artistico-positivo/
+Revisión: corregida (quité "Según El Nuevo Diario" y su equivalente, que atribuían a la fuente lo que es del periodista; ajusté la
+[Deportes] Lidom: texto leído 1554 letras -> https://lidom.com/tigres-del-licey/juan-soto-y-under-armour-reunen-a-270-jovenes-en-campamento-103158.html
+Revisión: corregida (se corrigió "jóvenes participaron en total" a "270 jóvenes participaron en total" en CLAVES; se quitó la fras
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851427?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Leones del Escogido vs Toros del Este
+[Deportes] MLB.com: texto leído 1613 letras -> https://www.mlb.com/es/video/jaylin-rae-s-solo-home-run
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Jaylin Rae's solo home run
 [Deportes] MLB.com: texto leído 3830 letras -> https://www.mlb.com/news/mark-whiten-four-homer-game
-La IA la descartó (no es noticia, rumor, opinión o publicidad): To make up for a mistake earlier that day, he hit 4 homers
-[Deportes] Official NBA: texto leído 475 letras -> https://official.nba.com/pool-report-from-tonights-utah-at-los-angeles-lakers-game-2/
-No se pudo leer el artículo; no se publica para no salir corta: Pool Report from Tonight’s Utah at Los Angeles Lakers Game
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: Solo hay una versión, de MLB.com, sobre un partido de béisbol de 1993 (Mark Whiten y los Cardinals). Es una pieza de historia deportiva, no una noticia de actualidad, y el texto')
 [Deportes] Official NBA: texto leído 838 letras -> https://official.nba.com/pool-report-from-tonights-new-york-at-charlotte-game/
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia. El único texto que me pasaste es una transcripción de una entrevista de prensa de la NBA con un árbitro sobre un partido entre los Knicks y los Hornets, y no hay ningún')
-[Deportes] NBA.com: texto leído 5217 letras -> https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-10-2026
-Revisión: corregida (ajusté "pívot"/"base" sin cambios de fondo; quité "Wembanyama y Tatum, favoritos" por tono más neutro en el t
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/gordon-hayward-participates-in-reddit-ama
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Gordon Hayward participates in Reddit AMA
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pool Report from Tonight’s New York at Charlotte Game
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/emirates-nba-cup-finalists-celtics-spurs-eye-another-trophy
+Revisión: corregida (Stevens: "presidente de operaciones de baloncesto" → "presidente de la franquicia" no aparece en fuentes; la 
+[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 1688 letras -> https://micm.gob.do/
+Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión corresponde a la portada de la Sala de Prensa del Ministerio de Industria, Comercio y Mipymes (MICM), que no reporta un hecho noticioso concreto. Solo contiene un anuncio del nuevo portal')
 [Precios y combustibles] Hoy Digital: texto leído 922 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-11-diciembre_1111579.html
-[Precios y combustibles] Infobae: texto leído 5211 letras -> https://www.infobae.com/colombia/2026/12/10/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-10-de-diciembre/
-[Precios y combustibles] Acento: texto leído 1493 letras -> https://acento.com.do/economia/a-como-esta-el-dolar-hoy-viernes-11-de-diciembre-de-2026-precio-de-compra-y-venta-9806019.html
+[Precios y combustibles] Clarin.com: texto leído 2061 letras -> https://www.clarin.com/economia/dolar-ccl-hoy-cotiza-viernes-11-diciembre_0_NtfHRLcBaI.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿A cuánto se compra y se vende el dólar en República Dominicana este 11 de diciembre?
-[Precios y combustibles] CDN: texto leído 2930 letras -> https://cdn.com.do/internacionales/dominicano-condenado-a-35-meses-por-reingreso-ilegal-a-ee-uu/
-Cambiada de sección: Precios y combustibles -> Dominicanos en EE.UU.: Condenan a dominicano a 35 meses de prisión por regresar ilegalmente a EE. UU.
-Revisión: corregida (quité frases de relleno en ambos idiomas, precisé que "Chief Judge" equivale a "jueza principal" según fuente
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: tradersunion.com
@@ -96,6 +93,7 @@ Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: forbescentroamerica.com
 Fuente no confiable, se salta: bloomberglinea.com
 [Precios y combustibles] Periódico elDinero: texto leído 4145 letras -> https://eldinero.com.do/391564/alza-del-petroleo-presiona-las-finanzas-publicas-y-aumenta-el-gasto-en-subsidios/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios
 Rechazada por la revisión: Alza del petróleo presiona las finanzas públicas y aumenta el gasto en subsidios -> cifras que no aparecen en las fuentes: 35, 47
 [Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
 Fuente oficial encontrada: Nintendo 
@@ -121,17 +119,19 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Attack on Tita
 [Videojuegos] Nintendo: texto leído 1552 letras -> https://www.nintendo.com/es-mx/store/products/shard-squad-ice-character-pack-70050000081743-switch/
 [Videojuegos] XBOX: texto leído 940 letras -> https://www.xbox.com/ar-AE/games/store/shard-squad-ice-character-pack/9n3kx6c4nzrl
 Fuente oficial encontrada: Nintendo, XBOX 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido es la ficha de producto de un DLC de videojuego (Shard Squad - Ice Character Pack) publicada en las tiendas de Nintendo y Xbox. Se trata de publicidad de un product')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia concreta: son fichas de producto de tienda digital (descripción de un contenido descargable de un videojuego), con lenguaje promocional y sin hechos noti')
 [Videojuegos] Nintendo: texto leído 860 letras -> https://www.nintendo.com/es-cl/store/products/damage-x2-alphadia-f-70050000084243-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Damage x2 - Alphadia F
 [Videojuegos] Nintendo: texto leído 3006 letras -> https://www.nintendo.com/es-co/store/products/soulburst-survivors-slayer-of-the-demons-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Soulburst Survivors: Slayer of the Demons
-Instagram: 28 usadas en 24 horas, quedan 14; esta corrida sube hasta 1.
-Consejo del día (kiloclaro): Ahorra luz sin sacrificar comodidad
+[Videojuegos] Nintendo: texto leído 4048 letras -> https://www.nintendo.com/es-mx/store/products/terranigma-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Terranigma para Nintendo Switch - Sitio Oficial de Nintendo para Mexico
+Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 1.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 5 · ya vistas: 116 · ya cubiertas: 25 · no confiables: 26 · opinión: 1 · con texto leído: 39 · sin texto: 3 · medios juntados: 1 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 3 · error IA: 7 · descartadas por la IA: 18 · cambiadas de sección: 3 · largas: 6 · ocultas (cortas): 3
-Para Instagram (tendencia 4): Ministro Collado recibe muestras de afecto de dominicanos en Nueva York
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 4 · ya vistas: 104 · ya cubiertas: 19 · no confiables: 22 · opinión: 0 · con texto leído: 42 · sin texto: 3 · medios juntados: 4 · con fuente oficial: 21 · aprobadas por la revisión: 1 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 3 · error IA: 6 · descartadas por la IA: 18 · cambiadas de sección: 3 · largas: 8 · ocultas (cortas): 1
+Para Instagram (tendencia 7): Instituciones públicas cierran a las 2:00 p. m. el viernes por el Festival Presidente 2026
