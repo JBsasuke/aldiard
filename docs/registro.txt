@@ -1,19 +1,126 @@
-Corrida: 2026-12-11 05:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100')
-[República Dominicana] De Último Minuto: texto leído 1839 letras -> https://deultimominuto.com/nacionales/adulto-mayor-abandonado/
-Revisión: corregida (quité "en La Vega" de la primera frase para evitar repetición con el título y ajusté "el hombre señalado de d
-[República Dominicana] De Último Minuto: texto leído 1212 letras -> https://deultimominuto.com/internacionales/canada-ruta-santo-domingo/
-Revisión: corregida (quité la frase "Según la información publicada" del texto en español y su equivalente en inglés, y quité "Est
-[República Dominicana] De Último Minuto: texto leído 2380 letras -> https://deultimominuto.com/tecnologia/shakira-en-fortnite-desbloquear-personaje/
-Cambiada de sección: República Dominicana -> Videojuegos: Shakira en Fortnite: cómo desbloquear su personaje
-Revisión: corregida (se añadió "Según Epic Games" en el dato de los ocho trajes y se atribuyó el precio de 800 paVos y el acceso p
-[República Dominicana] De Último Minuto: texto leído 4545 letras -> https://deultimominuto.com/economia/crecimiento-economico-de-rd-2027/
-Revisión: corregida (ajusté "sesión" a "sesión" sin cambio; corregí "ambos movimientos suman" a precisión de "dos movimientos" y c
-Instagram: 29 usadas en 24 horas, quedan 13; esta corrida sube hasta 3.
+Corrida: 2026-12-11 06:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
+Noticia con datos propios: Combustibles se mantienen sin cambios en RD para la semana del 12 al 18 de diciembre
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4104 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-agradece-la-confianza-de-inversionistas-extranjeros
+[República Dominicana] AlMomento.net: texto leído 3766 letras -> https://almomento.net/abinader-agradece-confianza-inversionistas-extranjeros/
+[República Dominicana] El Nuevo Diario: texto leído 3556 letras -> https://elnuevodiario.com.do/abinader-agradece-confianza-de-inversionistas-extranjeros-y-proyecta-mas-de-us5300-millones-en-2026/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: AlMomento.net
+Rechazada por la revisión: Presidente Luis Abinader agradece la confianza de inversionistas extranjeros -> cifras que no aparecen en las fuentes: 53
+[República Dominicana] DGCINE: texto leído 1873 letras -> https://dgcine.gob.do/cinco-proyectos-con-participacion-dominicana-formaron-parte-del-festival-internacional-del-nuevo-cine-latinoamericano-de-la-habana/
+Fuente oficial encontrada: DGCINE 
+Revisión: corregida (quité "Cinco proyectos dominicanos brillan" por tono promocional y reemplacé "Según la DGCINE" por atribución
+[República Dominicana] Tesorería Nacional: texto leído 809 letras -> https://www.tesoreria.gob.do/transparencia/index.php/beneficiarios/category/2289-octubre
+Fuente oficial encontrada: Tesorería Nacional 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Beneficiarios de Asistencia Social
+[República Dominicana] DGII: texto leído 767 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/es-posible-emitir-comprobantes-tipo-b01-vigentes-hasta-2027-mientras-se-completa-la-firma-digital-del-facturador-gratuito/6b1bf227d891510221b416e5
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Es posible emitir comprobantes tipo B01 vigentes hasta 2027 mientras se completa la firma digital del facturador gratuito?
+[República Dominicana] Banco Central de la República Dominicana: texto leído 1589 letras -> https://www.bancentral.gov.do/a/encuestadores-engih
+Fuente oficial encontrada: Banco Central de la República Dominicana 
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí no es una noticia: es la página de un organismo oficial (el Banco Central) que describe la Encuesta Nacional de Gastos e Ingresos de los Hogares (ENGIH), incluye menús de navegación y ti')
+[República Dominicana] DGII: texto leído 1288 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/certificado-digital-cargado-por-el-propio-contribuyente-en-un-software-en-la-nube-modelo-desarrollo-o-software-como-servicio-ca5198/6b1c26e1ada86fffac836b9d
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Certificado digital cargado por el propio contribuyente en un software en la nube: ¿modelo desarrollo o software como servicio? (CA5198)
+[República Dominicana] DGII: texto leído 1193 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/compra-de-local-en-plaza-comercial/6b1c47d036ab6e0dc2bcddff
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): COMPRA DE LOCAL EN PLAZA COMERCIAL
+[República Dominicana] DGII: texto leído 1214 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/software-en-la-nube-con-firma-en-el-equipo-del-contribuyente-modelo-desarrollo-ca5198/6b1c3f7fa5b676dcfc9f61ea
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Software en la nube con firma en el equipo del contribuyente: ¿modelo desarrollo? (CA5198)
+[República Dominicana] DGII: texto leído 988 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-la-vigencia-de-la-notificacin-y-los-plazos-para-la-fiscalizacin-del-itbis-perodo-2025/6b1bf8e172f6cacbc59addf5
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre la vigencia de la notificación y los plazos para la fiscalización del ITBIS (período 2025).
+[Dominicanos en EE.UU.] U.S. Embassy in Ukraine (.gov): texto leído 1160 letras -> https://ua.usembassy.gov/security-alert-maximum-telework-at-u-s-embassy-kyiv-ukraine-11-december-2026/
+Fuente oficial encontrada: U.S. Embassy in Ukraine (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026]
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): NATIONAL SECURITY PRESIDENTIAL MEMORANDUM/NSPM-19
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 2010 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/
+Fuente oficial encontrada: The White House (.gov) 
+Revisión: corregida (Ajusté la frase "Si usted trabaja... probablemente no tendrá que presentarse" para atribuirla a la orden en v
+[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the
+Fuente oficial encontrada: Federal Register (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: Según el texto, el Departamento de Trabajo de EE.UU. aprobó una regla final que permite aumentar temporalmente el límite numérico del programa H-2B para el año fiscal 2027, el programa de visas tempor')
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 686 letras -> https://eldia.com.do/resultados-de-la-loteria-viernes-11-de-diciembre-2026/
+[Dominicanos en EE.UU.] Infobae: texto leído 4066 letras -> https://www.infobae.com/colombia/2026/12/11/sinuano-dia-resultados-de-hoy-viernes-11-de-diciembre-ganadores-del-ultimo-sorteo/
+[Dominicanos en EE.UU.] El Mundo: texto leído 2304 letras -> https://www.elmundo.es/loterias/2026/12/11/6b1c61fe21efa01b248b45a3.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Resultados de la lotería, viernes 11 de diciembre 2026
+Fuente no confiable, se salta: labazuca.com
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: noticia.do
+Fuente no confiable, se salta: elsoldelaflorida.com
+[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 4036 letras -> https://elnacional.com.do/economia/68-expertos-recomienda-invertir-republica-dominicana_588573.html
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: El 68 % de los expertos recomienda invertir en República Dominicana
+Revisión: corregida (se verificó todo contra El Nacional; el borrador coincide en cifras, fechas, posiciones y atribución; se elim
+[Internacionales] The White House (.gov): texto leído 1433 letras -> https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others
+[Internacionales] The White House (.gov): texto leído 2652 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Scores Major Wins for the American People in a Week of Bold Action
+[Internacionales] U.S. Department of State (.gov): texto leído 572 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Secretary Rubio’s Call with Colombian President De La Espriella
+[Famosos] Diario Libre: texto leído 2981 letras -> https://www.diariolibre.com/revista/sociales/2026/12/11/camara-franco-dominicana-reconoce-a-hugo-francisco-rivera/3747053
+Cambiada de sección: Famosos -> República Dominicana: Cámara Franco-Dominicana reconoce a Hugo Francisco Rivera por fortalecer vínculos con Francia
+Revisión: corregida (cambié "lazos" por "vínculos" en el título para ser fiel a la fuente, precisé "el reconocimiento destaca la l
+[Famosos] CDN: texto leído 2509 letras -> https://cdn.com.do/internacionales/alec-baldwin-propone-una-categoria-de-los-oscar-para-la-ia/
+Revisión: corregida (se cambió "Academia de Hollywood" por "Academia de las Artes y las Ciencias Cinematográficas" en el inglés, s
+[Famosos] N Digital: texto leído 924 letras -> https://n.com.do/2026/12/11/zacarias-ferreira-primer-artista-tropical-dominicano-en-alcanzar-doble-diamante-y-diamante/
+[Famosos] Hoy Digital: texto leído 1210 letras -> https://hoy.com.do/vivir/alegria/musica/zacarias-ferreira-historia-primer-artista-tropical-dominicano-certificaciones-doble-diamante-diamante_1111592.html
+Revisión: corregida (eliminé la atribución a Hoy Digital del cierre, porque esa frase no aparece como atribuida en ninguna fuente 
+[Deportes] Lidom: texto leído 1782 letras -> https://lidom.com/leones-del-escogido/leones-realizan-cambios-en-su-coaching-staff-103200.html
+Revisión: corregida (se cambió "Rojas Jr. vuelve a la organización como coach de tercera" sin cambios sustanciales; se corrigió la
+[Deportes] Lidom: texto leído 2196 letras -> https://lidom.com/aguilas-cibaenas/aguilas-contratan-a-cavan-biggio-como-refuerzo-para-la-temporada-103205.html
+Revisión: corregida (Quité "según el comunicado del club" porque las fuentes no lo atribuyen a un comunicado; cambié "la mayor par
+[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 1688 letras -> https://micm.gob.do/
+Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): MICM | Ministerio de Industria, Comercio y Mipymes
+[Precios y combustibles] Hoy Digital: texto leído 922 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-11-diciembre_1111579.html
+Revisión: corregida (se ajustó "Banco Central" a "Banco Central de la República Dominicana" en el título y la frase de inicio no c
+[Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pteromus, Keeper of the House of Night - The Duskbloods Series
+[Videojuegos] Nintendo: texto leído 1549 letras -> https://www.nintendo.com/us/store/products/the-simpsons-hit-and-run-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): The Simpsons™: Hit & Run
+[Videojuegos] Pokemon.com: texto leído 2210 letras -> https://www.pokemon.com/us/news/delibirds-gift-swap-event-delivers-festive-fun-in-pokemon-pokopia
+Fuente oficial encontrada: Pokemon.com 
+Revisión: corregida (se quitó "Pokémon Pokopia recibe un evento navideño" por fórmula genérica y se reformuló el cierre "La tienda
+Video de YouTube agregado: Pokémon Pokopia Two-Part Event: Delibird’s Gift Swap | Trailer
+[Videojuegos] Pokemon.com: texto leído 5219 letras -> https://community.pokemon.com/en-us/discussion/27253/letter-to-the-community-december-10-2026
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Letter to the Community - December 10, 2026
+[Videojuegos] Pokemon.com: texto leído 4105 letras -> https://community.pokemon.com/en-us/discussion/27254/version-1-45-1-patch-notes
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Version 1.45.1 - Patch Notes
+[Videojuegos] Pokemon.com: texto leído 1516 letras -> https://www.pokemon.com/us/news/every-pokemon-now-available-on-pokemon-centers-30th-celebration-character-t-shirts
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Every Pokémon Now Available on Pokémon Center’s 30th Celebration Character T-Shirts
+[Videojuegos] Pokemon.com: texto leído 730 letras -> https://www.pokemon.com/us/news/new-pokemon-crocs-are-available-at-pokemon-center
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): New Pokémon Crocs Are Available at Pokémon Center
+[Videojuegos] Pokemon.com: texto leído 1310 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
+[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-co/store/products/attack-on-titan-3-digital-deluxe-edition-upgrade-pack-70070000040974-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Attack on Titan 3 Digital Deluxe Edition Upgrade Pack para Nintendo Switch 2
+[Videojuegos] Nintendo: texto leído 1552 letras -> https://www.nintendo.com/es-mx/store/products/shard-squad-ice-character-pack-70050000081743-switch/
+[Videojuegos] XBOX: texto leído 940 letras -> https://www.xbox.com/ar-AE/games/store/shard-squad-ice-character-pack/9n3kx6c4nzrl
+Fuente oficial encontrada: Nintendo, XBOX 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEstos textos son la página de producto de un complemento (DLC) de un videojuego publicada por Nintendo y Xbox, es decir, una ficha comercial de venta y no una noticia sobre un hecho. Ad')
+[Videojuegos] Nintendo: texto leído 860 letras -> https://www.nintendo.com/es-cl/store/products/damage-x2-alphadia-f-70050000084243-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Damage x2 - Alphadia F
+[Videojuegos] Nintendo: texto leído 908 letras -> https://www.nintendo.com/es-co/store/products/sp-x3-alphadia-f-70050000084241-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): SP x3 - Alphadia F
+Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-4 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 0 · ya cubiertas: 0 · no confiables: 0 · opinión: 0 · con texto leído: 4 · sin texto: 0 · medios juntados: 0 · con fuente oficial: 0 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 0 · error IA: 0 · descartadas por la IA: 0 · cambiadas de sección: 1 · largas: 4 · ocultas (cortas): 0
-Para Instagram (tendencia 3): Inés Fernández-Ordóñez, primera mujer en dirigir la Real Academia Española
-Para Instagram (tendencia 3): Tales of the Abyss regresa en 2027 con remake para PS5, Xbox, Switch 2 y PC
-Para Instagram (tendencia 2): Air Canada inaugura ruta directa entre Montreal y Santo Domingo
+11 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 5 · ya vistas: 56 · ya cubiertas: 11 · no confiables: 4 · opinión: 0 · con texto leído: 43 · sin texto: 0 · medios juntados: 1 · con fuente oficial: 29 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 1 · con video: 1 · con foto oficial: 3 · error IA: 3 · descartadas por la IA: 23 · cambiadas de sección: 2 · largas: 10 · ocultas (cortas): 0
+Para Instagram (tendencia 3): Delibird llega a Pokémon Pokopia con un evento navideño de intercambio de regalos
+Para Instagram (tendencia 3): Pokémon Pokopia gana dos premios en The Game Awards 2026
