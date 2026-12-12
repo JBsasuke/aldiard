@@ -1,20 +1,10 @@
-Corrida: 2026-12-12 10:48 AM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100, 6200')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 6690 letras -> https://presidencia.gob.do/noticias/la-republica-dominicana-destaca-en-ventana-sur-2026-con-una-agenda-institucional-comercial
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (ajusté "celebrado en Montevideo" y "Dominican Republic held a broad presence", precisé que el Consejo aprobó 
+Corrida: 2026-12-12 11:48 AM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4396 letras -> https://www.presidencia.gob.do/noticias/presidente-luis-abinader-entrego-mas-de-1000-titulos-definitivos-parceleros-de-la-reforma
 [República Dominicana] Listín Diario: texto leído 3732 letras -> https://listindiario.com/la-republica/gobierno/20261211/abinader-entrego-mas-1-000-titulos-definitivos-parceleros-reforma-agraria_933462.html
 [República Dominicana] AlMomento.net: texto leído 2351 letras -> https://almomento.net/abinader-entrega-1080-titulos-a-parceleros-de-reforma-agraria/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Listín Diario
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la cifra ",080" a "1,080" en ambas versiones; quité "según el Gobierno" re
 Rechazada por la revisión: Presidente Luis Abinader entregó más de 1,000 títulos definitivos a parceleros de la reforma agraria -> cifras que no aparecen en las fuentes: 80
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogored.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=16057&shelfbrowse_itemnumber=25154
-No se pudo leer el artículo; no se publica para no salir corta: Detalles de: Sherlock Bones y el espeluznante caso del castillo embrujado
-[República Dominicana] Banco Central de la República Dominicana: texto leído 1589 letras -> https://www.bancentral.gov.do/a/encuestadores-engih
-Fuente oficial encontrada: Banco Central de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión es una página de la sección de Encuesta del Banco Central. El texto contiene únicamente menús de navegación, enlaces y plantillas sin llenar (las variables "{{vm.interviewer...}}"), por l')
 [República Dominicana] DGII: texto leído 1288 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/certificado-digital-cargado-por-el-propio-contribuyente-en-un-software-en-la-nube-modelo-desarrollo-o-software-como-servicio-ca5198/6b1c26e1ada86fffac836b9d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Certificado digital cargado por el propio contribuyente en un software en la nube: ¿modelo desarrollo o software como servicio? (CA5198)
@@ -24,97 +14,106 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): COMPRA DE LOCA
 [República Dominicana] DGII: texto leído 1214 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/software-en-la-nube-con-firma-en-el-equipo-del-contribuyente-modelo-desarrollo-ca5198/6b1c3f7fa5b676dcfc9f61ea
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Software en la nube con firma en el equipo del contribuyente: ¿modelo desarrollo? (CA5198)
-[República Dominicana] De Último Minuto: texto leído 3453 letras -> https://deultimominuto.com/nacionales/dengue-e-influenza-mantienen/
-Revisión: corregida (quité frases de relleno del texto en español e inglés, ajusté "Directores de hospitales" y "Las directoras y 
-[República Dominicana] De Último Minuto: texto leído 1491 letras -> https://deultimominuto.com/entretenimiento/ronny-alca-la-casa-de-alofoke-3/
-Cambiada de sección: República Dominicana -> Famosos: Ronny Alca abandona La Casa de Alofoke 3 tras incidente con Supremo y Davis Flow
-Revisión: corregida (se atribuyó la entrevista y el incidente a De Último Minuto; se quitó la afirmación de que Alca "se acercó" a
+[República Dominicana] De Último Minuto: texto leído 3138 letras -> https://deultimominuto.com/internacionales/paraguay-reporta-4-300-afectados/
+[República Dominicana] ABC: texto leído 657 letras -> https://www.abc.es/espana/4300-familias-afectadas-paraguay-inundaciones-causa-nino-20261212163315-nt.html
+[República Dominicana] ABC Color: texto leído 2363 letras -> https://www.abc.com.py/economia/2026/12/12/temporal-e-inundaciones-en-paraguay-uip-impulsa-colecta-solidaria-para-familias-afectadas/
+Cambiada de sección: República Dominicana -> Internacionales: Paraguay reporta más de 4.300 familias afectadas por inundaciones a causa de El Niño
+Revisión: corregida (corregí "2.000 casos de árboles caídos" a "2.000 reportes de árboles caídos" según la fuente, cambié "Asunció
+[República Dominicana] De Último Minuto: texto leído 1897 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/masha-discute-con-genesis-lcda3/
+Cambiada de sección: República Dominicana -> Famosos: Masha protagoniza acalorada discusión con Génesis Y Ronny Alca en LCDA 3: “A mí no me entraron aquí para ser enemiga de nadie”
+Revisión: corregida (se quitó "Ronny Alca" del título y del gancho, porque las fuentes no lo mencionan como participante en la dis
+[República Dominicana] De Último Minuto: texto leído 2585 letras -> https://deultimominuto.com/estilo/anadive-celebra-sus-40-anos/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ANADIVE celebra sus 40 años por todo lo alto formalizando el mercado automotríz
+[República Dominicana] De Último Minuto: texto leído 2038 letras -> https://deultimominuto.com/deportes/trofeo-formula-uno-2027-concurso/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Buscan artistas para diseñar trofeo del GP de España 2027 de Fórmula 1
+[República Dominicana] De Último Minuto: texto leído 3840 letras -> https://deultimominuto.com/internacionales/g20-de-trump-tregua-con-china/
+Cambiada de sección: República Dominicana -> Internacionales: El G20 de Trump: tregua con China, ausencia de Putin y posible acuerdo con México
+Revisión: corregida (se corrigió "Estados Unidos recibe... Miami" sin cambios de hechos; se ajustó la atribución de "la huida" y s
 [Dominicanos en EE.UU.] U.S. Embassy in Serbia (.gov): texto leído 998 letras -> https://rs.usembassy.gov/security-alert-explosion-in-baric/
 Fuente oficial encontrada: U.S. Embassy in Serbia (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Explosion in Baric
 [Dominicanos en EE.UU.] U.S. Embassy and Consulates in the United Kingdom (.gov): texto leído 1723 letras -> https://uk.usembassy.gov/demonstration-alert-planned-demonstrations-in-london-december-13-2026/
 Fuente oficial encontrada: U.S. Embassy and Consulates in the United Kingdom (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Demonstration Alert: Planned demonstrations in London – December 13, 2026
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 2267 letras -> https://eldia.com.do/nueva-york-supera-al-mercado-europeo-en-aporte-de-turistas-a-rd-con-mas-de-un-millon-de-visitantes-al-ano/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Nueva York supera al mercado europeo en aporte de turistas a RD con más de un millón de visitantes al año
-Revisión: corregida (se quitó "Nueva York es el principal mercado emisor" por "principal" no atribuido; se ajustó el título y ganc
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2059 letras -> https://elnuevodiario.com.do/adriano-espaillat-entrega-reconocimiento-de-los-ee-uu-al-presidente-de-la-sjc-justiniano-montero/
-[Dominicanos en EE.UU.] poderjudicial.gob.do: texto leído 2049 letras -> https://poderjudicial.gob.do/congresista-adriano-espaillat-entrega-reconocimiento-de-los-estados-unidos-al-presidente-de-la-suprema-corte-de-justicia-de-rd-justiniano-montero-en-nueva-york/
-Fuente oficial encontrada: poderjudicial.gob.do | para completar: El Nuevo Diario
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "Justiniano Montero" a "Justiniano Montero Montero" según El Nuevo Diario,
-Revisión: corregida (corregí "Justiniano Montero" a "Justiniano Montero Montero" según El Nuevo Diario, aclaré que el respaldo bip
-Fuente no confiable, se salta: ultimasnoticias.com.do
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 3262 letras -> https://eldia.com.do/arajet-tendra-tres-nuevas-rutas-hacia-estados-unidos-e-integrara-su-aeronave-17/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Arajet tendrá tres nuevas rutas hacia Estados Unidos e integrará su aeronave 17
-Revisión: corregida (fecha del título y la clave 2 corregida: las fuentes dicen "3 millones en 2027" pero el borrador dice "3 mill
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: cachicha.com
+Fuente no confiable, se salta: elviajero.com.do
+[Dominicanos en EE.UU.] Infobae: texto leído 4542 letras -> https://www.infobae.com/estados-unidos/2026/12/12/imputan-a-una-falsa-abogada-de-tampa-por-fraude-migratorio-y-desvio-de-usd-52-millones-de-clientes-cubanos/
+Revisión: corregida (quité "Según la denuncia" duplicada sin cambio de hechos; corregí que el caso fue en Miami y que Infobae cita
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 5468 letras -> https://almomento.net/los-dominicanos-del-exterior-mucho-aportamos-poco-recibimos/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los dominicanos del exterior: mucho aportamos, poco recibimos
 Fuente no confiable, se salta: revistamercado.do
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3181 letras -> https://elnuevodiario.com.do/peledeistas-ny-dedican-encuentro-navideno-a-francisco-javier-garcia/
-[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 3476 letras -> https://elnacional.com.do/politica/peledeistas-ny-dedican-encuentro-navideno-francisco-javier-garcia_588622.html
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Peledeístas NY dedican encuentro navideño a Francisco Javier García
-Revisión: corregida (quité "Dirigentes del PLD... dedicaron" sin cambios de hechos; atribuí las afirmaciones a los participantes e
-Video de YouTube agregado: Peledeístas en NY dedican encuentro navideño a Javier García
+Fuente no confiable, se salta: elsoldelaflorida.com
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 4932 letras -> https://almomento.net/la-riqueza-de-un-pais-no-puede-ser-la-pobreza-de-su-pueblo/
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es una columna de opinión de José Álvarez, no una noticia. No contiene un hecho concreto, una institución que haya declarado algo ni datos verificables que se puedan reportar como noticia')
+Fuente no confiable, se salta: cachicha.com
+Fuente no confiable, se salta: elplaneta.com
+[Dominicanos en EE.UU.] Acento: texto leído 1754 letras -> https://acento.com.do/cultura/cesar-sanchez-beras-presentara-tres-libros-en-lawrence-ee-uu-9806307.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): César Sánchez Beras presentará tres libros en Lawrence (EE.UU.)
 [Internacionales] The White House (.gov): texto leído 3488 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-host-the-congressional-ball/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump and the First Lady Host the Congressional Ball
 [Internacionales] The White House (.gov): texto leído 2689 letras -> https://www.whitehouse.gov/releases/2026/12/white-house-ceq-releases-permitting-technology-solutions-catalog-featuring-60-private-sector-technologies/
 Fuente oficial encontrada: The White House (.gov) 
-No encaja en ninguna sección, se salta: White House CEQ Releases Permitting Technology Solutions Catalog, Featuring 60+ Private-Sector Technologies
-[Internacionales] The White House (.gov): texto leído 1433 letras -> https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others
-Fuente no confiable, se salta: cronicadexalapa.com.mx
-[Famosos] CDN: texto leído 4049 letras -> https://cdn.com.do/internacionales/el-senado-de-ee-uu-evita-el-cierre-y-aplaza-el-debate-a-marzo/
-[Famosos] El Mundo: texto leído 4572 letras -> https://www.elmundo.es/internacional/2026/12/12/6b1ce9dfe9cf4a90118b4597.html
-Cambiada de sección: Famosos -> Internacionales: El Senado de EE. UU. evita el cierre y deja para marzo las grandes negociaciones
-Revisión: corregida (se quitó la atribución "Antes, la Cámara..." sin cambios de cifras; se corrigió "Senate narrowly passed" por 
+Revisión: corregida (eliminé la frase "cabe destacar" del gancho y otras muletillas; precisé que el catálogo es publicado según el
+Fuente no confiable, se salta: t.co
 [Famosos] CDN: texto leído 3708 letras -> https://cdn.com.do/internacionales/virgen-de-guadalupe-495-anos-de-fe-y-unidad-en-mexico/
 No encaja en ninguna sección, se salta: Virgen de Guadalupe cumple 495 años como símbolo de fe y unidad para los mexicanos
-[Famosos] Diario Libre: texto leído 2762 letras -> https://www.diariolibre.com/revista/cultura/2026/12/11/agn-pone-en-circulacion-manuscrito-inedito-de-pedro-mir/3747183
-Cambiada de sección: Famosos -> República Dominicana: AGN pone en circulación manuscrito inédito de Pedro Mir sobre su viaje por Europa
-Revisión: corregida (quité "Dominican" repetido y "The National General Archive... of the Dominican Republic" ajustado; corregí "Á
-Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: prensa-latina.cu
-[Famosos] Acento: texto leído 3788 letras -> https://acento.com.do/entretenimientos/un-colosal-juan-luis-guerra-conquista-nuevamente-a-su-publico-en-el-festival-presidente-9807022.html
-[Famosos] Noticias SIN: texto leído 4353 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/12/juan-luis-guerra-deslumbra-en-festival-presidente-con-sus-exitos-2187711/
-Revisión: corregida (se atribuyó a Acento y Noticias SIN el dato de la FAO y se ajustó la frase al sentido de la fuente: el recono
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: telemedellin.tv
 Fuente no confiable, se salta: semanarioargentino.miami
 Fuente no confiable, se salta: oncenoticias.hn
-[Famosos] Infobae: texto leído 2438 letras -> https://www.infobae.com/america/agencias/2026/12/12/maluma-farruko-wisin-yuridia-y-chiquis-encabezan-los-estrenos-latinos-de-la-semana/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Maluma, Farruko, Wisin, Yuridia y Chiquis encabezan los estrenos latinos de la semana
-Fuente no confiable, se salta: prensa-latina.cu
+Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: los40.com
+Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: masvip.com.do
 [Famosos] CDN: texto leído 3604 letras -> https://cdn.com.do/estilos-de-vida/aqua-splash-el-color-pantone-que-marcara-las-tendencias-de-2027/?amp=1
 No encaja en ninguna sección, se salta: ¡Dile adiós al blanco! Este es el color que marcará el 2027
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851547?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Gigantes del Cibao vs Aguilas Cibaenas
-[Deportes] MLB.com: texto leído 5720 letras -> https://www.mlb.com/es/amp/news/los-mejores-momentos-de-jose-abreu-con-los-medias-blancas.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Del Novato del Año al JMV: Los mejores momentos de José Abreu con los Medias Blancas
-[Deportes] MLB.com: texto leído 4117 letras -> https://www.mlb.com/es/news/los-mejores-antesalistas-en-la-historia-de-los-rockies
-Rechazada por la revisión: Vinny Castilla, entre los mejores antesalistas de la historia de los Rockies -> cifras que no aparecen en las fuentes: 2009, 2020
-[Deportes] MLB.com: texto leído 2752 letras -> https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies
-Rechazada por la revisión: Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87 -> cifras que no aparecen en las fuentes: 1971, 1975
-[Deportes] MLB.com: texto leído 4599 letras -> https://www.mlb.com/news/mickey-mantle-announces-retirement-1969
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió la afirmación sobre la rodilla: la fuente dice que la lesión fue en la
-Revisión: corregida (Se corrigió la afirmación sobre la rodilla: la fuente dice que la lesión fue en la Serie Mundial de 1951 y se
-[Deportes] NBA.com: texto leído 1905 letras -> https://www.nba.com/watch/video/game-recap-celtics-94-spurs-84-dec-11
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Game Recap: Celtics 94, Spurs 84 (Dec. 11)
-[Precios y combustibles] Infobae: texto leído 3448 letras -> https://www.infobae.com/noticias/2026/12/11/euro-hoy-en-republica-dominicana-cotizacion-de-cierre-del-11-de-diciembre/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: cotización de cierre del 11 de diciembre
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
+[Famosos] La Opinión: texto leído 1902 letras -> https://laopinion.com/2026/12/11/flor-vigna-es-la-primera-sentenciada-en-exatlon-estados-unidos/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Flor Vigna es la primera sentenciada en "Exatlón Estados Unidos"
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] MILENIO: texto leído 0 letras -> https://www.milenio.com/estilo/portal-12-12-significado-rituales-hora-energia-cosmica
+No se pudo leer el artículo; no se publica para no salir corta: PORTAL 12/12: rituales, significado y HORA para activar la energía HOY 12 de diciembre
+Fuente no confiable, se salta: rpp.pe
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: bajanews.mx
+Fuente no confiable, se salta: proceso.hn
+Fuente no confiable, se salta: laprensadecoahuila.com.mx
+[Famosos] El Nacional — La voz de todos: texto leído 1715 letras -> https://elnacional.com.do/fama-y-vida/farandula/mami-kim-anuncia-matrimonio-comparte-romanticas-fotografias-esposo_588581.html
+Revisión: corregida (se quitó "en 2026", que no aparece en las fuentes; se cambió "se presentó como su esposo" por la cita literal
+Fuente no confiable, se salta: crhoy.com
+[Famosos] Univision: texto leído 3949 letras -> https://www.univision.com/noticias/edicion-digital/cuando-y-donde-ver-en-vivo-las-mananitas-a-la-virgen-de-guadalupe-horarios-y-artistas-invitados-video
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] MILENIO: texto leído 0 letras -> https://www.milenio.com/espectaculos/television/televisa-las-mananitas-virgen-guadalupe-2026-horario-artistas
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el material que pegaste está incompleto: la Versión 1 (Univision) se corta a mitad de la transcripción y la Versión 2 (MILENIO) solo trae el titular y la descripción, sin texto del art')
+[Deportes] Lidom: texto leído 3815 letras -> https://lidom.com/leones-del-escogido/cordero-dispara-jonron-con-bases-llenas-y-leones-vuelven-al-segundo-al-vencer-a-toros-103253.html
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la fecha implícita de Cordero "en el noveno" ya estaba bien; cambié "de lo
+Revisión: corregida (corregí la fecha implícita de Cordero "en el noveno" ya estaba bien; cambié "de los Toros" error de Hernández
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/851494/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones vs. Gigantes, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872009/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Mayaguez vs. Carolina, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/851511/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Estrellas, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/san-juan-vs-caguas/2026/12/15/872008/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: San Juan vs. Caguas, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 252 letras -> https://www.mlb.com/es/video/brent-iredale-s-two-run-home-run-x9564
+No se pudo leer el artículo; no se publica para no salir corta: Brent Iredale's two-run home run
 Es opinión o editorial, se salta: La inflación cede, la canasta cuesta más
 Fuente no confiable, se salta: elheraldoslp.com.mx
 [Precios y combustibles] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/y-si-el-proximo-presidente-viene-del-barrio/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Y si el próximo presidente viene del barrio?
+Es opinión o editorial, se salta: …Y quién le gana fanáticos!!!!
 [Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pteromus, Keeper of the House of Night - The Duskbloods Series
 [Videojuegos] Nintendo: texto leído 2315 letras -> https://ec.nintendo.com/AU/en/bundles/70070000041503
 [Videojuegos] Nintendo: texto leído 566 letras -> https://www.nintendo.com/en-ca/store/products/bioshock-legacy-collection-switch/
 Fuente oficial encontrada: Nintendo, Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Entiendo la tarea, pero el material que me pasaste no contiene una noticia que yo pueda redactar. Lo que tengo son dos fragmentos de fichas de producto y de navegación de la tienda de Nintendo:\n\n- **V')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): BioShock: Legacy Collection / Bundle
 [Videojuegos] Pokemon.com: texto leído 1503 letras -> https://www.pokemon.com/uk/news/get-shiny-yveltal-in-pokemon-legends-z-a-via-mystery-gift
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Get Shiny Yveltal in Pokémon Legends: Z‑A via Mystery Gift
@@ -136,12 +135,20 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): What would you
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
-[Videojuegos] Nintendo: texto leído 3262 letras -> https://www.nintendo.com/es-pe/store/products/s-p-e-a-r-switch/
+[Videojuegos] Nintendo: texto leído 346 letras -> https://www.nintendo.com/es-co/store/products/neko-bento-games-collection-switch/dlc/
+No se pudo leer el artículo; no se publica para no salir corta: Neko Bento Games Collection
+[Videojuegos] Nintendo: texto leído 2742 letras -> https://www.nintendo.com/es-mx/store/products/crocs-world-construction-kit-3-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): S.P.E.A.R. para Nintendo Switch - Sitio Oficial de Nintendo para Peru
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Croc's World Construction Kit 3
+[Videojuegos] Nintendo: texto leído 4272 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Full-Throttle-all-American-Racing-3248220.html
+[Videojuegos] XBOX: texto leído 1086 letras -> https://www.xbox.com/en-US/games/store/full-throttle-all-american-racing/9pl2cddc9m0p
+[Videojuegos] PlayStation Store: texto leído 2038 letras -> https://store.playstation.com/en-au/product/EP0896-PPSA39347_00-FULLTHROTTLERATG
+Fuente oficial encontrada: Nintendo, XBOX, PlayStation Store 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Full Throttle all American Racing
+Traducidas al inglés: 1 (quedan 0 por traducir)
 Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 1.
 Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 101 · ya cubiertas: 17 · no confiables: 14 · opinión: 1 · con texto leído: 47 · sin texto: 2 · medios juntados: 4 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 2 · error IA: 2 · descartadas por la IA: 24 · cambiadas de sección: 6 · largas: 11 · ocultas (cortas): 2
-Para Instagram (tendencia 5): Juan Luis Guerra enciende el Festival Presidente con hora y media de éxitos
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 68 · ya cubiertas: 24 · no confiables: 26 · opinión: 2 · con texto leído: 42 · sin texto: 8 · medios juntados: 2 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 1 · error IA: 2 · descartadas por la IA: 25 · cambiadas de sección: 3 · largas: 7 · ocultas (cortas): 7
+Para Instagram (tendencia 3): Más de 4.300 familias afectadas por inundaciones en Paraguay tras las lluvias de El Niño
