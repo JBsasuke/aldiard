@@ -1,12 +1,9 @@
-Corrida: 2026-12-12 04:48 AM (hora RD)
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4331 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-asegura-que-desde-el-gobierno-continuara-trabajando-para-mejorar
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (Se cambió "Abinader promete mejorar equipos y salarios" por "equipos y calidad de vida" en el título, en líne
+Corrida: 2026-12-12 05:48 AM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4104 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-agradece-la-confianza-de-inversionistas-extranjeros
 [República Dominicana] AlMomento.net: texto leído 3766 letras -> https://almomento.net/abinader-agradece-confianza-inversionistas-extranjeros/
 [República Dominicana] Diario Libre: texto leído 3972 letras -> https://www.diariolibre.com/economia/negocios/2026/12/11/abinader-se-reune-con-inversionistas-y-agradece-confianza-en-rd/3746705
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Diario Libre
-Rechazada por la revisión: Presidente Luis Abinader agradece la confianza de inversionistas extranjeros -> cifras que no aparecen en las fuentes: 53
+Revisión: corregida (cambié "importaciones" por "exportaciones" en ambos idiomas, porque las fuentes dicen que los USD 17,000 mill
 [República Dominicana] DGII: texto leído 767 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/es-posible-emitir-comprobantes-tipo-b01-vigentes-hasta-2027-mientras-se-completa-la-firma-digital-del-facturador-gratuito/6b1bf227d891510221b416e5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Es posible emitir comprobantes tipo B01 vigentes hasta 2027 mientras se completa la firma digital del facturador gratuito?
@@ -27,22 +24,23 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre la vigencia de la notificación y los plazos para la fiscalización del ITBIS (período 2025).
 [República Dominicana] De Último Minuto: texto leído 2185 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/elsa-oseguera-protagoniza/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Elsa Oseguera enciende La Casa de Alofoke 3 con acalorado encuentro durante el prime time
+[República Dominicana] De Último Minuto: texto leído 4490 letras -> https://deultimominuto.com/economia/multimillonarios-america-latina/
+No encaja en ninguna sección, se salta: Multimillonarios: América Latina gana interés para invertir
 [Dominicanos en EE.UU.] U.S. Embassy and Consulates in the United Kingdom (.gov): texto leído 1723 letras -> https://uk.usembassy.gov/demonstration-alert-planned-demonstrations-in-london-december-13-2026/
 Fuente oficial encontrada: U.S. Embassy and Consulates in the United Kingdom (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Demonstration Alert: Planned demonstrations in London – December 13, 2026
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota: El texto proporcionado es un documento oficial (memorando presidencial NSPM-19) y no una noticia periodística, y el fragmento se corta antes de su desarrollo. Como no hay un hecho')
-Fuente no confiable, se salta: cachicha.com
-Fuente no confiable, se salta: elviajero.com.do
-Fuente no confiable, se salta: noticia.do
+La IA la descartó (no es noticia, rumor, opinión o publicidad): NATIONAL SECURITY PRESIDENTIAL MEMORANDUM/NSPM-19
 [Dominicanos en EE.UU.] AlMomento.net: texto leído 5468 letras -> https://almomento.net/los-dominicanos-del-exterior-mucho-aportamos-poco-recibimos/
-Error IA: ValueError('respuesta sin el formato esperado: Lamentablemente, la versión que me pasas es una columna de opinión, no una noticia: el texto es un artículo firmado por José Álvarez que expone su postura sobre cómo el Estado dominicano debe atender ')
+Error IA: ValueError('respuesta sin el formato esperado: Esta es una columna de opinión (José Álvarez pide más respeto y servicios para los dominicanos en el exterior, y critica a organizaciones comunitarias y consulados), no una noticia concreta. Según las')
 Fuente no confiable, se salta: elsoldelaflorida.com
 [Dominicanos en EE.UU.] AlMomento.net: texto leído 4932 letras -> https://almomento.net/la-riqueza-de-un-pais-no-puede-ser-la-pobreza-de-su-pueblo/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): La riqueza de un país no puede ser la pobreza de su pueblo
 Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: cachicha.com
+Fuente no confiable, se salta: asere.com
+Fuente no confiable, se salta: ntelemicro.com
+Fuente no confiable, se salta: noticias.cubitanow.com
 Fuente no confiable, se salta: elplaneta.com
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1905 letras -> https://elnuevodiario.com.do/estados-donde-se-espera-nieve-para-el-24-y-25-de-este-mes-residen-miles-de-dominicanos/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Estados donde se espera nieve para el 24 y 25 de este mes; residen miles de dominicanos
@@ -66,41 +64,42 @@ Fuente no confiable, se salta: semanarioargentino.miami
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: los40.com
+Fuente no confiable, se salta: elperiodico.com.do
 Fuente no confiable, se salta: serperuano.com
 [Famosos] CDN: texto leído 3604 letras -> https://cdn.com.do/estilos-de-vida/aqua-splash-el-color-pantone-que-marcara-las-tendencias-de-2027/?amp=1
 No encaja en ninguna sección, se salta: ¡Dile adiós al blanco! Este es el color que marcará el 2027
-[Famosos] HOLA: texto leído 2851 letras -> https://www.hola.com/us-es/celebrities/20261211940413/muere-punch-monito-japones-peluche/
-[Famosos] Univision: texto leído 2113 letras -> https://www.univision.com/famosos/punch-monito-que-se-aferro-a-su-peluche-tras-abandono-de-su-madre-murio-las-fotos-que-conmovieron-al-mundo-fotos
-Cambiada de sección: Famosos -> Internacionales: Muere Punch, el pequeño mono japonés que conquistó al mundo junto a su peluche
-Revisión: corregida (eliminé "de acuerdo con los reportes" sin atribución específica, precisé que el dato de balantidiasis es del 
-[Famosos] HOLA: texto leído 3256 letras -> https://www.hola.com/us-es/moda/20261211940475/bolso-de-lujo-de-mas-de-100000-dolares-victoria-beckham-look-invierno-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): El bolso de lujo de más de 100,000 dólares por el que Victoria Beckham apostó para elevar su 'look' este invierno 2026
-[Famosos] HOLA: texto leído 5038 letras -> https://www.hola.com/decoracion/20261211940318/casa-xavi-hernandez-nuria-cunillera-atico-980-metros-cuadrados-barcelona/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Entramos en el elegante ático de Xavi Hernández y Nuria Cunillera en Barcelona, su refugio familiar de 980 m²: lujo discreto, una vinoteca acristalada y piscina privada
-[Famosos] HOLA: texto leído 3580 letras -> https://www.hola.com/novias/20261211940162/tippi-hedren-boda-look-novia-coordinado-hija-melanie-griffith/
-Revisión: corregida (eliminé "Melanie Griffith... ya" no; corregí "en 1964 Hedren vivía"; quité "Según contó en sus memorias" no; 
-[Famosos] HOLA: texto leído 4242 letras -> https://www.hola.com/us-es/celebrities/20261211940451/cindy-crawford-rande-gerber-decision-cierre-restaurante-muerte-hijo-presley/
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/la-drastica-decision-de-cindy-crawford-y-su-familia-tres-meses-despues-de-la-muerte-de-su-hijo-presley-12367759
-[Famosos] Univision: texto leído 2356 letras -> https://www.univision.com/famosos/cindy-crawford-esposo-decision-muerte-hijo-presley
-Revisión: corregida (corregí "dos meses" a "más de dos meses" según HOLA; quité "según informan los medios" de la entrada inicial 
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/muere-reconocido-periodista-univision-rolman-vergara-12366702
+[Famosos] Univision: texto leído 557 letras -> https://www.univision.com/famosos/muere-reconocido-periodista-de-univision-gelena-solano-y-otros-famosos-lamentan-su-partida-video
+Cambiada de sección: Famosos -> Dominicanos en EE.UU.: ¡Luto en Univision 41! Muere el reconocido periodista Rolman Vergara
+Revisión: corregida (se atribuyó a Univision lo que solo dijo Univision en su nota, se quitó la mención de que el medio "dio a con
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/encuentran-muerta-a-la-socialite-que-desaparecio-mientras-salio-es-busca-de-su-gato-12367792
+No se pudo leer el artículo; no se publica para no salir corta: Encuentran muerta a la socialité que desapareció mientras salió es busca de su gato
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/maria-celeste-arraras-hijo-julian-vacaciones-artico-fotos-12367424
+No se pudo leer el artículo; no se publica para no salir corta: EXCLUSIVA: las extraordinarias imágenes de María Celeste Arrarás y su hijo Julián en el Ártico: “Nuestra experiencia fue fuera de serie”
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/el-nino-prodigio-horoscopo-del-14-de-diciembre-12367867
+[Famosos] Revista Semana: texto leído 4462 letras -> https://www.semana.com/gente/articulo/horoscopo-y-predicciones-del-nino-prodigio-para-hoy-viernes-11-de-diciembre-vaticinios-para-los-signos/202641/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): El Niño Prodigio: Horóscopo del 14 de diciembre
+[Famosos] Infobae: texto leído 4195 letras -> https://www.infobae.com/teleshow/2026/12/11/como-fue-el-encuentro-entre-antonela-roccuzzo-y-sofi-martinez-el-gesto-de-la-esposa-de-lionel-messi-que-revoluciono-las-redes/
+Rechazada por la revisión: Cómo fue el encuentro entre Antonela Roccuzzo y Sofi Martínez: el gesto de la esposa de Lionel Messi que revolucionó las redes -> cifras que no aparecen en las fuentes: 300000
 [Deportes] MLB.com: texto leído 1617 letras -> https://www.mlb.com/es/video/abl-live-perth-vs-adelaide-251672
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ABL LIVE: Perth @ Adelaide | 12/12/2026
 [Deportes] MLB.com: texto leído 5720 letras -> https://www.mlb.com/es/amp/news/los-mejores-momentos-de-jose-abreu-con-los-medias-blancas.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Del Novato del Año al JMV: Los mejores momentos de José Abreu con los Medias Blancas
 [Deportes] MLB.com: texto leído 4117 letras -> https://www.mlb.com/es/news/los-mejores-antesalistas-en-la-historia-de-los-rockies
 Rechazada por la revisión: Vinny Castilla, entre los mejores antesalistas de la historia de los Rockies -> cifras que no aparecen en las fuentes: 2009, 2020
-[Deportes] MLB.com: texto leído 2752 letras -> https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies
-Rechazada por la revisión: Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87 -> cifras que no aparecen en las fuentes: 1975
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/why-jon-lester-should-make-the-hall-of-fame
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esa noticia. El texto que me pasaste es un artículo en inglés sobre Jon Lester y la votación del Salón de la Fama del béisbol, y se corta antes de llegar a cualquier ')
-[Deportes] MLB.com: texto leído 4086 letras -> https://www.mlb.com/news/mo-vaughn-hits-walk-off-grand-slam-in-red-sox-1998-home-opener
-Rechazada por la revisión: Big Mo prefaced Papi when he capped monster rally with walk-off slam -> cifras que no aparecen en las fuentes: 1995
-Fuente no confiable, se salta: nlarenas.com
+[Deportes] NBA.com: texto leído 669 letras -> https://www.nba.com/news/deaaron-fox-exits-nba-cup-championship-game
+Revisión: corregida (corregí "fue sustituido poco después" y el orden de la frase de la lesión para que coincida con la fuente; el
+[Deportes] NBA.com: texto leído 5140 letras -> https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe
+Revisión: corregida (título y texto ajustados a lo que dijo Silver; se quitó la afirmación de que "no volverá" a Hinkle, que las f
 Fuente no confiable, se salta: eljaya.com
 Es opinión o editorial, se salta: …Y quién le gana fanáticos!!!!
+Fuente no confiable, se salta: elheraldoslp.com.mx
 [Precios y combustibles] Infobae: texto leído 3839 letras -> https://www.infobae.com/panama/2026/12/11/productores-panamenos-garantizan-el-abastecimiento-de-productos-agricolas-para-las-festividades-de-fin-de-ano/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Las versiones que me pasaste son una única fuente (Infobae) sobre producción agrícola panameña, y el texto parece incompleto (ter')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo completar esta tarea tal como está planteada. Las instrucciones están pensadas para redactar una noticia para Al Día RD a partir de un texto que, según se indica, es de Infobae, pe')
 [Precios y combustibles] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/y-si-el-proximo-presidente-viene-del-barrio/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Y si el próximo presidente viene del barrio?
 [Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
@@ -109,9 +108,11 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pt
 [Videojuegos] Nintendo: texto leído 2315 letras -> https://ec.nintendo.com/AU/en/bundles/70070000041503
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): BioShock: Legacy Collection / Bundle
-[Videojuegos] Nintendo: texto leído 1131 letras -> https://www.nintendo.com/en-gb/Campaigns/Register-your-interest-to-be-notified-about-pre-orders-for-The-Duskbloods-Collector-s-Edition-and-more-on-Nintendo-Store--3261858.html
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Register your interest to be notified about pre-orders for The Duskbloods Collector's Edition and more on Nintendo Store!
+[Videojuegos] Nintendo: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Register your interest to be notified about pre-orders for The Duskbloods Collector's Edition and more on Nintendo Store!
+[Videojuegos] Pokemon.com: texto leído 1503 letras -> https://www.pokemon.com/uk/news/get-shiny-yveltal-in-pokemon-legends-z-a-via-mystery-gift
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Get Shiny Yveltal in Pokémon Legends: Z‑A via Mystery Gift
 [Videojuegos] Pokemon.com: texto leído 5219 letras -> https://community.pokemon.com/en-us/discussion/27253/letter-to-the-community-december-10-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Letter to the Community - December 10, 2026
@@ -129,7 +130,7 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): How to Claim Mystery Gifts in Pokémon Pokopia
 [Videojuegos] Pokemon.com: texto leído 1464 letras -> https://community.pokemon.com/en-us/discussion/27267/what-would-you-rather
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es un hilo de comentarios de un foro sobre cuál Pokémon fósil de Kanto prefieren los usuarios, con una discusión sobre la biología de insectos y caracoles. No es una noticia co')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): What would you rather?
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
@@ -139,12 +140,8 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): It Takes Anoth
 [Videojuegos] Nintendo: texto leído 860 letras -> https://www.nintendo.com/es-pe/store/products/damage-x2-alphadia-f-70050000084243-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Damage x2 - Alphadia F
-[Videojuegos] Nintendo: texto leído 343 letras -> https://www.nintendo.com/es-co/store/products/stuff-it-platinum-edition-switch/dlc/
-No se pudo leer el artículo; no se publica para no salir corta: Stuff it! Platinum Edition
-[Videojuegos] Nintendo: texto leído 383 letras -> https://www.nintendo.com/es-pe/store/products/alphadia-f-nintendo-switch-2-edition-switch-2/dlc/
-No se pudo leer el artículo; no se publica para no salir corta: Alphadia F - Nintendo Switch 2 Edition para Nintendo Switch 2
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-6 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 13 · ya vistas: 128 · ya cubiertas: 20 · no confiables: 19 · opinión: 1 · con texto leído: 48 · sin texto: 3 · medios juntados: 3 · con fuente oficial: 25 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 5 · descartadas por la IA: 31 · cambiadas de sección: 1 · largas: 4 · ocultas (cortas): 2
+7 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 112 · ya cubiertas: 22 · no confiables: 19 · opinión: 1 · con texto leído: 43 · sin texto: 5 · medios juntados: 2 · con fuente oficial: 24 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 2 · descartadas por la IA: 33 · cambiadas de sección: 1 · largas: 4 · ocultas (cortas): 3
