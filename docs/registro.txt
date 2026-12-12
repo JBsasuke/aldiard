@@ -1,14 +1,9 @@
-Corrida: 2026-12-11 11:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
+Corrida: 2026-12-12 12:48 AM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4104 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-agradece-la-confianza-de-inversionistas-extranjeros
 [República Dominicana] AlMomento.net: texto leído 3766 letras -> https://almomento.net/abinader-agradece-confianza-inversionistas-extranjeros/
 [República Dominicana] Diario Libre: texto leído 3972 letras -> https://www.diariolibre.com/economia/negocios/2026/12/11/abinader-se-reune-con-inversionistas-y-agradece-confianza-en-rd/3746705
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Diario Libre
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la cifra de exportaciones: las fuentes dicen crecimiento de 11.5 % en expo
-Rechazada por la revisión: Presidente Luis Abinader agradece la confianza de inversionistas extranjeros -> cifras que no aparecen en las fuentes: 0, 53
-[República Dominicana] Tesorería Nacional: texto leído 809 letras -> https://www.tesoreria.gob.do/transparencia/index.php/beneficiarios/category/2289-octubre
-Fuente oficial encontrada: Tesorería Nacional 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Beneficiarios de Asistencia Social
+Rechazada por la revisión: Presidente Luis Abinader agradece la confianza de inversionistas extranjeros -> cifras que no aparecen en las fuentes: 53
 [República Dominicana] DGII: texto leído 767 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/es-posible-emitir-comprobantes-tipo-b01-vigentes-hasta-2027-mientras-se-completa-la-firma-digital-del-facturador-gratuito/6b1bf227d891510221b416e5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Es posible emitir comprobantes tipo B01 vigentes hasta 2027 mientras se completa la firma digital del facturador gratuito?
@@ -27,29 +22,33 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Software en la
 [República Dominicana] DGII: texto leído 988 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-la-vigencia-de-la-notificacin-y-los-plazos-para-la-fiscalizacin-del-itbis-perodo-2025/6b1bf8e172f6cacbc59addf5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre la vigencia de la notificación y los plazos para la fiscalización del ITBIS (período 2025).
-[República Dominicana] De Último Minuto: texto leído 2929 letras -> https://deultimominuto.com/internacionales/mulino-estrategia-crimen/
-[República Dominicana] Infobae: texto leído 4499 letras -> https://www.infobae.com/panama/2026/12/12/presidente-de-panama-pide-una-estrategia-regional-para-frenar-la-expansion-del-crimen-organizado/
-Cambiada de sección: República Dominicana -> Internacionales: Presidente de Panamá pide una estrategia regional para frenar la expansión del crimen organizado
-Revisión: corregida (se corrigió "de la región" y "Panamá" no afectan; se quitó la atribución a la OEA como organizadora conjunta 
-[Dominicanos en EE.UU.] DGCINE: texto leído 3940 letras -> https://dgcine.gob.do/republica-dominicana-preside-por-primera-vez-el-fondo-ibermedia-que-ha-destinado-mas-de-us139-millones-al-cine-iberoamericano/
-Fuente oficial encontrada: DGCINE 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: República Dominicana preside por primera vez el Fondo Ibermedia, que ha destinado más de US$139 millones al cine iberoamericano
-Revisión: corregida (quité "Desde su creación en 1997" del párrafo de 21 países porque la frase de la fuente sobre 1997 es del pár
+[República Dominicana] De Último Minuto: texto leído 2124 letras -> https://deultimominuto.com/deportes/beisbol/estrellas-se-afianzan-en-la-cima-escogido-castiga-a-los-toros-y-aguilas-siguen-al-acecho/
+Cambiada de sección: República Dominicana -> Deportes: Estrellas se afianzan en la cima, Escogido castiga a los Toros y Águilas siguen al acecho
+Revisión: corregida (Se corrigió "Los Gigantes redujeron a cuatro su número mágico" → "Los verdes" en la fuente equivale a Estrell
+[República Dominicana] De Último Minuto: texto leído 3325 letras -> https://deultimominuto.com/deportes/beisbol/aguilas-remontan-ante-el-licey-y-se-acercan-a-la-cuarta-posicion/
+Cambiada de sección: República Dominicana -> Deportes: Águilas remontan ante el Licey y se acercan a la cuarta posición
+Revisión: corregida (corregí la descripción de la primera entrada, el quinto episodio y el noveno según las fuentes; quité "Las Ág
 [Dominicanos en EE.UU.] U.S. Embassy in Ukraine (.gov): texto leído 1160 letras -> https://ua.usembassy.gov/security-alert-maximum-telework-at-u-s-embassy-kyiv-ukraine-11-december-2026/
 Fuente oficial encontrada: U.S. Embassy in Ukraine (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026]
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es un aviso de seguridad permanente del sitio oficial de la Embajada de EE.UU. en Ucrania, dirigido a ciudadanos estadounidenses, sin una noticia concreta que informar')
+[Dominicanos en EE.UU.] U.S. Embassy and Consulates in the United Kingdom (.gov): texto leído 1723 letras -> https://uk.usembassy.gov/demonstration-alert-planned-demonstrations-in-london-december-13-2026/
+Fuente oficial encontrada: U.S. Embassy and Consulates in the United Kingdom (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Demonstration Alert: Planned demonstrations in London – December 13, 2026
+[Dominicanos en EE.UU.] U.S. Embassy Jerusalem (.gov): texto leído 3213 letras -> https://il.usembassy.gov/security-alert-u-s-embassy-jerusalem-december-11-2026/
+Fuente oficial encontrada: U.S. Embassy Jerusalem (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Security Alert: U.S. Embassy Jerusalem – December 11, 2026
+Revisión: corregida (se corrigió "Haifa" en el texto español, que la fuente sí menciona como aeropuerto; se ajustó "Los dominicano
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasaste es un memorándum presidencial de Estados Unidos (NSPM-19) sobre ciberseguridad y "Super Inteligencia", publicado en la página oficial de la Casa Blanca. Es un do')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. El texto que me pasaste es un memorando presidencial de Estados Unidos (NSPM-19) sobre ciberseguridad, y la única fuente disponi')
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the
 Fuente oficial encontrada: Federal Register (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente es un aviso del Registro Federal de EE.UU. sobre una autoridad temporal para aumentar el límite numérico de 2027 del programa H-2B de trabajadores temporales no agrícolas. Sin embargo, el ')
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 7000 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-at-the-fox-nation-patriot-awards
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. La única fuente que me pasaste es una transcripción de un discurso del secretario de Estado Marco Rubio en los Premios Patriotas')
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program
+Revisión: corregida (eliminé "Los detalles están en la regla oficial publicada" del gancho por ser relleno; corregí "el número de 
 Fuente no confiable, se salta: elplaneta.com
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1905 letras -> https://elnuevodiario.com.do/estados-donde-se-espera-nieve-para-el-24-y-25-de-este-mes-residen-miles-de-dominicanos/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Estados donde se espera nieve para el 24 y 25 de este mes; residen miles de dominicanos
+Fuente no confiable, se salta: revistaeyn.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2610 letras -> https://elnuevodiario.com.do/accion-politica-llega-a-estados-unidos-para-estudiar-el-comportamiento-del-voto-latino/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Acción Política llega a Estados Unidos para estudiar el comportamiento del voto latino
 [Internacionales] The White House (.gov): texto leído 3488 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-host-the-congressional-ball/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump and the First Lady Host the Congressional Ball
@@ -59,45 +58,46 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): AMERICA’S GA
 [Internacionales] The White House (.gov): texto leído 2652 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Scores Major Wins for the American People in a Week of Bold Action
-[Famosos] CDN: texto leído 2780 letras -> https://cdn.com.do/internacionales/tiroteo-cerca-de-mezquita-en-milwaukee-deja-dos-muertos/
-[Famosos] EL PAÍS: texto leído 5537 letras -> https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html
-[Famosos] MILENIO: texto leído 2166 letras -> https://www.milenio.com/internacional/tiroteo-en-mezquita-de-milwaukee-deja-muertos
-Cambiada de sección: Famosos -> Internacionales: Tiroteo en una mezquita de Milwaukee deja dos muertos, incluido el atacante
-Revisión: corregida (se corrigió "pulled up" a "pulled up"... no; se corrigió el sustantivo de la fecha y se quitó "Dawah" en ingl
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: telemedellin.tv
-[Famosos] De Último Minuto: texto leído 2201 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/salma-decide-abandonar/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se cambió "Salma" por "Salma Flores" en el título para mantener el nombre completo
-Revisión: corregida (se cambió "Salma" por "Salma Flores" en el título para mantener el nombre completo; se corrigió "periodista h
 Fuente no confiable, se salta: semanarioargentino.miami
 [Famosos] De Último Minuto: texto leído 2185 letras -> https://deultimominuto.com/entretenimiento/la-casa-de-alofoke/elsa-oseguera-protagoniza/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Elsa Oseguera enciende La Casa de Alofoke 3 con acalorado encuentro durante el prime time
-[Famosos] Infobae: texto leído 3654 letras -> https://www.infobae.com/republica-dominicana/2026/12/11/katy-perry-debutara-por-primera-vez-en-republica-dominicana-en-el-historico-regreso-del-festival-presidente-2026/
-Revisión: corregida (se quitó "en la madrugada del domingo" por redundancia con la hora; se añadió "Infobae" como atribución de la
-[Deportes] Lidom: texto leído 250 letras -> https://lidom.com/videos/fuerte-cuadrangular-de-marco-hernndez-103237.html
-No se pudo leer el artículo; no se publica para no salir corta: Fuerte cuadrangular de Marco Hernández
-[Deportes] Lidom: texto leído 3554 letras -> https://lidom.com/estrellas-orientales/estrellas-vencen-9-3-a-gigantes-reducen-su-numero-magico-y-se-acercan-a-su-clasificacion-103221.html
-Revisión: corregida (corregí el jonrón de Lester en el tercero a "solitario" y "ante Ronel Blanco", eliminé "fue marcada" de la li
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/leones-vs-toros/2026/12/11/851427/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones vs. Toros, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/872007/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Mayaguez vs. Ponce, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 277 letras -> https://www.mlb.com/es/video/estrellas-producen-4-carreras-en-la-8va
-No se pudo leer el artículo; no se publica para no salir corta: Estrellas impulsan 4 carreras en la 8va entrada | 11/12/2026
+[Famosos] Acento: texto leído 1946 letras -> https://acento.com.do/cultura/hoy-es-dia-de-la-bachata-y-la-sociedad-dominicana-de-estudios-de-la-musica-lo-celebra-9806315.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Hoy es Día de la Bachata, y la Sociedad Dominicana de Estudios de la Música lo celebra
+[Famosos] AlMomento.net: texto leído 1926 letras -> https://almomento.net/merengue-bachata-y-dembow-se-apoderan-rockefeller-center/
+Cambiada de sección: Famosos -> Dominicanos en EE.UU.: Merengue, bachata y dembow se apoderan Rockefeller Center
+Revisión: corregida (la fuente indica que el dato de "hecho" de la entrevista es del reporte de AlMomento, no una entrevista direc
+Fuente no confiable, se salta: serperuano.com
+Fuente no confiable, se salta: lanaciondominicana.com
+[Famosos] CDN: texto leído 7000 letras -> https://cdn.com.do/en-desarrollo/don-omar-agradece-a-rd-y-revela-que-fue-criado-por-un-dominicano/
+[Famosos] De Último Minuto: texto leído 3328 letras -> https://deultimominuto.com/entretenimiento/don-omar-revela/
+Revisión: corregida (corregí "padrastro" por "compañero sentimental de su madre" en el gancho y el título ya no afirma que sea pad
+[Famosos] Acento: texto leído 4892 letras -> https://acento.com.do/entretenimientos/doctor-doom-y-las-escenas-secretas-de-endgame-las-pistas-que-preparan-el-camino-hacia-avengers-doomsday-9803774.html
+Revisión: corregida (se quitó "según Acento" de la frase sobre la máscara y se precisó la atribución; se ajustó "pistas" a "escena
+Salió corta (0 párrafos, 0 palabras, 4892 letras leídas); se oculta: Doctor Doom y las escenas secretas de Endgame: las pistas que preparan el camino hacia Avengers: Doomsday
+[Famosos] CDN: texto leído 6816 letras -> https://cdn.com.do/nacionales/fundacion-rica-premia-a-cuatro-instituciones-por-su-sostenibilidad/
+Cambiada de sección: Famosos -> República Dominicana: Fundación Rica reconoce instituciones en sexta edición de los Premios a la Sostenibilidad
+Revisión: corregida (quité "Desde su lanzamiento" no aplica; ajusté "la nueva categoría, según se explicó" y "Durante el acto se d
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/caguas-vs-carolina/2026/12/11/872014/final/box
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Caguas vs. Carolina, lanzadores probables, alineaciones, y más
 [Deportes] MLB.com: texto leído 5720 letras -> https://www.mlb.com/es/amp/news/los-mejores-momentos-de-jose-abreu-con-los-medias-blancas.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Del Novato del Año al JMV: Los mejores momentos de José Abreu con los Medias Blancas
-[Precios y combustibles] Infobae: texto leído 3839 letras -> https://www.infobae.com/panama/2026/12/11/productores-panamenos-garantizan-el-abastecimiento-de-productos-agricolas-para-las-festividades-de-fin-de-ano/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Las instrucciones piden que yo redacte una noticia para Al Día RD y su versión en inglés a partir de un texto publicado por Infob')
-[Precios y combustibles] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/y-si-el-proximo-presidente-viene-del-barrio/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Y si el próximo presidente viene del barrio?
-[Precios y combustibles] N Digital: texto leído 2323 letras -> https://n.com.do/2026/12/11/abinader-entrega-mas-de-1000-titulos-a-parceleros-en-san-pedro-de-macoris-san-cristobal-y-azua/
-[Precios y combustibles] Presidencia de la República Dominicana: texto leído 4396 letras -> https://www.presidencia.gob.do/noticias/presidente-luis-abinader-entrego-mas-de-1000-titulos-definitivos-parceleros-de-la-reforma
-[Precios y combustibles] Diario Libre: texto leído 2958 letras -> https://www.diariolibre.com/politica/gobierno/2026/12/11/gobierno-entrega-1080-titulos-de-propiedad-a-parceleros/3747091
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Diario Libre
-Cambiada de sección: Precios y combustibles -> República Dominicana: Abinader entrega más de 1,000 títulos a parceleros en San Pedro de Macorís, San Cristóbal y Azua
-Rechazada por la revisión: Abinader entrega más de 1,000 títulos a parceleros en San Pedro de Macorís, San Cristóbal y Azua -> cifras que no aparecen en las fuentes: 80
+[Deportes] MLB.com: texto leído 4117 letras -> https://www.mlb.com/es/news/los-mejores-antesalistas-en-la-historia-de-los-rockies
+Rechazada por la revisión: Vinny Castilla, entre los mejores antesalistas de la historia de los Rockies -> cifras que no aparecen en las fuentes: 2009, 2020
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/aguilas-vs-tigres/2026/12/11/851444
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas at Tigres, Probable Pitchers, Lineups, and more
+[Deportes] MLB.com: texto leído 2752 letras -> https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies
+Rechazada por la revisión: Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87 -> cifras que no aparecen en las fuentes: 1970, 1975
+[Deportes] MLB.com: texto leído 4086 letras -> https://www.mlb.com/news/mo-vaughn-hits-walk-off-grand-slam-in-red-sox-1998-home-opener
+Rechazada por la revisión: Big Mo prefaced Papi when he capped monster rally with walk-off slam -> cifras que no aparecen en las fuentes: 1990, 1995
+[Precios y combustibles] Infobae: texto leído 5604 letras -> https://www.infobae.com/republica-dominicana/2026/12/11/los-dos-paises-de-centroamerica-y-el-caribe-que-lideraran-el-crecimiento-economico-en-2026-segun-economista-de-citi/
+No encaja en ninguna sección, se salta: Los dos países de Centroamérica y el Caribe que liderarán el crecimiento económico en 2026, según economista de Citi
+[Precios y combustibles] El Nacional — La voz de todos: texto leído 1235 letras -> https://elnacional.com.do/economia/gobierno-publica-precios-de-combustibles-para-la-semana-previa-a-nochebuena-y-navidad_588604.html
+Revisión: corregida (corregí "precio" en el título y "congelados"/"precios" sin cambio de fondo; ajusté "gasolina prémium" a "prem
 [Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pteromus, Keeper of the House of Night - The Duskbloods Series
@@ -118,7 +118,10 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
 [Videojuegos] Pokemon.com: texto leído 1464 letras -> https://community.pokemon.com/en-us/discussion/27267/what-would-you-rather
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nHay que aclarar que lo que llegó como VERSIÓN 1 es una página de foros oficiales de Pokémon con una pregunta de encuesta ("¿qué preferirías?") y comentarios de usuarios sobre insectos, ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLo que tengo es un hilo de foro en Pokemon.com donde un usuario pregunta cuál fósil Pokémon de Kanto prefiere, con comentarios sobre insectos y géneros, sin ningún hecho noticioso concr')
+[Videojuegos] Pokemon.com: texto leído 864 letras -> https://www.pokemon.com/us/news/how-to-claim-mystery-gifts-in-pokemon-pokopia
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): How to Claim Mystery Gifts in Pokémon Pokopia
 [Videojuegos] Nintendo: texto leído 860 letras -> https://www.nintendo.com/es-cl/store/products/damage-x2-alphadia-f-70050000084243-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Damage x2 - Alphadia F
@@ -128,8 +131,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Soulburst Surv
 [Videojuegos] Nintendo: texto leído 4048 letras -> https://www.nintendo.com/es-mx/store/products/terranigma-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Terranigma para Nintendo Switch - Sitio Oficial de Nintendo para Mexico
+Traducidas al inglés: 1 (quedan 0 por traducir)
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
-Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
+Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 70 · ya cubiertas: 20 · no confiables: 6 · opinión: 0 · con texto leído: 44 · sin texto: 4 · medios juntados: 3 · con fuente oficial: 27 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 5 · descartadas por la IA: 24 · cambiadas de sección: 4 · largas: 6 · ocultas (cortas): 4
+11 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 4 · ya vistas: 96 · ya cubiertas: 24 · no confiables: 10 · opinión: 0 · con texto leído: 44 · sin texto: 2 · medios juntados: 1 · con fuente oficial: 26 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 2 · error IA: 3 · descartadas por la IA: 25 · cambiadas de sección: 6 · largas: 8 · ocultas (cortas): 3
