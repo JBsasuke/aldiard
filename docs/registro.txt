@@ -1,23 +1,21 @@
-Corrida: 2026-12-11 08:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100, 6200')
+Corrida: 2026-12-11 09:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 1840 letras -> https://www.presidencia.gob.do/noticias/ministerio-de-turismo-recibe-periodistas-de-francia-para-promover-la-diversidad-turistica
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Revisión: corregida (corregí "Zemi Miches, Punta Cana" a "Zemi Miches" en claves y texto español/inglés para ajustarlo a la fuente
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4104 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-agradece-la-confianza-de-inversionistas-extranjeros
 [República Dominicana] AlMomento.net: texto leído 3766 letras -> https://almomento.net/abinader-agradece-confianza-inversionistas-extranjeros/
 [República Dominicana] Diario Libre: texto leído 3972 letras -> https://www.diariolibre.com/economia/negocios/2026/12/11/abinader-se-reune-con-inversionistas-y-agradece-confianza-en-rd/3746705
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Diario Libre
 Rechazada por la revisión: Presidente Luis Abinader agradece la confianza de inversionistas extranjeros -> cifras que no aparecen en las fuentes: 53
-[República Dominicana] centralnoticias.gob.do: texto leído 2100 letras -> https://centralnoticias.gob.do/republica-dominicana-conquista-medalla-de-oro-y-sexto-lugar-mundial-en-la-olimpiada-mundial-de-robotica-2026/
-[República Dominicana] Z Digital: texto leído 2190 letras -> https://z101digital.com/rd-conquista-medalla-de-oro-y-sexto-lugar-en-la-olimpiada-mundial-de-robotica-2026/
-Fuente oficial encontrada: centralnoticias.gob.do | para completar: Z Digital
-Revisión: corregida (quité "Dos estudiantes dominicanos... entre los mejores equipos del planeta" del gancho por no ser exacto; at
-[República Dominicana] Tesorería Nacional: texto leído 809 letras -> https://www.tesoreria.gob.do/transparencia/index.php/beneficiarios/category/2289-octubre
-Fuente oficial encontrada: Tesorería Nacional 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Beneficiarios de Asistencia Social
+[República Dominicana] DIRECCION DE EPIDEMIOLOGIA: texto leído 185 letras -> https://viepi.epidemiologia.gob.do/dashboard
+No se pudo leer el artículo; no se publica para no salir corta: - DIRECCION DE EPIDEMIOLOGIA
 [República Dominicana] DGII: texto leído 767 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/es-posible-emitir-comprobantes-tipo-b01-vigentes-hasta-2027-mientras-se-completa-la-firma-digital-del-facturador-gratuito/6b1bf227d891510221b416e5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Es posible emitir comprobantes tipo B01 vigentes hasta 2027 mientras se completa la firma digital del facturador gratuito?
 [República Dominicana] Banco Central de la República Dominicana: texto leído 1589 letras -> https://www.bancentral.gov.do/a/encuestadores-engih
 Fuente oficial encontrada: Banco Central de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente oficial no contiene una noticia: es la página de la Encuesta Nacional de Gastos e Ingresos de los Hogares (ENGIH) del Banco Central, con menús de navegación y un formulario de verificación')
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es solo una página institucional de un sitio web: no contiene una noticia concreta (es un menú de navegación y un formulario de verificación de encuestadores con campos sin llenar). Por t')
 [República Dominicana] DGII: texto leído 1288 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/certificado-digital-cargado-por-el-propio-contribuyente-en-un-software-en-la-nube-modelo-desarrollo-o-software-como-servicio-ca5198/6b1c26e1ada86fffac836b9d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Certificado digital cargado por el propio contribuyente en un software en la nube: ¿modelo desarrollo o software como servicio? (CA5198)
@@ -30,70 +28,87 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Software en la
 [República Dominicana] DGII: texto leído 988 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-la-vigencia-de-la-notificacin-y-los-plazos-para-la-fiscalizacin-del-itbis-perodo-2025/6b1bf8e172f6cacbc59addf5
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre la vigencia de la notificación y los plazos para la fiscalización del ITBIS (período 2025).
-[Dominicanos en EE.UU.] Centro de Operaciones de Emergencias | COE: texto leído 2400 letras -> https://www.coe.gob.do/index.php/noticias
-Fuente oficial encontrada: Centro de Operaciones de Emergencias | COE 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Centro de Operaciones de Emergencias | COE - Noticias
-Revisión: corregida (se cambió "Cnel. C.B. Erdwin R. Olivares" a "Cnel. C.B. Erdwin R. Olivares" sin cambio en el nombre; se corri
 [Dominicanos en EE.UU.] U.S. Embassy in Ukraine (.gov): texto leído 1160 letras -> https://ua.usembassy.gov/security-alert-maximum-telework-at-u-s-embassy-kyiv-ukraine-11-december-2026/
 Fuente oficial encontrada: U.S. Embassy in Ukraine (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es una alerta de seguridad oficial de la Embajada de EE.UU. en Ucrania con instrucciones generales para ciudadanos estadounidenses, no una noticia sobre un hecho concre')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026]
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
 Fuente oficial encontrada: The White House (.gov) 
-No encaja en ninguna sección, se salta: NATIONAL SECURITY PRESIDENTIAL MEMORANDUM/NSPM-19
+La IA la descartó (no es noticia, rumor, opinión o publicidad): NATIONAL SECURITY PRESIDENTIAL MEMORANDUM/NSPM-19
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the
 Fuente oficial encontrada: Federal Register (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program
-[Dominicanos en EE.UU.] CDN: texto leído 6745 letras -> https://cdn.com.do/internacionales/collado-resalta-impacto-economico-de-turoperadores-de-nueva-york/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: David Collado resalta impacto económico de turoperadores de Nueva York en RD
-Revisión: corregida (quité "Según Collado" redundancia menor no; ajusté la frase final de cifras de Nueva York según fuente, remov
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: elplaneta.com
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1905 letras -> https://elnuevodiario.com.do/estados-donde-se-espera-nieve-para-el-24-y-25-de-este-mes-residen-miles-de-dominicanos/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Estados donde se espera nieve para el 24 y 25 de este mes; residen miles de dominicanos
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLo que aparece en la versión 1 es el encabezado y la cláusula de descargo de la portada de Federal Register (FederalRegister.gov), junto con datos de la publicación, pero no el contenid')
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 686 letras -> https://eldia.com.do/resultados-de-la-loteria-viernes-11-de-diciembre-2026/
+[Dominicanos en EE.UU.] Infobae: texto leído 3797 letras -> https://www.infobae.com/colombia/2026/12/11/dorado-manana-resultados-de-hoy-viernes-11-de-diciembre-ganadores-del-ultimo-sorteo/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Dominicanos en EE.UU.] Diario AS: texto leído 0 letras -> https://as.com/actualidad/sorteos/euromillones-comprobar-los-resultados-del-sorteo-de-hoy-viernes-11-de-diciembre-f202612-n/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Resultados de la lotería, viernes 11 de diciembre 2026
+Fuente no confiable, se salta: labazuca.com
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: noticia.do
+Fuente no confiable, se salta: elsoldelaflorida.com
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 5273 letras -> https://almomento.net/rd-sigue-entre-paises-al-con-mejor-atractivo-para-invertir/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: RD sigue entre países AL con mejor atractivo para invertir
+Revisión: corregida (eliminé la frase "Según el informe, ... en el país" repetida y la última frase de relleno dirigida al usuario
+[Dominicanos en EE.UU.] Revista Semana: texto leído 2167 letras -> https://www.semana.com/economia/capsulas/articulo/action-black-anuncia-su-expansion-a-ecuador-dominicana-y-londres-asi-avanza-el-plan-internacional-de-la-cadena-colombiana/202616/
+No encaja en ninguna sección, se salta: Action Black anuncia su expansión a Ecuador, Dominicana y Londres: así avanza el plan internacional de la cadena colombiana
+[Internacionales] The White House (.gov): texto leído 3488 letras -> https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-host-the-congressional-ball/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump and the First Lady Host the Congressional Ball
 [Internacionales] The White House (.gov): texto leído 1433 letras -> https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 [Internacionales] The White House (.gov): texto leído 2652 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Scores Major Wins for the American People in a Week of Bold Action
-[Internacionales] SF.gov: texto leído 157 letras -> https://www.sf.gov/es/budget-and-finance-committee-meeting-121626
-No se pudo leer el artículo; no se publica para no salir corta: Reunión extraordinaria del Comité de Presupuesto y Finanzas
+[Famosos] CDN: texto leído 3142 letras -> https://cdn.com.do/internacionales/motocicleta-bomba-deja-12-heridos-en-el-paujil/
+[Famosos] CNN en Español: texto leído 1371 letras -> https://cnnespanol.cnn.com/2026/12/11/colombia/moto-bomba-ataque-policia-colombia-efe
+[Famosos] El Universal: texto leído 2741 letras -> https://www.eluniversal.com.mx/mundo/atentado-con-motocicleta-bomba-deja-12-heridos-en-estacion-de-policia-en-colombia-atribuyen-ataque-a-disidencias-de-las-farc/
+Cambiada de sección: Famosos -> Internacionales: Motocicleta bomba deja 12 heridos en una estación policial del sur de Colombia
+Revisión: corregida (eliminé "decenas de heridos" del gancho y de EN, que no coincide con las fuentes; corregí "dos heridos" a "do
+[Famosos] CDN: texto leído 2451 letras -> https://cdn.com.do/internacionales/francia-refuerza-la-lucha-contra-el-narcotrafico-en-el-caribe/
+No encaja en ninguna sección, se salta: Francia refuerza la lucha contra el narcotráfico en el Caribe
 Fuente no confiable, se salta: elseis.do
 Es opinión o editorial, se salta: ¿Quién es Encarnación Mendoza?
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: telemedellin.tv
-[Famosos] El Espectador: texto leído 4681 letras -> https://www.elespectador.com/revista-vea/famosos/andrea-valdiri-protagonizo-pelea-con-famosa-influencer-la-lanzo-al-suelo-y-las-separaron/
-Revisión: corregida (eliminé la atribución de "Valu" a Valentina Cervantes como única fuente de identidad sin cambio; corregí "Luc
 Fuente no confiable, se salta: semanarioargentino.miami
+Fuente no confiable, se salta: elperiodico.com.do
 [Famosos] Acento: texto leído 1946 letras -> https://acento.com.do/cultura/hoy-es-dia-de-la-bachata-y-la-sociedad-dominicana-de-estudios-de-la-musica-lo-celebra-9806315.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Hoy es Día de la Bachata, y la Sociedad Dominicana de Estudios de la Música lo celebra
-Fuente no confiable, se salta: serperuano.com
-[Famosos] Acento: texto leído 1339 letras -> https://acento.com.do/entretenimientos/premios-soberano-2027-cuales-seran-los-cinco-conductores-de-su-alfombra-roja-9806444.html
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se añadió atribución "según Acroarte" en la lista de presentadores; se quitó "Segú
-Revisión: corregida (se añadió atribución "según Acroarte" en la lista de presentadores; se quitó "Según la información publicada"
+[Famosos] Acento: texto leído 4892 letras -> https://acento.com.do/entretenimientos/doctor-doom-y-las-escenas-secretas-de-endgame-las-pistas-que-preparan-el-camino-hacia-avengers-doomsday-9803774.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Doctor Doom y las escenas secretas de Endgame: las pistas que preparan el camino hacia Avengers: Doomsday
+[Famosos] CDN: texto leído 6816 letras -> https://cdn.com.do/nacionales/fundacion-rica-premia-a-cuatro-instituciones-por-su-sostenibilidad/
+[Famosos] Cadena SER: texto leído 4223 letras -> https://cadenaser.com/andalucia/2026/12/11/la-fundacion-campus-tecnologico-entrega-sus-xi-premios-idi-y-reconoce-cerca-de-50-iniciativas-presentadas-radio-algeciras/?outputType=amp
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia tal como está planteada. Las dos versiones que me pasas tratan de eventos distintos y sin relación entre sí: una es sobre los Premios a la Sostenibilidad de l')
 [Deportes] Lidom: texto leído 4296 letras -> https://lidom.com/lidom/romero-vs-blanco-rogers-vs-gutierrez-candelario-vs-cortney-103191.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Romero vs Blanco; Rogers vs Gutiérrez; Candelario vs Cortney
-[Deportes] MLB.com: texto leído 5541 letras -> https://www.mlb.com/es/news/los-mejores-momentos-de-jose-abreu-con-los-medias-blancas
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Las versiones que me pasaste son artículos de MLB.com, y el fragmento que recibí está cortado a mitad de la versión 1: no incluye')
 [Deportes] MLB.com: texto leído 5720 letras -> https://www.mlb.com/es/amp/news/los-mejores-momentos-de-jose-abreu-con-los-medias-blancas.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Del Novato del Año al JMV: Los mejores momentos de José Abreu con los Medias Blancas
 [Deportes] MLB.com: texto leído 2752 letras -> https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies
-Rechazada por la revisión: Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87 -> cifras que no aparecen en las fuentes: 1970, 1975
-[Deportes] MLB.com: texto leído 5135 letras -> https://www.mlb.com/news/why-is-rocky-colavito-most-searched-player-in-south-dakota
-Revisión: corregida (corregí "Dakota del Sur" en la frase del padre, que decía "admiraba" pero las fuentes dicen que era su jugado
+Rechazada por la revisión: Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87 -> cifras que no aparecen en las fuentes: 1975
+[Deportes] MLB.com: texto leído 3519 letras -> https://www.mlb.com/news/cardinals-announce-baseball-operations-staffing-additions-and-promotions
+Revisión: corregida (corregí el ascenso de Buffa —ya era subgerente desde las fuentes, no es "senior director" ascendido—, el carg
 [Deportes] MLB.com: texto leído 4086 letras -> https://www.mlb.com/news/mo-vaughn-hits-walk-off-grand-slam-in-red-sox-1998-home-opener
-Rechazada por la revisión: Big Mo prefaced Papi when he capped monster rally with walk-off slam -> cifras que no aparecen en las fuentes: 1995
-[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 2333 letras -> https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-4/
-[Precios y combustibles] Listín Diario: texto leído 1987 letras -> https://listindiario.com/economia/combustibles/20261211/gobierno-congela-precios-principales-combustibles_933453.html
-[Precios y combustibles] El Dia.com.do: texto leído 2788 letras -> https://eldia.com.do/gobierno-mantiene-congelados-los-principales-combustibles-del-12-al-18-de-diciembre/
-Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes | para completar: El Dia.com.do
-Revisión: corregida (corregí el título y el gancho para que no digan "hasta el 18 de diciembre" como si fuera la duración del cong
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la cronología de la remontada: el texto decía "cinco carreras en la última
+Rechazada por la revisión: Big Mo prefaced Papi when he capped monster rally with walk-off slam -> cifras que no aparecen en las fuentes: 1990, 1995
+[Deportes] MLB.com: texto leído 2520 letras -> https://www.mlb.com/news/ethan-wilson-receives-fishel-award
+Rechazada por la revisión: Ethan Wilson honored with Fishel Award for PR excellence -> cifras que no aparecen en las fuentes: 1999
+Fuente no confiable, se salta: eljaya.com
+[Precios y combustibles] CDN: texto leído 3402 letras -> https://cdn.com.do/internacionales/ee-uu-habria-ofrecido-exilio-en-turquia-a-lideres-cubanos/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] The New York Times: texto leído 0 letras -> https://www.nytimes.com/es/2026/12/11/espanol/america-latina/estados-unidos-invasion-cuba.html
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] EL PAÍS: texto leído 0 letras -> https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html
+Cambiada de sección: Precios y combustibles -> Internacionales: EE. UU. ofrece exilio a líderes cubanos bajo amenaza de una posible invasión
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Así lo informa" y "Desde enero... con asistencia de China" se mantuvo; ajus
+Revisión: corregida (quité "Así lo informa" y "Desde enero... con asistencia de China" se mantuvo; ajusté la atribución de las dud
+[Precios y combustibles] Infobae: texto leído 3839 letras -> https://www.infobae.com/panama/2026/12/11/productores-panamenos-garantizan-el-abastecimiento-de-productos-agricolas-para-las-festividades-de-fin-de-ano/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Las versiones que pegaste son de Infobae y tratan sobre la producción agrícola de Panamá, y el encargo pide que redacte una notic')
+[Precios y combustibles] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/y-si-el-proximo-presidente-viene-del-barrio/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Y si el próximo presidente viene del barrio?
 [Videojuegos] Nintendo: texto leído 947 letras -> https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): amiibo™ - Pteromus, Keeper of the House of Night - The Duskbloods Series
-[Videojuegos] Nintendo: texto leído 1549 letras -> https://www.nintendo.com/us/store/products/the-simpsons-hit-and-run-switch-2/
-Fuente oficial encontrada: Nintendo 
-Revisión: corregida (quité "de conducción" en el gancho y "cómo se conduce a través de la ciudad" por ser una frase vaga; quité "e
 [Videojuegos] Pokemon.com: texto leído 5219 letras -> https://community.pokemon.com/en-us/discussion/27253/letter-to-the-community-december-10-2026
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Letter to the Community - December 10, 2026
@@ -110,29 +125,28 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): New Pokémon C
 [Videojuegos] Pokemon.com: texto leído 1310 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Mega Greninja ex League Battle Deck
-[Videojuegos] Pokemon.com: texto leído 1360 letras -> https://community.pokemon.com/en-us/discussion/27267/what-would-you-rather
+[Videojuegos] Pokemon.com: texto leído 1464 letras -> https://community.pokemon.com/en-us/discussion/27267/what-would-you-rather
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): What would you rather?
-No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-co/store/products/attack-on-titan-3-digital-deluxe-edition-upgrade-pack-70070000040974-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Attack on Titan 3 Digital Deluxe Edition Upgrade Pack para Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 1552 letras -> https://www.nintendo.com/es-mx/store/products/shard-squad-ice-character-pack-70050000081743-switch/
 [Videojuegos] XBOX: texto leído 940 letras -> https://www.xbox.com/ar-AE/games/store/shard-squad-ice-character-pack/9n3kx6c4nzrl
 Fuente oficial encontrada: Nintendo, XBOX 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNinguna de estas versiones describe una noticia concreta. Son fichas de producto de un contenido descargable de videojuego (Shard Squad - Ice Character Pack) publicadas en las tiendas d')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta noticia no sirve: el material es una ficha de producto (descripción de un contenido descargable de un videojuego, con precio y requisitos de compra) publicada por Nintendo y Xbox, ')
 [Videojuegos] Nintendo: texto leído 860 letras -> https://www.nintendo.com/es-cl/store/products/damage-x2-alphadia-f-70050000084243-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Damage x2 - Alphadia F
-No se pudo bajar la página: TimeoutError('The read operation timed out')
 [Videojuegos] Nintendo: texto leído 3006 letras -> https://www.nintendo.com/es-co/store/products/soulburst-survivors-slayer-of-the-demons-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Soulburst Survivors: Slayer of the Demons
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 3.
+Traducidas al inglés: 1 (quedan 0 por traducir)
+Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 3.
 Marcadores: 30 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 82 · ya cubiertas: 24 · no confiables: 7 · opinión: 1 · con texto leído: 46 · sin texto: 1 · medios juntados: 2 · con fuente oficial: 28 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 3 · error IA: 4 · descartadas por la IA: 24 · cambiadas de sección: 2 · largas: 8 · ocultas (cortas): 1
-Para Instagram (tendencia 2): COE participa en foro nacional sobre alertas tempranas para prevenir desastres
-Para Instagram (tendencia 2): Estudiantes de Santiago ganan medalla de oro y sexto lugar mundial en robótica
-Para Instagram (tendencia 1): Combustibles se mantienen sin cambios en RD para la semana del 12 al 18 de diciembre
+6 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 88 · ya cubiertas: 26 · no confiables: 10 · opinión: 1 · con texto leído: 50 · sin texto: 4 · medios juntados: 4 · con fuente oficial: 25 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 27 · cambiadas de sección: 3 · largas: 5 · ocultas (cortas): 1
+Para Instagram (tendencia 3): EE. UU. ofrece exilio en Turquía a líderes cubanos ante una posible invasión
+Para Instagram (tendencia 3): Motocicleta bomba deja al menos 12 heridos en estación policial de Caquetá, Colombia
+Para Instagram (tendencia 2): Abinader comparte almuerzo navideño con la Armada y anuncia nuevos buques
