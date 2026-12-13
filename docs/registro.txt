@@ -1,5 +1,5 @@
-Corrida: 2026-12-13 06:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
+Corrida: 2026-12-13 07:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100, 6200')
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [República Dominicana] Dirección General de Contrataciones Públicas: texto leído 4258 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/OpportunityDetail/Index?noticeUID=DO1.NTC.1816959
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
@@ -11,103 +11,96 @@ Rechazada por la revisión: BCRD informa que entre enero y noviembre de 2026 se 
 [República Dominicana] DGII: texto leído 669 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/dealer-no-entrega-nmero-de-solicitud-ni-datos-del-importador-para-primera-placa-y-marbete-de-motocicleta-tras-vencer-plazo-de-9-meses/6b1e97fb86f525af065a4074
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dealer no entrega número de solicitud ni datos del importador para primera placa y marbete de motocicleta tras vencer plazo de 9 meses
-[República Dominicana] De Último Minuto: texto leído 1767 letras -> https://deultimominuto.com/nacionales/abinader-mejoras-ejercito/
-Revisión: corregida (Se cambió "Ejército" a "Fuerzas Armadas" solo donde no era el dato; se corrigió "Este domingo" por "este domi
-[República Dominicana] De Último Minuto: texto leído 2568 letras -> https://deultimominuto.com/nacionales/salcedo-no-descarta/
-Revisión: corregida (quité "Tampoco se refirió a los desafíos específicos que enfrenta el PRM… " no, ese punto sí está en la fuent
-[República Dominicana] De Último Minuto: texto leído 2080 letras -> https://deultimominuto.com/nacionales/medida-coercion-francheska/
-[República Dominicana] Diario Libre: texto leído 2345 letras -> https://www.diariolibre.com/actualidad/justicia/2026/12/13/coercion-a-taxista-franklyn-daniel-sanchez-ortega-por-desaparicion-de-francheska-peralta/3748188
-Revisión: corregida (se quitó "Prosecutors/Ministerio Público solicitó" como hecho sin atribución; se corrigió que la audiencia es
+[República Dominicana] De Último Minuto: texto leído 6518 letras -> https://deultimominuto.com/estilo/transi-se-presenta/
+Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Transi se presenta en Nueva York como una marca dominicana de principio a fin
+Revisión: corregida (se quitó la atribución "según la compañía" redundante en el texto de la fuente sin cambiar datos; se corrigió
+[República Dominicana] De Último Minuto: texto leído 2002 letras -> https://deultimominuto.com/nacionales/migracion-haitianos-operativo/
+[República Dominicana] Diario Libre: texto leído 1314 letras -> https://www.diariolibre.com/actualidad/ciudad/2026/12/13/detencion-de-41-haitianos-indocumentados-en-operativo-de-migracion-en-montellano/3748122
+Revisión: corregida (eliminé frases de relleno y "según las versiones difundidas"/"según los reportes" redundantes, atribuí a Diar
+[República Dominicana] De Último Minuto: texto leído 2356 letras -> https://deultimominuto.com/nacionales/choferes-de-santiago-y-otras/
+[República Dominicana] N Digital: texto leído 1317 letras -> https://n.com.do/2026/12/13/choferes-aporte-voluntario-pasaje-navidad/
+Revisión: corregida (se quitó la frase "Aun así" y se ajustó "Marte aclaró que ningún usuario está obligado a pagar" a "no está ob
+[República Dominicana] De Último Minuto: texto leído 2975 letras -> https://deultimominuto.com/internacionales/helicoptero-que-llevaba/
+No encaja en ninguna sección, se salta: Helicóptero que transportaba a Santa Claus se estrella en Filipinas y deja cinco heridos
+[República Dominicana] De Último Minuto: texto leído 2314 letras -> https://deultimominuto.com/nacionales/pena-llama-a-celebrar-la-navidad/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/actualidad/raquel-pena-llama-a-celebrar-la-navidad-con-prudencia-para-evitar-tragedias/
+[República Dominicana] CDN: texto leído 2538 letras -> https://cdn.com.do/nacionales/raquel-pena-pide-celebrar-la-navidad-con-alegria-y-prudencia/?amp=1
+Revisión: corregida (eliminé "por naturaleza" y "junto a" sin respaldo exacto, corregí "Peravia" en la cita de "Ocoa", agregué atr
+[Dominicanos en EE.UU.] tc.gob.do: texto leído 1704 letras -> https://www.tribunalconstitucional.gob.do/
+Fuente oficial encontrada: tc.gob.do 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Tribunal Constitucional | Inicio
 [Dominicanos en EE.UU.] U.S. Embassy in Serbia (.gov): texto leído 998 letras -> https://rs.usembassy.gov/security-alert-explosion-in-baric/
 Fuente oficial encontrada: U.S. Embassy in Serbia (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Explosion in Baric
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3353 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the Feast of Our Lady of Guadalupe
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 3543 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-delivers-remarks-at-the-g20-business-roundtable-dec-12-2026/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Delivers Remarks at the G20 Business Roundtable, Dec. 12, 2026
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Vice President JD Vance Delivers Remarks at the G20 Business Roundtable, Dec. 12, 2026
 [Dominicanos en EE.UU.] CT.GOV-Connecticut's Official State Website (.gov): texto leído 1163 letras -> https://portal.ct.gov/governor/inauguration
 Fuente oficial encontrada: CT.GOV-Connecticut's Official State Website (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 2027 Connecticut Inauguration Ceremony and Ball
-Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: superregional.com
 [Dominicanos en EE.UU.] Acento: texto leído 3155 letras -> https://acento.com.do/deportes/nba-hoy-resultados-y-tabla-de-posiciones-miami-derrota-a-los-knicks-y-orlando-prolonga-mala-racha-de-philadelphia-9807334.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA hoy, resultados y tabla de posiciones: Miami derrota a los Knicks y Orlando prolonga mala racha de Philadelphia
-Fuente no confiable, se salta: noticia.do
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: t.co
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 2200 letras -> https://almomento.net/remesas-a-r-dom-superan-los-us11600-millones-en-11-meses/
-Cambiada de sección: Dominicanos en EE.UU. -> Precios y combustibles: Remesas a la RD superaron los US$11,600 mm en once meses
-Rechazada por la revisión: Remesas a la RD superaron los US$11,600 mm en once meses -> cifras que no aparecen en las fuentes: 116, 122, 126, 172, 507, 53
+[Internacionales] The White House (.gov): texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: President Trump Gaggles with Press Upon Arrival at Newark, NJ, Dec. 12, 2026
 [Internacionales] The White House (.gov): texto leído 3380 letras -> https://www.whitehouse.gov/videos/its-americas-game-day-%F0%9F%87%BA%F0%9F%87%B8/
 Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): IT’S AMERICA’S GAME DAY. 🇺🇸
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. La única versión que me pasaste es la página de navegación y los videos de la Casa Blanca (whitehouse.gov). No contiene ningún hecho concreto que pueda ')
 [Internacionales] The White House (.gov): texto leído 3576 letras -> https://www.whitehouse.gov/videos/president-trump-gaggles-with-press-upon-departure-from-the-white-house-dec-12-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasaste es la página de video de la Casa Blanca (whitehouse.gov) con un listado de otros videos y menús de navegación. No contiene una noticia concreta: no describe qué ')
-[Internacionales] The White House (.gov): texto leído 3580 letras -> https://www.whitehouse.gov/videos/president-trump-gaggles-with-press-upon-arrival-at-newark-nj-dec-12-2026/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto de la versión 1 es la página de navegación de la Casa Blanca (menús, enlaces y listados de videos). No contiene una noticia concreta: no describe qué declaró el preside')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que has pasado corresponde a la página de videos de la Casa Blanca (whitehouse.gov), con menús de navegación y una lista de videos de ruedas de prensa. No describe ningún hecho')
 [Famosos] Acento: texto leído 6684 letras -> https://acento.com.do/cultura/dayanara-reyes-pujols-premio-periodista-pia-rodriguez-9805634.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dayanara Reyes Pujols: Premio Periodista Pía Rodríguez
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: teleuniversotv.com
-Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: canal1.com.co
 Fuente no confiable, se salta: revistamercado.do
-[Famosos] Periódico elDinero: texto leído 6194 letras -> https://eldinero.com.do/391697/festival-presidente-genero-mas-de-5000-empleos-y-dinamizo-la-economia/
-Revisión: corregida (cifra de empleos ajustada a "más de 4,000 directos y 1,000 indirectos" con atribución a los organizadores en 
 Fuente no confiable, se salta: elsoberano.mx
-[Famosos] HOLA: texto leído 6204 letras -> https://www.hola.com/decoracion/20261213939916/villa-paz-finca-luis-miguel-dominguin-lucia-bose-cuenca/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Así era 'Villa Paz', la histórica finca de Luis Miguel Dominguín y Lucía Bosé en la Cuenca de los años 50: salones llenos de arte, patios manchegos y capilla privada
 [Famosos] Infobae: texto leído 4467 letras -> https://www.infobae.com/teleshow/2026/12/13/quien-es-el-ex-gran-hermano-que-sorprendio-al-abrir-una-cuenta-de-onlyfans-las-fotos-que-vende-a-15-dolares/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Quién es el ex Gran Hermano que sorprendió al abrir una cuenta de OnlyFans: las fotos que vende a 15 dólares
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Eliminé "Según la información publicada por Infobae" del cuerpo porque el dato de 
+Revisión: corregida (Eliminé "Según la información publicada por Infobae" del cuerpo porque el dato de las imágenes es la fuente, 
 [Famosos] Infobae: texto leído 7000 letras -> https://www.infobae.com/teleshow/2026/12/13/los-ocho-escandalos-de-2026-que-nadie-pudo-dejar-de-seguir-las-historias-que-mas-agitaron-al-espectaculo/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los ocho escándalos de 2026 que nadie pudo dejar de seguir: cuáles fueron las historias que más agitaron al espectáculo
-[Famosos] Infobae: texto leído 4419 letras -> https://www.infobae.com/teleshow/2026/12/13/todos-los-detalles-de-la-vuelta-de-mirtha-legrand-a-la-tv-el-look-que-eligio-la-sorpresa-final-y-la-emocion-de-la-velada/
-Revisión: corregida (eliminé "Viale no reveló..." sin cambios de fondo; atribuí "con todo" y la expectativa de invitados a fuentes
-[Deportes] MLB.com: texto leído 259 letras -> https://www.mlb.com/es/video/lmp-live-yaquis-vs-charros-251699
-No se pudo leer el artículo; no se publica para no salir corta: LMP LIVE: Yaquis @ Charros | 13/12/2026
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869919/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones vs. Tiburones, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 1626 letras -> https://www.mlb.com/es/video/lidom-live-licey-vs-aguilas-251698
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851548?ins=previa
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: los textos proporcionados no contienen una noticia concreta. La versión 1 es la página de transmisión en vivo de MLB.com (menús, listas de equipos y una invitación a ver el jueg')
-[Deportes] MLB.com: texto leído 254 letras -> https://www.mlb.com/video/lidom-live-gigantes-vs-estrellas-251697
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851510?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: LIVE: Gigantes del Cibao @ Estrellas Orientales | 12/13/2026
+Revisión: corregida (se corrigió que Icardi y Suárez no fueron "romance" de Wanda; se quitó "Rosalía" y "Tini Stoessel" de la list
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-aguilas/2026/12/13/851548/preview
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Tigres contra los Aguilas el 13/12/2026 gratis
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/santurce-vs-ponce/2026/12/13/872005/final/box
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Santurce contra los Ponce el 13/12/2026 gratis
+[Deportes] MLB.com: texto leído 300 letras -> https://www.mlb.com/es/video/triston-casas-pega-jonron-solitario
+No se pudo leer el artículo; no se publica para no salir corta: Triston Casas pega jonrón solitario
 [Deportes] MLB.com: texto leído 3821 letras -> https://www.mlb.com/es/news/los-mejores-jugadores-nacidos-un-13-de-diciembre
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aquí la lista de los mejores jugadores nacidos un 13 de diciembre
+[Deportes] MLB.com: texto leído 1626 letras -> https://www.mlb.com/es/video/lidom-live-licey-vs-aguilas-251698
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851548?ins=previa
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: los textos proporcionados no contienen una noticia concreta. La versión 1 es la página de transmisión en vivo de MLB.com (menús, listas de equipos y el anuncio de que el juego s')
 [Deportes] MLB.com: texto leído 6045 letras -> https://www.mlb.com/news/pipeline-inbox-prospects-nearing-the-top-100-best-milb-rule-5-picks
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Inbox: Which prospects could climb onto the Top 100 list?
+Error IA: ValueError('respuesta sin el formato esperado: No hay una noticia completa que reescribir aquí: solo tengo una versión, y es un fragmento de un boletín de MLB.com sobre prospectos que podrían entrar al Top 100. Además, el texto se corta a mitad de')
 [Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 1411 letras -> https://micm.gob.do/post_combustibles/aviso-precios-combustibles-12-al-18-de-diciembre-del-2026/
 Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aviso Precios Combustibles 12 al 18 de diciembre del 2026
-Fuente no confiable, se salta: instagram.com
-[Precios y combustibles] Hoy Digital: texto leído 1057 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-13-diciembre_1111726.html
-Rechazada por la revisión: ¿A cuánto se compra y se vende el dólar en República Dominicana este 13 de diciembre? -> cifras que no aparecen en las fuentes: 6193, 6229
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: primicias.net
 [Precios y combustibles] Infobae: texto leído 3587 letras -> https://www.infobae.com/costa-rica/2026/12/13/el-precio-del-tomate-sube-cerca-de-21-en-costa-rica-durante-noviembre/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia para Al Día RD tal como está planteada. La única fuente que tengo es una versión de Infobae sobre precios en Costa Rica, sin fuente oficial, y el texto s')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. La única versión que me pasas es de Infobae y trata sobre precios en Costa Rica, un país que no es República Dominicana ni tiene')
+Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: iprofesional.com
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] Hoy Digital: texto leído 1057 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-13-diciembre_1111726.html
+[Precios y combustibles] Clarin.com: texto leído 2067 letras -> https://www.clarin.com/economia/dolar-ccl-hoy-cotiza-domingo-13-diciembre_0_eYpXZQkN7D.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿A cuánto se compra y se vende el dólar en República Dominicana este 13 de diciembre?
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material corresponde únicamente a la página de navegación de Nintendo (menús, enlaces de tienda y soporte) y a un titular de producto sin contenido informativo. No describe un hech')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me enviaste es la página de navegación de Nintendo (menús, enlaces y secciones de tienda y soporte) y no contiene información sobre el juego Danganronpa 2x2 más allá de su ')
 [Videojuegos] Nintendo Developer Portal: texto leído 7000 letras -> https://developer.nintendo.com/documents/d/development/robux-zz_d6708e
 Fuente oficial encontrada: Nintendo Developer Portal 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLo que recibí es un volcado de archivo PDF en bruto (objetos, metadatos y estructura interna), no una noticia. Además, el título ("10000 FREE Robux Codes in 2026 The Ultimate Guide") es')
-[Videojuegos] Nintendo: texto leído 549 letras -> https://www.nintendo.com/us/store/products/the-legend-of-zelda-hyrule-map-1000-piece-puzzle-129902/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): The Legend of Zelda™ "Hyrule Map" 1000 Piece Puzzle
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido no es una noticia. Es un archivo PDF en bruto (código interno, metadatos y objetos sin contenido legible) cuyo título y descripción corresponden a una guía de "códi')
 [Videojuegos] Pokemon.com: texto leído 1029 letras -> https://community.pokemon.com/en-us/discussion/27290/a-word-of-advice
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): A Word of Advice
-[Videojuegos] Pokemon.com: texto leído 643 letras -> https://www.pokemon.com/de
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Die offizielle Pokémon Website | Pokemon.de
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
@@ -117,10 +110,11 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): The Duskbloods
 [Videojuegos] Nintendo: texto leído 1761 letras -> https://www.nintendo.com/es-cl/store/products/farm-70010000142917-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): .Farm para Nintendo Switch - Sitio Oficial de Nintendo para Chile
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
+Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 3.
 Marcadores: 29 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-8 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 77 · ya cubiertas: 24 · no confiables: 16 · opinión: 0 · con texto leído: 36 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 21 · cambiadas de sección: 2 · largas: 5 · ocultas (cortas): 3
-Para Instagram (tendencia 8): Festival Presidente cierra su décima edición con cartelera internacional y más de 5,000 empleos, según organizadores
-Para Instagram (tendencia 3): Hoy No Circula no opera este domingo 13 de diciembre en CDMX y Edomex
+11 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 80 · ya cubiertas: 18 · no confiables: 13 · opinión: 0 · con texto leído: 34 · sin texto: 7 · medios juntados: 4 · con fuente oficial: 16 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 16 · cambiadas de sección: 2 · largas: 6 · ocultas (cortas): 5
+Para Instagram (tendencia 3): Raquel Peña pide celebrar la Navidad con prudencia en Peravia y San José de Ocoa
+Para Instagram (tendencia 3): Migración detiene a 41 haitianos en operativo en Montellano, Puerto Plata
+Para Instagram (tendencia 3): Muere Lee Majors, protagonista de «El hombre de los seis millones de dólares», a los 87 años
