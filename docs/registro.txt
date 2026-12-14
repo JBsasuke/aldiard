@@ -1,178 +1,152 @@
-Corrida: 2026-12-13 10:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 345, 5900, 6100, 6200')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4091 letras -> https://www.presidencia.gob.do/noticias/presidente-luis-abinader-comparte-encuentro-navideno-con-soldados-del-ejercito-y-les-desea
-[República Dominicana] AlMomento.net: texto leído 2647 letras -> https://almomento.net/abinader-comparte-encuentro-navideno-con-soldados-ejercito/
-[República Dominicana] De Último Minuto: texto leído 2845 letras -> https://deultimominuto.com/nacionales/abinader-comparte-encuentro/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: De Último Minuto
-Revisión: corregida (se corrigió la fecha de "2027" a "próximo año" en la versión de Último Minuto no usada; en el borrador se cor
-[República Dominicana] Ministerio de Educación de la República Dominicana: texto leído 1549 letras -> https://www.ministeriodeeducacion.gob.do/servicios/docentes/consulta-fecha-de-evaluacion-concurso-de-oposicion
-Fuente oficial encontrada: Ministerio de Educación de la República Dominicana 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta Fecha de Evaluación Concurso de Oposición
+Corrida: 2026-12-13 11:48 PM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió "Asociación Peravia" en la cifra de compra, se atribuyeron las cifras 
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100')
+[República Dominicana] Dirección General de Ética e Integridad Gubernamental (DIGEIG): texto leído 5878 letras -> https://transparencia.digeig.gob.do/organization/activity/direccion-de-estrategia-y-comunicacion-gubernamental?after=1790900100.184755
+Fuente oficial encontrada: Dirección General de Ética e Integridad Gubernamental (DIGEIG) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Dirección de Estrategia y Comunicación Gubernamental (DIECOM)-Organizaciones
 [República Dominicana] DGII: texto leído 669 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/dealer-no-entrega-nmero-de-solicitud-ni-datos-del-importador-para-primera-placa-y-marbete-de-motocicleta-tras-vencer-plazo-de-9-meses/6b1e97fb86f525af065a4074
 Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Dealer no entrega número de solicitud ni datos del importador para primera placa y marbete de motocicleta tras vencer plazo de 9 meses
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir la noticia a partir de este material. Lo que aparece en la Versión 1 no es una noticia publicada ni una fuente oficial que anuncie un hecho: es un mensaje de un particular')
 [República Dominicana] De Último Minuto: texto leído 3831 letras -> https://deultimominuto.com/tecnologia/bill-gates-considera/
 No encaja en ninguna sección, se salta: Bill Gates considera un «error enorme» otorgar consideración moral a la inteligencia artificial
 [República Dominicana] De Último Minuto: texto leído 2975 letras -> https://deultimominuto.com/internacionales/helicoptero-que-llevaba/
 No encaja en ninguna sección, se salta: Helicóptero que transportaba a Santa Claus se estrella en Filipinas y deja cinco heridos
 [República Dominicana] De Último Minuto: texto leído 4395 letras -> https://deultimominuto.com/economia/aranceles-de-estados-unidos-en-rd/
-Cambiada de sección: República Dominicana -> Internacionales: Aranceles de Estados Unidos: qué debe vigilar República Dominicana
+Cambiada de sección: República Dominicana -> Precios y combustibles: Aranceles de Estados Unidos: qué debe vigilar República Dominicana
 Rechazada por la revisión: Aranceles de Estados Unidos: qué debe vigilar República Dominicana -> cifras que no aparecen en las fuentes: 205, 76
-[República Dominicana] De Último Minuto: texto leído 2793 letras -> https://deultimominuto.com/loterias/nueva-york/juegos/numbers-dia/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Numbers Día de Nueva York
-[República Dominicana] De Último Minuto: texto leído 2867 letras -> https://deultimominuto.com/internacionales/xi-jinping-llega-a-miami/
-[República Dominicana] La Estrella de Panamá: texto leído 3049 letras -> https://www.laestrella.com.pa/mundo/xi-jinping-llega-a-miami-para-el-g20-y-se-reunira-con-trump-en-medio-de-la-tregua-comercial-FE27988973
-[República Dominicana] ABC: texto leído 642 letras -> https://www.abc.es/espana/jinping-llega-miami-g20-reunira-trump-plena-20261213190932-nt.html
-Cambiada de sección: República Dominicana -> Internacionales: Xi Jinping llega a Miami para el G20, donde se reunirá con Trump en plena tregua comercial
-Revisión: corregida (quité "Por la agenda también pasan"→ reformulado; "Lo que se juega en la mesa" del gancho reformulado; elimin
-[República Dominicana] De Último Minuto: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Haiti Bolet Lottery today: results of every draw
+[República Dominicana] De Último Minuto: texto leído 2680 letras -> https://deultimominuto.com/nacionales/viviendas-afectadas-tiroteos-sde/
+[República Dominicana] Diario Libre: texto leído 2164 letras -> https://www.diariolibre.com/actualidad/sucesos/2026/12/13/repararan-viviendas-afectadas-en-tiroteos-en-los-mina-y-valle-del-este/3748294
+Revisión: corregida (la fecha "lunes 14 de diciembre" aparece solo en Diario Libre y no en el anuncio de Pesqueira, así que se atr
+Es opinión o editorial, se salta: No es un coronel, es un guión
+Es opinión o editorial, se salta: El compromiso con las nuevas generaciones
+[República Dominicana] Hoy Digital: texto leído 4965 letras -> https://hoy.com.do/vivir/salud/laser-vaginal-funciona-menopausia-estudio-advierte-sobre-efectos_1111741.html
+No encaja en ninguna sección, se salta: ¿El láser vaginal funciona contra los síntomas de la menopausia? Estudio advierte sobre sus efectos
 [Dominicanos en EE.UU.] U.S. Embassy in Serbia (.gov): texto leído 998 letras -> https://rs.usembassy.gov/security-alert-explosion-in-baric/
 Fuente oficial encontrada: U.S. Embassy in Serbia (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Security Alert: Explosion in Baric
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3353 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the Feast of Our Lady of Guadalupe
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 3097 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the 390th Birthday of the National Guard
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3576 letras -> https://www.whitehouse.gov/videos/president-trump-gaggles-with-press-upon-departure-from-the-white-house-dec-12-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia porque la única versión que me has pasado es la página de navegación de la Casa Blanca (whitehouse.gov) con el título de un video de "gaggle" del 12 de diciembre de 2026')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasaste es la página de video de la Casa Blanca (menú, listados de otros videos y navegación), sin contenido informativo sobre un hecho concreto. Además, no incluye ning')
 [Dominicanos en EE.UU.] CT.GOV-Connecticut's Official State Website (.gov): texto leído 1163 letras -> https://portal.ct.gov/governor/inauguration
 Fuente oficial encontrada: CT.GOV-Connecticut's Official State Website (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia sobre un hecho ocurrido, sino un anuncio de un evento futuro (la ceremonia de investidura y el baile de 2027 en Connecticut). Además, contiene información ')
-[Dominicanos en EE.UU.] Acento: texto leído 3155 letras -> https://acento.com.do/deportes/nba-hoy-resultados-y-tabla-de-posiciones-miami-derrota-a-los-knicks-y-orlando-prolonga-mala-racha-de-philadelphia-9807334.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): NBA hoy, resultados y tabla de posiciones: Miami derrota a los Knicks y Orlando prolonga mala racha de Philadelphia
-Fuente no confiable, se salta: noticia.do
-Fuente no confiable, se salta: lapropuestadigital.com
+La IA la descartó (no es noticia, rumor, opinión o publicidad): 2027 Connecticut Inauguration Ceremony and Ball
 Fuente no confiable, se salta: proceso.com.do
 Fuente no confiable, se salta: newsinamerica.com
 [Dominicanos en EE.UU.] AlMomento.net: texto leído 1846 letras -> https://almomento.net/remesas-a-r-dom-superan-los-us11600-millones-en-11-meses/
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Remesas a la RD superaron los US$11,600 mm en once meses
-Rechazada por la revisión: Remesas a la RD superaron los US$11,600 mm en once meses -> cifras que no aparecen en las fuentes: 10149, 116, 116133, 122, 126, 12600
-[Internacionales] The White House (.gov): texto leído 3097 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the 390th Birthday of the National Guard
-[Internacionales] City of Opa-Locka, FL (.gov): texto leído 796 letras -> https://www.opalockafl.gov/facilities/facility/details/Sherbondy-Village-Community-Center-1
-Fuente oficial encontrada: City of Opa-Locka, FL (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Facilities • Sherbondy Village Community Center
-[Internacionales] Administración de Servicios Generales de Puerto Rico (.gov): texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: ENMIENDA NUM. 2 SOLICITUD DE PROPUESTAS (RFP) - SELLADA 26J-02214 PARA LA CONSTRUCCION DEL EDIFICIO DE ACERO Y CUBIERTA DE PANEL
+Rechazada por la revisión: Remesas a la RD superaron los US$11,600 mm en once meses -> cifras que no aparecen en las fuentes: 10149, 116, 116133, 12600, 50700
+[Internacionales] U.S. Department of State (.gov): texto leído 537 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-13-2026
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 13, 2026
+[Internacionales] U.S. Department of State (.gov): texto leído 1236 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-meeting-with-uzbekistan-president-mirziyoyev/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Internacionales] U.S. Department of State (.gov): texto leído 5922 letras -> https://www.state.gov/policy-issues/economic-growth-and-prosperity/page/10/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLa fuente proporcionada no contiene una noticia concreta. Se trata de un aviso de cookies, opciones de privacidad y un formulario de opinión sobre el sitio web del Departamento de Estad')
+Fuente no confiable, se salta: t.co
 [Famosos] Acento: texto leído 6684 letras -> https://acento.com.do/cultura/dayanara-reyes-pujols-premio-periodista-pia-rodriguez-9805634.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dayanara Reyes Pujols: Premio Periodista Pía Rodríguez
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: robertocavada.com
+[Famosos] Ensegundos.do: texto leído 7000 letras -> https://ensegundos.do/2026/12/13/critica-de-libro-regiones-vivas-ecosistemas-dominicanos-y-desarrollo-sostenible/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Crítica de libro: Regiones vivas. Ecosistemas dominicanos y desarrollo sostenible
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: lakalle.bluradio.com
-Fuente no confiable, se salta: canal1.com.co
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: hojaderutadigital.mx
-Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: elsoberano.mx
-Fuente no confiable, se salta: rpp.pe
-Fuente no confiable, se salta: proceso.hn
-Fuente no confiable, se salta: cronicadexalapa.com.mx
-[Famosos] BioBioChile: texto leído 1574 letras -> https://www.biobiochile.cl/noticias/dopamina/2026/12/13/sera-real-participante-de-la-casa-de-cristal-de-gh-revela-que-tuvo-un-romance-con-paloma-mami.shtml
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Será real? Participante de la "Casa de Cristal" de GH revela que tuvo un romance con Paloma Mami
-Fuente no confiable, se salta: cronicadexalapa.com.mx
-Fuente no confiable, se salta: proceso.hn
 Fuente no confiable, se salta: t.co
-[Famosos] Univision: texto leído 2604 letras -> https://www.univision.com/famosos/muere-lee-majors-hombre-nuclear
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Famosos] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/entretenimiento/television/article318534595.html
-[Famosos] Milenio: texto leído 2944 letras -> https://www.milenio.com/espectaculos/famosos/muere-lee-majors-actor-hombre-nuclear-87-anos
-Revisión: corregida (se corrigió "Majors murió el sábado 12 de diciembre" sin cambios relevantes; se ajustó la atribución de la de
+Fuente no confiable, se salta: superchannel12.com
 Fuente no confiable, se salta: informador.mx
 Fuente no confiable, se salta: lasestrellas.tv
 Fuente no confiable, se salta: tvazteca.com
+[Famosos] Infobae: texto leído 5567 letras -> https://www.infobae.com/mexico/2026/12/13/caso-ines-gomez-mont-depositos-millonarios-a-famosos-y-empresarios-destapan-la-red-de-alvarez-puga/
+Cambiada de sección: Famosos -> Internacionales: Caso Inés Gómez Mont: depósitos millonarios a famosos y empresarios destapan la red de Álvarez Puga
+Rechazada por la revisión: Caso Inés Gómez Mont: depósitos millonarios a famosos y empresarios destapan la red de Álvarez Puga -> cifras que no aparecen en las fuentes: 180000, 25, 300000
+[Famosos] Diario AS: texto leído 2572 letras -> https://as.com/tikitakas/famosos/mario-casas-40-anos-revela-el-desgaste-fisico-de-uno-de-los-momentos-mas-exigentes-de-su-carrera-me-consumio-f202612-n/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Mario Casas (40 años) revela el desgaste físico de uno de los momentos más exigentes de su carrera: “Me consum
 [Famosos] Vanitatis: texto leído 5647 letras -> https://www.vanitatis.elconfidencial.com/famosos/2026-12-13/sonsoles-onega-recomienda-nora-ephron-reflexion-cuerpo-edad_4482264/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Sonsoles Ónega recomienda 'No me gusta mi cuello', de Nora Ephron: "Lo que no te gusta de tu cuerpo hoy lo echarás de menos dentro de diez años"
 Fuente no confiable, se salta: karlobag.eu
-Fuente no confiable, se salta: formulatv.com
-Fuente no confiable, se salta: larazon.es
-Fuente no confiable, se salta: 13.cl
 Fuente no confiable, se salta: soloartistaschilenos.cl
 Fuente no confiable, se salta: lavozdegalicia.es
 Fuente no confiable, se salta: elpueblodeceuta.es
 Fuente no confiable, se salta: diariodelcauca.com.co
-Fuente no confiable, se salta: tvynovelas.com
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: formulatv.com
+Fuente no confiable, se salta: elheraldo.co
 Fuente no confiable, se salta: trome.com
 Fuente no confiable, se salta: diariolalibertad.com
 Fuente no confiable, se salta: americatv.com.pe
+Fuente no confiable, se salta: formulatv.com
 Fuente no confiable, se salta: nacionflix.com
 Fuente no confiable, se salta: vietnam.vn
+Fuente no confiable, se salta: lagaceta.com.ar
 Fuente no confiable, se salta: lanacion.com.py
 Fuente no confiable, se salta: culturageek.com.ar
 Fuente no confiable, se salta: ecartelera.com
 Fuente no confiable, se salta: nacionflix.com
 Fuente no confiable, se salta: chicmagazine.com.mx
 Fuente no confiable, se salta: m360.cl
-Fuente no confiable, se salta: perfil.com
 Fuente no confiable, se salta: huffingtonpost.es
 Fuente no confiable, se salta: portalmetropolitano.cl
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: cronica.com.ar
-Fuente no confiable, se salta: tenemosnoticias.com
 [Famosos] HOLA: texto leído 6204 letras -> https://www.hola.com/decoracion/20261213939916/villa-paz-finca-luis-miguel-dominguin-lucia-bose-cuenca/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Así era 'Villa Paz', la histórica finca de Luis Miguel Dominguín y Lucía Bosé en la Cuenca de los años 50: salones llenos de arte, patios manchegos y capilla privada
-[Famosos] Infobae: texto leído 7000 letras -> https://www.infobae.com/teleshow/2026/12/13/noelia-marzol-habla-sobre-la-libertad-que-existe-en-su-matrimonio-lo-decis-y-todos-flashean-que-andas-picoteando-por-otros-lados/
-Revisión: corregida (eliminé "Así lo informó Infobae, a partir de una charla con Teleshow" del cuerpo y lo dejé como atribución al
-[Deportes] Lidom: texto leído 3091 letras -> https://lidom.com/estrellas-orientales/estrellas-primero-en-clasificar-y-a-cuatro-de-ganar-la-serie-regular-103492.html
-Revisión: corregida (quité "Por los Gigantes" no; corregí "tercer juego de la temporada" → el borrador en CLAVES decía "ganó su te
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/850315/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Obregon vs. Jalisco, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869909/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Cardenales, lanzadores probables, alineaciones, y más
+[Deportes] Lidom: texto leído 255 letras -> https://lidom.com/videos/luis-garca-jr-conecta-fuerte-cuadrangular-103511.html
+No se pudo leer el artículo; no se publica para no salir corta: Luis García Jr. conecta fuerte cuadrangular
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/850308/final/box
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Culiacan contra los Nayarit el 13/12/2026 gratis
 [Deportes] MLB.com: texto leído 3821 letras -> https://www.mlb.com/es/news/los-mejores-jugadores-nacidos-un-13-de-diciembre
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aquí la lista de los mejores jugadores nacidos un 13 de diciembre
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/los-mochis-vs-mexicali/2026/12/13/850310/live
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Los Mochis at Mexicali, Probable Pitchers, Lineups, and more
 [Deportes] MLB.com: texto leído 6893 letras -> https://www.mlb.com/news/remembering-every-captain-yankees-history
 La IA la descartó (no es noticia, rumor, opinión o publicidad): A look back at all 16 captains in Yankees franchise history
-[Deportes] NBA.com: texto leído 1188 letras -> https://www.nba.com/news/lebron-james-makes-1st-hole-in-one-at-isleworth-golf-and-country-club
-[Deportes] El Universal: texto leído 1648 letras -> https://www.eluniversal.com.mx/deportes/lebron-james-metio-su-primer-hoyo-en-uno-en-el-isleworth-golf-and-country-club-asi-festejo/
-Revisión: corregida (se cambió "Vegas, estoy en camino" en la traducción literal del mensaje ya estaba bien; se corrigió la atribu
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Hoy Digital: texto leído 1057 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-13-diciembre_1111726.html
-[Precios y combustibles] Acento: texto leído 1479 letras -> https://acento.com.do/economia/a-como-esta-el-dolar-hoy-domingo-13-de-diciembre-de-2026-precio-de-compra-y-venta-9806871.html
-[Precios y combustibles] Clarin.com: texto leído 2067 letras -> https://www.clarin.com/economia/dolar-ccl-hoy-cotiza-domingo-13-diciembre_0_eYpXZQkN7D.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿A cuánto se compra y se vende el dólar en República Dominicana este 13 de diciembre?
-Fuente no confiable, se salta: revistamercado.do
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/navojoa-vs-mazatlan/2026/12/13/850307
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Navojoa at Mazatlan, Probable Pitchers, Lineups, and more
+[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 1411 letras -> https://micm.gob.do/post_combustibles/aviso-precios-combustibles-12-al-18-de-diciembre-del-2026/
+Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Aviso Precios Combustibles 12 al 18 de diciembre del 2026
 Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: iprofesional.com
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] Hoy Digital: texto leído 1057 letras -> https://hoy.com.do/economia/cuanto-compra-vende-dolar-republica-dominicana-13-diciembre_1111726.html
+[Precios y combustibles] ElHeraldo.hn: texto leído 1901 letras -> https://www.elheraldo.hn/economia/cuanto-cotiza-dolar-honduras-hoy-lunes-14-diciembre-2026-LJ32919057
+[Precios y combustibles] Clarin.com: texto leído 1705 letras -> https://www.clarin.com/economia/dolar-mep-hoy-cotiza-domingo-13-diciembre_0_JaAoUDtW9I.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿A cuánto se compra y se vende el dólar en República Dominicana este 13 de diciembre?
+Fuente no confiable, se salta: revistamercado.do
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no corresponde a una noticia concreta. Es el contenido de navegación y la portada del sitio oficial de Nintendo, con menús, enlaces de tienda y soporte, sin hechos informa')
-[Videojuegos] Nintendo Developer Portal: texto leído 7000 letras -> https://developer.nintendo.com/documents/d/development/robux-zz_d6708e
-Fuente oficial encontrada: Nintendo Developer Portal 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido es el contenido bruto de un archivo PDF (con objetos, metadatos y flujos binarios), no una noticia. Además, el único texto legible es un titular de la forma "10000 ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de navegación del sitio oficial de Nintendo, con menús y enlaces, sin una noticia concreta sobre Danganronpa 2x2 ni datos verificables sobre el juego. Solo apa')
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Videojuegos] Nintendo Developer Portal: texto leído 0 letras -> https://developer.nintendo.com/documents/d/development/robux-zz_d6708e
+No se pudo leer el artículo; no se publica para no salir corta: 10000 FREE Robux Codes in 2026 The Ultimate Guide [Best Choice]
 [Videojuegos] Pokemon.com: texto leído 7000 letras -> https://community.pokemon.com/en-us/discussion/27303/new-story-idea-for-the-future
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): New story idea for the future
 [Videojuegos] Pokemon.com: texto leído 1029 letras -> https://community.pokemon.com/en-us/discussion/27290/a-word-of-advice
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente no es una noticia: son comentarios de un foro de usuarios de Pokémon.com sobre la eliminación de publicaciones, sin información verificable ni fuente oficial que confirme lo')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): A Word of Advice
 [Videojuegos] Pokemon.com: texto leído 643 letras -> https://www.pokemon.com/de
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Die offizielle Pokémon Website | Pokemon.de
-[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch-2/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
-[Videojuegos] Nintendo: texto leído 564 letras -> https://www.nintendo.com/es-es/Contenido-descargable/The-Duskbloods-Digital-Art-Book-Sound-Selection-3265081.html
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): The Duskbloods Digital Art Book & Sound Selection
-[Videojuegos] Nintendo: texto leído 1761 letras -> https://www.nintendo.com/es-ar/store/products/farm-70010000142917-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): .Farm para Nintendo Switch - Sitio Oficial de Nintendo para Argentina
-Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 3.
+Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 29 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 103 · ya cubiertas: 31 · no confiables: 60 · opinión: 0 · con texto leído: 43 · sin texto: 5 · medios juntados: 6 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 5 · descartadas por la IA: 22 · cambiadas de sección: 3 · largas: 6 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Muere Lee Majors, el actor de "El Hombre Nuclear", a los 87 años
-Para Instagram (tendencia 3): Xi Jinping llega a Miami para el G20 y se reunirá con Trump en plena tregua comercial
-Para Instagram (tendencia 3): Israel devolverá a su embajadora a España y reabrirá su embajada en Irlanda
+6 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 95 · ya cubiertas: 30 · no confiables: 50 · opinión: 2 · con texto leído: 33 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 15 · aprobadas por la revisión: 0 · corregidas por la revisión: 1 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 21 · cambiadas de sección: 3 · largas: 1 · ocultas (cortas): 5
