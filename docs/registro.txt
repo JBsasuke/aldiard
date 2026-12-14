@@ -1,17 +1,18 @@
-Corrida: 2026-12-14 09:48 AM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2879 letras -> https://presidencia.gob.do/noticias/superate-inaugura-nueva-oficina-de-servicios-en-villa-riva-provincia-duarte
-[República Dominicana] Supérate: texto leído 2538 letras -> https://www.superate.gob.do/noticias/superate-inaugura-nueva-oficina-de-servicios-en-villa-riva-provincia-duarte/
-[República Dominicana] El Nuevo Diario: texto leído 2588 letras -> https://elnuevodiario.com.do/superate-inaugura-nueva-oficina-de-servicios-en-villa-riva-provincia-duarte/
-[República Dominicana] Noticias SIN: texto leído 2237 letras -> https://noticiassin.com/pais/gobierno/2026/12/13/superate-inaugura-oficina-de-servicios-en-villa-riva-2188107/
-Fuente oficial encontrada: Presidencia de la República Dominicana, Supérate | para completar: El Nuevo Diario
-Revisión: corregida (corregí "Bonogás/Bonoluz" a "Bono Gas/Bono Luz" según la Presidencia; quité "Antes, muchas personas tenían qu
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2198 letras -> https://presidencia.gob.do/noticias/red-publica-amplia-su-capacidad-quirurgica-especializada-con-primeras-cirugias-bariatricas
+Corrida: 2026-12-14 10:48 AM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4552 letras -> https://presidencia.gob.do/noticias/cnss-consolida-avances-en-salud-riesgos-laborales-y-pensiones-para-fortalecer-la
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (se quitó la cifra de "30 años" no... en realidad se mantiene; se corrigió "fue operada" a "le practicaron la 
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4190 letras -> https://presidencia.gob.do/noticias/tnr-e-idiaf-acuerdan-promover-investigaciones-y-capacitacion-para-fortalecer-el-riego
+Revisión: corregida (corregí el título y el gancho para atribuir la información a la gerente general y no al Consejo; quité frases
+[República Dominicana] Presidencia de la República Dominicana: texto leído 6707 letras -> https://presidencia.gob.do/noticias/gana-y-conani-impactaron-mas-de-28000-personas-en-2026-con-programas-de-prevencion-de
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (Ajusté el texto a las fuentes: añadí que Arnaud Santana es titular del Idiaf y que el acuerdo incluye la mode
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste se corta antes de terminar: la versión 1 llega hasta "Ustedes no son el" y no incluye el resto de la nota, ni tampoco aparecen las demás versiones que mencionas. C')
+[República Dominicana] Ministerio de Administración Pública: texto leído 5241 letras -> https://map.gob.do/transparencia/link-de-acceso-y-registro-al-portal-311-sobre-quejas-reclmaciones-sugerencias-y-denuncias/
+Fuente oficial encontrada: Ministerio de Administración Pública 
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar la noticia a partir de este material, porque la única versión que me pasas es la página de navegación del portal del Ministerio de Administración Pública, con menús, enlaces y catego')
+[República Dominicana] De Último Minuto: texto leído 3467 letras -> https://deultimominuto.com/nacionales/abandono-del-balneario-amazona/
+Revisión: corregida (se quitó la afirmación de que la alcaldesa "no respondió a la prensa" y "no respondió las solicitudes" en gen
+[República Dominicana] De Último Minuto: texto leído 1881 letras -> https://deultimominuto.com/nacionales/el-torito-celebra-la-navidad/
+Revisión: corregida (se quitó "según reportó el medio" del texto en español y "according to the report" del inglés, porque la atri
 [Dominicanos en EE.UU.] Municipalidad En Tus Manos: texto leído 1023 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-villa-riva/
 Fuente oficial encontrada: Municipalidad En Tus Manos 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ayuntamiento de Villa Riva
@@ -23,20 +24,10 @@ Fuente oficial encontrada: The White House (.gov)
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the 390th Birthday of the National Guard
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3576 letras -> https://www.whitehouse.gov/videos/president-trump-gaggles-with-press-upon-departure-from-the-white-house-dec-12-2026/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasaste es la página de video de la Casa Blanca (whitehouse.gov) con el título y una lista de otros videos, pero no contiene el contenido de la declaración del president')
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 1651 letras -> https://almomento.net/eeuu-y-espana-encabezan-los-paises-origen-de-remesas-a-rd/
-Cambiada de sección: Dominicanos en EE.UU. -> Precios y combustibles: EEUU y España encabezan los países origen de remesas a RD
-Revisión: corregida (se cambió la sección "Precios y combustibles" por "Economía" en el campo SECCION; no corresponde a precios ni
-Fuente no confiable, se salta: proceso.com.do
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste no contiene la noticia en sí. Es únicamente la navegación y el listado de videos de la página de la Casa Blanca (menús, enlaces y títulos de otras grabaciones de "')
+Fuente no confiable, se salta: arecoa.com
+Fuente no confiable, se salta: arecoa.com
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: elperiodico.com.do
-Fuente no confiable, se salta: es.christiandaily.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: lanaciondominicana.com
-Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: superregional.com
@@ -45,60 +36,80 @@ Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: proceso.com.do
 Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: newsinamerica.com
+Fuente no confiable, se salta: arecoa.com
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: es.christiandaily.com
+Fuente no confiable, se salta: asturiasmundial.com
 [Internacionales] The White House (.gov): texto leído 3501 letras -> https://www.whitehouse.gov/videos/president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de la Casa Blanca (whitehouse.gov) con titulares, menús y enlaces a videos. No contiene el texto de una noticia concreta con hechos verificables sobre el Pacto')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la portada o el índice de la Casa Blanca, con menús, enlaces y videos relacionados, y no contiene el contenido de una noticia concreta. Al no haber hechos verificab')
 [Internacionales] The White House (.gov): texto leído 3380 letras -> https://www.whitehouse.gov/videos/its-americas-game-day-%F0%9F%87%BA%F0%9F%87%B8/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia concreta: es el texto de navegación y la portada de la Casa Blanca, con enlaces a secciones y videos (uno de ellos titulado "IT\'S AMERICA\'S GAME DAY", sin ningún h')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo producir esta noticia. La única versión que me pasaste es el menú y la navegación de la página de la Casa Blanca, con un video promocional titulado "IT\'S AMERICA\'S GAME DAY" s')
 [Internacionales] U.S. Department of State (.gov): texto leído 5922 letras -> https://www.state.gov/policy-issues/economic-growth-and-prosperity/page/10/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Economic Growth and Prosperity
+Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: masvip.com.do
 Es opinión o editorial, se salta: De los 100 pesebres de Roma a la Cuna Sagrada del Niño Jesús
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: lakalle.bluradio.com
-Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: robertocavada.com
 [Famosos] Noticias SIN: texto leído 2987 letras -> https://noticiassin.com/vida-y-estilo/conciertos/2026/12/13/don-omar-revive-sus-exitos-en-el-festival-presidente-2026-2188177/?amp=1
 Rechazada por la revisión: Don Omar revivió sus 20 años de éxitos en el Festival Presidente -> cifras que no aparecen en las fuentes: 1990
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: elsoberano.mx
 [Famosos] Acento: texto leído 7000 letras -> https://acento.com.do/cine/cine-dominicano-en-2026-lo-que-deja-y-lo-que-aporta-9807571.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cine dominicano en 2026: lo que deja y lo que aporta
-[Famosos] Telemundo: texto leído 2173 letras -> https://www.telemundo.com/noticias/edicion-noticias-telemundo/internacional/video/un-voraz-incendio-consume-al-menos-seis-palapas-de-un-complejo-turistico-de-tulum-tmvo13254230
-No encaja en ninguna sección, se salta: Un voraz incendio consume al menos seis palapas de un complejo turístico de Tulum
-[Famosos] Telemundo: texto leído 2609 letras -> https://www.telemundo.com/deportes/premier-league/video/golazo-y-doblete-de-martin-odegaard-para-la-goleada-del-arsenal-tmvo13254086
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia con la información que me diste. La única versión disponible es una página de Telemundo que contiene el titular y la descripción de un partido (un golazo')
-[Famosos] Telemundo: texto leído 1387 letras -> https://www.telemundo.com/deportes/premier-league/video/sunderland-rescata-empate-vital-ante-un-forest-que-se-canso-de-perdonar-tmvo13254102
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia con los datos que me pasaste. La única versión disponible es de Telemundo, un medio que solo aporta un titular, una descripción y una frase: "Sunderland resca')
-[Deportes] Lidom: texto leído 3452 letras -> https://lidom.com/lidom/bauer-guia-a-las-estrellas-a-su-quinto-triunfo-consecutivo-y-clasifican-al-round-robin-103535.html
-[Deportes] Diario Libre: texto leído 0 letras -> sin enlace
-[Deportes] Ensegundos.do: texto leído 1546 letras -> https://ensegundos.do/2026/12/14/las-estrellas-orientales-se-convierten-en-el-primer-equipo-en-clasificar-al-round-robin/
-Revisión: corregida (se corrigió el récord de Bauer: no fue "efectividad bajó a 1.93" sin contexto, se mantuvo; se quitó "según in
+Fuente no confiable, se salta: imdb.com
+Fuente no confiable, se salta: superchannel12.com
+Fuente no confiable, se salta: imdb.com
+[Famosos] El Periódico: texto leído 6065 letras -> https://www.elperiodico.com/es/gente/20261214/law-roach-estilista-zendaya-biografia-moda-hollywood-quien-es-137385581
+Revisión: corregida (se corrigió "Law Roach" a "Lawrence"? no; se corrigió que "El Periódico" dijo lo de la Kardashian, pero la fu
+Video de YouTube agregado: "No Forever:" Law Roach Shares Why Zendaya Won't Wear Certain Fashion Brands #fashionpodcast #shorts
+Fuente no confiable, se salta: fotogramas.es
+Fuente no confiable, se salta: karlobag.eu
+Fuente no confiable, se salta: newsdigitales.com
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: noticialdia.com
+Fuente no confiable, se salta: rpp.pe
+Es opinión o editorial, se salta: Primero educación y luego entretenimiento
+Fuente no confiable, se salta: newsdigitales.com
+Fuente no confiable, se salta: lanacionweb.com
+Fuente no confiable, se salta: hoy.com.py
+[Famosos] Telemundo Puerto Rico: texto leído 396 letras -> https://www.telemundopr.com/noticias/hoy-dia-pr/encuesta-de-hoy-dia-puerto-rico-vota-aqui/2566417/
+No se pudo leer el artículo; no se publica para no salir corta: Encuesta de Hoy Día Puerto Rico: vota aquí
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851492?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Toros del Este vs Gigantes del Cibao
+[Deportes] Lidom: texto leído 258 letras -> https://lidom.com/videos/carlos-jorge-remolca-carrera-para-los-gigantes-103475.html
+No se pudo leer el artículo; no se publica para no salir corta: Carlos Jorge remolca carrera para los Gigantes
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61
-La IA la descartó (no es noticia, rumor, opinión o publicidad): The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece
+Rechazada por la revisión: The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece -> cifras que no aparecen en las fuentes: 1999
 [Deportes] MLB.com: texto leído 6893 letras -> https://www.mlb.com/news/remembering-every-captain-yankees-history
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El texto que me pasaste es un artículo de MLB.com con historia de la franquicia de los Yankees (los capitanes del equipo a lo largo de su historia), y s')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia a partir del texto que me pasaste. La versión 1 está cortada justo al inicio de la lista de capitanes de los Yankees (en el número 7), y además se trata de un')
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_00PM.pdf
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/13/26 06:00 PM
 Fuente no confiable, se salta: bulls.com
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_45PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esta noticia. La única versión que me enviaste es un archivo PDF en bruto del reporte de lesiones de la NBA (datos binarios, objetos internos y ruido de codificación) y no')
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_15PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "Versión 1" no es una noticia: es el contenido binario en bruto de un archivo PDF (encabezados como %PDF-1.4, objetos, flujos comprimidos y datos de imagen), sin texto legible. El ú')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/13/26 05:45 PM
 Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: primicias.net
-Fuente no confiable, se salta: cadtm.org
 Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: cadtm.org
 Es opinión o editorial, se salta: La Fed no cede ante Trump
+[Precios y combustibles] CDN: texto leído 4095 letras -> https://cdn.com.do/nacionales/cobro-de-fundas-plasticas-sigue-sin-reglamento-ni-precio-definido/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Comerciantes alertan sobre falta de reglamento para cobro de fundas plásticas
+Revisión: corregida (quité "Sobre la temporada navideña" ya que no dice la fuente; corregí "garantía" no aplica; ajusté "colmados"
+[Precios y combustibles] CDN: texto leído 5116 letras -> https://cdn.com.do/nacionales/dengue-en-republica-dominicana-dos-muertes-y-alza-del-185-6/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/rd-registra-segunda-muerte-por-dengue-y-casos-aumentan-un-185-6/
+[Precios y combustibles] Ensegundos.do: texto leído 2096 letras -> https://ensegundos.do/2026/12/14/se-registra-segunda-muerte-por-dengue-en-republica-dominicana-los-casos-aumentan-un-185-6/
+Cambiada de sección: Precios y combustibles -> República Dominicana: República Dominicana registra segunda muerte por dengue y casos aumentan un 185.6 %
+Revisión: corregida (cambié "casos" por "contagios" donde era tasa de casos confirmados sin error; principalmente ajusté "contagio
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 for Nintendo Switch 2
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la página de navegación de Nintendo (menús, enlaces y botones de la tienda y soporte), sin una noticia concreta. Solo aparece el título "Danganronpa 2x2 for Nintendo Swit')
 [Videojuegos] Pokemon.com: texto leído 1060 letras -> https://community.pokemon.com/en-us/discussion/27306/2026-not-pokemoms-version
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026. not pokemom's version
@@ -113,14 +124,13 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Champions - Should Starmie get Water Shuriken?
 [Videojuegos] Nintendo: texto leído 2504 letras -> https://www.nintendo.com/es-co/store/products/ocean-shark-survival-float-home-builder-simulator-sea-explorer-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ocean Shark Survival - Float Home Builder Simulator: Sea Explorer
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia: es la ficha de un videojuego publicada en la tienda de Nintendo. Describe el producto y sus características, pero no informa de ningún hecho nuevo ni de ningún aco')
 [Videojuegos] Nintendo: texto leído 2180 letras -> https://www.nintendo.com/es-ar/store/products/driving-games-triple-pack-car-racing-trucks-and-4x4-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Driving Games Triple Pack – Car Racing, Trucks & 4x4
 Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 1.
-Consejo del día (divisas): Cuida cada dólar que envías o cambias
 Marcadores: 34 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-5 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 89 · ya cubiertas: 23 · no confiables: 34 · opinión: 2 · con texto leído: 33 · sin texto: 1 · medios juntados: 4 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 3 · error IA: 8 · descartadas por la IA: 15 · cambiadas de sección: 1 · largas: 5 · ocultas (cortas): 0
-Para Instagram (tendencia 10): Festival Presidente 2026 arranca con Milly Quezada, Danny Ocean y Elena Rose
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 101 · ya cubiertas: 34 · no confiables: 40 · opinión: 3 · con texto leído: 29 · sin texto: 4 · medios juntados: 2 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 1 · con foto oficial: 1 · error IA: 8 · descartadas por la IA: 12 · cambiadas de sección: 2 · largas: 6 · ocultas (cortas): 3
+Para Instagram (tendencia 9): Yiyo Sarante: «A la hora que me pongan, como quiera rompo» en el Festival Presidente
