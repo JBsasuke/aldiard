@@ -1,16 +1,19 @@
-Corrida: 2026-12-15 12:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
+Corrida: 2026-12-15 01:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 375, 5900, 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2668 letras -> https://presidencia.gob.do/noticias/caasd-concluye-ampliacion-y-modernizacion-de-alcantarillado-sanitario-de-la-avenida
-[República Dominicana] CDN: texto leído 2387 letras -> https://cdn.com.do/nacionales/caasd-moderniza-el-alcantarillado-de-la-avenida-jimenez-moya/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: CDN
+Fuente oficial encontrada: Presidencia de la República Dominicana 
 Rechazada por la revisión: Caasd concluye ampliación y modernización de alcantarillado sanitario de la avenida Jiménez Moya e Independencia -> cifras que no aparecen en las fuentes: 253
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[República Dominicana] centralnoticias.gob.do: texto leído 0 letras -> https://centralnoticias.gob.do/profesional-uasd-recibe-premio-internacional-de-innovacion-tecnologica/
+[República Dominicana] El Nuevo Diario: texto leído 1809 letras -> https://elnuevodiario.com.do/uasd-felicita-a-ingeniera-luz-felix-por-recibir-premio-internacional-a-la-innovacion/
+Revisión: corregida (se quitó "investigadora" del título y gancho por no estar en las fuentes como su cargo; se atribuyó a la UASD
+No se pudo bajar la página: TimeoutError('The read operation timed out')
 [República Dominicana] centralnoticias.gob.do: texto leído 3884 letras -> https://centralnoticias.gob.do/todo-estara-bien-de-judith-rodriguez-un-viaje-entre-las-raices-de-mujeres-que-encuentran-en-la-liberacion-su-destino/
 Fuente oficial encontrada: centralnoticias.gob.do 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): "Todo estará bien" de Judith Rodríguez: un viaje entre las raíces de mujeres que encuentran en la liberación su destino
 [República Dominicana] centralnoticias.gob.do: texto leído 1301 letras -> https://centralnoticias.gob.do/idoppril-consolida-presencia-en-sde-mediante-oficina-propia-con-respaldo-de-presidencia/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/idoppril-consolida-presencia-en-sde-mediante-oficina-propia/
 Fuente oficial encontrada: centralnoticias.gob.do 
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Dr." del titular/lead no, en realidad se mantuvo; ajusté "los afiliados" a 
 Rechazada por la revisión: IDOPPRIL consolida presencia en SDE mediante oficina propia con respaldo de Presidencia -> cifras que no aparecen en las fuentes: 50000
 [República Dominicana] DGII: texto leído 1421 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/factura-a-cliente-del-exterior/6b202d92a0799ac7c200d2ec
 Fuente oficial encontrada: DGII 
@@ -18,139 +21,116 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Factura a clie
 [República Dominicana] DGII: texto leído 1270 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retension-de-factura-electronica/6b2035b476c0b6b4bee71ce5
 Fuente oficial encontrada: DGII 
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[República Dominicana] Banco Central de la República Dominicana: texto leído 0 letras -> https://cdn.bancentral.gov.do/documents/politica-monetaria/expectativas-macroeconomicas/documents/Aspectos_metodologicos_EEM.pdf?v=1797206400155
-No se pudo leer el artículo; no se publica para no salir corta: BANCO CENTRAL DE LA REPUBLICA DOMINICANA Departamento de Programación Monetaria y Estudios Económicos Aspectos Metodológicos
 [República Dominicana] DGII: texto leído 754 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/inscripcin-al-rnc-para-extranjero-residente-y-monetizacin-de-facebook/6b20638376ee67df3b0cf7b9
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Inscripción al RNC para extranjero residente y monetización de Facebook
-[República Dominicana] De Último Minuto: texto leído 2515 letras -> https://deultimominuto.com/internacionales/abelardo-de-la-espriella-urge/
-[República Dominicana] EFE - Agencia de noticias: texto leído 2346 letras -> https://efe.com/mundo/2026-12-15/abelardo-de-la-espriella-ultimatum-diplomaticos-cuba-salida-pais/
-[República Dominicana] Noticias SIN: texto leído 1256 letras -> https://noticiassin.com/mundo/america/2026/12/15/de-la-espriella-da-a-cuba-hasta-las-1800-para-salir-de-colombia-2189097/
-Cambiada de sección: República Dominicana -> Internacionales: Abelardo De la Espriella urge a los diplomáticos de Cuba a salir de Colombia antes de las 18 hora local
-Revisión: corregida (Cambié "Mi Gobierno no se deja amenazar de nadie" por "Mi Gobierno no se deja amenazar de nadie" según la cit
-[República Dominicana] De Último Minuto: texto leído 3038 letras -> https://deultimominuto.com/nacionales/cancilleria-investigacion/
-[República Dominicana] Acento: texto leído 2841 letras -> https://acento.com.do/actualidad/presentan-documentos-ineditos-sobre-historia-de-la-frontera-dominico-haitiana-9808218.html
-Revisión: corregida (quité "Según el libro, de 618 páginas" por redundancia y ajusté el inglés; "tiempos de paz" no aparece en el 
+[República Dominicana] De Último Minuto: texto leído 2875 letras -> https://deultimominuto.com/nacionales/salud/sisalril-propuesta-para-cobertura/
+[República Dominicana] El Nuevo Diario: texto leído 2973 letras -> https://elnuevodiario.com.do/sisalril-presenta-propuestas-para-ampliar-beneficios-a-pensionados-y-modernizar-conciliacion/
+Revisión: corregida (se cambió "Sisalril propone" por "Sisalril presenta propuesta" en el titular para reflejar que es una propues
+[República Dominicana] De Último Minuto: texto leído 2855 letras -> https://deultimominuto.com/estilo/levis-inaugura-en-santiago/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Levi’s inaugura en Santiago su primera tienda en República Dominicana
 [Dominicanos en EE.UU.] tc.gob.do: texto leído 1704 letras -> https://www.tribunalconstitucional.gob.do/
 Fuente oficial encontrada: tc.gob.do 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Tribunal Constitucional | Inicio
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3595 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-g20-plenary-session/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es una página de navegación del sitio oficial de la Casa Blanca con una lista de videos y menús, sin contenido de noticia concreto. Solo contiene el título de un ')
-Fuente no confiable, se salta: periodicolaperla.com
-Es opinión o editorial, se salta: Va surgiendo nueva ONU en Doral y Mar-a-Lago
-Fuente no confiable, se salta: remolacha.net
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es la portada/navegación del sitio whitehouse.gov con una lista de videos (un enlace de video titulado "President Trump Participates in a G20 Plenary Session", fechado')
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 1770 letras -> https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): The Trump Route for International Peace and Prosperity Accords Declaration
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: legacy.com
-Fuente no confiable, se salta: elseis.do
+[Dominicanos en EE.UU.] Diario Libre: texto leído 2227 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/15/ee-uu-busca-delegados-dominicanos-para-feria-de-construccion/3750027
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se cambió "tiene una visa" por "contar con"... no; en realidad solo ajusté el ganc
+Revisión: corregida (se cambió "tiene una visa" por "contar con"... no; en realidad solo ajusté el gancho y el texto para atribuir
 Fuente no confiable, se salta: elplanteo.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 5092 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/15/controversia-por-el-trato-a-dominicanos-en-puerto-rico/3749532
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Policía de Puerto Rico arrastra un historial de discriminación contra los dominicanos
-Revisión: corregida (corregí la atribución de la cifra de arrestos a Diario Libre y la frase sobre la DEA; eliminé "Diario Libre r
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: arecoa.com
 Fuente no confiable, se salta: revistamercado.do
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3276 letras -> https://elnuevodiario.com.do/a-11-anos-del-asesinato-de-juancito-sport-asi-ocurrio-el-crimen-que-conmociono-al-pais/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: A 11 años del asesinato de Juancito Sport: así ocurrió el crimen que conmocionó al país
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió el cargo de "exalcalde" en el gancho y se atribuyó a El Nuevo Diario y
-Revisión: corregida (se corrigió el cargo de "exalcalde" en el gancho y se atribuyó a El Nuevo Diario y a la versión de los report
 Fuente no confiable, se salta: travelandleisure-es.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: elviajero.com.do
-Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: revistamercado.do
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2735 letras -> https://elnuevodiario.com.do/nueva-york-ofrecera-asistencia-legal-gratuita-a-pequenas-empresas-ante-desalojos/
+[Dominicanos en EE.UU.] Clarin.com: texto leído 2838 letras -> https://www.clarin.com/estados-unidos/nueva-york-ofrecera-asistencia-legal-gratuita-a-pequenas-empresas-ante-desalojos_0_ougCPZdAPM.html
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Nueva York ofrecerá asistencia legal gratuita a pequeñas empresas ante desalojos
+Revisión: corregida (eliminé "Sin embargo" y "además" de estilo, corregí "Mamdani indicó" a atribución al comunicado de la Alcaldí
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: lanaciondominicana.com
-[Internacionales] The White House (.gov): texto leído 3307 letras -> https://www.whitehouse.gov/videos/the-first-ever-passport-application-on-your-phone/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): The First Ever Passport Application on Your Phone
+[Dominicanos en EE.UU.] De Último Minuto: texto leído 1941 letras -> https://deultimominuto.com/en/lottery/todays-lottery-results-december-14-2026/
+[Dominicanos en EE.UU.] PA Lottery (.gov): texto leído 340 letras -> https://www.palottery.pa.gov/draw-games/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Today’s lottery results, December 14, 2026
+[Internacionales] The White House (.gov): texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: The First Ever Passport Application on Your Phone
 [Internacionales] US Embassy Online Auction (.gov): texto leído 3156 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: US Embassy Online Auction (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
 [Internacionales] U.S. Department of State (.gov): texto leído 1379 letras -> https://www.state.gov/bureaus-offices/under-secretary-for-arms-control-and-international-security-affairs/bureau-of-political-military-affairs/office-of-state-defense-exchange
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Office of State-Defense Exchange
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
-[Famosos] CDN: texto leído 1461 letras -> https://cdn.com.do/deportes/beisbol/noticias-mlb/elly-de-la-cruz-rompe-su-propio-record-con-misil-de-casi-100-mph/
-Cambiada de sección: Famosos -> Deportes: Elly De La Cruz rompe su propio récord con misil de casi 100 mph
-Revisión: corregida (se corrigió la tabla de "Oneil Cruz" y se eliminaron frases de relleno; ver abajo)
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: canaldelsol.com
+[Famosos] CDN: texto leído 1136 letras -> https://cdn.com.do/entretenimiento/anuel-aa-detiene-una-cancion-que-le-recordo-a-karol-g/
+Revisión: corregida (se quitó la cifra "abril de 2021" del párrafo de ruptura y se atribuyó el contenido al video y a la fuente CD
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: t.co
-[Famosos] Listín Diario: texto leído 2046 letras -> https://listindiario.com/entretenimiento/farandula/20261215/rony-alca-eliminado-casa-alofoke-3-confesar-haber-tocado-inapropiadamente-nesi_933857.html
-Revisión: corregida (se corrigió "el youtuber y productor del proyecto" por "el youtuber y productor"; se eliminó "Según el medio 
-Fuente no confiable, se salta: netnoticias.mx
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: lastopnews.com
+Fuente no confiable, se salta: netnoticias.mx
 Fuente no confiable, se salta: los40.us
 Fuente no confiable, se salta: americateve.com
-Fuente no confiable, se salta: elviajero.com.do
+[Famosos] El Nacional — La voz de todos: texto leído 1221 letras -> https://elnacional.com.do/fama-y-vida/farandula/alla-viene-refuerzos-bulova-suma-tres-voces-exito-musical_588885.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡“Allá” viene con refuerzos! Bulova suma tres voces a su éxito musical
 [Famosos] Diario Libre: texto leído 1596 letras -> https://www.diariolibre.com/revista/moda/2026/12/15/don-omar-luce-diseno-de-dominicano-en-festival-presidente/3750062
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Don Omar lleva el diseño dominicano al escenario del Festival Presidente
-Fuente no confiable, se salta: europafm.com
-Fuente no confiable, se salta: freim.tv
-Fuente no confiable, se salta: robertocavada.com
-[Famosos] El Dia.com.do: texto leído 736 letras -> https://eldia.com.do/georgina-duluc-invita-descubrir-japon/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Georgina Duluc invita descubrir Japón
-Fuente no confiable, se salta: masvip.com.do
-[Famosos] De Último Minuto: texto leído 4271 letras -> https://deultimominuto.com/historia/biografias/biografia-de-jose-antonio-rodriguez/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-Fuente no confiable, se salta: bavarodigital.net
-Fuente no confiable, se salta: newsdigitales.com
-Fuente no confiable, se salta: t.co
-[Famosos] MILENIO: texto leído 0 letras -> sin enlace
-[Famosos] Milenio: texto leído 2116 letras -> https://amp.milenio.com/consejos/ofertas-city-club-15-de-diciembre-2026-despensa-frutas-carnes
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ahorra. Sam's Club HOY 15 de diciembre: OFERTAS y PROMOCIONES en frutas, verduras, carne y despensa
-[Deportes] Lidom: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Ronny Simon encabeza la carrera por el MVP; Trevor Bauer lidera lanzadores
+[Famosos] El Nuevo Diario: texto leído 1374 letras -> https://elnuevodiario.com.do/donaty-lanza-donaty-presley-un-ep-que-mezcla-el-dembow-con-el-country-el-jazz-y-el-mambo-de-omega/
+Revisión: corregida (se cambió "reguetonero" por "artista de reguetón" no aplica; se corrigió "tras ver" a "después de ver", se qu
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/estrellas-vs-aguilas/2026/12/15/851533/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Estrellas vs. Aguilas, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 6833 letras -> https://www.mlb.com/es/news/la-asombrosa-cantidad-de-sin-hits-que-reune-la-boleta-del-salon-de-la-fama-2027
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste está incompleto: la Versión 1 se corta a mitad de frase ("2,488 pon") y no hay más versiones ni la de fuente oficial. Con solo este extracto puedo escribir una not')
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/mejores-inicialistas-en-la-historia-de-cada-equipo-mlb
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Los mejores inicialistas en la historia de cada equipo de MLB
-[Deportes] MLB.com: texto leído 2646 letras -> https://www.mlb.com/es/news/estos-cuatro-jugadores-dieron-multiples-hr-en-tres-juegos-al-hilo
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Estos cuatro jugadores dieron múltiples HR en TRES juegos al hilo
-[Deportes] MLB.com: texto leído 5642 letras -> https://www.mlb.com/es/news/jugadores-nacidos-14-de-diciembre
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Craig Biggio y Bill Buckner entre los mejores nacidos un 14 de diciembre
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasas es una versión del artículo de MLB.com y está incompleto (se corta a mitad de párrafo) y no contiene otras versiones ni una fuente oficial que permita redactar una')
+[Deportes] MLB.com: texto leído 3251 letras -> https://www.mlb.com/es/news/estos-son-los-mejores-ligamayoristas-nacidos-un-15-de-diciembre
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Éstos son los mejores ligamayoristas nacidos un 15 de diciembre
 [Deportes] MLB.com: texto leído 6893 letras -> https://www.mlb.com/news/remembering-every-captain-yankees-history
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto de MLB.com es un artículo de historia sobre los capitanes de los Yankees, sin un hecho noticioso concreto de actualidad más allá de la designación de Aaron Judge, y además la v')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es un artículo de historia sobre los capitanes de los Yankees (MLB.com), no una noticia concreta de un suceso reciente. Es solo una versión de una única fuente, y además el tex')
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es un artículo de MLB.com sobre el exlanzador Tom Candiotti y su participación en la película "61*". Es un texto de tipo feature o perfil, no una noticia concreta de actual')
 [Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 660 letras -> https://www.micm.gob.do/transparencia/proyectos-y-programas/alphaindex/file-transparencia/s/80
 Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ministerio de Industria, Comercio y Mipymes
-Fuente no confiable, se salta: diariodigitalrd.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: agencianova.com
-Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] El Dia.com.do: texto leído 2107 letras -> https://eldia.com.do/el-carro-primero-la-casa-nunca/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): El carro primero, la casa nunca
 [Precios y combustibles] Hoy Digital: texto leído 948 letras -> https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-15-diciembre_1111921.html
-[Precios y combustibles] Revista Semana: texto leído 2507 letras -> https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-en-casas-de-cambio-de-bogota-hoy-15-de-diciembre-de-2026-compra-y-venta/202654/
 [Precios y combustibles] Acento: texto leído 760 letras -> https://acento.com.do/economia/precio-del-dolar-hoy-tasas-de-compra-y-venta-durante-este-martes-15-de-diciembre-9808235.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLos textos no contienen una noticia concreta que podamos publicar como tal. Son cotizaciones diarias del dólar: en la versión de Hoy Digital, la fuente es el Banco Central, pero el text')
+[Precios y combustibles] Revista Semana: texto leído 2507 letras -> https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-en-casas-de-cambio-de-bogota-hoy-15-de-diciembre-de-2026-compra-y-venta/202654/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en República Dominicana: tasas de compra y venta para este 15 de diciembre
+Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] CDN: texto leído 5611 letras -> https://cdn.com.do/internacionales/foro-penal-confirma-141-excarcelaciones-de-presos-politicos/
+[Precios y combustibles] Telemundo Miami (51): texto leído 1238 letras -> https://www.telemundo51.com/video/noticiero-t51/venezuela-libera-a-los-primeros-presos-politicos-tras-el-anuncio-de-delcy-rodriguez/2860739/
+[Precios y combustibles] DW.com: texto leído 325 letras -> https://www.dw.com/es/venezuela-libera-a-presos-pol%C3%ADticos-tras-masivo-indulto-y-m%C3%A1s-noticias/a-80226305
+Cambiada de sección: Precios y combustibles -> Internacionales: Liberan más de 1000 presos políticos en Venezuela
+Revisión: corregida (quité "Venezuela libera a presos políticos" del título inglés donde difería; atribuí a Rodríguez la cifra de 
 [Videojuegos] Nintendo: texto leído 1054 letras -> https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.
-[Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/the-invincible-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): The Invincible for Nintendo Switch
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de un sitio web de Nintendo (menús, enlaces y categorías de navegación) y no presenta una noticia concreta con hechos, fechas, cifras o declaraciones. Solo apa')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de un sitio web de Nintendo (menús, enlaces y navegación), no una noticia concreta. Además, el texto proporcionado no contiene hechos sobre un suceso, por lo q')
+[Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/the-invincible-switch/
+Fuente oficial encontrada: Nintendo 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto corresponde únicamente a la portada del sitio web oficial de Nintendo, con menús de navegación, enlaces y listados de productos. No contiene una noticia concreta sobre un hec')
 [Videojuegos] Nintendo: texto leído 1717 letras -> https://www.nintendo.com/us/store/products/yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Yooka-Laylee and the Impossible Lair: Definitive Edition
 [Videojuegos] Pokemon.com: texto leído 570 letras -> https://www.pokemon.com/uk/play-pokemon/regionals/2027/las-vegas/event-results
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 2027 Pokémon Las Vegas Regional Championships Event Results
-[Videojuegos] Pokemon.com: texto leído 2851 letras -> https://community.pokemon.com/en-us/discussion/27306/2026-not-pokemoms-version
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026. not pokemom's version
+[Videojuegos] Pokemon.com: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: 2026. not pokemom's version
 [Videojuegos] Pokemon.com: texto leído 1141 letras -> https://community.pokemon.com/en-us/discussion/27310/pokemon-tcg-live-unable-to-play-and-lags-till-timer-runs-out
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokemon TCG Live Unable to play and lags till timer runs out
@@ -172,9 +152,10 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Kingdom Two Cr
 [Videojuegos] Nintendo: texto leído 1204 letras -> https://www.nintendo.com/es-ar/whatsnew/es-hora-de-poner-en-accion-tu-ingenio-para-resolver-enigmas-ya-salio-a-la-venta-el-profesor-layton-y-el-nuevo-mundo-a-vapor/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Es hora de poner en acción tu ingenio para resolver enigmas! Ya salió a la venta El profesor Layton y el Nuevo Mundo a vapor.
-Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 1.
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 2.
 Marcadores: 34 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-8 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 4 · ya vistas: 109 · ya cubiertas: 11 · no confiables: 44 · opinión: 1 · con texto leído: 48 · sin texto: 4 · medios juntados: 3 · con fuente oficial: 25 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 27 · cambiadas de sección: 4 · largas: 6 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Colombia exige a la delegación diplomática cubana salir antes de las 6 p.m.
+10 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 97 · ya cubiertas: 14 · no confiables: 26 · opinión: 0 · con texto leído: 46 · sin texto: 6 · medios juntados: 5 · con fuente oficial: 24 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 7 · descartadas por la IA: 25 · cambiadas de sección: 2 · largas: 7 · ocultas (cortas): 3
+Para Instagram (tendencia 3): Venezuela libera a presos políticos tras indulto masivo anunciado por Delcy Rodríguez
+Para Instagram (tendencia 3): Eduardo Yáñez se reconcilia con su hijo tras nueve años de distanciamiento
