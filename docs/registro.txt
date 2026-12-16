@@ -1,14 +1,4 @@
-Corrida: 2026-12-15 11:48 PM (hora RD)
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí el texto de Bonanza Banco, Banco Popular/Banesco y Caribe Express; quité "
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100')
-[República Dominicana] sic.cultura.gob.do: texto leído 0 letras -> https://sic.cultura.gob.do/directorio-cultural/75/elemento/89
-No se pudo leer el artículo; no se publica para no salir corta: “Fray Bartolomé de las Casas”
-No se pudo bajar la página: <HTTPError 502: 'Bad Gateway'>
-[República Dominicana] En Salud Digital: texto leído 0 letras -> https://ensaluddigital.gob.do/srs-norcentral-juramenta-nueva-directora-interina-del-hospital-arturo-grullon/
-No se pudo leer el artículo; no se publica para no salir corta: SRS Norcentral juramenta nueva directora interina del Hospital Arturo Grullón
-No se pudo bajar la página: <HTTPError 502: 'Bad Gateway'>
-[República Dominicana] Museos RD: texto leído 0 letras -> https://museosrd.gob.do/museos/museo-arqueologico-regional-de-altos-de-chavon/
-No se pudo leer el artículo; no se publica para no salir corta: Museo Arqueológico Regional de Altos de Chavón
+Corrida: 2026-12-16 12:48 AM (hora RD)
 [República Dominicana] DGII: texto leído 1374 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retenciones-de-itbis-en-la-factur-electronica/6b21640d0d5d287853993099
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Retenciones de itbis en la factur electronica
@@ -23,26 +13,38 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): APLICACION DE RETENCION AL ITBIS A SINDICATOS
 [República Dominicana] DGII: texto leído 2345 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-anulacin-y-sustitucin-de-comprobantes-b01-emitidos-en-dlares-tras-incorporacin-al-sistema-de-facturacin-electrnica/6b2170579c596453268ee823
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia. Es una consulta de un contribuyente dirigida a la DGII, publicada como mensaje en un foro o portal de consultas, sin respuesta oficial ni hechos verific')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es una consulta escrita por una empresa a la DGII sobre cómo anular facturas emitidas en dólares, publicada como mensaje en lugar de una comunicación ofici')
 [República Dominicana] DGII: texto leído 560 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-de-retiro-de-postulacin-a-vacante/6b21806b9c59645326903b61
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitud de retiro de postulación a vacante
-[Dominicanos en EE.UU.] MIREX | Ministerio de Relaciones Exteriores: texto leído 3954 letras -> https://mirex.gob.do/gobierno-dominicano-y-bladex-firman-acuerdo-para-el-establecimiento-de-una-oficina-de-pais/
-Fuente oficial encontrada: MIREX | Ministerio de Relaciones Exteriores 
-Cambiada de sección: Dominicanos en EE.UU. -> Precios y combustibles: Gobierno dominicano y Bladex firman acuerdo para el establecimiento de una oficina de país
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí el nombre del presidente de Bladex a "Jorge Salas" según la fuente, elimin
-Revisión: corregida (corregí el nombre del presidente de Bladex a "Jorge Salas" según la fuente, eliminé la frase "en definitiva"-
+[República Dominicana] De Último Minuto: texto leído 6238 letras -> https://deultimominuto.com/internacionales/g20-miami-2026-final-y-acuerdos/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste está cortado justo antes de terminar la Versión 1, y no tengo la versión completa ni las demás versiones que mencionas. Además, solo llegó una versión (de un pe')
+[República Dominicana] De Último Minuto: texto leído 2928 letras -> https://deultimominuto.com/deportes/beisbol/leones-remontan-con-rally-de-cinco-carreras-y-vencen-a-gigantes/
+[República Dominicana] El Nuevo Diario: texto leído 2803 letras -> https://elnuevodiario.com.do/leones-anotan-cinco-en-la-octava-para-vencer-a-gigantes/
+[República Dominicana] Acento: texto leído 2202 letras -> https://acento.com.do/deportes/resultados-lidom-hoy-escogido-anota-cinco-carreras-en-el-octavo-y-vence-7-2-a-los-gigantes-9808807.html
+Cambiada de sección: República Dominicana -> Deportes: Leones remontan con rally de cinco carreras y vencen a Gigantes
+Revisión: corregida (corregí el orden de la anotación en la octava: Amaya anotó tras un sencillo de Hernández... no; ver abajo. Qu
+[República Dominicana] De Último Minuto: texto leído 4567 letras -> https://deultimominuto.com/internacionales/nvidia-suspende-envios/
+[República Dominicana] Infobae: texto leído 3601 letras -> https://www.infobae.com/tecno/2026/12/15/nvidia-suspende-envios-de-chips-de-ia-a-china-pese-a-que-no-estan-restringidos-por-ee-uu/
+Cambiada de sección: República Dominicana -> Videojuegos: Nvidia suspende envíos de chips de inteligencia artificial a China
+Revisión: corregida (cambié la sección de "Videojuegos" a "Tecnología"-no, eso no está en las fuentes; lo correcto sería cambiar l
+[Dominicanos en EE.UU.] U.S. Embassy & Consulates in India (.gov): texto leído 1609 letras -> https://in.usembassy.gov/united-states-and-india-reach-substantial-conclusion-of-interim-bilateral-trade-agreement-negotiations/
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 1460 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/
+[Dominicanos en EE.UU.] La Nación: texto leído 4445 letras -> https://www.lanacion.com.ar/usa/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs-nid15122026/
+Fuente oficial encontrada: U.S. Embassy & Consulates in India (.gov), The White House (.gov) | para completar: La Nación
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: United States and India Reach Substantial Conclusion of Interim Bilateral Trade Agreement Negotiations
+Rechazada por la revisión: United States and India Reach Substantial Conclusion of Interim Bilateral Trade Agreement Negotiations -> cifras que no aparecen en las fuentes: 0
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3577 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-g20-plenary-session/
 Fuente oficial encontrada: The White House (.gov) 
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-Fuente no confiable, se salta: elmundoboston.com
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 6742 letras -> https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: mensajero.com.ar
+Fuente no confiable, se salta: periodicolaperla.com
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: arecoa.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3633 letras -> https://www.diariolibre.com/mundo/america-latina/2026/12/15/jefe-policial-de-puerto-rico-matiza-sus-declaraciones-sobre-rd/3750727
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Quité "retira" del gancho y "considerablemente" del inglés porque el comunicado no
-Revisión: corregida (Quité "retira" del gancho y "considerablemente" del inglés porque el comunicado no retira la caracterización;
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: mensajero.com.ar
 Fuente no confiable, se salta: remolacha.net
@@ -50,72 +52,85 @@ Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: elpregonerord.com
+[Dominicanos en EE.UU.] Telemundo: texto leído 1449 letras -> https://www.telemundo.com/noticias/noticias-telemundo/shorts/joven-dominicana-busca-ganar-escano-en-el-congreso-tmvo13236644
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Joven dominicana busca ganar escaño en el Congreso
 Fuente no confiable, se salta: periodicolaperla.com
 Fuente no confiable, se salta: elsoldelaflorida.com
 Fuente no confiable, se salta: superregional.com
 Es opinión o editorial, se salta: Va surgiendo nueva ONU en Doral y Mar-a-Lago
 Fuente no confiable, se salta: remolacha.net
-[Internacionales] The White House (.gov): texto leído 3430 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/
+Fuente no confiable, se salta: elsoldelaflorida.com
+Fuente no confiable, se salta: extradigital.com.do
+Fuente no confiable, se salta: elmundoboston.com
+[Internacionales] The White House (.gov): texto leído 4826 letras -> https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/
 Fuente oficial encontrada: The White House (.gov) 
-Revisión: corregida (quité "Parent ProTech"? no; cambié "Durante la 81.ª Asamblea" para indicar que los 23 millones fueron con sei
+Rechazada por la revisión: President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America -> cifras que no aparecen en las fuentes: 13200
+[Internacionales] US Embassy Online Auction (.gov): texto leído 2979 letras -> https://online-auction.state.gov/
+Fuente oficial encontrada: US Embassy Online Auction (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esta noticia. El único texto que me pasaste es un listado de subastas de la Embajada de EE. UU. con ciudades, estados ("activo", "en preparación") y fechas de cierre o ape')
+[Internacionales] U.S. Department of State (.gov): texto leído 1424 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-14-2026
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 14, 2026
+[Famosos] Diario Libre: texto leído 2392 letras -> https://www.diariolibre.com/revista/sociales/2026/12/15/ralph-lauren-home-pone-la-mirada-en-republica-dominicana/3750421
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ralph Lauren Home pone la mirada en República Dominicana junto a Z10 Design
+[Famosos] Diario Libre: texto leído 2022 letras -> https://www.diariolibre.com/revista/sociales/2026/12/15/levis-inaugura-primera-tienda-en-republica-dominicana/3750358
+[Famosos] De Último Minuto: texto leído 2855 letras -> https://deultimominuto.com/estilo/levis-inaugura-en-santiago/
+No encaja en ninguna sección, se salta: Levi’s inaugura en Santiago su primera tienda en el mercado dominicano
 Fuente no confiable, se salta: remolacha.net
-[Famosos] CDN: texto leído 3939 letras -> https://cdn.com.do/internacionales/embajador-cubano-confirma-su-salida-de-colombia-tras-ruptura-diplomatica/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] ABC: texto leído 0 letras -> https://www.abc.es/internacional/embajador-cubano-confirma-salida-colombia-tras-ruptura-20261215185129-nt.html
-Cambiada de sección: Famosos -> Internacionales: Embajador cubano confirma su salida de Colombia tras ruptura diplomática
-Revisión: corregida (se quitó "Nicaragua" del plazo de 24 horas en el primer párrafo sin fuente de respaldo, se corrigió "Cuban an
-Fuente no confiable, se salta: remolacha.net
-[Famosos] Diario Libre: texto leído 2303 letras -> https://www.diariolibre.com/revista/sociales/2026/12/15/republica-dominicana-regresa-a-sima-2027-en-madrid/3750460
-La IA la descartó (no es noticia, rumor, opinión o publicidad): República Dominicana regresa a SIMA 2027 en Madrid con pabellón propio
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: canaldelsol.com
+[Famosos] CDN: texto leído 3472 letras -> https://cdn.com.do/nacionales/dea-reconoce-resultados-de-rd-contra-el-narcotrafico-en-2026/
+[Famosos] Diario Libre: texto leído 3292 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/15/desde-puerto-rico-la-dea-reconoce-a-rd/3750436
+Cambiada de sección: Famosos -> República Dominicana: DEA destaca resultados de RD contra el narcotráfico en 2026
+Revisión: corregida (cambié "récord" por "sin precedentes" en el gancho... en realidad no había "récord" en las fuentes, así que l
 Fuente no confiable, se salta: mensajero.com.ar
+[Famosos] Diario Libre: texto leído 2303 letras -> https://www.diariolibre.com/revista/sociales/2026/12/15/republica-dominicana-regresa-a-sima-2027-en-madrid/3750460
+No encaja en ninguna sección, se salta: República Dominicana regresa a SIMA 2027 en Madrid con pabellón propio
 [Famosos] Acento: texto leído 7000 letras -> https://acento.com.do/cultura/elsa-nunez-pintar-el-paisaje-amar-la-tierra-y-proteger-la-vida-9808541.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Elsa Núñez: pintar el paisaje, amar la tierra y proteger la vida
-[Famosos] El Nuevo Diario: texto leído 2543 letras -> https://elnuevodiario.com.do/human-stars-company-consolida-su-crecimiento-en-la-industria-musical-con-adelanto-de-us420-mil-para-yaii-king/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Human Stars Company consolida su crecimiento en la industria musical con adelanto de US$420 mil para Yaii King
-Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: diaadia.com.pa
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: diaadia.com.pa
-[Famosos] De Último Minuto: texto leído 1367 letras -> https://deultimominuto.com/entretenimiento/edward-cruz-ofrece-concierto/
-Revisión: corregida (se quitó "según reportó De Último Minuto" en el español y "according to De Último Minuto" en el inglés, porqu
-Fuente no confiable, se salta: los40.us
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: masvip.com.do
-[Famosos] El Nacional — La voz de todos: texto leído 1221 letras -> https://elnacional.com.do/fama-y-vida/farandula/alla-viene-refuerzos-bulova-suma-tres-voces-exito-musical_588885.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡“Allá” viene con refuerzos! Bulova suma tres voces a su éxito musical
-[Deportes] Lidom: texto leído 2648 letras -> https://lidom.com/leones-del-escogido/gregory-polanco-lidera-ofensiva-del-escogido-103710.html
-Revisión: corregida (corregí "5-4" de serie particular a "15-11"? No: corregí el error en la línea de Erik González (4-2 por 4-2 c
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/royals-vs-d-backs/2027/03/23/873651/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Royals vs. D-backs, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/868188
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Cubs vs. White Sox, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 1533 letras -> https://www.mlb.com/es/player/matthew-wheatland-444910
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto corresponde a la página de perfil de un jugador en MLB.com (menús de navegación, datos de posición, estatura y peso, sin ningún acontecimiento noticioso). No describe ningún ')
-[Deportes] MLB.com: texto leído 4392 letras -> https://www.mlb.com/news/rays-take-steps-toward-breaking-ground-on-new-stadium
-Revisión: corregida (cambié "la junta de fideicomisarios" por "junta de síndicos"? No: la fuente dice "board of trustees" y el bor
-[Precios y combustibles] Banco Central de la República Dominicana: texto leído 246 letras -> https://www.bancentral.gov.do/a/CustomView/6046-lectura-recomendada?auxiliarParam=170
-No se pudo leer el artículo; no se publica para no salir corta: Cuaderno de la infancia
-[Precios y combustibles] Infobae: texto leído 4463 letras -> https://www.infobae.com/guatemala/2026/12/15/una-familia-de-cinco-personas-requiere-usd-64210-al-mes-para-alimentarse-en-las-ciudades-de-guatemala/
-Cambiada de sección: Precios y combustibles -> Internacionales: Una familia de cinco personas requiere USD 642.10 al mes para alimentarse en las ciudades de Guatemala
-Rechazada por la revisión: Una familia de cinco personas requiere USD 642.10 al mes para alimentarse en las ciudades de Guatemala -> cifras que no aparecen en las fuentes: 640, 700
-Fuente no confiable, se salta: diariomendoza.com.ar
-[Precios y combustibles] AlMomento.net: texto leído 7000 letras -> https://almomento.net/2026-ano-de-juicios-protestas-escandalos-medallas-y-de-luto/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste está cortado justo al inicio de la sección sobre el caso SeNaSa, y solo tengo esta única versión (AlMomento.net, periódico). No hay una fuente oficial ni otras ')
+[Famosos] El Dia.com.do: texto leído 1917 letras -> https://eldia.com.do/los-simpaticos-tipicos-se-convierten-en-promesa-del-merengue-tipico/
+Cambiada de sección: Famosos -> Deportes: Los Simpáticos Típicos: se convierten en promesa del merengue típico
+Revisión: corregida (cambié la sección de "Deportes" a "Cultura/Música", eliminé "Ay mami" como tema de Jey One sin base y ajusté 
+[Deportes] Lidom: texto leído 1857 letras -> https://lidom.com/aguilas-cibaenas/hector-borg-la-clasificacion-es-el-primer-paso-queremos-mantener-el-primer-lugar-103669.html
+Revisión: corregida (quité "Cabe destacar"-tipo relleno: "Aun así" se mantiene; ajusté la cita en inglés y eliminé la frase "en de
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/orioles-vs-pirates/2027/02/26/868518/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Orioles vs. Pirates, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 1527 letras -> https://www.mlb.com/es/player/blake-williams-425666
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Blake Williams Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
+[Deportes] MLB.com: texto leído 6256 letras -> https://www.mlb.com/news/top-one-year-players-in-mets-history
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es un artículo de MLB.com sobre los mejores jugadores de una sola temporada en la historia de los Mets. No es una noticia concreta de un hecho reciente; es una lista de recu')
+[Deportes] MLB.com: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Who will be the No. 1 prospect in each system one year from now?
+[Deportes] MLB.com: texto leído 6182 letras -> https://www.mlb.com/news/2027-hall-of-fame-ballot-no-hitters
+Rechazada por la revisión: The 2027 HOF candidates were involved in HOW many no-hitters?! -> cifras que no aparecen en las fuentes: 2016
+Fuente no confiable, se salta: superregional.com
+[Precios y combustibles] Infobae: texto leído 5166 letras -> https://www.infobae.com/el-salvador/2026/12/15/el-salvador-registra-la-mayor-aceleracion-inflacionaria-centroamericana-en-2026-segun-la-organizacion-internacional-del-trabajo/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: surtidoreslatam.com
+[Precios y combustibles] Diario Libre: texto leído 2292 letras -> https://www.diariolibre.com/revista/sociales/2026/12/15/adla-reune-a-representantes-de-aerolineas/3750505
+Cambiada de sección: Precios y combustibles -> República Dominicana: ADLA reúne a representantes de las principales aerolíneas del país
+Revisión: corregida (eliminé la frase "en un mundo..."? no aplica; cambié "Además" por "También" en la sección de avances instituc
+Fuente no confiable, se salta: diariodigitalrd.com
+[Precios y combustibles] La Opinión: texto leído 2046 letras -> https://laopinion.com/2026/12/15/conoce-cuales-son-los-precios-de-compra-y-venta-del-dolar-estadounidense-hoy-martes-15-de-diciembre-en-mexico-y-los-principales-paises/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Conoce cuáles son los precios de compra y venta del dólar estadounidense hoy martes 15 de diciembre en México y los principales países
 [Videojuegos] Nintendo: texto leído 1054 letras -> https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.
+[Videojuegos] Nintendo: texto leído 4442 letras -> https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/
+Fuente oficial encontrada: Nintendo 
+Revisión: corregida (eliminé "Nintendo anunció" pasando a formulación directa no; en realidad la fuente de Nintendo sí lo presenta
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/the-invincible-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Invincible for Nintendo Switch
 [Videojuegos] Nintendo: texto leído 1717 letras -> https://www.nintendo.com/us/store/products/yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2/
 [Videojuegos] PlayStation Store: texto leído 3395 letras -> https://store.playstation.com/en-ca/product/UP1057-PPSA41324_00-0637703464282171
 Fuente oficial encontrada: Nintendo, PlayStation Store 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Yooka-Laylee and the Impossible Lair: Definitive Edition
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: Las dos versiones son fichas de producto de tiendas de videojuegos (Nintendo y PlayStation Store) con descripción comercial y especificaciones técnicas. No se trata de una notic')
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/the-duskbloods-digital-deluxe-edition-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Hay un problema con la solicitud: solo se ha incluido una versión, la de Nintendo, y su contenido es casi todo navegación de la web (menús, enlaces y botones como "Shop", "Support" o "Get help now"). ')
+Error IA: ValueError('respuesta sin el formato esperado: Mi análisis: la única versión proporcionada es una página de tienda/navegación de Nintendo (menús, "Skip to main content", enlaces de soporte y tienda). No contiene ningún hecho noticioso: no describe')
 [Videojuegos] Pokemon.com: texto leído 570 letras -> https://www.pokemon.com/us/play-pokemon/regionals/2027/las-vegas/event-results
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 2027 Pokémon Las Vegas Regional Championships Event Results
@@ -128,12 +143,18 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Hey LOOK! 😃
 [Videojuegos] Pokemon.com: texto leído 1272 letras -> https://community.pokemon.com/en-us/discussion/27298/champions-should-starmie-get-water-shuriken
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Champions - Should Starmie get Water Shuriken?
+[Videojuegos] Pokemon.com: texto leído 6149 letras -> https://community.pokemon.com/en-us/categories/tcg-live-news-announcements
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG Live News & Announcements
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-pe/store/products/lake-nintendo-switch-2-edition-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Lake – Nintendo Switch 2 Edition para Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 1136 letras -> https://share.music.nintendo.com/es-MX/MX/tracks/26bdd6b7-42fb-4b4f-ad93-22043e157e7a
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de Donkey Kong Jr. Math
+[Videojuegos] Nintendo: texto leído 650 letras -> https://share.music.nintendo.com/es-ES/ES/officialPlaylists/89cdac52-9834-4f1a-abe6-f1fc2782aa4d
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Temas para reproducir en bucle
 [Videojuegos] Nintendo: texto leído 5289 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Mi-rancho-de-unicornios-3253542.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Mi rancho de unicornios
@@ -143,15 +164,12 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Seedbo And Tha
 [Videojuegos] Nintendo: texto leído 843 letras -> https://www.nintendo.com/es-co/store/products/fate-extra-arranged-bgm-pack-70050000082790-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Fate/EXTRA Arranged BGM Pack
-[Videojuegos] Nintendo: texto leído 633 letras -> https://share.music.nintendo.com/es-ES/ES/officialPlaylists/0d6b0fd4-1910-4c18-a8df-a86febd519b7
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Temas para reproducir en bucle
 [Videojuegos] Nintendo: texto leído 2214 letras -> https://www.nintendo.com/es-pe/store/products/stunt-scooter-simulator-street-master-switch/
 [Videojuegos] Nintendo: texto leído 1335 letras -> https://ec.nintendo.com/AU/en/bundles/70070000042250
 Fuente oficial encontrada: Nintendo, Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Stunt Scooter Simulator: Street Master
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
-Marcadores: 34 juegos de LIDOM entre hace 3 días y dentro de 5
+Marcadores: 32 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 94 · ya cubiertas: 14 · no confiables: 29 · opinión: 1 · con texto leído: 38 · sin texto: 7 · medios juntados: 1 · con fuente oficial: 24 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 2 · error IA: 5 · descartadas por la IA: 23 · cambiadas de sección: 3 · largas: 7 · ocultas (cortas): 6
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 97 · ya cubiertas: 12 · no confiables: 28 · opinión: 1 · con texto leído: 55 · sin texto: 2 · medios juntados: 4 · con fuente oficial: 29 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 9 · descartadas por la IA: 27 · cambiadas de sección: 6 · largas: 7 · ocultas (cortas): 2
