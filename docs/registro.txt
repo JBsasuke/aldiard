@@ -1,11 +1,9 @@
-Corrida: 2026-12-16 08:48 AM (hora RD)
+Corrida: 2026-12-16 09:48 AM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió "Banco Popular" en el texto de compra que aparecía como 59.00 correcto
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 4, 5900, 6100, 6200')
 [República Dominicana] Junta Central Electoral de la República Dominicana: texto leído 1927 letras -> https://jce.gob.do/portaltransparencia/Repositorio?EntryId=31609
 Fuente oficial encontrada: Junta Central Electoral de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión es una página de navegación del sitio de la Junta Central Electoral: no contiene una noticia concreta, solo menús y el enlace a una resolución (No. 6-2025, sobre la pérdida de personería ')
-[República Dominicana] Ministerio de Vivienda, Hábitat y Edificaciones (MIVHED): texto leído 3573 letras -> https://mivhed.gob.do/noticias-nuevas/mived-reporta-crecimiento-del-95-en-licencias-de-construccion-vinculadas-a-inversiones-superiores-a-rd621-mil-millones/
-[República Dominicana] El Nuevo Diario: texto leído 3393 letras -> https://elnuevodiario.com.do/mived-reporta-crecimiento-del-95-en-licencias-de-construccion-con-inversiones-superiores-a-rd621-mil-millones/
-Fuente oficial encontrada: Ministerio de Vivienda, Hábitat y Edificaciones (MIVHED) | para completar: El Nuevo Diario
-Revisión: corregida (Quité la cifra "1,793 licencias" del texto en inglés: no había cambios sustanciales; ajusté frases de relleno
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Centro de Documentación Digital
 [República Dominicana] DGII: texto leído 1374 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/retenciones-de-itbis-en-la-factur-electronica/6b21640d0d5d287853993099
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Retenciones de itbis en la factur electronica
@@ -17,15 +15,23 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Tiempo de actualización beneficiario final
 [República Dominicana] DGII: texto leído 2345 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-anulacin-y-sustitucin-de-comprobantes-b01-emitidos-en-dlares-tras-incorporacin-al-sistema-de-facturacin-electrnica/6b2170579c596453268ee823
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una consulta escrita por una empresa a la DGII, no una noticia. Por las reglas de Al Día RD, no corresponde redactar una nota a partir de él.')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una consulta de un contribuyente a la DGII, no una noticia. No describe un hecho público verificado ni tiene carácter periodístico, por lo que no puedo redactar una nota a')
 [República Dominicana] DGII: texto leído 560 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-de-retiro-de-postulacin-a-vacante/6b21806b9c59645326903b61
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitud de retiro de postulación a vacante
-[República Dominicana] De Último Minuto: texto leído 3884 letras -> https://deultimominuto.com/internacionales/macron-y-zelenski-celebran/
-Cambiada de sección: República Dominicana -> Internacionales: Macron y Zelenski celebran una reunión «crucial» en París con la coalición antibalística
-Revisión: corregida (el borrador tenía un error de fecha: decía "mediados de 2027"... en realidad las pruebas de interceptación so
-[República Dominicana] De Último Minuto: texto leído 2996 letras -> https://deultimominuto.com/nacionales/cnss-agiliza-evaluacion/
-Revisión: corregida (se ajustó el título y el gancho a "evaluación" en vez de "reducir la evaluación", se corrigió "tiempos" y se 
+[República Dominicana] De Último Minuto: texto leído 1733 letras -> https://deultimominuto.com/internacionales/el-primer-ensayo-del-sistema/
+[República Dominicana] EFE - Agencia de noticias: texto leído 1605 letras -> https://efe.com/mundo/2026-12-16/primer-ensayo-sistema-antibalistico-euro-ucraniano-freya-inicios-2027/
+[República Dominicana] El Nuevo Diario: texto leído 971 letras -> https://elnuevodiario.com.do/el-primer-ensayo-del-sistema-antibalistico-euro-ucraniano-se-realizara-a-inicios-de-2027/
+Cambiada de sección: República Dominicana -> Internacionales: El primer ensayo del sistema antibalístico euro-ucraniano se realizará a inicios de 2027
+Revisión: corregida (se corrigió "Volodímir" a "Volodymyr" en el inglés para coincidir con la forma usada en las fuentes en inglés
+[República Dominicana] De Último Minuto: texto leído 1401 letras -> https://deultimominuto.com/internacionales/sismo-de-3-5-sacude-la-provincia/
+Cambiada de sección: República Dominicana -> Internacionales: Sismo de magnitud 3.5 sacude la provincia de Bolívar en Ecuador
+Revisión: corregida (eliminé "entre otros" y la frase de cierre redundante; quité países de la lista que no están en las fuentes: 
+[República Dominicana] De Último Minuto: texto leído 1635 letras -> https://deultimominuto.com/estilo/ministerio-de-cultura-invita/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ministerio de Cultura invita al recital navideño “La fábrica de los deseos”
+[Dominicanos en EE.UU.] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 1073 letras -> https://bd.bnphu.gob.do/items/3ca7e943-bd7b-4407-ad34-2c93dfa1c0ee
+Fuente oficial encontrada: Biblioteca Nacional Pedro Henríquez Ureña 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Grandes dominicanos: tomo XXV
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3522 letras -> https://www.whitehouse.gov/videos/president-trump-hosts-a-press-conference/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Hosts a Press Conference
@@ -40,15 +46,14 @@ Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 6742 letras -> https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/
 Fuente oficial encontrada: The White House (.gov) 
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-Fuente no confiable, se salta: prensamercosur.org
-Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: mensajero.com.ar
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: arecoa.com
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3488 letras -> https://elnuevodiario.com.do/estaciones-del-metro-nyc-con-mas-delitos-en-2026-miles-dominicanos-abordan-a-diario/
-Revisión: corregida (corregí el orden de cifras de Broadway Junction y Coney Island, que en el borrador aparecían como 26 y 29 al 
+Fuente no confiable, se salta: prensamercosur.org
+Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: prensamercosur.org
 Fuente no confiable, se salta: mensajero.com.ar
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: eljaya.com
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2461 letras -> https://elnuevodiario.com.do/congresista-valora-amistad-con-periodista-de-ny-y-pondera-labor-de-prensa-comunidad-hispana/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Congresista valora amistad con periodista de NY y pondera labor de Prensa & Comunidad Hispana
@@ -60,62 +65,59 @@ Fuente oficial encontrada: The White House (.gov)
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Trump Route for International Peace and Prosperity Accords Declaration
 [Internacionales] U.S. Department of State (.gov): texto leído 4419 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-and-argentine-fm-pablo-quirno-at-joint-declaration-on-enhanced-space-cooperation-signing-ceremony
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia a partir de la versión que me pasaste. El texto disponible es una transcripción de declaraciones del Secretario de Estado de EE. UU., Marco Rubio, y del ')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con los datos que me diste. Solo hay una versión, y es la transcripción de una rueda de prensa del Departamento de Estado de EE. UU. en Doral, Florida. E')
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: elsiglo.com.pa
-[Famosos] Diario Libre: texto leído 2022 letras -> https://www.diariolibre.com/revista/sociales/2026/12/15/levis-inaugura-primera-tienda-en-republica-dominicana/3750358
-[Famosos] De Último Minuto: texto leído 2855 letras -> https://deultimominuto.com/estilo/levis-inaugura-en-santiago/
-No encaja en ninguna sección, se salta: Levi’s inaugura en Santiago su primera tienda en el mercado dominicano
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: prensamercosur.org
+Fuente no confiable, se salta: elsiglo.com.pa
 Fuente no confiable, se salta: mensajero.com.ar
 [Famosos] El Nuevo Diario: texto leído 2543 letras -> https://elnuevodiario.com.do/human-stars-company-consolida-su-crecimiento-en-la-industria-musical-con-adelanto-de-us420-mil-para-yaii-king/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Human Stars Company consolida su crecimiento en la industria musical con adelanto de US$420 mil para Yaii King
-Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: razon.com.mx
+Fuente no confiable, se salta: prensamercosur.org
 Fuente no confiable, se salta: elpais.hn
 Fuente no confiable, se salta: diaadia.com.pa
-Fuente no confiable, se salta: razon.com.mx
-Fuente no confiable, se salta: colombia.com
+Fuente no confiable, se salta: diaadia.com.pa
 Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: razon.com.mx
 [Famosos] El Nuevo Día: texto leído 1959 letras -> https://www.elnuevodia.com/entretenimiento/musica/notas/a-sus-40-anos-natti-natasha-elige-agradecer-antes-que-pedir/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): A sus 40 años, Natti Natasha elige agradecer antes que pedir
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: masvip.com.do
 [Famosos] El Nacional — La voz de todos: texto leído 1221 letras -> https://elnacional.com.do/fama-y-vida/farandula/alla-viene-refuerzos-bulova-suma-tres-voces-exito-musical_588885.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡“Allá” viene con refuerzos! Bulova suma tres voces a su éxito musical
-Fuente no confiable, se salta: bavarodigital.net
-[Famosos] Univision: texto leído 319 letras -> https://www.univision.com/famosos/alejandra-espinoza-reacciona-a-video-de-nino-que-sufre-bullying-frente-a-todos-video-vertical
-No se pudo leer el artículo; no se publica para no salir corta: Alejandra Espinoza reacciona a video de niño que sufre bullying frente a todos
-[Famosos] Univision: texto leído 1615 letras -> https://www.univision.com/famosos/mayrin-villanueva-eduardo-santamarina-reaparecen-juntos-separacion-enfermedad
-Revisión: corregida (corregí la atribución de la recuperación a Zucchi —las fuentes no dicen que ambas se recuperaran por su parte
+[Famosos] Telemundo: texto leído 1746 letras -> https://www.telemundo.com/deportes/premier-league/la-despiadada-critica-de-wayne-rooney-al-manchester-united-rcna614749
+Cambiada de sección: Famosos -> Deportes: La despiadada crítica de Wayne Rooney al Manchester United
+Revisión: corregida (Eliminé la frase "Given the situation" del inglés que no tenía correspondencia clara con el español, cambié "
+[Famosos] Telemundo: texto leído 1799 letras -> https://www.telemundo.com/deportes/liga-mx-femenil/america-aplasta-a-pumas-y-va-por-el-bicampeonato-ante-rayadas-en-la-fi-rcna614707
+Cambiada de sección: Famosos -> Deportes: América aplasta a Pumas y va por el bicampeonato ante Rayadas en la Final de la Liga MX Femenil
+Revisión: corregida (quité "Hay que destacar"-style filler; el borrador original ya era fiel a la fuente, así que la mayoría de ca
+[Famosos] Telemundo: texto leído 2361 letras -> https://www.telemundo.com/deportes/futbol/messi-no-se-cansa-de-hacer-historia-en-la-mls-tras-conseguir-su-tercer-rcna614756
+[Famosos] El Universal: texto leído 1928 letras -> https://www.eluniversal.com.mx/deportes/lionel-messi-hace-historia-en-la-mls-gana-el-reconocimiento-a-jugador-mas-valioso-por-tercer-ano-consecutivo/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] Diario AS: texto leído 0 letras -> https://as.com/us/futbol/messi-hace-historia-en-la-mls-con-su-tercer-mvp-consecutivo-f202612-n/
+Cambiada de sección: Famosos -> Deportes: Messi no se cansa de hacer historia en la MLS tras conseguir su tercer MVP consecutivo
+Revisión: corregida (se verificó cada cifra contra las fuentes; el borrador es fiel en general, pero se corrigieron las atribucion
 [Deportes] Lidom: texto leído 1603 letras -> https://lidom.com/leones-del-escogido/santiago-no-hay-momento-de-panico-quedan-siete-partidos-103666.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una entrevista/declaraciones de un dirigente deportivo sobre la fase final de la temporada, pero se presenta como una sola fuente periodística (Lidom.com) sin contexto d')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión no es una noticia de hechos concretos que podamos verificar en el texto: es una declaración de un dirigente sobre su equipo, sin fuente oficial que la respalde ni suceso es')
+[Deportes] Lidom: texto leído 1350 letras -> https://lidom.com/aguilas-cibaenas/aguilas-contratan-al-estadounidense-sonny-fauci-103764.html
+Revisión: corregida (Se corrigió "según informó el propio club" a "según informó el club" para no cambiar la atribución; se ajustó
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/mejores-inicialistas-en-la-historia-de-cada-equipo-mlb
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Los mejores inicialistas en la historia de cada equipo de MLB
 [Deportes] MLB.com: texto leído 6256 letras -> https://www.mlb.com/news/top-one-year-players-in-mets-history
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The best one-year wonders in Mets history
 [Deportes] MLB.com: texto leído 6182 letras -> https://www.mlb.com/news/2027-hall-of-fame-ballot-no-hitters
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé la nota de corrección interna y el "nojugadores" del titular, corregí "lin
 Rechazada por la revisión: The 2027 HOF candidates were involved in HOW many no-hitters?! -> cifras que no aparecen en las fuentes: 2016
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que me pasaste no es una noticia utilizable. La versión 1 es el volcado binario en bruto de un archivo PDF ("%PDF-1.4", objetos, streams comprimidos con FlateDecode, metadatos de GemBox), no texto ')
-[Deportes] NBA.com: texto leído 2196 letras -> https://www.nba.com/news/2026-nba-cup-viewership-record-prime-video
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 Emirates NBA Cup delivers most-watched tourney
-Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: elviajero.com.do
-Fuente no confiable, se salta: diariodigitalrd.com
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "VERSIÓN 1" es el contenido binario bruto de un archivo PDF (encabezados, objetos, flujos comprimidos y datos de imagen), no texto periodístico legible. No puedo extraer de ahí hech')
 [Precios y combustibles] La Opinión: texto leído 2046 letras -> https://laopinion.com/2026/12/15/conoce-cuales-son-los-precios-de-compra-y-venta-del-dolar-estadounidense-hoy-martes-15-de-diciembre-en-mexico-y-los-principales-paises/
-[Precios y combustibles] El Comercio Perú: texto leído 2561 letras -> https://elcomercio.pe/mag/respuestas/co/precio-del-dolar-en-colombia-hoy-martes-15-de-diciembre-2026-trm-tipo-de-cambio-usd-a-cop-compra-y-venta-nnda-nnrt-noticia/
-[Precios y combustibles] La Nación: texto leído 2720 letras -> https://www.lanacion.com.ar/economia/dolar/dolar-blue-hoy-a-cuanto-cotiza-el-martes-15-de-diciembre-nid15122026/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Conoce cuáles son los precios de compra y venta del dólar estadounidense hoy martes 15 de diciembre en México y los principales países
-[Precios y combustibles] Hoy Digital: texto leído 948 letras -> https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-15-diciembre_1111921.html
-[Precios y combustibles] Revista Semana: texto leído 2507 letras -> https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-en-casas-de-cambio-de-bogota-hoy-15-de-diciembre-de-2026-compra-y-venta/202654/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en República Dominicana: tasas de compra y venta para este 15 de diciembre
 [Precios y combustibles] AlMomento.net: texto leído 2105 letras -> https://almomento.net/seis-anos-y-la-vida-sigue-cara/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Seis años y la vida sigue cara
+Fuente no confiable, se salta: noticias.iruya.com
+[Precios y combustibles] AlMomento.net: texto leído 7000 letras -> https://almomento.net/2026-ano-de-juicios-protestas-escandalos-medallas-y-de-luto/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. El material que pegaste está truncado (termina en "con a") y solo incluye una versión de la noticia, mientras que las instruccion')
 [Videojuegos] Nintendo: texto leído 1054 letras -> https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.
@@ -128,7 +130,7 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Invincible for Nintendo Switch
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no corresponde a una noticia concreta. Se trata de la portada del sitio web de Nintendo, con menús de navegación, enlaces de compra y de soporte técnico, y no contiene hec')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo puedo redactar una noticia a partir de este material. La única versión que me enviaste es una página de navegación del sitio de Nintendo (menús, enlaces de tienda y soporte) y no con')
 [Videojuegos] Pokemon.com: texto leído 1583 letras -> https://community.pokemon.com/en-us/discussion/27323/i-am-new-to-pokemon
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): I am new to pokemon
@@ -141,12 +143,12 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): General Pokém
 [Videojuegos] Pokemon.com: texto leído 6149 letras -> https://community.pokemon.com/en-us/categories/tcg-live-news-announcements
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG Live News & Announcements
-[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch - Sitio Oficial de Nintendo para Argentina
 [Videojuegos] Nintendo: texto leído 3937 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Seedbo-And-That-Time-The-Sun-Exploded-3249694.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Seedbo And That Time The Sun Exploded
+[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-co/store/products/commandos-origins-shadows-over-crete-70050000082257-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Commandos: Origins - Shadows over Crete para Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 2214 letras -> https://www.nintendo.com/es-pe/store/products/stunt-scooter-simulator-street-master-switch/
 [Videojuegos] Nintendo: texto leído 1335 letras -> https://ec.nintendo.com/AU/en/bundles/70070000042250
 Fuente oficial encontrada: Nintendo, Nintendo 
@@ -163,9 +165,10 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Edición digit
 [Videojuegos] Nintendo: texto leído 1136 letras -> https://share.music.nintendo.com/es-MX/MX/tracks/8cafda31-bba9-4c40-8759-ac4289bc5523
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de Excitebike
-Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
+Instagram: 36 usadas en 24 horas, quedan 6; esta corrida sube hasta 1.
+Consejo del día (divisas): Cuida cada dólar que envías
 Marcadores: 32 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 6 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 113 · ya cubiertas: 9 · no confiables: 29 · opinión: 0 · con texto leído: 55 · sin texto: 2 · medios juntados: 1 · con fuente oficial: 29 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 8 · descartadas por la IA: 32 · cambiadas de sección: 1 · largas: 5 · ocultas (cortas): 1
-Para Instagram (tendencia 3): Supérate abre nueva oficina de servicios en Villa Hermosa, La Romana
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 106 · ya cubiertas: 11 · no confiables: 24 · opinión: 0 · con texto leído: 54 · sin texto: 2 · medios juntados: 4 · con fuente oficial: 29 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 8 · descartadas por la IA: 32 · cambiadas de sección: 5 · largas: 6 · ocultas (cortas): 0
+Para Instagram (tendencia 3): Messi gana el MVP de la MLS por tercer año consecutivo
