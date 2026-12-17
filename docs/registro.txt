@@ -1,11 +1,11 @@
-Corrida: 2026-12-17 05:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100')
+Corrida: 2026-12-17 06:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 2, 3, 5900, 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4481 letras -> https://presidencia.gob.do/noticias/inabie-entrega-lentes-1492-alumnos-de-la-region-sur
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Rechazada por la revisión: INABIE entrega lentes a 1,492 alumnos de la región Sur -> cifras que no aparecen en las fuentes: 1500, 209, 492
-[República Dominicana] Municipalidad En Tus Manos: texto leído 3239 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-loma-de-cabrera/
-Fuente oficial encontrada: Municipalidad En Tus Manos 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Se trata de la página oficial de transparencia de la Municipalidad de Loma de Cabrera (Municipalidad En Tus Manos), con su ficha institucional, datos generales de')
+Rechazada por la revisión: INABIE entrega lentes a 1,492 alumnos de la región Sur -> cifras que no aparecen en las fuentes: 1500, 492
+[República Dominicana] Supérate: texto leído 3218 letras -> https://www.superate.gob.do/noticias/superate-fortalece-su-red-de-atencion-con-nueva-oficina-de-servicios-en-las-matas-de-farfan/
+Fuente oficial encontrada: Supérate 
+Revisión: corregida (se quitó "en el ayuntamiento" del gancho y del texto como lugar exacto —la fuente dice "en un espacio en el a
 [República Dominicana] Ayuntamiento de Puñal: texto leído 1315 letras -> https://ayuntamientopunal.gob.do/16-de-diciembre-dia-internacional-contra-la-soledad-no-deseada/
 Fuente oficial encontrada: Ayuntamiento de Puñal 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 16 DE DICIEMBRE, DÍA INTERNACIONAL CONTRA LA SOLEDAD NO DESEADA
@@ -15,138 +15,136 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿La venta de 
 [República Dominicana] DGII: texto leído 1036 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/prrroga-de-impuestos-sucesorales-fallecimiento-en-el-extranjero/6b2308328020bccb1175512c
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Prórroga de impuestos sucesorales - Fallecimiento en el extranjero
-[República Dominicana] De Último Minuto: texto leído 4818 letras -> https://deultimominuto.com/economia/adre-inaugura-sistemas/
-[República Dominicana] Presidencia de la República Dominicana: texto leído 5686 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-inaugura-primer-sistema-de-almacenamiento-de-energia-en-baterias
-[República Dominicana] El Nuevo Diario: texto leído 4256 letras -> https://elnuevodiario.com.do/adre-inaugura-sistemas-de-baterias-con-capacidad-para-almacenar-552-4-mwh-de-energia-solar/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: De Último Minuto
-Revisión: corregida (ajusté el titular y el gancho para que no afirmen que ya están "estrenadas" las 138 MW; quité "Según la empre
-[República Dominicana] De Último Minuto: texto leído 4197 letras -> https://deultimominuto.com/entretenimiento/kreizy-k-party-mi-casa-5-millones/
-Cambiada de sección: República Dominicana -> Famosos: Kreizy K conquista las tendencias de YouTube con «Party en mi casa» y supera los cinco millones de reproducciones
-Revisión: corregida (eliminé "Según informa De Último Minuto" del primer párrafo por redundancia con la atribución posterior; mant
-[República Dominicana] De Último Minuto: texto leído 5441 letras -> https://deultimominuto.com/internacionales/minerales-rd-proponen-control-eu/
-[República Dominicana] Diario Libre: texto leído 4475 letras -> https://www.diariolibre.com/economia/energia/2026/12/17/analista-propone-al-pentagono-liderar-la-explotacion-de-tierras-raras/3752151
-Revisión: corregida (se quitó "Álvarez" del nombre "Álvarez Gómez" no aplica; se corrigió el año de la estimación de reservas a 20
-[República Dominicana] De Último Minuto: texto leído 5291 letras -> https://deultimominuto.com/tecnologia/chatgpt-almacena-datos-usuarios/
-Cambiada de sección: República Dominicana -> Internacionales: Investigación revela que ChatGPT almacena información sensible de usuarios en su memoria
-Revisión: corregida (se corrigió la atribución del análisis a Bloomberg, que solo reportó la investigación, no la realizó; se comp
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3020 letras -> https://elnuevodiario.com.do/adriano-espaillat-destaca-logros-de-sus-diez-anos-de-gestion-en-nueva-york-y-agradece-a-la-comunidad-dominicana/
-Rechazada por la revisión: Adriano Espaillat destaca logros de sus diez años de gestión en Nueva York y agradece a la comunidad dominicana -> cifras que no aparecen en las fuentes: 77
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: eluniversaldigital.net
-Fuente no confiable, se salta: canaldelsol.com
+[República Dominicana] De Último Minuto: texto leído 3644 letras -> https://deultimominuto.com/internacionales/bukele-autoriza-regreso-militares/
+[República Dominicana] Infobae: texto leído 4631 letras -> https://www.infobae.com/el-salvador/2026/12/17/bukele-anuncio-un-fondo-de-1-millon-para-las-familias-de-tres-soldados-salvadorenos-muertos-en-haiti-y-garantizo-el-regreso-voluntario-de-los-militares/
+Cambiada de sección: República Dominicana -> Internacionales: Bukele da luz verde a militares salvadoreños para abandonar Haití sin represalias tras muerte de tres soldados
+Rechazada por la revisión: Bukele da luz verde a militares salvadoreños para abandonar Haití sin represalias tras muerte de tres soldados -> cifras que no aparecen en las fuentes: 200000
+[República Dominicana] De Último Minuto: texto leído 2144 letras -> https://deultimominuto.com/entretenimiento/elsa-oseguera-queda-fuera/
+Cambiada de sección: República Dominicana -> Famosos: Santiago Matías decide retirar a Elsa Oseguera de La Casa de Alofoke 3 tras sufrir varios accidentes
+Revisión: corregida (se ajustó "fue trasladada en silla de ruedas" a la versión de las fuentes sin cambios de fondo; se eliminó "E
+[República Dominicana] De Último Minuto: texto leído 1630 letras -> https://deultimominuto.com/internacionales/italia-redes-sociales-menores/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] tvperu.gob.pe: texto leído 0 letras -> https://www.tvperu.gob.pe/noticias/internacionales/italia-aprueba-ley-que-prohibe-el-acceso-redes-sociales-menores-de-13-anos
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Proceso: texto leído 1690 letras -> https://www.proceso.com.mx/internacional/2026/12/17/italia-aprueba-prohibir-las-redes-sociales-a-menores-de-13-anos-385643.html
+Cambiada de sección: República Dominicana -> Internacionales: Italia aprueba prohibir las redes sociales a menores de 13 años
+Revisión: corregida (se corrigió el rango de edad de la fuente Proceso: el texto decía 13 y 14 años pero el de la fuente de Último
+[República Dominicana] De Último Minuto: texto leído 2906 letras -> https://deultimominuto.com/deportes/baloncesto/clubes-san-jose-y-antonio-guzman-triunfan-en-inicio-semifinales-del-tbs-higuey/
+[República Dominicana] El Nuevo Diario: texto leído 2572 letras -> https://elnuevodiario.com.do/clubes-san-jose-y-antonio-guzman-triunfan-en-inicio-semifinales-del-tbs-higuey/
+Cambiada de sección: República Dominicana -> Deportes: Clubes San José y Antonio Guzmán triunfan en inicio semifinales del TBS Higüey
+Revisión: corregida (se cambió "Savica" por "San Francisco" en el jugador Farly Núñez no; se corrigió que Javier Del Rosario y Lui
 Fuente no confiable, se salta: tributearchive.com
 Fuente no confiable, se salta: instagram.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1935 letras -> https://elnuevodiario.com.do/sergio-solis-taveras-saluda-encuentro-entre-julio-landron-y-embajadora-de-ee-uu/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sergio Solís Taveras saluda encuentro entre Julio Landrón y embajadora de EE. UU.
+Fuente no confiable, se salta: elsoldelaflorida.com
 Fuente no confiable, se salta: elsoldelaflorida.com
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 4969 letras -> https://elnuevodiario.com.do/los-rays-dan-pasos-importantes-hacia-el-inicio-de-obras-de-su-nuevo-estadio/
 Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Los Rays dan pasos importantes hacia el inicio de obras de su nuevo estadio
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "primera piedra el próximo año" a "en el año nuevo" según la fuente, y en 
 Rechazada por la revisión: Los Rays dan pasos importantes hacia el inicio de obras de su nuevo estadio -> cifras que no aparecen en las fuentes: 137, 236
-Fuente no confiable, se salta: elsoldelaflorida.com
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3460 letras -> https://elnuevodiario.com.do/indira-zarzuela-logra-incorporacion-de-el-vuelo-del-aguila-a-proyectos-de-la-comision-mundial-para-la-paz/
+[Dominicanos en EE.UU.] Acento: texto leído 3258 letras -> https://acento.com.do/actualidad/indira-zarzuela-incorpora-el-vuelo-del-aguila-al-banco-internacional-de-proyectos-de-la-comision-mundial-para-la-paz-9809290.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Indira Zarzuela logra incorporación de "El Vuelo del Águila" a Proyectos de la Comisión Mundial para La Paz
-[Internacionales] The White House (.gov): texto leído 247 letras -> https://www.whitehouse.gov/biastips
-No se pudo leer el artículo; no se publica para no salir corta: - The White House (.gov)
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/filedownload.ashx/explore/El%20Examen%20De%20Ciudadana%20En%20Espaol/TLEJze700013
-No se pudo leer el artículo; no se publica para no salir corta: El Examen De Ciudadana En Espaol
-[Internacionales] La Moncloa. Gobierno de España: texto leído 2669 letras -> https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/20261216-sanchez-asiste-capilla-ardiente-maragall.aspx
-Fuente oficial encontrada: La Moncloa. Gobierno de España 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Declaración del presidente del Gobierno en funciones tras asistir a la Capilla ardiente de Pasqual Maragall
+[Dominicanos en EE.UU.] Diario Libre: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Arrestan a dominicano por recibir paquetes de cocaína para distribuir en Massachusetts
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: cachicha.com
-Fuente no confiable, se salta: cachicha.com
+Fuente no confiable, se salta: inquirer.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3961 letras -> https://elnuevodiario.com.do/ee-uu-dona-al-sns-una-clinica-modular-de-us1-4-millones-para-cabral-barahona/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: EE. UU. dona al SNS una clínica modular de US$1.4 millones para Cabral, Barahona
+Revisión: corregida (se quitó "Según informa El Nuevo Diario" del cuerpo y se atribuyó la información sobre servicios a la fuente;
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: comunicae.es
+Fuente no confiable, se salta: remolacha.net
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3020 letras -> https://elnuevodiario.com.do/adriano-espaillat-destaca-logros-de-sus-diez-anos-de-gestion-en-nueva-york-y-agradece-a-la-comunidad-dominicana/
+Rechazada por la revisión: Adriano Espaillat destaca logros de sus diez años de gestión en Nueva York y agradece a la comunidad dominicana -> cifras que no aparecen en las fuentes: 77
+[Internacionales] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/
+Fuente oficial encontrada: The White House (.gov) 
+Revisión: corregida (se corrigió "Directora Nacional de Inteligencia" a "Director" según la fuente; se quitó "en la frontera" de l
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: rdedigital.com
-Fuente no confiable, se salta: rdedigital.com
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: rdedigital.com
-Fuente no confiable, se salta: rdteve.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: meridiano.net
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: diaadia.com.pa
+Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: critica.com.pa
 Fuente no confiable, se salta: rdedigital.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: reddenoticias.online
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: rtvc.es
 Fuente no confiable, se salta: elseis.do
 [Famosos] De Último Minuto: texto leído 3905 letras -> https://deultimominuto.com/historia/biografias/biografia-de-anthony-santos/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una biografía de referencia sobre el artista, no una noticia concreta con hechos nuevos. Además, el texto no tiene fuente oficial y mezcla datos biográficos con informac')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una biografía de referencia (de tipo enciclopédico) de un artista, no una noticia concreta con hechos nuevos y datados. No hay un suceso reciente que cubrir ni fuente of')
 Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: latingrammy.com
-[Famosos] Billboard: texto leído 7000 letras -> https://www.billboard.com/lists/mejores-albumes-musica-latina-2026-clasificados/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los 26 mejores álbumes latinos de 2026, clasificados: Selección editorial
-Fuente no confiable, se salta: canariasenpleno.com
-Fuente no confiable, se salta: elheraldo.co
-Fuente no confiable, se salta: eldiadelarioja.es
-Fuente no confiable, se salta: theshowroommag.com
-Fuente no confiable, se salta: notimerica.com
-Fuente no confiable, se salta: cadena100.es
-Fuente no confiable, se salta: elrepuertero.cl
-Fuente no confiable, se salta: rtvc.es
-[Famosos] HOLA: texto leído 4936 letras -> https://www.hola.com/actualidad/20261217941464/milan-sasha-shakira-pique-primera-alfombra-roja-solos/
-Revisión: corregida (ajusté "Los vengadores"/"Avengers: Doomsday" según la fuente, atribuí los detalles a HOLA, eliminé "para la o
 [Famosos] HOLA: texto leído 5729 letras -> https://www.hola.com/us-es/moda/20261216941412/7-looks-de-lady-di-que-puedes-recrear-y-ser-la-mas-elegante-en-navidad-y-ano-nuevo-2026/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 7 'looks' de Lady Di que puedes recrear (y ser la más elegante) en Navidad y Año Nuevo 2026
+[Famosos] HOLA: texto leído 2872 letras -> https://www.hola.com/us-es/celebrities/20261217941677/mark-zuckerberg-priscilla-chan-nace-cuarto-hijo-primer-varon-fotos/
+Revisión: corregida (se eliminó la atribución a HOLA del texto en español y en inglés que no coincide con el hecho de que la fuent
 [Famosos] HOLA: texto leído 3428 letras -> https://www.hola.com/actualidad/20261217941532/georgina-rodriguez-look-pokemon-jet-privado/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Georgina Rodríguez y su look más insólito para viajar en jet privado: sudadera Pokémon y sandalias con colmillos
-[Famosos] HOLA: texto leído 2872 letras -> https://www.hola.com/us-es/celebrities/20261217941677/mark-zuckerberg-priscilla-chan-nace-cuarto-hijo-primer-varon-fotos/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Con tiernas fotos, Mark Zuckerberg y Priscilla Chan presentan a su cuarto hijo, su primer varón
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/obregon-vs-nayarit/2026/12/20/850273/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Obregon vs. Nayarit, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/caribes-vs-navegantes/2026/12/20/869881/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Caribes vs. Navegantes, lanzadores probables, alineaciones, y más
+[Famosos] HOLA: texto leído 3293 letras -> https://www.hola.com/us-es/celebrities/20261217941661/paulina-goto-aclara-rumores-divorcio-rodrigo-saval/
+Revisión: corregida (eliminé "Mexican" del inglés por no estar en las fuentes; cambié "Según informó HOLA" a atribución correcta; 
+Video de YouTube agregado: Paulina Goto desmiente divorcio y rumor con Diego Klein en Beliween
+[Deportes] Lidom: texto leído 3126 letras -> https://lidom.com/lidom/estrellas-hilvanan-septima-victoria-y-amplian-ventaja-en-el-liderato-103900.html
+Revisión: corregida (corregí errores de datos frente a las fuentes: Canó y Taveras, Taveras "4-2" mal escrito como "4-for-2" y deb
 [Deportes] MLB.com: texto leído 1556 letras -> https://www.mlb.com/es/video/happy-holidays-from-the-houston-astros
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Happy Holidays from the Houston Astros
 [Deportes] MLB.com: texto leído 1535 letras -> https://www.mlb.com/es/player/matthew-harrington-453516
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Matthew Harrington Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
 [Deportes] MLB.com: texto leído 3774 letras -> https://www.mlb.com/es/news/jugadores-nacidos-un-17-de-diciembre
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Utley, Cárdenas sobresalen entre los jugadores nacidos un 17 de diciembre
-[Deportes] MLB.com: texto leído 774 letras -> https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout
-Revisión: corregida (se ajustó "según fuentes citadas por MLB.com" a la atribución real: MLB.com cita fuentes sin nombre; se quitó
+[Deportes] MLB.com: texto leído 2631 letras -> https://www.mlb.com/news/blue-jays-2026-international-signings
+Rechazada por la revisión: Blue Jays' 9 international signings span 3 continents -> cifras que no aparecen en las fuentes: 2028
+[Deportes] MLB.com: texto leído 6298 letras -> https://www.mlb.com/news/top-catches-in-mets-history
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Top 5 catches in Mets history
 [Precios y combustibles] Clarin.com: texto leído 2124 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-jueves-17-de-diciembre-de-2026_0_I2mE5uqezv.html
-[Precios y combustibles] Infobae: texto leído 7000 letras -> https://www.infobae.com/mexico/2026/12/17/dolar-hoy-en-mexico-cotizacion-de-apertura-del-17-de-diciembre/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Precios y combustibles] El Espectador: texto leído 3466 letras -> https://www.elespectador.com/economia/finanzas-personales/precio-del-dolar-hoy-en-colombia-el-17-de-diciembre-de-2026-noticias-hoy/
+[Precios y combustibles] Infobae: texto leído 0 letras -> sin enlace
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo producir esta noticia tal como está planteada. Las tres versiones que pegaste son notas de cotización de divisas (euro en República Dominicana, dólar en Colombia) y, en lo que')
 [Precios y combustibles] Infobae: texto leído 3682 letras -> https://www.infobae.com/el-salvador/2026/12/17/economista-asegura-que-las-constantes-alzas-de-precios-consumieron-los-ingresos-de-las-familias-salvadorenas-en-2026/
 Cambiada de sección: Precios y combustibles -> Internacionales: Economista asegura que las constantes alzas de precios consumieron los ingresos de las familias salvadoreñas en 2026
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "Sus declaraciones se transmitieron en una conversación" y cambié el resto
 Rechazada por la revisión: Economista asegura que las constantes alzas de precios consumieron los ingresos de las familias salvadoreñas en 2026 -> cifras que no aparecen en las fuentes: 1000
 Fuente no confiable, se salta: ultimahora.com
 Fuente no confiable, se salta: forbes.com.mx
 Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: bloomberglinea.com
-[Videojuegos] ニンテンドーミュージアム: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Super Family Restaurant | Nintendo Museum
-[Videojuegos] Nintendo: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Danganronpa 2x2 for Nintendo Switch
+Fuente no confiable, se salta: ntelemicro.com
 [Videojuegos] Nintendo: texto leído 900 letras -> https://www.nintendo.com/us/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo - Official Site: Consoles, Games, News, and More
-[Videojuegos] Nintendo: texto leído 0 letras -> sin enlace
+[Videojuegos] Nintendo: texto leído 1002 letras -> https://www.nintendo.com/us/store/products/super-adaptor-neo-action-chip-70050000084846-switch-2/
 [Videojuegos] XBOX: texto leído 751 letras -> https://www.xbox.com/lt-LT/games/store/super-adaptor-neo-action-chip/9mz61knr2w36
-Fuente oficial encontrada: XBOX 
+Fuente oficial encontrada: Nintendo, XBOX 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): "Super Adaptor Neo" Action Chip
-[Videojuegos] Pokemon.com: texto leído 3552 letras -> https://www.pokemon.com/uk/news/pokemon-tcg-pocket-legend-of-the-silver-ocean-expansion-now-available
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG Pocket: Legend of the Silver Ocean Expansion Now Available
 [Videojuegos] Pokemon.com: texto leído 2735 letras -> https://www.pokemon.com/us/news/get-exclusive-cosmetic-rewards-this-holiday-season-in-pokemon-tcg-live
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Get Exclusive Cosmetic Rewards This Holiday Season in Pokémon TCG Live
-[Videojuegos] Pokemon.com: texto leído 669 letras -> https://www.pokemon.com/us/pokemon-tcg/product-gallery/wonderful-waters-mini-tin
+[Videojuegos] Pokemon.com: texto leído 3552 letras -> https://www.pokemon.com/uk/news/pokemon-tcg-pocket-legend-of-the-silver-ocean-expansion-now-available
+Fuente oficial encontrada: Pokemon.com 
+Revisión: corregida (se quitó la afirmación sobre fondos y portadas en "Gancho/Clave" sin cambios; se corrigió la atribución de la
+Video de YouTube agregado: [UK] Pokémon TCG Pocket: Legend of the Silver Ocean 🌊 | Official Trailer
+[Videojuegos] Pokemon.com: texto leído 668 letras -> https://www.pokemon.com/uk/pokemon-tcg/product-gallery/wonderful-waters-mini-tin
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Wonderful Waters Mini Tin
+[Videojuegos] Pokemon.com: texto leído 3336 letras -> https://community.pokemon.com/en-us/categories/tcg-pocket-bugs-feedback
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG Pocket Bugs & Feedback
 [Videojuegos] Nintendo: texto leído 1051 letras -> https://www.nintendo.com/es-pe/store/products/even-more-bonus-stories-70070000042306-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Even More Bonus Stories
 [Videojuegos] Nintendo: texto leído 1051 letras -> https://www.nintendo.com/es-ar/store/products/call-of-glory-critical-warfare-elite-combat-weapon-pack-70050000085230-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Call of Glory - Critical Warfare: Elite Combat Weapon Pack
+[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch - Sitio Oficial de Nintendo para Argentina
 [Videojuegos] Nintendo: texto leído 5289 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Mi-rancho-de-unicornios-3253542.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Mi rancho de unicornios
@@ -161,14 +159,12 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Arreglos clásicos de temas de “Mega Man”
 [Videojuegos] Nintendo: texto leído 838 letras -> https://www.nintendo.com/es-cl/store/products/bonus-story-the-alternate-dimension-protagonists-70050000085198-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: el texto es la ficha de producto de una tienda digital (descripción, tamaño de archivo, fecha de lanzamiento y advertencias de salud), no una noticia sobre un hecho concreto. No ')
-[Videojuegos] Nintendo: texto leído 1125 letras -> https://www.nintendo.com/es-mx/store/products/bartender-simulator-full-bar-access-70050000085238-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Bartender Simulator: Full Bar Access
-Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 2.
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Bonus Story: The Alternate Dimension Protagonists
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 3.
 Marcadores: 31 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-12 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 98 · ya cubiertas: 22 · no confiables: 46 · opinión: 0 · con texto leído: 42 · sin texto: 7 · medios juntados: 2 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 4 · descartadas por la IA: 24 · cambiadas de sección: 4 · largas: 6 · ocultas (cortas): 6
-Para Instagram (tendencia 2): Propuesta de que EE.UU. lidere la explotación de tierras raras en Pedernales
-Para Instagram (tendencia 2): Abinader inaugura en Santana las primeras baterías de almacenamiento solar del SENI
+11 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 89 · ya cubiertas: 22 · no confiables: 34 · opinión: 0 · con texto leído: 48 · sin texto: 3 · medios juntados: 3 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 6 · con video: 2 · con foto oficial: 3 · error IA: 2 · descartadas por la IA: 24 · cambiadas de sección: 7 · largas: 10 · ocultas (cortas): 1
+Para Instagram (tendencia 3): Italia aprueba prohibir redes sociales a menores de 13 años
+Para Instagram (tendencia 2): Analista propone que EE.UU. lidere explotación de tierras raras en Pedernales
+Para Instagram (tendencia 2): Gobierno incorpora siete cooperativas de agro, comercio, hotelería y servicios
