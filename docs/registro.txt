@@ -1,21 +1,19 @@
-Corrida: 2026-12-17 12:48 PM (hora RD)
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió que Banesco, Popular y Lafise venden a 62.35 y no 62.35 solo "para qui
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 2, 200, 3, 5900, 6100')
+Corrida: 2026-12-17 01:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 60, 6100, 70')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4481 letras -> https://presidencia.gob.do/noticias/inabie-entrega-lentes-1492-alumnos-de-la-region-sur
 [República Dominicana] El Nuevo Diario: texto leído 4324 letras -> https://elnuevodiario.com.do/inabie-beneficia-a-1492-estudiantes-de-san-juan-barahona-y-san-jose-de-ocoa-con-entrega-de-lentes-correctivos/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Rechazada por la revisión: INABIE entrega lentes a 1,492 alumnos de la región sur -> cifras que no aparecen en las fuentes: 1500, 492
+Rechazada por la revisión: INABIE entrega lentes a 1,492 alumnos de la región Sur -> cifras que no aparecen en las fuentes: 1000, 492
 [República Dominicana] Presidencia de la República Dominicana: texto leído 1695 letras -> https://presidencia.gob.do/noticias/tesoreria-de-la-seguridad-social-proyecta-recaudar-mas-de-rd-254000-millones-al-cierre-de
 [República Dominicana] Z Digital: texto leído 1347 letras -> https://z101digital.com/tss-proyecta-recaudar-rd254991-millones-al-cierre-de-2026/
 [República Dominicana] Acento: texto leído 1410 letras -> https://acento.com.do/economia/tss-proyecta-recaudar-rd-254-mil-millones-al-cierre-de-2026-9809095.html
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Acento
 Rechazada por la revisión: Tesorería de la Seguridad Social proyecta recaudar más de RD 254,000 millones al cierre de 2026 -> cifras que no aparecen en las fuentes: 192
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4361 letras -> https://presidencia.gob.do/noticias/infotep-certifica-127-estudiantes-de-secundaria-en-bonao-como-parte-de-su-alianza-con-el
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (ajusté la ubicación a "Monseñor Nouel" en vez de "Bonao" como provincia/ciudad; quité la frase de la estudian
+[República Dominicana] Ministerio de Educación de la República Dominicana: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: - Ministerio de Educación de la República Dominicana
 [República Dominicana] Municipalidad En Tus Manos: texto leído 3239 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-loma-de-cabrera/
 Fuente oficial encontrada: Municipalidad En Tus Manos 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión es un portal institucional de la Municipalidad (FUENTE OFICIAL) que muestra datos de fichas de transparencia y transferencias, pero no contiene una noticia concreta: son fichas de datos, ')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia como pediste. El material que me pasaste es una ficha oficial de transparencia de la Municipalidad de Loma de Cabrera, con datos de presupuesto y obras, ')
 [República Dominicana] DGII: texto leído 903 letras -> https://ayuda.dgii.gov.do/topics/fideicomiso-inmuebles-sucesiones-y-donaciones/5f3bfd5e26db9031994e765e?page=14
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Fideicomiso, Inmuebles, Sucesiones y Donaciones | Página 14
@@ -24,54 +22,55 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Prórroga de impuestos sucesorales - Fallecimiento en el extranjero
 [República Dominicana] DGII: texto leído 1866 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-emisin-de-ecf-a-clientes-extranjeros-sin-rnc-dominicano/6b22e4e1bb2e785af9550c22
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Tu consulta es una pregunta de un contribuyente a la DGII, no una noticia. Según las reglas de la redacción, esto no es una noticia concreta: es un mensaje de consulta fiscal, sin hechos publicables n')
-[República Dominicana] De Último Minuto: texto leído 1501 letras -> https://deultimominuto.com/nacionales/santiago-hazim-y-su-esposa/
-[República Dominicana] Z Digital: texto leído 2120 letras -> https://z101digital.com/santiago-hazim-y-su-esposa-formalizan-divorcio-por-mutuo-consentimiento/
-[República Dominicana] El Nuevo Diario: texto leído 2424 letras -> https://elnuevodiario.com.do/santiago-hazim-y-su-esposa-formalizan-su-divorcio-por-mutuo-consentimiento/
-Revisión: corregida (corregí la fecha del divorcio pronunciado, la atribución de la fuente, el nombre completo y el tono; quité fr
-[República Dominicana] De Último Minuto: texto leído 1777 letras -> https://deultimominuto.com/internacionales/onu-visitan-en-israel/
-[República Dominicana] Noticias SIN: texto leído 2716 letras -> https://noticiassin.com/mundo/mundo-general/2026/12/17/delegados-de-la-onu-visitan-en-israel-a-heridos-del-ataque-en-siria-2190717/
-Cambiada de sección: República Dominicana -> Internacionales: Delegados de la ONU visitan en Israel a los heridos por el ataque israelí en Siria
-Revisión: corregida (se quitó "siguen ingresados"→"permanecen ingresados" no; se corrigió "Altos del Golán" en fuente; se atribuyó
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 6765 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/
-[Dominicanos en EE.UU.] Merkley (.gov): texto leído 4153 letras -> https://www.merkley.senate.gov/merkley-lujan-fight-continues-to-release-all-the-epstein-files-congress-ready-to-override-trumps-veto/
-Fuente oficial encontrada: The White House (.gov), Merkley (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights
-Revisión: corregida (se atribuyeron al Senado y al gobierno afirmaciones que vienen de la Casa Blanca; se quitó la frase "Epstein 
-Fuente no confiable, se salta: elsoldelaflorida.com
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 4969 letras -> https://elnuevodiario.com.do/los-rays-dan-pasos-importantes-hacia-el-inicio-de-obras-de-su-nuevo-estadio/
-Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Los Rays dan pasos importantes hacia el inicio de obras de su nuevo estadio
-Rechazada por la revisión: Los Rays dan pasos importantes hacia el inicio de obras de su nuevo estadio -> cifras que no aparecen en las fuentes: 137, 236
-Fuente no confiable, se salta: elperiodico.com.do
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3460 letras -> https://elnuevodiario.com.do/indira-zarzuela-logra-incorporacion-de-el-vuelo-del-aguila-a-proyectos-de-la-comision-mundial-para-la-paz/
-[Dominicanos en EE.UU.] Acento: texto leído 3258 letras -> https://acento.com.do/actualidad/indira-zarzuela-incorpora-el-vuelo-del-aguila-al-banco-internacional-de-proyectos-de-la-comision-mundial-para-la-paz-9809290.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Indira Zarzuela logra incorporación de "El Vuelo del Águila" a Proyectos de la Comisión Mundial para La Paz
-Fuente no confiable, se salta: elsoldelaflorida.com
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir del material que me enviaste. El texto es una consulta escrita por una empresa a la DGII sobre cómo emitir comprobantes fiscales electrónicos a ')
+[República Dominicana] DGII: texto leído 1581 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cual-es-el-de-inicial-para-un-acuerdo-de-pago/6b22e3e686143a9c8de3a2ae
+Fuente oficial encontrada: DGII 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El texto que me pasaste es una respuesta de un foro de ayuda de la DGII a una consulta particular de un contribuyente, no un hecho noticioso: no describ')
+[República Dominicana] De Último Minuto: texto leído 1726 letras -> https://deultimominuto.com/nacionales/ney-arias-lora-lanza-campana/
+Revisión: corregida (se cambió el nombre del hospital al de las fuentes: «Hospital Universitario Docente Traumatológico Dr. Ney Ar
+[Dominicanos en EE.UU.] Ministerio de Educación de la República Dominicana: texto leído 7000 letras -> https://ministeriodeeducacion.gob.do/comunicaciones/noticias/laurent-y-moises-los-estudiantes-que-destacan-en-robotica-y-olimpiadas-de-cinco-areas-del-conocimiento
+Fuente oficial encontrada: Ministerio de Educación de la República Dominicana 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Laurent y Moisés, los estudiantes que destacan en robótica y olimpiadas de cinco áreas del conocimiento
+Revisión: corregida (ortografía y tono en español; la versión en inglés ahora dice "Laurent... she" como en la fuente, y se quitó 
 Fuente no confiable, se salta: bavarodigital.net
 Fuente no confiable, se salta: inquirer.com
+[Dominicanos en EE.UU.] Infobae: texto leído 2863 letras -> https://www.infobae.com/republica-dominicana/2026/12/17/el-gobierno-de-la-republica-dominicana-intervendra-350-escuelas-durante-las-vacaciones-navidenas-para-corregir-riesgos-estructurales/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: El Gobierno de la República Dominicana intervendrá 350 escuelas durante las vacaciones navideñas para corregir riesgos estructurales
+Revisión: corregida (se ajustó "Infobae" no citada; se atribuyó a Listín Diario la cifra de inversión; se corrigió "la inversión p
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3020 letras -> https://elnuevodiario.com.do/adriano-espaillat-destaca-logros-de-sus-diez-anos-de-gestion-en-nueva-york-y-agradece-a-la-comunidad-dominicana/
 Rechazada por la revisión: Adriano Espaillat destaca logros de sus diez años de gestión en Nueva York y agradece a la comunidad dominicana -> cifras que no aparecen en las fuentes: 77
-Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: elperiodico.com.do
-Fuente no confiable, se salta: lapropuestadigital.com
+[Dominicanos en EE.UU.] Infobae: texto leído 4321 letras -> https://www.infobae.com/republica-dominicana/2026/12/16/la-dea-reconoce-a-las-autoridades-dominicanas-por-la-cooperacion-antidrogas-y-los-resultados-operativos-de-2026/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: La DEA reconoce a las autoridades dominicanas por la cooperación antidrogas y los resultados operativos de 2026
+Rechazada por la revisión: La DEA reconoce a las autoridades dominicanas por la cooperación antidrogas y los resultados operativos de 2026 -> cifras que no aparecen en las fuentes: 48000
+Fuente no confiable, se salta: noticiasdebariloche.com.ar
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: elperiodico.com.do
 Fuente no confiable, se salta: tributearchive.com
+Fuente no confiable, se salta: elsoldelaflorida.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 4969 letras -> https://elnuevodiario.com.do/los-rays-dan-pasos-importantes-hacia-el-inicio-de-obras-de-su-nuevo-estadio/
+Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Los Rays dan pasos importantes hacia el inicio de obras de su nuevo estadio
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "el próximo año" a "el año nuevo" según la fuente, "cerca de" vs "aproxima
+Rechazada por la revisión: Los Rays dan pasos importantes hacia el inicio de obras de su nuevo estadio -> cifras que no aparecen en las fuentes: 137, 236
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3460 letras -> https://elnuevodiario.com.do/indira-zarzuela-logra-incorporacion-de-el-vuelo-del-aguila-a-proyectos-de-la-comision-mundial-para-la-paz/
+[Dominicanos en EE.UU.] Acento: texto leído 3258 letras -> https://acento.com.do/actualidad/indira-zarzuela-incorpora-el-vuelo-del-aguila-al-banco-internacional-de-proyectos-de-la-comision-mundial-para-la-paz-9809290.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Indira Zarzuela logra incorporación de "El Vuelo del Águila" a Proyectos de la Comisión Mundial para La Paz
 [Internacionales] US Embassy Online Auction (.gov): texto leído 991 letras -> https://online-auction.state.gov/en-US/Auction/Lot/2184eb5b-937f-4fe0-b619-76351b37285d?auctionId=7442d193-97d8-4679-94a4-590a13b2907f
 Fuente oficial encontrada: US Embassy Online Auction (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): San Salvador Online Auction
 [Internacionales] U.S. Department of State (.gov): texto leído 1327 letras -> https://www.state.gov/bureaus-archive/office-of-the-spokesman/page/322/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. La única versión que me pasaste es una página índice del sitio oficial del Departamento de Estado de EE.UU. con listados de comunicados y entrevistas, sin ni')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. La única fuente que me pasaste es una página de índice del sitio del Departamento de Estado de EE.UU., con listados de entrevistas, discursos y comunica')
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] Georgia.gov: texto leído 0 letras -> https://ionsrequestportal.dhs.ga.gov/Screening/Home/DownloadDocument/668598
-No se pudo leer el artículo; no se publica para no salir corta: 「Línea Oficial de Air Nostrum España Cómo Usarla Correctamente¿Cómo llamar a Air Nostrum en España?
-Fuente no confiable, se salta: cachicha.com
+[Internacionales] Georgia.gov: texto leído 0 letras -> https://ionsrequestportal.dhs.ga.gov/Screening/Home/DownloadDocument/701969
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Internacionales] Secretaría de Cultura, Recreación y Deporte: texto leído 0 letras -> https://www2.culturarecreacionydeporte.gov.co/sites/default/files/webform/china-southern-airlines-fifo-oagzyf-266.pdf
+No se pudo leer el artículo; no se publica para no salir corta: [🪂]【Guía China Southern España】[🧩] 『 Atención al Cliente』 ¿Cómo puedo comunicarme con China Southern?
+[Famosos] Diario Libre: texto leído 5520 letras -> https://www.diariolibre.com/actualidad/justicia/2026/12/17/ee-uu-sanciona-red-de-narcotrafico-de-bahamas-con-operaciones-en-rd/3752326
+Cambiada de sección: Famosos -> Internacionales: EE. UU. sanciona red de narcotráfico que opera en RD y trafica 15 toneladas de cocaína al año
+Revisión: corregida (se quitó la afirmación de que la red opera en RD con protección de funcionarios dominicanos no señalados; se 
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: rdedigital.com
 Fuente no confiable, se salta: rdedigital.com
@@ -81,59 +80,49 @@ Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: eljaya.com
 [Famosos] Noticias SIN: texto leído 3001 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/16/the-christian-black-ministries-impulsa-merengue-cristiano-de-fe-y-esperanza-2190243/
-[Famosos] El Nuevo Diario: texto leído 2364 letras -> https://elnuevodiario.com.do/the-christian-black-ministries-apuesta-al-merengue-cristiano-como-vehiculo-de-fe-inspiracion-y-esperanza/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The Christian Black Ministries apuesta al merengue cristiano como vehículo de fe, inspiración y esperanza
+Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: rtvc.es
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: canaldelsol.com
 [Famosos] De Último Minuto: texto leído 3905 letras -> https://deultimominuto.com/historia/biografias/biografia-de-anthony-santos/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una biografía de referencia sobre un artista, no una noticia concreta: no describe un hecho nuevo ocurrido en un momento determinado, y además contiene la publicación de')
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] La Prensa Gráfica: texto leído 0 letras -> https://www.laprensagrafica.com/farandula/janet-jackson-defiende-a-justin-timberlake-dos-decadas-despues-del-incidente-del-super-bowl-2004-20261217-0015.html
-No se pudo leer el artículo; no se publica para no salir corta: Janet Jackson defiende a Justin Timberlake dos décadas después del incidente del Super Bowl 2004
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] MILENIO: texto leído 0 letras -> https://www.milenio.com/comunidad/autos-que-si-circulan-hoy-jueves-17-diciembre-2026-cdmx-edomex
-[Famosos] AS México: texto leído 3838 letras -> https://mexico.as.com/actualidad/hay-contingencia-ambiental-manana-autos-y-placas-que-descansan-el-17-de-diciembre-de-2026-en-cdmx-y-edomex-f202612-n/
-No encaja en ninguna sección, se salta: ¿Qué autos SÍ circulan HOY jueves 17 de diciembre en CdMx y Edomex? | LISTA
-Fuente no confiable, se salta: proceso.hn
-[Famosos] El Comercio Perú: texto leído 661 letras -> https://elcomercio.pe/respuestas/farandula/magaly-tv-la-firme-en-vivo-hoy-avance-a-que-hora-inicia-y-donde-ver-el-programa-atv-online-youtuube-tdpe-noticia/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ver Magaly TV La Firme EN VIVO: Mira el programa de hoy, miércoles 16 de diciembre
-Fuente no confiable, se salta: laprensadecoahuila.com.mx
-Fuente no confiable, se salta: lanacion.com.py
-Fuente no confiable, se salta: teleantioquia.co
-Fuente no confiable, se salta: elsiglo.com.pa
-Fuente no confiable, se salta: es-us.vida-estilo.yahoo.com
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es una biografía de referencia (una ficha de trayectoria del artista), no una noticia concreta. No describe un hecho reciente con fecha y protagonistas que justifique una n')
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: admagazine.com
-[Famosos] Telemundo: texto leído 1961 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/justin-trudeau-revela-detalles-de-su-relacion-con-katy-perry-y-el-fin-de-su-matrimonio-tmvo13255515
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] MILENIO: texto leído 0 letras -> https://www.milenio.com/espectaculos/famosos/justin-trudeau-y-katy-perry-como-se-conocieron-cual-es-historia-amor
-Revisión: corregida (quité "Según explicó" y "de acuerdo con su versión" por ser redundantes con la atribución; ajusté "exprimer" 
+Fuente no confiable, se salta: lasestrellas.tv
+[Famosos] Univision: texto leído 2243 letras -> https://www.univision.com/horoscopos/cancer-horoscopo-del-jueves-17-de-diciembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Cáncer, horóscopo del jueves 17 de diciembre de 2026: escucha antes de buscar soluciones
+[Famosos] City Tv: texto leído 7000 letras -> https://citytv.eltiempo.com/programas/arriba-bogota/santa-fe-es-campeon-el-nino-que-predijo-la-remontada-y-los-famosos-que-celebraron_98256
+Cambiada de sección: Famosos -> Deportes: ¡Santa Fe es campeón! El niño que predijo la remontada y los famosos que celebraron
+Revisión: corregida (se corrigió la atribución del video del niño y se quitó "sobre lo que ocurriría" sin cambios de fondo; se aju
+Video de YouTube agregado: ¡Santa Fe es campeón! El niño que predijo la remontada y los famosos que celebraron | CityTv
+Fuente no confiable, se salta: oigo.com
+[Famosos] Telemundo: texto leído 1905 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/reportan-que-le-negaron-a-harry-y-meghan-una-residencia-de-la-familia-real-tmvo13255467
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Deportes] Lidom: texto leído 247 letras -> https://lidom.com/videos/marte-remolca-dos-para-los-gigantes-103915.html
+No se pudo leer el artículo; no se publica para no salir corta: Marte remolca dos para los Gigantes
+[Deportes] Lidom: texto leído 267 letras -> https://lidom.com/videos/lavastida-remolca-carrera-del-desempate-para-los-tigres-103918.html
+No se pudo leer el artículo; no se publica para no salir corta: Lavastida remolca carrera del desempate para los Tigres
 [Deportes] MLB.com: texto leído 1621 letras -> https://www.mlb.com/es/video/anthony-castrovince-previews-the-streak
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia concreta: es una página de navegación de MLB.com (menús, listas de equipos y enlaces) con un titular y una breve descripción de un video promocional de un p')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Anthony Castrovince previews "The Streak" | 17/12/2026 | Lasmayores.com
 [Deportes] MLB.com: texto leído 1621 letras -> https://www.mlb.com/es/video/bambinazo-de-vidal-brujan
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste de la Versión 1 (MLB.com) no contiene una noticia que pueda reescribir. Es, en su mayoría, menú de navegación, listas de equipos y enlaces, y solo trae una líne')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia con los datos que me diste. La única versión disponible es una página de MLB.com que contiene casi exclusivamente menús de navegación, listas de equipos ')
 [Deportes] MLB.com: texto leído 1535 letras -> https://www.mlb.com/es/player/matthew-harrington-453516
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Matthew Harrington Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] MLB.com: texto leído 6059 letras -> https://www.mlb.com/es/news/peloteros-de-las-aguilas-cibaenas-expresan-su-admiracion-por-el-doctor-ramon-tallaj
-Rechazada por la revisión: Peloteros de las Águilas Cibaeñas expresan su admiración por el doctor Ramón Tallaj -> cifras que no aparecen en las fuentes: 850000
-[Deportes] MLB.com: texto leído 1600 letras -> https://www.mlb.com/es/news/aguilas-mantuvieron-su-gran-paso-y-barren-a-tigres
-Revisión: corregida (la fuente dice que Silvino Bracho fue un buen relevo, que Chourio sumó su séptima victoria desde que debutó y
-[Deportes] MLB.com: texto leído 4284 letras -> https://www.mlb.com/news/impact-of-jose-bautista-trade-to-blue-jays
-Rechazada por la revisión: The José Bautista trade: How a minor deal created a major star -> cifras que no aparecen en las fuentes: 2009, 2010
+[Deportes] MLB.com: texto leído 4920 letras -> https://www.mlb.com/es/news/el-impacto-del-cambio-de-jose-bautista-a-los-azulejos
+Revisión: corregida (eliminé "Nada hacía pensar entonces que aquel movimiento daría origen..." y la afirmación no atribuida de que
+[Precios y combustibles] Clarin.com: texto leído 2124 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-jueves-17-de-diciembre-de-2026_0_I2mE5uqezv.html
+[Precios y combustibles] Infobae: texto leído 5168 letras -> https://www.infobae.com/colombia/2026/12/17/precio-del-dolar-hoy-en-colombia-cotizacion-de-apertura-del-17-de-diciembre/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: las dos versiones no son noticias de hechos sino cotizaciones automáticas del día (precio del euro y del dólar), sin fuente oficial ni acontecimiento concreto que cubrir. Además')
+Fuente no confiable, se salta: forbes.com.mx
+Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Clarin.com: texto leído 2124 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-jueves-17-de-diciembre-de-2026_0_I2mE5uqezv.html
-[Precios y combustibles] El Comercio Perú: texto leído 2172 letras -> https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-jueves-17-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/
-[Precios y combustibles] La Nación: texto leído 3430 letras -> https://www.lanacion.com.ar/economia/real-hoy-a-cuanto-cotiza-la-moneda-brasilera-oficial-y-el-precio-del-blue-este-jueves-17-de-nid17122026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este jueves 17 de diciembre de 2026
-Fuente no confiable, se salta: forbes.com.mx
-Fuente no confiable, se salta: eljaya.com
 [Videojuegos] ニンテンドーミュージアム: texto leído 1732 letras -> https://museum.nintendo.com/en/explore/super-family-restaurant/index.html
 Fuente oficial encontrada: ニンテンドーミュージアム 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Super Family Restaurant | Nintendo Museum
@@ -142,16 +131,16 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ragnarök rages on in Book XI of Fire Emblem Heroes
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me has pasado es la página de navegación del sitio de Nintendo (menús, enlaces y secciones de la tienda y soporte), sin contenido informativo sobre el juego Danganronpa 2x2')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado corresponde únicamente a la navegación y el menú de la página oficial de Nintendo, sin contenido informativo sobre la noticia. Solo aparece el título "Danganronpa')
 [Videojuegos] Nintendo: texto leído 900 letras -> https://www.nintendo.com/us/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo - Official Site: Consoles, Games, News, and More
-[Videojuegos] Pokemon.com: texto leído 1088 letras -> https://www.pokemon.com/us/news/receive-play-pokemon-prize-pack-series-ten-at-your-local-play-pokemon-store
+[Videojuegos] Pokemon.com: texto leído 669 letras -> https://www.pokemon.com/us/pokemon-tcg/product-gallery/wonderful-waters-mini-tin
 Fuente oficial encontrada: Pokemon.com 
-Revisión: corregida (se cambió "Videojuegos" por "Juegos de cartas" en SECCION; se reemplazó "Pokémon ex Mega" por "Pokémon ex Meg
-[Videojuegos] PlayStation.Blog: texto leído 7000 letras -> https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/
-Fuente oficial encontrada: PlayStation.Blog 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): An inside look at how PS5 is tested for quality and reliability
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG: Wonderful Waters Mini Tin
+[Videojuegos] Nintendo: texto leído 1051 letras -> https://www.nintendo.com/es-pe/store/products/even-more-bonus-stories-70070000042306-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Even More Bonus Stories
 [Videojuegos] Nintendo: texto leído 1051 letras -> https://www.nintendo.com/es-ar/store/products/call-of-glory-critical-warfare-elite-combat-weapon-pack-70050000085230-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Call of Glory - Critical Warfare: Elite Combat Weapon Pack
@@ -161,18 +150,21 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Puzztrail para
 [Videojuegos] Nintendo: texto leído 2339 letras -> https://www.nintendo.com/es-co/store/products/street-basketball-value-edition-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Street Basketball Value Edition
+[Videojuegos] Nintendo: texto leído 838 letras -> https://www.nintendo.com/es-cl/store/products/bonus-story-the-alternate-dimension-protagonists-70050000085198-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Bonus Story: The Alternate Dimension Protagonists
 [Videojuegos] Nintendo: texto leído 1125 letras -> https://www.nintendo.com/es-mx/store/products/bartender-simulator-full-bar-access-70050000085238-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Bartender Simulator: Full Bar Access
 [Videojuegos] Nintendo: texto leído 574 letras -> https://share.music.nintendo.com/es-ES/ES/tracks/3c9f8724-135f-4e2d-91b1-1edd748cacc9
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de Mario Kart 64
-[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-pe/store/products/living-dead-outbreak-switch/
+[Videojuegos] Nintendo: texto leído 1145 letras -> https://www.nintendo.com/es-pe/store/products/super-adaptor-neo-action-chip-70050000084843-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Living Dead Outbreak para Nintendo Switch - Sitio Oficial de Nintendo para Peru
-Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 1.
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Chip de acción “Super Adaptor Neo”
+Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
 Marcadores: 31 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 107 · ya cubiertas: 28 · no confiables: 45 · opinión: 0 · con texto leído: 50 · sin texto: 4 · medios juntados: 5 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 6 · con video: 0 · con foto oficial: 3 · error IA: 7 · descartadas por la IA: 19 · cambiadas de sección: 3 · largas: 7 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Santiago Hazim y su esposa se divorcian por mutuo consentimiento
+10 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 107 · ya cubiertas: 20 · no confiables: 35 · opinión: 0 · con texto leído: 45 · sin texto: 5 · medios juntados: 0 · con fuente oficial: 23 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 5 · con video: 1 · con foto oficial: 0 · error IA: 9 · descartadas por la IA: 20 · cambiadas de sección: 6 · largas: 6 · ocultas (cortas): 4
+Para Instagram (tendencia 3): Daniela Carlson debuta en concierto con su banda y artistas invitados
