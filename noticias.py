@@ -2147,7 +2147,7 @@ def generar_guias():
     lista = "".join(f'<li><a href="/guias/{g["slug"]}/">{html.escape(g["titulo"])}</a><p>{html.escape(g["corto"])}</p></li>'
                     for g in GUIAS)
     intro = ("Explicaciones claras para entender mejor las noticias y protegerte: cómo reconocer noticias falsas, "
-             "términos de economía y de tribunales, temporada de huracanes y estafas.")
+             "términos de economía, de tribunales y de inmigración, huracanes, terremotos, dengue, estafas y el glosario de la pelota.")
     with open("docs/guias/index.html", "w", encoding="utf-8") as f:
         f.write(pagina_guia("Guías", intro, "/guias/",
                             f'<h1>Guías</h1><p class="resumen">{intro}</p><ul class="lista-guias">{lista}</ul>'))
