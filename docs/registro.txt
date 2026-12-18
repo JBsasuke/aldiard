@@ -1,148 +1,140 @@
-Corrida: 2026-12-18 02:48 PM (hora RD)
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Caribe Express: compra 60.00 y venta sin dato en las fuentes, así que se quitó la 
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 30, 5900, 6000')
+Corrida: 2026-12-18 03:48 PM (hora RD)
+Noticia con datos propios: Dólar hoy en RD: dónde conviene comprar y vender divisas
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4292 letras -> https://presidencia.gob.do/noticias/inefi-concluye-diplomado-de-psicomotricidad-y-ludomotricidad
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 Rechazada por la revisión: Inefi concluye diplomado de psicomotricidad y ludomotricidad -> cifras que no aparecen en las fuentes: 300
-[República Dominicana] Presidencia de la República Dominicana: texto leído 1126 letras -> https://presidencia.gob.do/noticias/puente-flotante-sera-cerrado-este-sabado-por-dos-horas
-[República Dominicana] Diario Libre: texto leído 1048 letras -> https://www.diariolibre.com/actualidad/ciudad/2026/12/18/puente-flotante-cerrara-dos-horas-el-sabado-19-de-diciembre/3753574
-[República Dominicana] Noticias SIN: texto leído 1370 letras -> https://noticiassin.com/pais/nacional/2026/12/18/puente-flotante-cerrara-este-sabado-dos-horas-por-embarcacion-2191613/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Noticias SIN
-Revisión: corregida (se corrigió "Puente Flotante" a minúscula en el título y gancho para coincidir con el estilo; se aclaró que e
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3725 letras -> https://presidencia.gob.do/noticias/gobierno-lanza-programa-mujeres-que-inspiran-para-fortalecer-la-autonomia-economica
-[República Dominicana] El Nuevo Diario: texto leído 3523 letras -> https://elnuevodiario.com.do/lanzan-programa-mujeres-que-inspiran-para-fortalecer-la-autonomia-economica-femenina/
+[República Dominicana] Presidencia de la República Dominicana: texto leído 5601 letras -> https://presidencia.gob.do/noticias/ministerio-de-salud-concluye-primera-conectaton-nacional-con-100-documentos-clinicos
+[República Dominicana] msp.gob.do: texto leído 4910 letras -> https://msp.gob.do/web/?p=22071
+[República Dominicana] Diario Libre: texto leído 2876 letras -> https://www.diariolibre.com/actualidad/salud/2026/12/17/realizan-94-pruebas-para-avanzar-hacia-el-expediente-electronico-unico/3752854
+[República Dominicana] El Dia.com.do: texto leído 4216 letras -> https://eldia.com.do/salud-digitaliza-100-documentos-clinicos/
+Fuente oficial encontrada: Presidencia de la República Dominicana, msp.gob.do | para completar: El Dia.com.do
+Revisión: corregida (corregí "94 pacientes de verificación" a "94 pruebas"; quité "Expediente Electrónico Único de Salud" a "Exped
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3918 letras -> https://presidencia.gob.do/noticias/eted-fortalece-la-red-electrica-del-distrito-nacional-con-nueva-subestacion-en-villa
+[República Dominicana] Periódico elDinero: texto leído 2634 letras -> https://eldinero.com.do/392379/eted-inaugura-subestacion-en-villa-consuelo-con-inversion-de-rd544-7-millones/
+[República Dominicana] El Nuevo Diario: texto leído 4193 letras -> https://elnuevodiario.com.do/eted-inaugura-subestacion-encapsulada-en-villa-consuelo-con-una-inversion-de-rd544-7-millones/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Revisión: corregida (se agregó "y Mipymes" al nombre del MICM en "Ministry of Industry, Commerce and Mipymes" ya estaba; se corrig
-[República Dominicana] Autoridad Portuaria Dominicana.: texto leído 2275 letras -> https://portuaria.gob.do/
-Fuente oficial encontrada: Autoridad Portuaria Dominicana. 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta versión es la portada del sitio de la Autoridad Portuaria Dominicana, no una noticia concreta. Contiene solo titulares sin desarrollo, además de descripciones de servicios portuari')
-[República Dominicana] SISMAP: texto leído 0 letras -> https://www.sismap.gob.do/Municipal/uploads/evidencias/639288632047052097-Plantilla-Plan-de-Mejora-Vinculada-Seguimiento-Pedro-Garcia-2026---2027.pdf
-No se pudo leer el artículo; no se publica para no salir corta: PLAN DE MEJORA INSTITUCIONAL JUNTA DISTRITAL PEDRO GARCIA 2026 - 2027
-[República Dominicana] Ministerio de Medio Ambiente y Recursos Naturales: texto leído 257 letras -> https://ambiente.gob.do/wpfd_file/plan-de-manejo-del-parque-nacional-lago-enriquillo-e-isla-cabritos-2026-2036/
-No se pudo leer el artículo; no se publica para no salir corta: Plan de Manejo del Parque Nacional Lago Enriquillo e Isla Cabritos 2026-2036
-[República Dominicana] DGII: texto leído 1734 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-de-orientacin-sobre-el-llenado-del-it1-y-anexo-a-cuando-las-notas-de-crdito-emitidas-en-el-mes-correspondientes-a-facturas-de-perodos-anteriores-superan-el-total-facturado-del-perodo-actual/6b24589a6f2762e3fabe7878
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitud de orientación sobre el llenado del IT-1 y Anexo A cuando las notas de crédito emitidas en el mes, correspondientes a facturas de períodos anteriores, superan el total facturado del período actual.
-[República Dominicana] DGII: texto leído 588 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-puedo-eliminar-declaraciones-ir3-presentadas-por-error-en-perodos-fiscales-201610-y-201611-cuando-correspondan-a-202610-y-202611/6b24c209cbdc8b2ce8f79596
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo puedo eliminar declaraciones IR-3 presentadas por error en períodos fiscales 201610 y 201611, cuando correspondían a 202610 y 202611?
-[República Dominicana] Banco Central de la República Dominicana: texto leído 1557 letras -> https://www.bancentral.gov.do/a/d/6743-bcrd-realiza-acto-con-motivo-del-dia-internacional-del-voluntario
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[República Dominicana] Periódico elDinero: texto leído 0 letras -> https://eldinero.com.do/392236/banco-central-realiza-acto-con-motivo-del-dia-internacional-del-voluntario/
-Fuente oficial encontrada: Banco Central de la República Dominicana 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): BCRD realiza acto con motivo del Día Internacional del Voluntario
+Revisión: corregida (quité "Según la empresa" de la oración de la subestación y precisé que la distribución por Edeeste y los 20 a
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4425 letras -> https://presidencia.gob.do/noticias/entre-dulces-villancicos-juguetes-y-sonrisas-el-presidente-luis-abinader-comparte-una
+[República Dominicana] Z Digital: texto leído 3221 letras -> https://z101digital.com/abinader-comparte-celebracion-navidena-con-ninos-y-familias-de-villas-agricolas/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Z Digital
+Revisión: corregida (quité "portarse bien" del gancho por ser redundante con la idea de "mantener buena convivencia"? No: el cambi
 [Dominicanos en EE.UU.] Museos RD: texto leído 1159 letras -> https://museosrd.gob.do/
 Fuente oficial encontrada: Museos RD 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Red Nacional de Museos de la República Dominicana
-[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 3829 letras -> https://centralnoticias.gob.do/la-lluvia-empana-el-preestreno-de-la-nueva-serie-de-harry-potter-en-londres/
-[Dominicanos en EE.UU.] Infobae: texto leído 5223 letras -> https://www.infobae.com/mexico/2026/12/18/algunos-mexicanos-ya-vieron-la-serie-de-harry-potter-y-estas-son-sus-primeras-impresiones/
-[Dominicanos en EE.UU.] AS México: texto leído 2813 letras -> https://mexico.as.com/tikitakas/cuando-llega-la-nueva-serie-de-harry-potter-a-mexico-y-en-que-plataforma-se-estrenara-f202612-n/
-Fuente oficial encontrada: centralnoticias.gob.do | para completar: Infobae
-Cambiada de sección: Dominicanos en EE.UU. -> Famosos: La lluvia empaña el preestreno de la nueva serie de ‘Harry Potter’ en Londres
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió la atribución de la fecha/hora del preestreno no mencionada aquí; se a
-Revisión: corregida (se corrigió la atribución de la fecha/hora del preestreno no mencionada aquí; se atribuyó a Infobae el dato d
-[Dominicanos en EE.UU.] State of Michigan (.gov): texto leído 0 letras -> https://www.michigan.gov/ag/-/media/Project/Websites/AG/clergy-abuse/Archdiocese-of-Detroit-A-Complete-Accounting-2026-December.pdf
-No se pudo leer el artículo; no se publica para no salir corta: Archdiocese of Detroit A Complete Accounting 2026 December
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia. El material que recibí es el aviso de cookies de la web de la Red Nacional de Museos de la República Dominicana (Museos RD): explica el uso de cookies, las cookies')
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Dominicanos en EE.UU.] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=61305&shelfbrowse_itemnumber=342765
+No se pudo leer el artículo; no se publica para no salir corta: Cibao adentro : poesía / [y otros ochos].
+[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1896 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Sanctioning Iran’s Trade in Petroleum Products and Petrochemical Products
+Revisión: corregida (traducción del nombre de la campaña, "Operación Aislamiento Económico" → "Operación Economic Outcast" en fuen
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 874 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/congratulating-dominicas-prime-minister-skerrit-of-dominica
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Congratulating Dominica’s Prime Minister Skerrit of Dominica
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elpregonerord.com
+[Dominicanos en EE.UU.] Diario Libre: texto leído 5978 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/18/adriano-espaillat-no-descarta-revancha-contra-darializa-avila/3753520
+Revisión: corregida (eliminé la afirmación de que Ávila Chevalier es "socialista" en el borrador? No: ver nota abajo; ajusté "inde
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 5114 letras -> https://elnuevodiario.com.do/pga-oceans-4-recibe-el-premio-torneo-revelacion-2026-de-pga-tour-americas-y-confirma-su-sede-para-2027/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): PGA Ocean’s 4 recibe el premio «Torneo Revelación 2026» de PGA Tour Americas y confirma su sede para 2027
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: 7dias.com.do
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: primicias.net
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2448 letras -> https://elnuevodiario.com.do/republica-dominicana-regresa-a-sima-2027-en-madrid-con-pabellon-propio/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): República Dominicana regresa a SIMA 2027 en Madrid con pabellón propio
+Cambiada de sección: Dominicanos en EE.UU. -> Deportes: PGA Ocean’s 4 recibe el premio «Torneo Revelación 2026» de PGA Tour Americas y confirma su sede para 2027
+Revisión: corregida (añadí "Pan de Soraluce" en el texto de declaraciones, corregí el título inglés de "Breakthrough Tournament" a
 [Internacionales] The White House (.gov): texto leído 4705 letras -> https://www.whitehouse.gov/briefings-statements/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con el material que me proporcionaste. La única versión que recibí es la página de archivo de "Briefings & Statements" de la Casa Blanca (whitehouse.gov)')
-[Internacionales] U.S. Department of State (.gov): texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers - Fact Sheet
-[Internacionales] U.S. Department of State (.gov): texto leído 2137 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult
-[Internacionales] Federal Register (.gov): texto leído 0 letras -> https://public-inspection.federalregister.gov/2026-25881.pdf
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con el material que me enviaste. La única versión que contiene texto es la de la Casa Blanca (whitehouse.gov), y lo que trae es únicamente el menú de nav')
+[Internacionales] U.S. Department of State (.gov): texto leído 5162 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-announces-5-9-billion-in-commercial-deals-and-commitments-at-the-u-s-africa-business-summit/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Revisión: corregida (se añadió atribución al Departamento de Estado en el gancho y en el texto donde la fuente es el comunicado of
-Fuente no confiable, se salta: remolacha.net
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Según el comunicado" y "La Oficina del Portavoz... informó que la nación" p
+Rechazada por la revisión: United States Announces $5.9 Billion in Commercial Deals and Commitments at the U.S.-Africa Business Summit -> cifras que no aparecen en las fuentes: 1000, 1900, 5900
+[Internacionales] Polk County Government (.gov): texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: DETALLES DE LA LICITACIÓN
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: canaldelsol.com
+[Famosos] CDN: texto leído 2792 letras -> https://cdn.com.do/entretenimiento/don-miguelo-y-dj-adoni-lanzan-sencillo-y-video-no-pueden/
+[Famosos] Listín Diario: texto leído 2283 letras -> https://listindiario.com/entretenimiento/urbano/20261218/don-miguelo-dj-adoni-unen_934259.html
+[Famosos] El Nuevo Diario: texto leído 2546 letras -> https://elnuevodiario.com.do/don-miguelo-y-dj-adoni-estrenan-su-nuevo-sencillo-y-video-no-pueden/
+Revisión: corregida (quité la frase "Según la información publicada" por no ser atribución necesaria; completé la comilla de cierr
 Fuente no confiable, se salta: instagram.com
 [Famosos] Listín Diario: texto leído 6492 letras -> https://listindiario.com/entretenimiento/cine/20261218/top-actores-dominicanos-mas-taquilleros-cine_934189.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): El top de los actores dominicanos más taquilleros del cine
+Rechazada por la revisión: El top de los actores dominicanos más taquilleros del cine -> cifras que no aparecen en las fuentes: 59877287
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: midiario.com
-Fuente no confiable, se salta: diaadia.com.pa
-[Famosos] El Nuevo Diario: texto leído 2546 letras -> https://elnuevodiario.com.do/don-miguelo-y-dj-adoni-estrenan-su-nuevo-sencillo-y-video-no-pueden/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Don Miguelo y DJ Adoni estrenan su nuevo sencillo y video “No pueden”
+Fuente no confiable, se salta: proceso.com.do
 Fuente no confiable, se salta: rdedigital.com
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: 21noticias.com
-Fuente no confiable, se salta: facebook.com
-[Famosos] Noticias SIN: texto leído 1760 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/17/jey-one-y-secreto-reciben-premios-por-millones-de-reproducciones-2190956/
-Rechazada por la revisión: Jey One y Secreto reciben distinciones por sus millonarias cifras de reproducciones -> cifras que no aparecen en las fuentes: 15
 Fuente no confiable, se salta: diariodigitalrd.com
 [Famosos] El Nuevo Diario: texto leído 6320 letras -> https://elnuevodiario.com.do/millizen-uribe-cierra-un-ano-de-conquistas-premio-soberano-los-30-protagonistas-del-2026-y-retos-profesionales/
 Rechazada por la revisión: Millizen Uribe cierra un año de conquistas: Premio Soberano, Los 30 Protagonistas del 2026 y retos profesionales -> cifras que no aparecen en las fuentes: 300000, 79000
-[Famosos] El Nuevo Diario: texto leído 1884 letras -> https://elnuevodiario.com.do/iluminada-munoz-entre-los-30-protagonistas-de-2026-seleccionados-por-e3-noticias/
-[Famosos] Z Digital: texto leído 2329 letras -> https://z101digital.com/iluminada-munoz-entre-las-30-figuras-reconocidas-por-e3-como-protagonistas-de-2026/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "главная" por "main"/"principal" en la versión inglesa, quité "Muñoz es di
-Revisión: corregida (corregí "главная" por "main"/"principal" en la versión inglesa, quité "Muñoz es directora de prensa... " sin 
+Fuente no confiable, se salta: lasestrellas.tv
 Fuente no confiable, se salta: facebook.com
-[Famosos] Infobae: texto leído 6537 letras -> https://www.infobae.com/mexico/2026/12/17/yeri-mua-cumple-25-anos-asi-fue-el-ascenso-de-la-figura-del-regueton-que-paso-de-las-redes-a-ser-artista-revelacion/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia en el formato pedido. La versión que me pasaste de Infobae es una nota de farándula sobre la vida personal de Yeri Mua (relaciones, embarazos, acusacione')
+Fuente no confiable, se salta: eltiempomx.com
+Fuente no confiable, se salta: heraldodemexico.com.mx
+Fuente no confiable, se salta: lasestrellas.tv
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: viapais.com.ar
+Fuente no confiable, se salta: rpp.pe
+Fuente no confiable, se salta: noticiasvenevision.com
+Fuente no confiable, se salta: culturaocio.com
+[Famosos] Infobae: texto leído 7000 letras -> https://www.infobae.com/espana/cultura/2026/12/18/ja-bayona-regresara-a-hollywood-para-dirigir-la-adaptacion-de-uno-de-los-mangas-mas-vendidos-de-la-historia-una-historia-de-ciencia-ficcion-con-gigantes-canibales/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Me pides escribir una noticia nueva a partir de una única versión que no está completa (el texto se corta a mitad de párrafo), y ')
+Fuente no confiable, se salta: tomatazos.com
+Fuente no confiable, se salta: mundiario.com
+Fuente no confiable, se salta: independentespanol.com
+Fuente no confiable, se salta: larepublica.co
+Fuente no confiable, se salta: latingrammy.com
+Fuente no confiable, se salta: caracoltv.com
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: eldiadelarioja.es
+Fuente no confiable, se salta: vix.com
+Fuente no confiable, se salta: publimetro.co
+Fuente no confiable, se salta: canalsur.es
+Fuente no confiable, se salta: h13n.com
+Fuente no confiable, se salta: zeta.com.pa
+[Famosos] Infobae: texto leído 5477 letras -> https://www.infobae.com/colombia/2026/12/17/karol-g-comando-la-cuota-colombiana-en-la-lista-de-los-mejores-albumes-latinos-de-2026-segun-billboard/
+Revisión: corregida (Fonseca: el disco aparece en el puesto 8 pero el Latin Grammy lo obtuvo el álbum, no se especifica en la fuen
+Salió corta (0 párrafos, 0 palabras, 5477 letras leídas); se oculta: Karol G comandó la cuota colombiana en la lista de los mejores álbumes latinos de 2026, según Billboard
+[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/us-es/celebrities/20261218941691/bodas-famosos-2026-cristiano-ronaldo-georgina-rodriguez-taylor-swift-dua-lipa/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Bodas 2026: Las parejas de famosos que este año se convirtieron en marido y mujer
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/pirates/news/representantes-30-equipos-boleta-salon-de-la-fama-2027
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste se corta en medio de la Versión 1 (justo en la sección de los Medias Rojas) y no incluye las demás versiones que mencionaste. Con solo esta versión incompleta no p')
+Revisión: corregida (se corrigió "Azulejos" a Blue Jays en el inglés coherente con el español; se atribuyeron las cifras y el dato
+[Deportes] MLB.com: texto leído 240 letras -> https://www.mlb.com/es/video/d-backs-youth-softball-camp-x5858
+No se pudo leer el artículo; no se publica para no salir corta: D-backs Youth Softball Camp
 [Deportes] MLB.com: texto leído 1554 letras -> https://www.mlb.com/es/astros/video/happy-holidays-from-the-houston-astros
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Happy Holidays from the Houston Astros
-[Deportes] MLB.com: texto leído 1563 letras -> https://www.mlb.com/es/video/happy-holidays-from-the-new-york-mets
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Happy Holidays from the New York Mets
 [Deportes] MLB.com: texto leído 3864 letras -> https://www.mlb.com/es/news/duelo-para-el-recuerdo-entre-martinez-y-clemens
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Deportes] MLB.com: texto leído 4055 letras -> https://www.mlb.com/news/lou-brock-for-ernie-broglio-historic-deal
-Revisión: corregida (corregí fechas y datos que no coinciden con la fuente: la fecha del canje (junio de 1964 está bien, pero el b
-[Deportes] MLB.com: texto leído 2631 letras -> https://www.mlb.com/news/blue-jays-2026-international-signings
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió que Chivilli y Santana son los dos dominicanos pero que Chivilli es el
-Rechazada por la revisión: Blue Jays' 9 international signings span 3 continents -> cifras que no aparecen en las fuentes: 2028
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo puedo generar la noticia a partir de este único texto porque no es una noticia concreta de actualidad: es un artículo de recuerdo y análisis histórico sobre un duelo de 2000 entre Pe')
+[Deportes] MLB.com: texto leído 3158 letras -> https://www.mlb.com/es/news/kevin-torres-se-une-a-victor-estevez-y-al-resto-del-cuerpo-tecnico-de-los-nacionales
+Revisión: corregida (ajusté "2026" a la temporada 2027 donde corresponde, corregí "Medias Rojas" en inglés a "Red Sox" consistente
 [Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 660 letras -> https://www.micm.gob.do/transparencia/base-legal-de-la-institucion/alphaindex/file-transparencia/b/2
 Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ministerio de Industria, Comercio y Mipymes
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] Banco Central de la República Dominicana: texto leído 1557 letras -> https://www.bancentral.gov.do/a/d/6743
+Fuente oficial encontrada: Banco Central de la República Dominicana 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): BCRD realiza acto con motivo del Día Internacional del Voluntario
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elpregonerord.com
 [Precios y combustibles] El Nuevo Diario: texto leído 2158 letras -> https://elnuevodiario.com.do/temistocles-montas-la-poblacion-no-percibe-el-crecimiento-economico-que-promueve-el-gobierno/
 Cambiada de sección: Precios y combustibles -> República Dominicana: Temístocles Montás: La población "no percibe" el crecimiento económico que promueve el Gobierno
 Rechazada por la revisión: Temístocles Montás: La población "no percibe" el crecimiento económico que promueve el Gobierno -> cifras que no aparecen en las fuentes: 28000, 50000
-Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: review-energy.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: tecnologiageek.com
 [Videojuegos] Nintendo: texto leído 805 letras -> https://www.nintendo.com/us/store/products/caves-of-qud-nintendo-switch-2-edition-upgrade-pack-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Caves of Qud Nintendo Switch 2 Edition Upgrade Pack for Nintendo Switch 2
-[Videojuegos] Nintendo: texto leído 4292 letras -> https://careers.nintendo.com/jobs/4558621009/
-Fuente oficial encontrada: Nintendo 
+[Videojuegos] Nintendo careers: texto leído 4292 letras -> https://careers.nintendo.com/jobs/4558621009/
+Fuente oficial encontrada: Nintendo careers 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Designer [Contract] (Retro Studios)
-[Videojuegos] Nintendo: texto leído 1223 letras -> https://www.nintendo.com/us/store/products/mega-man-classic-bgm-arrangements-70050000084864-switch-2/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): "Mega Man" Classic BGM Arrangements
 [Videojuegos] Nintendo: texto leído 915 letras -> https://www.nintendo.com/au/holiday-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo Holiday Deals Sale 2026 - Nintendo Australia
+[Videojuegos] Nintendo: texto leído 1223 letras -> https://www.nintendo.com/us/store/products/mega-man-classic-bgm-arrangements-70050000084864-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): "Mega Man" Classic BGM Arrangements
 [Videojuegos] Nintendo: texto leído 3485 letras -> https://www.nintendo.com/us/store/products/mega-man-dual-override-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Mega Man: Dual Override
@@ -161,21 +153,21 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x
 [Videojuegos] Nintendo: texto leído 3937 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Seedbo-And-That-Time-The-Sun-Exploded-3249694.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Seedbo And That Time The Sun Exploded
+[Videojuegos] Nintendo: texto leído 1136 letras -> https://share.music.nintendo.com/es-MX/MX/tracks/dc933f8f-0993-49ac-b0d7-9082290b445b
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de Mario's Super Picross
 [Videojuegos] Nintendo: texto leído 1336 letras -> https://www.nintendo.com/es-mx/store/products/sopa-tale-of-the-stolen-potato-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): SOPA - Tale of the Stolen Potato
 [Videojuegos] Nintendo: texto leído 2292 letras -> https://www.nintendo.com/es-cl/store/products/pet-groomer-puppy-spa-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no corresponde a una noticia. Es la ficha de producto de un videojuego publicada en la tienda de Nintendo (descripción, lista de características y advertencias de salud), no un texto peri')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pet Groomer: Puppy Spa
 [Videojuegos] Nintendo: texto leído 2095 letras -> https://www.nintendo.com/es-cl/store/products/life-of-fly-3-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Life of Fly 3
-[Videojuegos] Nintendo: texto leído 3248 letras -> https://www.nintendo.com/es-pe/store/products/everholm-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Everholm para Nintendo Switch - Sitio Oficial de Nintendo para Peru
-Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 1.
+Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 32 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 84 · ya cubiertas: 26 · no confiables: 39 · opinión: 0 · con texto leído: 48 · sin texto: 6 · medios juntados: 4 · con fuente oficial: 27 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 4 · error IA: 6 · descartadas por la IA: 25 · cambiadas de sección: 2 · largas: 6 · ocultas (cortas): 4
-Para Instagram (tendencia 3): EE.UU. y Colombia cierran acuerdo marco de comercio recíproco
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 72 · ya cubiertas: 19 · no confiables: 44 · opinión: 0 · con texto leído: 46 · sin texto: 3 · medios juntados: 6 · con fuente oficial: 25 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 4 · error IA: 4 · descartadas por la IA: 19 · cambiadas de sección: 3 · largas: 9 · ocultas (cortas): 4
+Para Instagram (tendencia 3): Salud prueba conexión de historiales médicos entre hospitales y laboratorios del país
