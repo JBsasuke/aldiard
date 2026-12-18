@@ -1,5 +1,5 @@
-Corrida: 2026-12-18 12:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000, 6100')
+Corrida: 2026-12-18 01:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000, 6100')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 4292 letras -> https://presidencia.gob.do/noticias/inefi-concluye-diplomado-de-psicomotricidad-y-ludomotricidad
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 Rechazada por la revisión: Inefi concluye diplomado de psicomotricidad y ludomotricidad -> cifras que no aparecen en las fuentes: 300
@@ -9,54 +9,74 @@ Fuente oficial encontrada: Presidencia de la República Dominicana | para comple
 Rechazada por la revisión: Gobierno lanza programa “Mujeres que Inspiran” para fortalecer la autonomía económica femenina -> cifras que no aparecen en las fuentes: 0
 [República Dominicana] Autoridad Portuaria Dominicana.: texto leído 2275 letras -> https://portuaria.gob.do/
 Fuente oficial encontrada: Autoridad Portuaria Dominicana. 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Inicio - Autoridad Portuaria Dominicana.
+Cambiada de sección: República Dominicana -> Deportes: Inicio - Autoridad Portuaria Dominicana.
+Rechazada por la revisión: Inicio - Autoridad Portuaria Dominicana. -> cifras que no aparecen en las fuentes: 30000, 7000
+[República Dominicana] Ministerio de Medio Ambiente y Recursos Naturales: texto leído 1561 letras -> https://ambiente.gob.do/tag/cancer-de-mama/
+Fuente oficial encontrada: Ministerio de Medio Ambiente y Recursos Naturales 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): cáncer de mama archivos
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:47039
+No se pudo leer el artículo; no se publica para no salir corta: Washington Irving / Anya Seton ; ilustración L. Vosburgh ; traducción Nélida Dora Barberá.
 [República Dominicana] DGII: texto leído 1734 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/solicitud-de-orientacin-sobre-el-llenado-del-it1-y-anexo-a-cuando-las-notas-de-crdito-emitidas-en-el-mes-correspondientes-a-facturas-de-perodos-anteriores-superan-el-total-facturado-del-perodo-actual/6b24589a6f2762e3fabe7878
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Solicitud de orientación sobre el llenado del IT-1 y Anexo A cuando las notas de crédito emitidas en el mes, correspondientes a facturas de períodos anteriores, superan el total facturado del período actual.
 [República Dominicana] DGII: texto leído 588 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/cmo-puedo-eliminar-declaraciones-ir3-presentadas-por-error-en-perodos-fiscales-201610-y-201611-cuando-correspondan-a-202610-y-202611/6b24c209cbdc8b2ce8f79596
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo puedo eliminar declaraciones IR-3 presentadas por error en períodos fiscales 201610 y 201611, cuando correspondían a 202610 y 202611?
-[República Dominicana] De Último Minuto: texto leído 2760 letras -> https://deultimominuto.com/nacionales/19-mil-dominicanos-llegaran-al-rd/
-Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Mérido Torres informa que unos 19 mil dominicanos llegarán al país este viernes por Navidad
-Rechazada por la revisión: Mérido Torres informa que unos 19 mil dominicanos llegarán al país este viernes por Navidad -> cifras que no aparecen en las fuentes: 19000
-[República Dominicana] De Último Minuto: texto leído 3089 letras -> https://deultimominuto.com/internacionales/brasilenas-sufrieron-violencia/
-[República Dominicana] El Nuevo Diario: texto leído 2565 letras -> https://elnuevodiario.com.do/mas-de-seis-de-cada-diez-victimas-de-violencia-sexual-en-brasil-la-sufrieron-siendo-ninas/
-No encaja en ninguna sección, se salta: Más de 6.7 millones de brasileñas sufrieron violencia sexual antes de los 14 años
-[República Dominicana] De Último Minuto: texto leído 2224 letras -> https://deultimominuto.com/deportes/beisbol/aguilas-cibaenas-retiraran-el-numero-6-de-tony-batista-en-emotiva-ceremonia-en-el-estadio-cibao/
-Cambiada de sección: República Dominicana -> Deportes: Águilas Cibaeñas retirarán el número 6 de Tony Batista en emotiva ceremonia en el Estadio Cibao
-Revisión: corregida (se quitó "y la afición aguilucha"... no; se corrigió el título y el texto para que la ceremonia sea "en el Es
-Es opinión o editorial, se salta: Intelligence Research: un compromiso con la verdad y la sociedad dominicana
+[República Dominicana] Banco Central de la República Dominicana: texto leído 1557 letras -> https://www.bancentral.gov.do/a/d/6743-bcrd-realiza-acto-con-motivo-del-dia-internacional-del-voluntario
+Fuente oficial encontrada: Banco Central de la República Dominicana 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): BCRD realiza acto con motivo del Día Internacional del Voluntario
+[República Dominicana] DGII: texto leído 0 letras -> https://dgii.gov.do/servicios/Documents/RNC/TRA-RNC-Modificacion-Fideicomiso.pdf
+No se pudo leer el artículo; no se publica para no salir corta: Registro Nacional de Contribuyentes (RNC)
 [Dominicanos en EE.UU.] Museos RD: texto leído 1159 letras -> https://museosrd.gob.do/
 Fuente oficial encontrada: Museos RD 
-Error IA: ValueError('respuesta sin el formato esperado: Este material no es una noticia. Lo que recibí es el texto de un aviso de cookies de un sitio web (Red Nacional de Museos de la República Dominicana), con la descripción de cómo se usan las cookies y ')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Red Nacional de Museos de la República Dominicana
 [Dominicanos en EE.UU.] Presidencia de la República Dominicana: texto leído 6482 letras -> https://presidencia.gob.do/noticias/onda-cierra-con-exito-el-ano-2026-aumenta-5614-los-registros-de-obras-de-autores
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 6237 letras -> https://elnuevodiario.com.do/onda-cierra-con-exitos-ano-2026-aumenta-56-14-los-registros-de-obras-de-autores/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Onda cierra con éxito el año 2026; aumenta 56.14 % los registros de obras de autores
-Rechazada por la revisión: Onda cierra con éxito el año 2026; aumenta 56.14 % los registros de obras de autores -> cifras que no aparecen en las fuentes: 56, 923
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 4934 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/
-[Dominicanos en EE.UU.] United States Trade Representative (.gov): texto leído 967 letras -> https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia
-Fuente oficial encontrada: The White House (.gov), United States Trade Representative (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE
-Revisión: corregida (eliminé la frase de relleno "Por ahora" y la línea "El texto completo... aún no se ha publicado" ya estaba; a
+Revisión: corregida (eliminé "Los detalles, aquí." del gancho por ser relleno y no aportar información; quité "Si usted es artista
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 874 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/congratulating-dominicas-prime-minister-skerrit-of-dominica
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Congratulating Dominica’s Prime Minister Skerrit of Dominica
-[Dominicanos en EE.UU.] Department of Justice (.gov): texto leído 0 letras -> https://www.justice.gov/usao-nh/pr/swanzey-woman-indicted-production-and-distribution-child-sex-abuse-material
-No se pudo leer el artículo; no se publica para no salir corta: District of New Hampshire | Swanzey Woman Indicted for Production and Distribution of Child Sex Abuse Material
+Fuente no confiable, se salta: elplaneta.com
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: change.org
+Fuente no confiable, se salta: revistamercado.do
+[Dominicanos en EE.UU.] Diario Libre: texto leído 3398 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/18/ilona-duverge-critica-el-proceso-de-naturalizacion-en-estados-unidos/3753508
+Revisión: corregida (se eliminó la atribución a Diario Libre del primer párrafo y se atribuyó correctamente la línea sobre "cargo"
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: elpregonerord.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 5114 letras -> https://elnuevodiario.com.do/pga-oceans-4-recibe-el-premio-torneo-revelacion-2026-de-pga-tour-americas-y-confirma-su-sede-para-2027/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+Fuente no confiable, se salta: 7dias.com.do
+Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: elplaneta.com
 Fuente no confiable, se salta: remolacha.net
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] La Prensa Gráfica: texto leído 0 letras -> https://www.laprensagrafica.com/farandula/la-hija-mayor-de-marc-anthony-se-casa-y-el-cantante-no-la-acompano-al-altar-20261218-0015.html
-[Dominicanos en EE.UU.] Listín Diario: texto leído 1735 letras -> https://listindiario.com/entretenimiento/farandula/20261218/hija-mayor-marc-anthony-casa-cantante-acompana-altar_934230.html
-Cambiada de sección: Dominicanos en EE.UU. -> Famosos: La hija mayor de Marc Anthony se casa y el cantante no la acompañó al altar
-Revisión: corregida (se quitó la atribución a Listín Diario en el párrafo de la boda para atribuirla correctamente; se corrigió "d
-[Internacionales] U.S. Department of State (.gov): texto leído 4003 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-deepens-law-enforcement-cooperation-with-vietnam
+Fuente no confiable, se salta: instagram.com
+[Dominicanos en EE.UU.] Hoy Digital: texto leído 2428 letras -> https://hoy.com.do/deportes/top-5-boxeadores-dominicanos-destacados-2026_1112234.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Top 5: Los boxeadores dominicanos más destacados del 2026
+[Internacionales] The White House (.gov): texto leído 4705 letras -> https://www.whitehouse.gov/briefings-statements/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con el material que me enviaste. La única versión que tengo es la página principal de archivo de comunicados de la Casa Blanca (whitehouse.gov), que solo')
+[Internacionales] U.S. Department of State (.gov): texto leído 3411 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Revisión: corregida (ajusté la fecha de la nota de prensa al 16 de diciembre de 2026 no aparece en el borrador, así que no la añad
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "Lista de Municiones" a "Lista de Municiones de EE.UU." en las claves para
+Revisión: corregida (corregí "Lista de Municiones" a "Lista de Municiones de EE.UU." en las claves para alinear con la fuente y el
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: diariodigitalrd.com
-Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: instagram.com
 [Famosos] Listín Diario: texto leído 6492 letras -> https://listindiario.com/entretenimiento/cine/20261218/top-actores-dominicanos-mas-taquilleros-cine_934189.html
@@ -67,7 +87,8 @@ Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: midiario.com
 Fuente no confiable, se salta: diaadia.com.pa
-Fuente no confiable, se salta: critica.com.pa
+[Famosos] El Nuevo Diario: texto leído 2546 letras -> https://elnuevodiario.com.do/don-miguelo-y-dj-adoni-estrenan-su-nuevo-sencillo-y-video-no-pueden/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Don Miguelo y DJ Adoni estrenan su nuevo sencillo y video “No pueden”
 Fuente no confiable, se salta: rdedigital.com
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: 21noticias.com
@@ -75,60 +96,40 @@ Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: facebook.com
 [Famosos] Noticias SIN: texto leído 1760 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/17/jey-one-y-secreto-reciben-premios-por-millones-de-reproducciones-2190956/
 Rechazada por la revisión: Jey One y Secreto reciben distinciones por sus millonarias cifras de reproducciones -> cifras que no aparecen en las fuentes: 15
+Fuente no confiable, se salta: diariodigitalrd.com
+[Famosos] El Nuevo Diario: texto leído 1884 letras -> https://elnuevodiario.com.do/iluminada-munoz-entre-los-30-protagonistas-de-2026-seleccionados-por-e3-noticias/
+[Famosos] Z Digital: texto leído 2329 letras -> https://z101digital.com/iluminada-munoz-entre-las-30-figuras-reconocidas-por-e3-como-protagonistas-de-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Iluminada Muñoz, entre los 30 protagonistas de 2026 seleccionados por E3 Noticias
+[Famosos] eldia.com.do: texto leído 2462 letras -> https://eldia.com.do/ronny-manuel-el-chamaquito-del-sonido-conquista-la-bachata-con-mas-de-40-fiestas-al-mes/
+[Famosos] El Nuevo Diario: texto leído 2490 letras -> https://elnuevodiario.com.do/ronny-manuel-el-chamaquito-del-sonido-conquista-la-bachata-con-mas-de-40-fiestas-al-mes/
+Revisión: corregida (quité "Según eldia.com.do" repetido en varias frases y lo dejé en atribuciones necesarias; corregí "Carlos Ba
 [Famosos] El Nuevo Diario: texto leído 6320 letras -> https://elnuevodiario.com.do/millizen-uribe-cierra-un-ano-de-conquistas-premio-soberano-los-30-protagonistas-del-2026-y-retos-profesionales/
 Rechazada por la revisión: Millizen Uribe cierra un año de conquistas: Premio Soberano, Los 30 Protagonistas del 2026 y retos profesionales -> cifras que no aparecen en las fuentes: 300000, 79000
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: canal4tenerife.tv
-Fuente no confiable, se salta: diariodelyaqui.mx
-Fuente no confiable, se salta: trome.com
-[Famosos] El Comercio Perú: texto leído 3234 letras -> https://elcomercio.pe/respuestas/farandula/melcochita-sorprende-al-anunciar-que-tendra-gemelos-a-sus-90-anos-y-lanza-contundente-mensaje-tdpe-noticia/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como la pides. Las versiones que me pasaste solo tratan sobre Melcochita (Pablo Villanueva) y su vida personal, con declaraciones sobre un embarazo y')
-Fuente no confiable, se salta: emisorasunidas.com
-Fuente no confiable, se salta: newsdigitales.com
-Fuente no confiable, se salta: colombia.com
-[Famosos] Milenio: texto leído 2396 letras -> https://www.milenio.com/comunidad/autos-que-si-circulan-hoy-viernes-18-diciembre-2026-cdmx-edomex
-[Famosos] Milenio: texto leído 2026 letras -> https://amp.milenio.com/comunidad/autos-que-si-circulan-hoy-viernes-18-diciembre-2026-cdmx-edomex
-[Famosos] AS México: texto leído 4283 letras -> https://mexico.as.com/actualidad/hay-contingencia-ambiental-manana-autos-y-placas-que-descansan-el-18-de-diciembre-de-2026-en-cdmx-y-edomex-f202612-n/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Qué autos SÍ circulan HOY viernes 18 de diciembre en CdMx y Edomex? | LISTA
-Fuente no confiable, se salta: latimes.com
-Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: diezminutos.es
-Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: oigo.com
-[Famosos] El Periódico: texto leído 1332 letras -> https://www.elperiodico.com/cuore/famosos/2026/12/18/refugio-malu-44-espana-infancia-137470519
-La IA la descartó (no es noticia, rumor, opinión o publicidad): El refugio de Malú (44) en España desde su infancia hasta hoy: 'Quizás no es la playa más bonita, pero para mí es la mejor del mundo'
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851418?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Gigantes del Cibao vs Toros del Este
-[Deportes] MLB.com: texto leído 1563 letras -> https://www.mlb.com/es/video/happy-holidays-from-the-new-york-mets
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Happy Holidays from the New York Mets
+[Deportes] Lidom: texto leído 2786 letras -> https://lidom.com/lidom/tres-boletos-disponibles-en-la-recta-final-103981.html
+Revisión: corregida (eliminé "Según Lidom" del párrafo de desempate, que no aparece así en la fuente; corregí "Liga de Béisbol Pro
+[Deportes] MLB.com: texto leído 271 letras -> https://www.mlb.com/es/video/pat-murphy-on-his-first-bruce-springsteen-concert
+No se pudo leer el artículo; no se publica para no salir corta: Pat Murphy on his first Bruce Springsteen concert
 [Deportes] MLB.com: texto leído 1554 letras -> https://www.mlb.com/es/astros/video/happy-holidays-from-the-houston-astros
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Happy Holidays from the Houston Astros
-[Deportes] MLB.com: texto leído 3774 letras -> https://www.mlb.com/es/news/jugadores-nacidos-un-17-de-diciembre
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. El texto que me pasas es una lista de efemérides deportivas (jugadores nacidos el 17 de diciembre) y está cortado a mitad de frase. Según tus propias re')
-[Deportes] MLB.com: texto leído 2631 letras -> https://www.mlb.com/news/blue-jays-2026-international-signings
-Rechazada por la revisión: Blue Jays' 9 international signings span 3 continents -> cifras que no aparecen en las fuentes: 2028
-[Deportes] MLB.com: texto leído 4284 letras -> https://www.mlb.com/news/impact-of-jose-bautista-trade-to-blue-jays
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Pocos cambios... tanto impacto", "Nadie imaginaba", "Ese año marcó una refe
-Rechazada por la revisión: The José Bautista trade: How a minor deal created a major star -> cifras que no aparecen en las fuentes: 2010
+[Deportes] MLB.com: texto leído 1563 letras -> https://www.mlb.com/es/video/happy-holidays-from-the-new-york-mets
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Happy Holidays from the New York Mets
+[Deportes] MLB.com: texto leído 3864 letras -> https://www.mlb.com/es/news/duelo-para-el-recuerdo-entre-martinez-y-clemens
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es un artículo de recuerdo histórico sobre un partido de béisbol del 28 de mayo del 2000, no una noticia de actualidad, y está publicado como contenido de archivo')
+[Deportes] MLB.com: texto leído 5734 letras -> https://www.mlb.com/es/news/es-cierto-que-babe-ruth-anuncio-su-jonron
+Revisión: corregida (corregí el dato de la taquilla en el texto español y el inglés según las fuentes, precisé que Bush fue el abr
 [Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 660 letras -> https://www.micm.gob.do/transparencia/base-legal-de-la-institucion/alphaindex/file-transparencia/b/2
 Fuente oficial encontrada: Ministerio de Industria, Comercio y Mipymes 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Ministerio de Industria, Comercio y Mipymes
-[Precios y combustibles] Banco Central de la República Dominicana: texto leído 1557 letras -> https://www.bancentral.gov.do/a/d/6743
-[Precios y combustibles] El Nuevo Diario: texto leído 2611 letras -> https://elnuevodiario.com.do/video-bcrd-realiza-acto-con-motivo-del-dia-internacional-del-voluntario/
-Fuente oficial encontrada: Banco Central de la República Dominicana | para completar: El Nuevo Diario
-Cambiada de sección: Precios y combustibles -> República Dominicana: BCRD realiza acto con motivo del Día Internacional del Voluntario
-Rechazada por la revisión: BCRD realiza acto con motivo del Día Internacional del Voluntario -> cifras que no aparecen en las fuentes: 58000
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: ultimahora.com
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: ntelemicro.com
+Fuente no confiable, se salta: ntelemicro.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: ntelemicro.com
 [Videojuegos] Nintendo: texto leído 805 letras -> https://www.nintendo.com/us/store/products/caves-of-qud-nintendo-switch-2-edition-upgrade-pack-switch-2/
 Fuente oficial encontrada: Nintendo 
@@ -153,29 +154,26 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Caves of Qud Nintendo Switch 2 Edition Upgrade Pack
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-ar/store/products/danganronpa-2x2-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo es posible redactar una noticia a partir de esta versión. El texto corresponde a una página de navegación del sitio oficial de Nintendo para Argentina (menús, categorías y enlaces), ')
-[Videojuegos] Nintendo: texto leído 5289 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Mi-rancho-de-unicornios-3253542.html
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Mi rancho de unicornios
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch - Sitio Oficial de Nintendo para Argentina
 [Videojuegos] Nintendo: texto leído 3937 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Seedbo-And-That-Time-The-Sun-Exploded-3249694.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Seedbo And That Time The Sun Exploded
-[Videojuegos] Nintendo: texto leído 1136 letras -> https://share.music.nintendo.com/es-MX/MX/tracks/dc933f8f-0993-49ac-b0d7-9082290b445b
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de Mario's Super Picross
 [Videojuegos] Nintendo: texto leído 1336 letras -> https://www.nintendo.com/es-mx/store/products/sopa-tale-of-the-stolen-potato-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): SOPA - Tale of the Stolen Potato
 [Videojuegos] Nintendo: texto leído 2292 letras -> https://www.nintendo.com/es-cl/store/products/pet-groomer-puppy-spa-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión corresponde a una ficha de tienda de Nintendo (fuente oficial) sobre un videojuego, no a una noticia. Describe las características de un producto ("Pet Groomer: Puppy Spa") y no informa n')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pet Groomer: Puppy Spa
 [Videojuegos] Nintendo: texto leído 1414 letras -> https://www.nintendo.com/es-cl/store/products/mega-man-classic-bgm-arrangements-70050000084864-switch-2/
 [Videojuegos] XBOX: texto leído 988 letras -> https://www.xbox.com/es-AR/games/store/arreglos-clasicos-de-temas-de-mega-man/9p5pjv2qjbzd
 Fuente oficial encontrada: Nintendo, XBOX 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Arreglos clásicos de temas de “Mega Man”
+[Videojuegos] Nintendo: texto leído 2095 letras -> https://www.nintendo.com/es-cl/store/products/life-of-fly-3-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Life of Fly 3
 Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 1.
 Marcadores: 32 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-6 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 80 · ya cubiertas: 22 · no confiables: 43 · opinión: 1 · con texto leído: 49 · sin texto: 3 · medios juntados: 2 · con fuente oficial: 26 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 10 · con video: 0 · con foto oficial: 2 · error IA: 5 · descartadas por la IA: 22 · cambiadas de sección: 6 · largas: 4 · ocultas (cortas): 2
-Para Instagram (tendencia 3): El país suma reservas de tierras raras en medio de la disputa global por estos minerales
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 85 · ya cubiertas: 28 · no confiables: 50 · opinión: 0 · con texto leído: 45 · sin texto: 3 · medios juntados: 2 · con fuente oficial: 26 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 6 · con video: 0 · con foto oficial: 2 · error IA: 3 · descartadas por la IA: 25 · cambiadas de sección: 2 · largas: 6 · ocultas (cortas): 3
+Para Instagram (tendencia 3): Estados Unidos y Vietnam estrechan cooperación contra el crimen y el narcotráfico
