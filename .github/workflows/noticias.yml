@@ -57,12 +57,24 @@ jobs:
           git commit -m "Noticias $(date -u +%F_%H%M)" || echo "sin cambios"
           # si mientras corría alguien subió un archivo al repo, se trae primero (si no, el push falla).
           # Si aun así choca (una noticia borrada en un lado y cambiada en el otro), se queda lo de esta corrida.
-          if ! git pull --rebase -X theirs; then
-            echo "Choque al juntar con lo que ya estaba: se queda lo de esta corrida"
-            git add -A docs
-            GIT_EDITOR=true git rebase --continue || { git rebase --abort; exit 1; }
-          fi
-          git push
+          # Si GitHub no responde (pasa a veces), se reintenta hasta 3 veces antes de fallar.
+          ok=0
+          for i in 1 2 3; do
+            if ! git pull --rebase -X theirs; then
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                echo "Choque al juntar con lo que ya estaba: se queda lo de esta corrida"
+                git add -A docs
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; exit 1; }
+              else
+                echo "No se pudo conectar con GitHub (intento $i de 3), se reintenta en 30 segundos"
+                sleep 30; continue
+              fi
+            fi
+            if git push; then ok=1; break; fi
+            echo "No se pudo subir (intento $i de 3), se reintenta en 30 segundos"
+            sleep 30
+          done
+          [ "$ok" = 1 ] || exit 1
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -88,9 +100,21 @@ jobs:
         run: |
           git add docs
           git commit -m "Instagram $(date -u +%F_%H%M) [CF-Pages-Skip]" || echo "sin cambios"
-          if ! git pull --rebase -X theirs; then
-            echo "Choque al juntar con lo que ya estaba: se queda lo de esta corrida"
-            git add -A docs
-            GIT_EDITOR=true git rebase --continue || { git rebase --abort; exit 1; }
-          fi
-          git push
+          # Si GitHub no responde (pasa a veces), se reintenta hasta 3 veces antes de fallar.
+          ok=0
+          for i in 1 2 3; do
+            if ! git pull --rebase -X theirs; then
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                echo "Choque al juntar con lo que ya estaba: se queda lo de esta corrida"
+                git add -A docs
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; exit 1; }
+              else
+                echo "No se pudo conectar con GitHub (intento $i de 3), se reintenta en 30 segundos"
+                sleep 30; continue
+              fi
+            fi
+            if git push; then ok=1; break; fi
+            echo "No se pudo subir (intento $i de 3), se reintenta en 30 segundos"
+            sleep 30
+          done
+          [ "$ok" = 1 ] || exit 1
