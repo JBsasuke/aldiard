@@ -1,109 +1,103 @@
-Corrida: 2026-12-20 12:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900')
+Corrida: 2026-12-20 01:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2788 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-inaugura-mas-de-45-kilometros-de-infraestructura-vial-en-dajabon
-[República Dominicana] N Digital: texto leído 2529 letras -> https://n.com.do/2026/12/19/abinader-inaugura-carreteras-dajabon-inversion-1200-millones/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: N Digital
-Rechazada por la revisión: Presidente Luis Abinader inaugura más de 45 kilómetros de infraestructura vial en Dajabón para fortalecer la conectividad fronteriza e impulsar el desarrollo económico de la Línea Noroeste -> cifras que no aparecen en las fuentes: 12
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4823 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-llama-fortalecer-la-unidad-familiar-y-la-solidaridad-entre
-[República Dominicana] Listín Diario: texto leído 3701 letras -> https://listindiario.com/la-republica/20261220/abinader-comparte-vecinos-santiago-llama-fortalecer-solidaridad-union-familiar_934422.html
-[República Dominicana] El Nuevo Diario: texto leído 4422 letras -> https://elnuevodiario.com.do/abinader-llama-a-fortalecer-la-unidad-familiar-y-la-solidaridad-entre-vecinos-en-navidad/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Revisión: corregida (eliminé la frase de relleno "Esto dijo." del gancho y la versión en inglés; corregí "La actividad marcó el in
 [República Dominicana] Datos.gob.do: texto leído 5845 letras -> https://datos.gob.do/group/activity/educacion?before=1771253069.041546
 Fuente oficial encontrada: Datos.gob.do 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Educación-Organizaciones
-[República Dominicana] De Último Minuto: texto leído 1995 letras -> https://deultimominuto.com/nacionales/buscan-a-varios-hombres-cocaina/
-[República Dominicana] N Digital: texto leído 1085 letras -> https://n.com.do/2026/12/20/activan-la-busqueda-de-varios-hombres-tras-decomiso-de-alijo-de-cocaina-en-montecristi/
-Revisión: corregida (se quitó "junto con"→"en coordinación con" para precisar; se atribuyó la prueba de campo y la orden de allana
-[República Dominicana] De Último Minuto: texto leído 2538 letras -> https://deultimominuto.com/nacionales/abinader-niega-pedido-visa/
-Revisión: corregida (se quitó "en su gestión como antes de llegar a la Presidencia" del primer párrafo y se reemplazó la atribució
+[República Dominicana] De Último Minuto: texto leído 2556 letras -> https://deultimominuto.com/nacionales/politica/carolina-mejia-prm-2/
+Revisión: corregida (se quitó la atribución de la declaración a una emisión "Gepiano Podcast" sin cambio de hechos; se aclaró que 
+[República Dominicana] De Último Minuto: texto leído 4791 letras -> https://deultimominuto.com/estilo/mte-group-premio-internacional/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): MTE Group recibe premio internacional por su excelencia en la gestión de residuos sólidos
+[República Dominicana] De Último Minuto: texto leído 2612 letras -> https://deultimominuto.com/nacionales/politica/partidos-reconocen-andres/
+[República Dominicana] El Nuevo Diario: texto leído 2023 letras -> https://elnuevodiario.com.do/partidos-aliados-al-prm-reconocen-trayectoria-politica-de-andres-bautista/
+[República Dominicana] Hoy Digital: texto leído 2131 letras -> https://hoy.com.do/el-pais/partidos-aliados-prm-homenajean-andres-bautista-trayectoria_1112405.html
+Revisión: corregida (se corrigió "Michel Ortiz, presidenta" a "presidente" según fuentes no, en realidad las fuentes dicen "presid
+[República Dominicana] De Último Minuto: texto leído 1458 letras -> https://deultimominuto.com/nacionales/presidente-conep-legado-carolina/
+[República Dominicana] El Dia.com.do: texto leído 1162 letras -> https://eldia.com.do/conep-resalta-legado-carolina-frente-a-la-alcaldia/
+[República Dominicana] CDN: texto leído 1759 letras -> https://cdn.com.do/nacionales/conep-destaca-a-carolina-mejia-por-recuperar-espacios-publicos/
+Revisión: corregida (eliminé "de cerca" por no estar en las fuentes; "Santo Domingo mayor" en inglés cambiado a "National District
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir del texto que me has pasado. Lo que contiene es el encabezado y la navegación de una página del Federal Register (.gov): un aviso de que el siti')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1350 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Dominicanos en EE.UU.] Congress.gov: texto leído 0 letras -> https://www.congress.gov/committees/video/house-select-committee-on-the-strategic-competition-between-the-united-states-and-the-chinese-communist-party/hlzs00/bmaKRShExgo
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Welcomes Japan’s Adoption of Revised Three Strategic Documents - United States Department of State
+La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Welcomes Japan’s Adoption of Revised Three Strategic Documents
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 2224 letras -> https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: la única versión disponible es un comunicado de la Casa Blanca (fuente oficial de una sola parte, sin cobertura periodística independiente que lo corrobore) con lenguaje de posic')
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 1770 letras -> https://almomento.net/eu-proponen-crear-entidad-que-defienda-diaspora-dominicana/
-Revisión: corregida (se ajustó "Community Leadership School" a "Community Leadership School for the Diaspora" en el resumen inglés
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/dia-del-dominicano-que-reside-en-el-exterior-una-mirada-a-quienes-estan-lejos/
-No se pudo leer el artículo; no se publica para no salir corta: Día del Dominicano que Reside en el Exterior: una mirada a quienes están lejos
-Es opinión o editorial, se salta: Cómo el mundo mira hoy a la RD al cierre de 2026
-[Internacionales] The White House (.gov): texto leído 4521 letras -> https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es un comunicado oficial de la Casa Blanca (.gov) sobre Somalia y ciudadanos somalíes en EE.UU. Sin embargo, no trata de dominicanos ni de noticias de la República Dominicana')
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 4521 letras -> https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 25 America First Wins This Week
+Fuente no confiable, se salta: diariodigitalrd.com
+[Dominicanos en EE.UU.] Diario Libre: texto leído 2700 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/20/bajo-custodia-de-ice-dominicano-acusado-de-homicidio-agravado/3753669
+Revisión: corregida (la fuente dice "homicidio agravado" como condena, pero el borrador afirma que la condena fue por "homicidio a
+Fuente no confiable, se salta: ultimasnoticias.com.do
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 6735 letras -> https://eldia.com.do/mas-de-38-toneladas-de-drogas-decomisadas-en-2026-fortalecen-reconocimiento-internacional-a-republica-dominicana/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Más de 38 toneladas de drogas decomisadas en 2026
+Rechazada por la revisión: Más de 38 toneladas de drogas decomisadas en 2026 -> cifras que no aparecen en las fuentes: 911
 [Internacionales] The White House (.gov): texto leído 3604 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-president-of-the-republic-of-korea/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste está incompleto y no contiene el cuerpo de la noticia. Solo aparece el menú de navegación de la Casa Blanca, una lista de videos y el título de un evento ("Pres')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste está incompleto y corresponde solo a la versión 1 (la página oficial de la Casa Blanca), que tiene únicamente el menú de navegación, la lista de videos y un tit')
+[Internacionales] The White House (.gov): texto leído 3581 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-delivers-remarks-in-phoenix-az/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Delivers Remarks in Phoenix, AZ
 [Internacionales] The White House (.gov): texto leído 3600 letras -> https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-republic-of-korea-2/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia porque el material que me pasaste no contiene información sobre el hecho en sí. La única versión disponible es la página de The White House con el título "President Trum')
-[Famosos] El Nacional — La voz de todos: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Cantante Ronny Manuel gana terreno en la bachata
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El único texto que me compartiste es la página de navegación de la Casa Blanca (menús, enlaces y una lista de videos), y no contiene ningún hecho sobre ')
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: remolacha.net
+[Famosos] El Dia.com.do: texto leído 1333 letras -> https://eldia.com.do/omar-courtz-viene-en-abril-a-rd-con-su-gira-por-si-manana-no-estoy/
+Revisión: corregida (corregido "Sporify" en fuente no aplica; en el borrador: se corrigió comilla de cierre del título en español,
 Fuente no confiable, se salta: lakalle.bluradio.com
-[Famosos] Diario Libre: texto leído 2657 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/20/ligia-amada-melo-critica-fusion-minerd-mescyt/3754654
-Cambiada de sección: Famosos -> República Dominicana: Ligia Amada Melo acusa de antidemocrático al ministro del Mescyt por rechazar críticas de partidos
-Revisión: corregida (eliminé "el pasado" de la fecha del 8 de diciembre que no aparece en la fuente como pasado relativo a la publ
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: noticiasrcn.com
 Fuente no confiable, se salta: superregional.com
-[Famosos] Acento: texto leído 7000 letras -> https://acento.com.do/cultura/cocoricamo-herencia-arte-y-proteccion-simbolica-en-la-mirada-de-digno-roa-y-soraya-aracena-9809450.html
-Cambiada de sección: Famosos -> República Dominicana: Cocorícamo: Herencia, arte y protección simbólica en la mirada de Digno Roa y Soraya Aracena
-Revisión: corregida (eliminé "afrodominicana" del título y la clave, que no aparece en las fuentes; cambié "Según el artista... re
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: robertocavada.com
 [Famosos] Acento: texto leído 7000 letras -> https://acento.com.do/cultura/aguinaldos-merengues-y-transculturacion-el-archivo-sonoro-de-la-navidad-dominicana-9810709.html
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una columna de opinión de un especialista (la voz de la autora habla en primera persona, con reflexiones y valoraciones personales sobre la música navideña y el patrimonio')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Aguinaldos, merengues y transculturación: El archivo sonoro de la Navidad dominicana
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: extra.ec
-Fuente no confiable, se salta: noticiascol.com
-Fuente no confiable, se salta: trome.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] MILENIO: texto leído 0 letras -> https://www.milenio.com/comunidad/hoy-no-circula-domingo-20-de-diciembre-2026-cdmx-edomex
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] AS México: texto leído 0 letras -> https://mexico.as.com/actualidad/hay-contingencia-ambiental-manana-autos-y-placas-que-descansan-el-20-de-diciembre-de-2026-en-cdmx-y-edomex-f202612-n/
-No se pudo leer el artículo; no se publica para no salir corta: ¿Qué autos NO circulan HOY domingo 20 de diciembre en CdMx y Edomex?
-Fuente no confiable, se salta: brujuladigital.net
-Fuente no confiable, se salta: proceso.hn
-Fuente no confiable, se salta: cronicadexalapa.com.mx
-Fuente no confiable, se salta: hoy.com.py
 Fuente no confiable, se salta: lasestrellas.tv
 [Famosos] Univision: texto leído 2449 letras -> https://www.univision.com/famosos/enrique-iglesias-muere-segunda-madre-familia-despide
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí el nombre "Isabel Presley" a "Isabel Preysler" según las fuentes del borra
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió "Isabel Presley" a "Isabel Preysler"; se quitó la afirmación de que En
 Rechazada por la revisión: Muere la “segunda madre” de Enrique Iglesias: la familia del cantante la despide con tristeza -> cifras que no aparecen en las fuentes: 1970
-[Deportes] Lidom: texto leído 2696 letras -> https://lidom.com/lidom/aguilas-amplian-ventaja-por-el-ultimo-boleto-escogido-clasifica-104225.html
-[Deportes] De Último Minuto: texto leído 2137 letras -> https://deultimominuto.com/deportes/beisbol/escogido-clasifica-al-round-robin-aguilas-castigan-a-los-gigantes-y-toros-conquistan-la-serie-de-la-cana/
-Revisión: corregida (corregí "5-2" a "2-5" en Berroa según fuentes; "Escogido" en Lidom quedó mismo; corregí "Berroa 5-2" a "5-2" 
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/ponce-vs-carolina/2026/12/23/871982/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Ponce vs. Carolina, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869885/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tiburones vs. Cardenales, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/san-juan-vs-mayaguez/2026/12/23/871990/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: San Juan vs. Mayaguez, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869884/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Navegantes vs. Tigres, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/852582
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Braves vs. Giants, lanzadores probables, alineaciones, y más
+Fuente no confiable, se salta: ifmnoticias.com
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] Diario AS: texto leído 0 letras -> https://as.com/tikitakas/famosos/muere-el-cantante-daniel-betancourth-coach-de-la-voz-a-los-46-anos-f202612-n/
+[Famosos] 20 Minutos: texto leído 1551 letras -> https://www.20minutos.es/gente/muere-repentinamente-daniel-betancourth-cantante-coach-voz-los-46-anos_7075851_0.html
+[Famosos] El Periódico: texto leído 1766 letras -> https://www.elperiodico.com/es/ocio-y-cultura/20261220/daniel-betancourth-fallece-cantante-ecuador-hospital-muerte-137690059
+Revisión: corregida (corregí "Muere/Fallece" del titular y se quitó "Seductora/Bella" no aplica; atribuí a 20 Minutos la colaborac
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851492?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Toros del Este vs Gigantes del Cibao
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/yoenis-cespedes-defiende-titulo-del-derby-en-2014
+Rechazada por la revisión: Recordemos cuando Céspedes hizo historia al repetir como campeón del Derby -> cifras que no aparecen en las fuentes: 1999
+[Deportes] MLB.com: texto leído 4332 letras -> https://www.mlb.com/es/news/alineacion-historica-venezolanos-marlins-mlb
+Revisión: corregida (corregí el título en español y en inglés para que coincida con la fuente, cambié "bateó .254, con 45 jonrones
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material es una lista de promociones de Ligas Menores de béisbol. Es una nota de entretenimiento sobre promociones de equipos, no una noticia concreta con hechos verificables y act')
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/greatest-hitters-against-tigers-in-history
+Revisión: corregida (eliminé la frase de relleno "Aunque es una lista basada en debate..." que suena a texto genérico; corregí "Te
 [Precios y combustibles] Banco Central de la República Dominicana: texto leído 1339 letras -> https://www.bancentral.gov.do/a/d/6466?auxiliarParam=133
 Fuente oficial encontrada: Banco Central de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Serie de Estudios Económicos 2025
-Fuente no confiable, se salta: elconstituyente.com.do
-Es opinión o editorial, se salta: Déficit eléctrico: falacias y realidades del gasto
-[Precios y combustibles] Diario Libre: texto leído 2256 letras -> https://www.diariolibre.com/economia/energia/2026/12/20/empresa-united-petroleum-inaugura-estacion-de-combustible-en-sosua/3754600
-La IA la descartó (no es noticia, rumor, opinión o publicidad): United Petroleum inaugura estación de servicio en Sosúa
+Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] Hoy Digital: texto leído 1177 letras -> https://hoy.com.do/economia/dolar-rd-conoce-tasas-compra-venta-20-diciembre_1112403.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en RD: conoce las tasas de compra y venta de este 20 de diciembre
+[Precios y combustibles] Clarin.com: texto leído 2023 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-domingo-20-de-diciembre-de-2026_0_0wqU1GT7Av.html
+[Precios y combustibles] MARCA: texto leído 2769 letras -> https://www.marca.com/mx/actualidad/dinero/2026/12/20/precio-dolar-hoy-domingo-20-diciembre-2026-peso-vuelve-divisa-depreciada-mundo.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este domingo 20 de diciembre de 2026
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado como Versión 1 es únicamente el menú de navegación y la portada del sitio oficial de Nintendo, con el título "Danganronpa 2x2 for Nintendo Switch" y una descripci')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es únicamente la navegación y la portada del sitio oficial de Nintendo (menús, enlaces y secciones de tienda y soporte). No contiene una noticia concreta: no desc')
 [Videojuegos] Pokemon.com: texto leído 1968 letras -> https://community.pokemon.com/en-us/discussion/27386/what-pokemon-would-you-want-in-the-next-smash-bros
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): What pokemon would you want in the next smash bros
@@ -117,12 +111,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Border Police:
 [Videojuegos] Nintendo: texto leído 5077 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Croc-s-World-Construction-Kit-3-3253493.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Croc's World Construction Kit 3
-[Videojuegos] Nintendo: texto leído 533 letras -> https://www.nintendo.com/es-mx/store/products/danganronpa-2x2-switch/
+[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar una noticia a partir de esta versión. El texto que recibí es solo la página de navegación del sitio oficial de Nintendo México (menús como "Explorar", "Comprar" o "Asisten')
-[Videojuegos] Nintendo: texto leído 1052 letras -> https://www.nintendo.com/es-ar/store/products/police-chase-simulator-highway-racers-pursuit-highway-tunes-70050000085282-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Police Chase Simulator: Highway Racers Pursuit – Highway Tunes
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
 [Videojuegos] Nintendo: texto leído 2023 letras -> https://www.nintendo.com/es-pe/store/products/fall-buddies-st-patricks-day-edition-switch/
 [Videojuegos] Nintendo: texto leído 1116 letras -> https://ec.nintendo.com/NZ/en/bundles/70070000042345
 Fuente oficial encontrada: Nintendo, Nintendo 
@@ -133,9 +124,14 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): FALL BUDDIES �
 [Videojuegos] Nintendo: texto leído 1460 letras -> https://www.nintendo.com/es-pe/store/products/broken-sword-the-smoking-mirror-reforged-nintendo-switch-2-edition-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Broken Sword - Las Fuerzas del Mal: Reforged - Nintendo Switch 2 Edition
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
+[Videojuegos] Nintendo: texto leído 2393 letras -> https://www.nintendo.com/es-ar/store/products/border-police-contraband-simulator-2024-border-security-switch/
+[Videojuegos] Nintendo: texto leído 987 letras -> https://ec.nintendo.com/AU/en/aocs/70050000085424
+Fuente oficial encontrada: Nintendo, Nintendo 
+Revisión: corregida (eliminé "Border Makeover" como nombre de la expansión: en la fuente de Nintendo es el título del DLC pero el 
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 2.
 Marcadores: 24 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 37 · ya cubiertas: 7 · no confiables: 20 · opinión: 2 · con texto leído: 37 · sin texto: 9 · medios juntados: 3 · con fuente oficial: 21 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 7 · descartadas por la IA: 14 · cambiadas de sección: 2 · largas: 7 · ocultas (cortas): 8
-Para Instagram (tendencia 3): Águilas aplastan a Gigantes y se acercan a los playoffs de la LIDOM
+10 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 4 · ya vistas: 63 · ya cubiertas: 11 · no confiables: 19 · opinión: 0 · con texto leído: 45 · sin texto: 3 · medios juntados: 7 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 5 · descartadas por la IA: 19 · cambiadas de sección: 1 · largas: 9 · ocultas (cortas): 1
+Para Instagram (tendencia 3): Presidente del Conep elogia la gestión de Carolina Mejía y destaca más de 240 espacios recuperados
+Para Instagram (tendencia 3): Partidos aliados al PRM reconocen a Andrés Bautista por su trayectoria política
