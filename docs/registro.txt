@@ -1,34 +1,40 @@
-Corrida: 2026-12-20 06:48 PM (hora RD)
+Corrida: 2026-12-20 07:40 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
 [República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 4184 letras -> https://www.gob.do/servicios/registro-diseno-de-productos-mobiliarios-y-objetos-industriales
 Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir de la versión que me pasas. El texto es la ficha de un trámite del Portal Único de Servicios del Gobierno Dominicano (registro de diseños indust')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir esta noticia con estos materiales, porque la única versión disponible es la página de un servicio del gobierno dominicano: un formulario y una guía de requisitos para registrar un di')
+[República Dominicana] DGII: texto leído 1216 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/recurso-gratuito-para-desarrolladores-y-contadores-api-pblica-y-buscador-rpido-de-rnc-dgii/6b281064abeeaf514801ae03
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Recurso gratuito para desarrolladores y contadores: API pública y buscador rápido de RNC (DGII)
 [República Dominicana] Banco Central de la República Dominicana: texto leído 1339 letras -> https://www.bancentral.gov.do/a/d/6466?auxiliarParam=133
 Fuente oficial encontrada: Banco Central de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Serie de Estudios Económicos 2025
-[República Dominicana] De Último Minuto: texto leído 2790 letras -> https://deultimominuto.com/economia/compras-navidenas-comercios/
-Cambiada de sección: República Dominicana -> Precios y combustibles: Compras navideñas abarrotan las principales zonas comerciales del Gran Santo Domingo
-Revisión: corregida (eliminé relleno y ajusté "zonas comerciales" y "plaza" a lo que dice la fuente; "rooftop" se mantiene como "a
-[República Dominicana] De Último Minuto: texto leído 3119 letras -> https://deultimominuto.com/internacionales/paraguay-fronterizo-argentina/
-[República Dominicana] Infobae: texto leído 4219 letras -> https://www.infobae.com/america/america-latina/2026/12/20/paraguay-cerrara-temporalmente-uno-de-los-principales-pasos-fronterizos-con-argentina-por-las-inundaciones-provocadas-por-el-nino/
-[República Dominicana] ABC: texto leído 766 letras -> https://www.abc.es/espana/paraguay-cierra-temporalmente-inundaciones-transito-paso-fronterizo-20261220230028-nt.html
-Cambiada de sección: República Dominicana -> Internacionales: Paraguay cierra temporalmente por inundaciones tránsito por paso fronterizo con Argentina
-Revisión: corregida (corregí "Puerto Falcón" y el nivel del río según fuentes; atribuí cifras a sus fuentes; eliminé "Desde entonc
+[República Dominicana] De Último Minuto: texto leído 3164 letras -> https://deultimominuto.com/nacionales/salud/dengue-aumentan-un-193-en-rd/
+[República Dominicana] Noticias SIN: texto leído 2681 letras -> https://noticiassin.com/salud/2026/12/20/dengue-sube-193-en-republica-dominicana-925-casos-y-dos-muertes-2192725/
+Revisión: corregida (corregí "dos muertes" a "dos defunciones" en el texto español y "two deaths" en el inglés según fuentes; camb
+[República Dominicana] De Último Minuto: texto leído 1864 letras -> https://deultimominuto.com/deportes/beisbol/tigres-del-licey-anuncian-debut-de-vladimir-guerrero-jr-este-lunes-ante-las-estrellas/
+[República Dominicana] El Dia.com.do: texto leído 2478 letras -> https://eldia.com.do/licey-anuncia-para-este-lunes-el-debut-de-vlad-guerrero-jr-frente-a-las-estrellas/
+Cambiada de sección: República Dominicana -> Deportes: Tigres del Licey anuncian debut de Vladimir Guerrero Jr. este lunes ante las Estrellas
+Revisión: corregida (se corrigió el año de la temporada 2020-2021 y del debut con el Escogido, se corrigió el jonrón/dato de 2020-
 [República Dominicana] De Último Minuto: texto leído 1683 letras -> https://deultimominuto.com/nacionales/faride-raful-registra-llamadas/
 Rechazada por la revisión: Faride Raful: GSD registra más de 133 mil llamadas al 9-1-1 por ruido -> cifras que no aparecen en las fuentes: 133000
 [República Dominicana] De Último Minuto: texto leído 1267 letras -> https://deultimominuto.com/estilo/page/110/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Estilo de Vida | Consejos, Tendencias y Recomendaciones
-[República Dominicana] De Último Minuto: texto leído 2624 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/feriados-de-2027/
-Revisión: corregida (corregí el orden y la cita de los feriados de EE. UU.: el 25 de diciembre no cae en sábado sino en sábado seg
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 [República Dominicana] De Último Minuto: texto leído 1501 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/muere-hombre-apunalado-conductora/
-No encaja en ninguna sección, se salta: Muere hombre apuñalado tras agredir a conductora de autobús en Nueva York
-[Dominicanos en EE.UU.] Municipalidad En Tus Manos: texto leído 872 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-el-llano/
-Fuente oficial encontrada: Municipalidad En Tus Manos 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ayuntamiento de El Llano
-[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 800 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
+Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Muere hombre apuñalado tras agredir a conductora de autobús en Nueva York
+Revisión: corregida (eliminé "según el reporte del medio" redundante; "Así lo informó" se mantiene; ajusté "según la información p
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Dominicanos en EE.UU.] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 1058 letras -> https://bd.bnphu.gob.do/items/2103e0cd-39b8-43b7-8c72-633f72664369
+Fuente oficial encontrada: Biblioteca Nacional Pedro Henríquez Ureña 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Las gemelas de Bonanza
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 5591 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/
+Fuente oficial encontrada: The White House (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories
+Rechazada por la revisión: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories -> cifras que no aparecen en las fuentes: 3600
+[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1350 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents
@@ -36,28 +42,25 @@ Fuente oficial encontrada: U.S. Department of State (.gov)
 La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Welcomes Japan’s Adoption of Revised Three Strategic Documents
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 2224 letras -> https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: se trata de un comunicado de la Casa Blanca con tono de posición política y acusaciones sin verificación independiente en el texto. No hay suficiente base de hechos verificables')
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Trump Administration Ends the Refugee Status of Somali Nationals
+Revisión: corregida (se atribuyó a la Casa Blanca/comunicado oficial las afirmaciones sobre fraude y sobre el grupo terrorista, qu
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3581 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-delivers-remarks-in-phoenix-az/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 4521 letras -> https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/
-Fuente oficial encontrada: The White House (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: 25 America First Wins This Week
-Rechazada por la revisión: 25 America First Wins This Week -> cifras que no aparecen en las fuentes: 0, 400, 850
-[Internacionales] The White House (.gov): texto leído 5592 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto es un comunicado oficial de la Casa Blanca que resume logros legislativos del gobierno de Estados Unidos en su propio favor, sin datos independientes ni contexto de ter')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Delivers Remarks in Phoenix, AZ
 [Internacionales] U.S. Department of State (.gov): texto leído 1740 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
-[Internacionales] U.S. Department of State (.gov): texto leído 2690 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-Revisión: corregida (cambié "presidente de la Agencia de Energía Atómica" por "presidente de la Agencia de Energía Atómica" → corr
+[Internacionales] U.S. Department of State (.gov): texto leído 422 letras -> https://workflows.state.gov/
+No se pudo leer el artículo; no se publica para no salir corta: - U.S. Department of State (.gov)
+[Internacionales] U.S. Department of State (.gov): texto leído 492 letras -> https://www.state.gov/bureaus-archive/bureau-of-diplomatic-security/page/30/
+No se pudo leer el artículo; no se publica para no salir corta: bureau-of-diplomatic-security Archives - Page 30 of 30
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: lakalle.bluradio.com
 Fuente no confiable, se salta: noticiasrcn.com
 Fuente no confiable, se salta: superregional.com
+[Famosos] CDN: texto leído 1859 letras -> https://cdn.com.do/entretenimiento/la-ross-maria-anuncia-decisiones-a-favor-en-procesos-civil-y-penal/
+Revisión: corregida (eliminé el "según explicó" redundante y reescribí frases para un tono más natural; corregí "acompaño" a "acom
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
@@ -71,46 +74,36 @@ Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: ntelemicro.com
-[Famosos] HOLA: texto leído 5458 letras -> https://www.hola.com/horoscopo/virgo/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Virgo hoy: predicción y características del signo
-[Famosos] HOLA: texto leído 5195 letras -> https://www.hola.com/horoscopo/acuario/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Acuario hoy: predicción y características del signo
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/kim-kardashian-reacciona-acuerdo-millonario-kourtney-lemme-12387015
-No se pudo leer el artículo; no se publica para no salir corta: Kim Kardashian elogió a Kourtney tras vender su marca de suplementos
 [Famosos] Infobae: texto leído 3819 letras -> https://www.infobae.com/tendencias/2026/12/20/los-looks-de-los-invitados-que-marcaron-la-boda-de-tini-stoessel-y-rodrigo-de-paul/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los looks de los invitados a la boda de Tini Stoessel y Rodrigo De Paul: brillos, transparencias y encajes
-[Famosos] Infobae: texto leído 4225 letras -> https://www.infobae.com/teleshow/2026/12/20/los-primeros-detalles-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-el-outfit-de-los-novios-los-shows-y-baile-hasta-la-madrugada/
-Revisión: corregida (Se eliminó "Los detalles que se filtraron revelan" y se atribuyó la información a Latorre; se corrigió "gaseo
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. La versión 1 se corta a mitad de texto ("...una falda larga y una"), así que no tengo el contenido completo. Además, el material ')
+[Famosos] Infobae: texto leído 4657 letras -> https://www.infobae.com/teleshow/2026/12/20/murio-el-cantante-raul-padovani/
+Revisión: corregida (se corrigió "Avellaneda, Argentina" sin cambio; se ajustó "programa de Canal 9" a la fuente sin cambio de hec
 [Deportes] Lidom: texto leído 1790 letras -> https://lidom.com/aguilas-cibaenas/cervelli-tenemos-que-concentrarnos-en-nosotros-y-ganar-la-mayor-cantidad-de-juegos-104215.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cervelli: “Tenemos que concentrarnos en nosotros”
-[Deportes] Lidom: texto leído 1808 letras -> https://lidom.com/aguilas-cibaenas/mendy-lopez-apuesta-por-la-cultura-de-equipo-y-se-muestra-dispuesto-a-dirigir-104265.html
-Revisión: corregida (quité "Según Lidom" del texto de la afirmación sobre los técnicos y lo atribuí a la fuente; ajusté la frase s
-[Deportes] MLB.com: texto leído 296 letras -> https://www.mlb.com/es/video/jonron-solitario-de-braxton-fulford
-No se pudo leer el artículo; no se publica para no salir corta: Jonrón solitario de Braxton Fulford
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/850273/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Obregon vs. Nayarit, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 252 letras -> https://www.mlb.com/video/lidom-live-aguilas-vs-escogido-251787
-No se pudo leer el artículo; no se publica para no salir corta: LIVE: Águilas Cibaeñas @ Leones del Escogido | 12/20/2026
+Revisión: corregida (cambié "Gigantes" a "Gigantes" —no; ver detalle abajo: corregí "Estrellas/Gigantes" según fuente, quité "Águi
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-leones/2026/12/20/851469/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Leones, lanzadores probables, alineaciones, y más
 [Deportes] MLB.com: texto leído 6190 letras -> https://www.mlb.com/es/news/los-10-records-mas-iconicos-en-la-historia-de-grandes-ligas
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Los 10 récords más icónicos en la historia de Grandes Ligas
-[Precios y combustibles] Hoy Digital: texto leído 1177 letras -> https://hoy.com.do/economia/dolar-rd-conoce-tasas-compra-venta-20-diciembre_1112403.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en RD: conoce las tasas de compra y venta de este 20 de diciembre
-Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Infobae: texto leído 7000 letras -> https://www.infobae.com/economia/2026/12/20/que-va-a-pasar-con-el-dolar-en-2027-el-superavit-comercial-y-el-swap-con-eeuu-dos-barreras-contra-la-presion-cambiaria/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Qué va a pasar con el dólar en 2027?: el superávit comercial y el swap con EEUU, dos barreras contra la presión cambiaria
-[Precios y combustibles] Clarin.com: texto leído 2023 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-domingo-20-de-diciembre-de-2026_0_0wqU1GT7Av.html
-[Precios y combustibles] MARCA: texto leído 2769 letras -> https://www.marca.com/mx/actualidad/dinero/2026/12/20/precio-dolar-hoy-domingo-20-diciembre-2026-peso-vuelve-divisa-depreciada-mundo.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este domingo 20 de diciembre de 2026
+[Deportes] MLB.com: texto leído 4478 letras -> https://www.mlb.com/news/john-smoltz-trade-to-braves-from-tigers
+Revisión: corregida (se corrigió "Glens Falls, el equipo Doble A" a "el equipo Doble A de los Tigres en Glens Falls, Nueva York"; 
+Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: elseis.do
+[Precios y combustibles] Infobae: texto leído 3778 letras -> https://www.infobae.com/honduras/2026/12/20/honduras-anuncia-nuevas-rebajas-en-los-combustibles-queroseno-baja-usd-028-y-diesel-usd-024-por-galon/
+Cambiada de sección: Precios y combustibles -> Internacionales: Honduras anuncia nuevas rebajas en los combustibles: queroseno baja USD 0,28 y diésel USD 0,24 por galón
+Revisión: corregida (eliminé "Honduras Cuts Fuel Prices Again", "Find out how much you'll save" y "Starting next Monday", atribuí 
+[Precios y combustibles] Diario Libre: texto leído 2256 letras -> https://www.diariolibre.com/economia/energia/2026/12/20/empresa-united-petroleum-inaugura-estacion-de-combustible-en-sosua/3754600
+La IA la descartó (no es noticia, rumor, opinión o publicidad): United Petroleum inaugura estación de servicio en Sosúa
+Es opinión o editorial, se salta: Déficit eléctrico: falacias y realidades del gasto
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado como Versión 1 es únicamente la página de navegación de la tienda de Nintendo (menús, enlaces y secciones del sitio). No contiene una noticia concreta: no describ')
-[Videojuegos] Pokemon.com: texto leído 1968 letras -> https://community.pokemon.com/en-us/discussion/27386/what-pokemon-would-you-want-in-the-next-smash-bros
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): What pokemon would you want in the next smash bros
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota interna: solo recibí la versión 1, que corresponde a la portada de navegación del sitio de Nintendo (menús, enlaces y categorías de la tienda) y no contiene una noticia concreta so')
 [Videojuegos] Pokemon.com: texto leído 718 letras -> https://www.pokemon.com/uk/pokemon-tcg/pokemon-cards/series/me06/90/
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Adventure Lantern | Delta Reign | TCG Card Database
+[Videojuegos] XBOX Wire: texto leído 1825 letras -> https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/
+Fuente oficial encontrada: XBOX Wire 
+Rechazada por la revisión: Expanding the Worlds of Halo and Warcraft with Skydance -> cifras que no aparecen en las fuentes: 40000
 [Videojuegos] Nintendo: texto leído 908 letras -> https://www.nintendo.com/es-co/store/products/beyblade-x-evobattle-digital-beybooster-vol-11-70050000085103-switch/
 [Videojuegos] PlayStation Store: texto leído 1457 letras -> https://store.playstation.com/en-us/product/JP0536-PPSA38805_00-000000000000VOL9
 Fuente oficial encontrada: Nintendo, PlayStation Store 
@@ -128,8 +121,8 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): FALL BUDDIES �
 Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 3.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 59 · ya cubiertas: 12 · no confiables: 17 · opinión: 0 · con texto leído: 41 · sin texto: 4 · medios juntados: 2 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 5 · descartadas por la IA: 23 · cambiadas de sección: 3 · largas: 6 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Paraguay cierra paso fronterizo con Argentina por inundaciones del río Pilcomayo
-Para Instagram (tendencia 3): Compras navideñas abarrotan comercios del Gran Santo Domingo a pocos días de Nochebuena
-Para Instagram (tendencia 2): Abinader pide fortalecer la unidad familiar y la solidaridad vecinal en aguinaldo de Santiago
+12 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 70 · ya cubiertas: 11 · no confiables: 19 · opinión: 1 · con texto leído: 36 · sin texto: 3 · medios juntados: 2 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 4 · descartadas por la IA: 16 · cambiadas de sección: 5 · largas: 9 · ocultas (cortas): 3
+Para Instagram (tendencia 2): Dengue sube 193 % en RD; suman 925 casos y dos defunciones en 2026
+Para Instagram (tendencia 2): Sistema frontal traerá lluvias débiles a varias provincias este domingo
+Para Instagram (tendencia 2): La Ross María asegura que tribunales dominicanos fallaron a su favor
