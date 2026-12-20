@@ -1,4 +1,6 @@
-Corrida: 2026-12-20 08:48 AM (hora RD)
+Corrida: 2026-12-20 09:48 AM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí el uso de "Bonanza Banco" a "Bonanza Banco" sin cambio y ajusté "Bonanza B
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
@@ -6,70 +8,76 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de
 [República Dominicana] N Digital: texto leído 2529 letras -> https://n.com.do/2026/12/19/abinader-inaugura-carreteras-dajabon-inversion-1200-millones/
 Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: N Digital
 Rechazada por la revisión: Presidente Luis Abinader inaugura más de 45 kilómetros de infraestructura vial en Dajabón para fortalecer la conectividad fronteriza e impulsar el desarrollo económico de la Línea Noroeste -> cifras que no aparecen en las fuentes: 12
-[República Dominicana] Punto Solidario: texto leído 5780 letras -> https://puntosolidario.gob.do/pertenecer-al-programa-alim%C3%A9ntate/
-Fuente oficial encontrada: Punto Solidario 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pertenecer al Programa Aliméntate
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] repositorio.msp.gob.do: texto leído 813 letras -> https://repositorio.msp.gob.do/items/b43d73b2-9557-433e-97d9-5d18c018afa5
-Fuente oficial encontrada: repositorio.msp.gob.do 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Jornada nacional de desparasitación de escolares 2014
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] repositorio.msp.gob.do: texto leído 393 letras -> https://repositorio.msp.gob.do/items/5d347c5b-8a1a-4450-96a4-ae7c9065deeb
-No se pudo leer el artículo; no se publica para no salir corta: Boletín Epidemiológico semanal: Semana epidemiológica No. 27, año 2016
-[República Dominicana] De Último Minuto: texto leído 2561 letras -> https://deultimominuto.com/internacionales/marco-rubio-cambio-en-cuba/
-[República Dominicana] El Comercio Perú: texto leído 2897 letras -> https://elcomercio.pe/mundo/eeuu/marco-rubio-dice-que-el-cambio-en-cuba-tomara-tiempo-y-no-sucedera-en-un-solo-evento-ultimas-noticia/
-[República Dominicana] El Universal: texto leído 2569 letras -> https://www.eluniversal.com.mx/mundo/marco-rubio-afirma-que-cambio-en-cuba-tomara-tiempo-es-un-estado-fallido-y-tiene-que-cambiar-agrega/
-Cambiada de sección: República Dominicana -> Internacionales: Marco Rubio dice que el cambio en Cuba «tomará tiempo» y no sucederá en un solo evento
-Revisión: corregida (eliminé "Lo dijo... que según el medio se dio con la presentadora Lara Trump" en claves por redundancia y err
-Salió corta (1 párrafos, 13 palabras, 8027 letras leídas); se oculta: Marco Rubio dice que el cambio en Cuba «tomará tiempo» y no sucederá en un solo evento
-[República Dominicana] De Último Minuto: texto leído 2635 letras -> https://deultimominuto.com/el-tiempo/sistema-frontal-provocara-lluvias/
-[República Dominicana] El Dia.com.do: texto leído 2823 letras -> https://eldia.com.do/sistema-frontal-se-acerca-a-la-costa-norte-y-provocara-lluvias-debiles-en-varias-provincias/
-Revisión: corregida (se corrigió "Baoruco" a "Bahoruco" según De Último Minuto; se quitó "Las temperaturas bajarán en las zonas al
-[República Dominicana] De Último Minuto: texto leído 3887 letras -> https://deultimominuto.com/historia/biografias/biografia-de-miriam-cruz/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto es una biografía de perfil sobre Miriam Cruz, no una noticia concreta sobre un hecho reciente, y además contiene secciones de preguntas frecuentes y material de tipo enciclopéd')
-[República Dominicana] De Último Minuto: texto leído 6793 letras -> https://deultimominuto.com/estilo/efemerides/efemerides-del-20-de-diciembre/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Efemérides del 20 de diciembre
+[República Dominicana] Datos.gob.do: texto leído 5845 letras -> https://datos.gob.do/group/activity/educacion?before=1771253069.041546
+[República Dominicana] Dirección General de Ética e Integridad Gubernamental (DIGEIG): texto leído 6393 letras -> https://transparencia.digeig.gob.do/es/organization/activity/instituto-superior-de-formacion-docente-salome-urena-isfodosu?after=1734381805.3921
+Fuente oficial encontrada: Datos.gob.do, Dirección General de Ética e Integridad Gubernamental (DIGEIG) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Educación-Organizaciones
+[República Dominicana] De Último Minuto: texto leído 4865 letras -> https://deultimominuto.com/estilo/cosas-para-hinchazon-navidad/
+Error IA: ValueError('respuesta sin el formato esperado: No puedo procesar esto como una noticia para Al Día RD. La versión 1 es un artículo de consejos de salud (cómo evitar la hinchazón en Navidad) basado en la experiencia y las recomendaciones de una nut')
+[República Dominicana] De Último Minuto: texto leído 1681 letras -> https://deultimominuto.com/uncategorized/leon-xiv-naufragio-en-lampedusa/
+Cambiada de sección: República Dominicana -> Internacionales: Papa León XIV lamenta naufragio en Lampedusa que dejó 19 muertos, entre ellos nueve niños
+Revisión: corregida (quité "Según el balance reportado"/"según el balance citado" repetidos y precisé la atribución del papa; "Has
+[República Dominicana] De Último Minuto: texto leído 1748 letras -> https://deultimominuto.com/internacionales/secretaria-general-de-onu/
+Cambiada de sección: República Dominicana -> Internacionales: La Secretaría General de la ONU empieza 2027 vacante
+Revisión: corregida (eliminé la afirmación "Estados Unidos se opone... porque la considera demasiado progresista" como atribución 
+[República Dominicana] De Último Minuto: texto leído 2161 letras -> https://deultimominuto.com/internacionales/papa-presos-en-cuba/
+Cambiada de sección: República Dominicana -> Internacionales: El papa expresa satisfacción por excarcelación de presos en Cuba y anima a otros a hacerlo
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se aclaró que la cifra de 33 es de Prisoners Defenders y se atribuyó la afirmación
+Revisión: corregida (se aclaró que la cifra de 33 es de Prisoners Defenders y se atribuyó la afirmación de "relaciones respetuosas
+[República Dominicana] De Último Minuto: texto leído 3646 letras -> https://deultimominuto.com/deportes/atletismo/republica-dominicana-marileidy/
+Cambiada de sección: República Dominicana -> Deportes: República Dominicana vibró con Marileidy Paulino, reina de las pistas en 2026
+Revisión: corregida (Se eliminó "Olympic" → "olímpica" no, se mantuvo; se corrigió "la gran final" conservado; se corrigió "y term
+[República Dominicana] De Último Minuto: texto leído 2254 letras -> https://deultimominuto.com/internacionales/un-ataque-lancha-caribe-muertos/
+[República Dominicana] Infobae: texto leído 3665 letras -> https://www.infobae.com/america/america-latina/2026/12/20/el-comando-sur-de-estados-unidos-lanzo-un-ataque-contra-una-narco-lancha-en-el-mar-caribe-cuatro-muertos/
+[República Dominicana] El Tiempo: texto leído 4818 letras -> https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716
+Cambiada de sección: República Dominicana -> Internacionales: Un ataque de EE.UU. a una lancha en el Caribe deja cuatro muertos
+Revisión: corregida (quité "Sin embargo" innecesario y "Los hechos se suman a", reemplacé "concluye" por tono natural, atribuí "Se
 No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Dominicanos en EE.UU.] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 786 letras -> https://bd.bnphu.gob.do/items/3449cb54-e54b-41f1-96a9-baddfd588687
-Fuente oficial encontrada: Biblioteca Nacional Pedro Henríquez Ureña 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Bibliografía del derecho dominicano 1844-1998
+[Dominicanos en EE.UU.] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 119 letras -> https://bd.bnphu.gob.do/items/3449cb54-e54b-41f1-96a9-baddfd588687
+No se pudo leer el artículo; no se publica para no salir corta: Bibliografía del derecho dominicano 1844-1998
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 4521 letras -> https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 25 America First Wins This Week
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1350 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] Congress.gov: texto leído 0 letras -> https://www.congress.gov/committees/video/house-select-committee-on-the-strategic-competition-between-the-united-states-and-the-chinese-communist-party/hlzs00/bmaKRShExgo
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Welcomes Japan’s Adoption of Revised Three Strategic Documents
 [Dominicanos en EE.UU.] Acento: texto leído 5390 letras -> https://acento.com.do/actualidad/que-se-celebra-hoy-en-el-mundo-efemerides-del-20-de-diciembre-y-hechos-historicos-9811128.html
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 [Dominicanos en EE.UU.] EL PAÍS Uruguay: texto leído 0 letras -> https://www.elpais.com.uy/vida-actual/efemerides/que-se-celebra-hoy-domingo-20-de-diciembre-de-2026-efemerides-de-un-dia-como-hoy-en-la-historia
-La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Qué se celebra hoy en el mundo? Efemérides del 20 de diciembre y hechos históricos
+Error IA: ValueError('respuesta sin el formato esperado: Esta solicitud no puedo completarla tal como está planteada: se me pide producir una noticia "nuestra" a partir de varias versiones de otros medios, y la segunda versión no contiene texto alguno, solo')
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: prensamercosur.org
 Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: sierramaestra.cu
 Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: ciudadoriental.com
 [Dominicanos en EE.UU.] AlMomento.net: texto leído 1954 letras -> https://almomento.net/aila-proyecta-recibir-540-mil-pasajeros-durante-la-navidad/
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: AILA proyecta recibir 540 mil pasajeros durante la Navidad
 Rechazada por la revisión: AILA proyecta recibir 540 mil pasajeros durante la Navidad -> cifras que no aparecen en las fuentes: 17000, 19000, 521000, 540000
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: primicias.net
+[Dominicanos en EE.UU.] Acento: texto leído 7000 letras -> https://acento.com.do/cine/nueva-mirada-al-cine-dominicano-en-2026-con-enfasis-en-los-documentales-9810989.html
+No encaja en ninguna sección, se salta: Nueva mirada al cine dominicano en 2026 con énfasis en los documentales
+[Internacionales] The White House (.gov): texto leído 4521 letras -> https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): 25 America First Wins This Week
 [Internacionales] The White House (.gov): texto leído 3604 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-president-of-the-republic-of-korea/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada, porque el material que me pasaste contiene solo una versión y, además, es el menú y la navegación de la página de la Casa Blanca.')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Participates in a Working Visit with the President of the Republic of Korea
 [Internacionales] The White House (.gov): texto leído 3600 letras -> https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-republic-of-korea-2/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El único material que me pasaste es la página de navegación de la Casa Blanca con el título de un video: "President Trump Greets the President of the Re')
-[Internacionales] U.S. Department of State (.gov): texto leído 5089 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-announces-5-9-billion-in-commercial-deals-and-commitments-at-the-u-s-africa-business-summit
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-Rechazada por la revisión: United States Announces $5.9 Billion in Commercial Deals and Commitments at the U.S.-Africa Business Summit -> cifras que no aparecen en las fuentes: 1000, 1900, 5900
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar la noticia: la única versión que me pasaste es la página de navegación de The White House con un video de un encuentro entre el presidente Trump y el presidente de Corea del Sur. No ')
 Fuente no confiable, se salta: lakalle.bluradio.com
 [Famosos] Diario Libre: texto leído 5989 letras -> https://www.diariolibre.com/revista/buena-vida/2026/12/19/hyatt-vivid-punta-cana-una-experiencia-para-los-sentidos/3752888
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Hyatt Vivid Punta Cana, una experiencia que se disfruta con los cinco sentidos
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: robertocavada.com
 [Famosos] Acento: texto leído 7000 letras -> https://acento.com.do/cultura/aguinaldos-merengues-y-transculturacion-el-archivo-sonoro-de-la-navidad-dominicana-9810709.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aguinaldos, merengues y transculturación: El archivo sonoro de la Navidad dominicana
@@ -77,43 +85,40 @@ Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: reddenoticias.online
 Fuente no confiable, se salta: robertocavada.com
-[Famosos] Univision: texto leído 4220 letras -> https://www.univision.com/famosos/actor-ari-telch-habla-libertad-arresto
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (la nota está incompleta: el borrador solo tiene claves, sin texto periodístico ni 
-Revisión: corregida (la nota está incompleta: el borrador solo tiene claves, sin texto periodístico ni versión en inglés; cambié e
-Salió corta (0 párrafos, 0 palabras, 4220 letras leídas); se oculta: Actor Ari Telch rompe el silencio luego de quedar en libertad tras arresto: "Me llevaron preso"
-[Famosos] Univision: texto leído 2449 letras -> https://www.univision.com/famosos/enrique-iglesias-muere-segunda-madre-familia-despide
-Rechazada por la revisión: Muere la “segunda madre” de Enrique Iglesias: la familia del cantante la despide con tristeza -> cifras que no aparecen en las fuentes: 1970
-[Famosos] Univision: texto leído 3815 letras -> https://www.univision.com/temas/sergio-humberto-navarro/page/92
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia a partir de los textos que me pasas. Lo que incluyes es principalmente la página de un sitio de entretenimiento: una biografía del editor, anuncios de Vi')
-[Famosos] Univision: texto leído 1691 letras -> https://www.univision.com/temas/novelas/page/442
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia concreta: es una página de listado de un sitio de entretenimiento, con varios titulares de farándula sin un hecho central verificable. Por eso no puedo escribir un')
+[Famosos] Telemundo: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Liverpool v. Tottenham Hotspurs
+[Famosos] Telemundo: texto leído 253 letras -> https://www.telemundo.com/deportes/bundesliga/temporada-2026/capitulo-41/tve/bayer-leverkusen-vs-eintracht-frankfurt-tmvo13256297
+No se pudo leer el artículo; no se publica para no salir corta: Bayer Leverkusen vs. Eintracht Frankfurt
+[Famosos] Telemundo: texto leído 1360 letras -> https://www.telemundo.com/deportes/premier-league/video/liverpool-vence-en-casa-al-tottenham-hotspurt-y-acecha-a-los-lideres-tmvo13256236
+Cambiada de sección: Famosos -> Deportes: Liverpool vence en casa al Tottenham Hotspurt y acecha a los líderes
+Revisión: corregida (eliminé "Anfield" porque no aparece en las fuentes; quité la frase "La información fue publicada... por Telem
+[Famosos] Telemundo: texto leído 1425 letras -> https://www.telemundo.com/deportes/premier-league/video/newcastle-united-golea-a-domicilio-al-brentford-y-se-mete-a-puestos-de-europa-tmvo13256184
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Newcastle United golea a domicilio al Brentford y se mete a puestos de Europa
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia con los textos que me pasaste. Los materiales son una nota de MLB.com sobre promociones de equipos de ligas menores de béisbol en Estados Unidos, un list')
 [Deportes] MLB.com: texto leído 2691 letras -> https://www.mlb.com/news/nationals-racing-presidents-dance-in-the-nutcracker
 No encaja en ninguna sección, se salta: Every holiday season, the Racing Presidents don their ballet shoes
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: la versión que recibí es una nota de MLB.com sobre promociones de ligas menores de béisbol en 2026 (una lista de 30 promociones de equipos), no una noticia concreta con hechos, ')
 [Deportes] MLB.com: texto leído 4028 letras -> https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio
+Cambiada de sección: Deportes -> Famosos: Murphy discusses all things Springsteen on E Street Radio
 Rechazada por la revisión: Murphy discusses all things Springsteen on E Street Radio -> cifras que no aparecen en las fuentes: 1366
 [Deportes] MLB.com: texto leído 3944 letras -> https://www.mlb.com/news/pipeline-inbox-pirates-seth-hernandez-twins-breakouts-and-more
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nHay un solo texto, de MLB.com, y es una columna de opinión (un "Pipeline Inbox" con las respuestas personales de un analista sobre qué prospectos valen más). No es una noticia concreta ')
-[Deportes] NBA.com: texto leído 108 letras -> https://www.nba.com/watch/video/game-recap-lakers-114-nuggets-106-dec-19
-No se pudo leer el artículo; no se publica para no salir corta: Game Recap: Lakers 114, Nuggets 106 (Dec. 19)
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Inbox: How valuable is Bucs top prospect Hernandez?
 [Deportes] NBA.com: texto leído 1826 letras -> https://www.nba.com/game/lal-vs-den-0022600399/play-by-play
 [Deportes] NBA.com: texto leído 0 letras -> https://statsdmz.nba.com/pdfs/20261219/20261219_LALDEN_book.pdf
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLas dos versiones son páginas de navegación y de estadísticas del sitio NBA.com (menús, listas de equipos, tiendas y un encabezado de acta oficial), sin ninguna narración de un hecho co')
-Es opinión o editorial, se salta: Déficit eléctrico: falacias y realidades del gasto
-Fuente no confiable, se salta: elconstituyente.com.do
-Fuente no confiable, se salta: primicias.net
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: bloomberglinea.com
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Play-by-Play
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_00PM.pdf
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/19/26 04:00 PM
+[Precios y combustibles] Banco Central de la República Dominicana: texto leído 1339 letras -> https://www.bancentral.gov.do/a/d/6466?auxiliarParam=133
+Fuente oficial encontrada: Banco Central de la República Dominicana 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Serie de Estudios Económicos 2025
+[Precios y combustibles] Hoy Digital: texto leído 1177 letras -> https://hoy.com.do/economia/dolar-rd-conoce-tasas-compra-venta-20-diciembre_1112403.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en RD: conoce las tasas de compra y venta de este 20 de diciembre
 [Precios y combustibles] Clarin.com: texto leído 2023 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-domingo-20-de-diciembre-de-2026_0_0wqU1GT7Av.html
 [Precios y combustibles] MARCA: texto leído 2769 letras -> https://www.marca.com/mx/actualidad/dinero/2026/12/20/precio-dolar-hoy-domingo-20-diciembre-2026-peso-vuelve-divisa-depreciada-mundo.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este domingo 20 de diciembre de 2026
-[Precios y combustibles] Hoy Digital: texto leído 5011 letras -> https://hoy.com.do/el-pais/leidas-semana-hoy-te-perdiste-aqui-te-resumimos_1112179.html
-Cambiada de sección: Precios y combustibles -> República Dominicana: Las más leídas de la semana del Hoy: ¿Te perdiste alguna? Aquí te las resumimos
-Revisión: corregida (corregí "Cocho" a "Cochi" según la fuente de Hoy Digital, cambié "Cocho" en ambos idiomas; atribuí a la Polic
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con los textos que me has pasado. La única versión que tengo es la página de navegación de Nintendo (menús, enlaces de tienda y soporte) y no contiene ni')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNota interna: el texto proporcionado como "Versión 1 — Nintendo (FUENTE OFICIAL)" es únicamente la navegación y el encabezado de la página de la tienda de Nintendo. No contiene la infor')
 [Videojuegos] Pokemon.com: texto leído 1968 letras -> https://community.pokemon.com/en-us/discussion/27386/what-pokemon-would-you-want-in-the-next-smash-bros
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): What pokemon would you want in the next smash bros
@@ -127,18 +132,21 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Croc's World Construction Kit 3
 [Videojuegos] Nintendo: texto leído 2372 letras -> https://www.nintendo.com/es-ar/store/products/police-chase-simulator-highway-racers-pursuit-speed-patrol-switch/
-[Videojuegos] Nintendo: texto leído 1496 letras -> https://ec.nintendo.com/AU/en/bundles/70070000042383
-Fuente oficial encontrada: Nintendo, Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLas dos versiones son páginas de producto de Nintendo (una tienda de videojuegos), con descripciones de un juego de simulación de persecuciones policiales. No describen un hecho noticio')
-[Videojuegos] Nintendo: texto leído 1052 letras -> https://www.nintendo.com/es-cl/store/products/police-chase-simulator-highway-racers-pursuit-highway-tunes-70050000085282-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Police Chase Simulator: Highway Racers Pursuit – Highway Tunes
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Police Chase Simulator: Highway Racers Pursuit – Speed Patrol
 [Videojuegos] Nintendo: texto leído 569 letras -> https://share.music.nintendo.com/es-ES/ES/tracks/e0ce004a-e5c7-49ff-8e68-a7b532a6beeb
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de Stack-Up
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
+[Videojuegos] Nintendo: texto leído 2795 letras -> https://www.nintendo.com/es-mx/store/products/star-battle-space-warship-commander-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Star Battle: Space Warship Commander
+[Videojuegos] Nintendo: texto leído 1601 letras -> https://www.nintendo.com/es-ar/store/products/broken-sword-the-smoking-mirror-reforged-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Broken Sword - Las Fuerzas del Mal: Reforged
+Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
+Consejo del día (kiloclaro): Ahorra luz sin sacrificar comodidad
 Marcadores: 24 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-6 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 74 · ya cubiertas: 8 · no confiables: 17 · opinión: 1 · con texto leído: 44 · sin texto: 5 · medios juntados: 3 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 0 · error IA: 10 · descartadas por la IA: 19 · cambiadas de sección: 3 · largas: 2 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Manifestantes acorralan durante horas al presidente del Parlamento israelí
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 4 · ya vistas: 63 · ya cubiertas: 7 · no confiables: 22 · opinión: 0 · con texto leído: 44 · sin texto: 5 · medios juntados: 2 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 25 · cambiadas de sección: 8 · largas: 6 · ocultas (cortas): 3
+Para Instagram (tendencia 3): Ataque de EE.UU. a una lancha en el Caribe deja cuatro muertos
