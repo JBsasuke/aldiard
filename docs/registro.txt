@@ -1,5 +1,5 @@
-Corrida: 2026-12-19 10:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
+Corrida: 2026-12-19 11:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 105, 5900, 6000')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
@@ -13,78 +13,86 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Soy Ejemplo 20
 [República Dominicana] Datos.gob.do: texto leído 5580 letras -> https://datos.gob.do/organization/activity/instituto-nacional-de-migracion-inmrd?before=1746048669.862892
 Fuente oficial encontrada: Datos.gob.do 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Instituto Nacional de Migración (INMRD)-Organizaciones
+[República Dominicana] Consultoría Jurídica del Poder Ejecutivo: texto leído 0 letras -> https://www.consultoria.gov.do/api/document/3334213
+No se pudo leer el artículo; no se publica para no salir corta: HA DADO LA SIGUIENTE LEY:
+[República Dominicana] De Último Minuto: texto leído 3514 letras -> https://deultimominuto.com/deportes/beisbol/aguilas-aplastan-10-2-a-los-gigantes-con-cuatro-jonrones-incluido-uno-de-geraldo-perdomo-en-su-debut/
+Cambiada de sección: República Dominicana -> Deportes: Águilas aplastan 10-2 a los Gigantes con cuatro jonrones, incluido uno de Geraldo Perdomo en su debut
+Revisión: corregida (corregí "5-2" a "5-for-2" en inglés sin cambiar el sentido; eliminé "2-2"/"5-2" ambiguos y ajusté la mención 
+[República Dominicana] De Último Minuto: texto leído 2544 letras -> https://deultimominuto.com/deportes/beisbol/lidom-suspende-a-trevor-bauer-por-un-juego-y-lo-multa-con-rd20000-por-uso-de-sustancia-pegajosa/
+[República Dominicana] Noticias SIN: texto leído 1976 letras -> https://noticiassin.com/deportes/beisbol/2026/12/19/lidom-suspende-a-trevor-bauer-por-sustancia-pegajosa-en-el-guante-2192451/
+[República Dominicana] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/beisbol/nota/_/id/17659541/lidom-suspende-multa-trevor-bauer-sustancia-pegajosa
+Cambiada de sección: República Dominicana -> Deportes: LIDOM suspende a Trevor Bauer por un juego y lo multa con RD$20,000 por uso de sustancia pegajosa
+Revisión: corregida (quité la afirmación de que Bauer "fue expulsado" en el gancho, ya que las fuentes dicen que la expulsión es a
 [República Dominicana] De Último Minuto: texto leído 1698 letras -> https://deultimominuto.com/internacionales/lidera-protestas-contra-israel/
 [República Dominicana] Noticias SIN: texto leído 5910 letras -> https://noticiassin.com/mundo/2026/12/20/netanyahu-impulsa-protestas-contra-el-nuevo-gobierno-de-israel-2192555/
 [República Dominicana] Excélsior: texto leído 3470 letras -> https://www.excelsior.com.mx/internacional/netanyahu-moviliza-miles-contra-nuevo-gobierno-israel-cuestiona-voto-diputados-arabes
 Cambiada de sección: República Dominicana -> Internacionales: Netanyahu moviliza protestas contra nuevo Gobierno de Israel tras perder el poder
 Rechazada por la revisión: Netanyahu moviliza protestas contra nuevo Gobierno de Israel tras perder el poder -> cifras que no aparecen en las fuentes: 0, 7000, 8000
-[República Dominicana] De Último Minuto: texto leído 1975 letras -> https://deultimominuto.com/nacionales/alcaldia-del-dn-impulsa-obras/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Alcaldía del DN avanza en recuperación de espacios públicos, movilidad y deporte
 [República Dominicana] De Último Minuto: texto leído 1665 letras -> https://deultimominuto.com/en/
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[República Dominicana] De Último Minuto: texto leído 2743 letras -> https://deultimominuto.com/loterias/loteria-de-florida/juegos/pick-5-noche/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pick 5 Noche de Florida
-[República Dominicana] De Último Minuto: texto leído 3955 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/el-2027-ya-brilla-en-times-square/
-No encaja en ninguna sección, se salta: Nueva York enciende la cuenta regresiva: el 2027 ya brilla en Times Square
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar una noticia a partir de este material. La única versión que tengo es una página de Federal Register (.gov) que consiste en el aviso legal del sitio FederalRegister.gov, un menú de bú')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto recibido es la portada/aviso general del sitio FederalRegister.gov y su menú de navegación, no una noticia concreta. Además, la única información de fondo ("Either elec')
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 4521 letras -> https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 25 America First Wins This Week
-Fuente no confiable, se salta: remolacha.net
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 1426 letras -> https://eldia.com.do/resultados-de-la-loteria-sabado-de-19-diciembre-2026/
-[Dominicanos en EE.UU.] Infobae: texto leído 4070 letras -> https://www.infobae.com/colombia/2026/12/19/sinuano-dia-resultados-de-hoy-sabado-19-de-diciembre-ganadores-del-ultimo-sorteo/
-[Dominicanos en EE.UU.] MARCA: texto leído 2630 letras -> https://www.marca.com/mx/actualidad/loteria/2026/12/19/resultados-melate-retro-1696-numeros-ganadores-sabado-19-diciembre-2026.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Resultados de la lotería, sábado de 19 diciembre 2026
-[Dominicanos en EE.UU.] CDN: texto leído 2206 letras -> https://cdn.com.do/evergreen/resultados-leidsa-numeros-ganadores-18-de-diciembre-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Resultados Leidsa: Números ganadores 18 de diciembre 2026
 Fuente no confiable, se salta: diariodigitalrd.com
-[Dominicanos en EE.UU.] El Nuevo Día: texto leído 1376 letras -> https://www.elnuevodia.com/english/news/story/undocumented-dominican-national-arrested-for-receiving-packages-with-cocaine-from-puerto-rico/
+[Dominicanos en EE.UU.] El Nuevo Día: texto leído 1262 letras -> https://www.elnuevodia.com/english/news/story/undocumented-dominican-national-arrested-for-receiving-packages-with-cocaine-from-puerto-rico/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Undocumented Dominican national arrested for receiving packages with cocaine from Puerto Rico
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 1979 letras -> https://almomento.net/pronostican-navidad-blanca-en-nueva-york-y-otros-estados-eu/
-Revisión: corregida (se añadió atribución explícita a AlMomento.net en el gancho/clave, se ajustó "pronostican" a "previsiones" en
+Fuente no confiable, se salta: extradigital.com.do
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: prensamercosur.org
+Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: asturiasmundial.com
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 1954 letras -> https://almomento.net/aila-proyecta-recibir-540-mil-pasajeros-durante-la-navidad/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: AILA proyecta recibir 540 mil pasajeros durante la Navidad
+Rechazada por la revisión: AILA proyecta recibir 540 mil pasajeros durante la Navidad -> cifras que no aparecen en las fuentes: 17000, 19000, 521000, 540000
+Fuente no confiable, se salta: sierramaestra.cu
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: swingcompleto.com
+Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: remolacha.net
+[Dominicanos en EE.UU.] Acento: texto leído 7000 letras -> https://acento.com.do/cine/nueva-mirada-al-cine-dominicano-en-2026-con-enfasis-en-los-documentales-9810989.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Nueva mirada al cine dominicano en 2026 con énfasis en los documentales
+Fuente no confiable, se salta: remolacha.net
+[Dominicanos en EE.UU.] Hoy Digital: texto leído 2315 letras -> https://hoy.com.do/el-pais/dominicanos-extranjeros-llegan-republica-dominicana-disfrutar-fiestas-navidad_1112380.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dominicanos y extranjeros llegan a República Dominicana para disfrutar de las fiestas de Navidad
 [Internacionales] The White House (.gov): texto leído 4705 letras -> https://www.whitehouse.gov/briefings-statements/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con el material que me pasaste. La única versión que has enviado es el índice de navegación de la página de Briefings & Statements de la Casa Blanca (men')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con el material que me enviaste. La única versión que tengo es la página de índice de la Casa Blanca (whitehouse.gov): un menú de navegación con títulos ')
 [Internacionales] The White House (.gov): texto leído 3414 letras -> https://www.whitehouse.gov/videos/senate-democrats-had-the-chance-to-put-american-lives-first-instead-they-blocked-dalilahs-law/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Senate Democrats Had the Chance to Put American Lives First - Instead, They BLOCKED Dalilah's Law
-[Internacionales] U.S. Department of State (.gov): texto leído 7000 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet
+[Internacionales] U.S. Department of State (.gov): texto leído 5089 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-announces-5-9-billion-in-commercial-deals-and-commitments-at-the-u-s-africa-business-summit
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Revisión: corregida (corregí "Qaa Albahar Marine Services" a "QAA Albahar Marine Services"? No: la fuente dice "QAA ALBAHAR MARINE
+Rechazada por la revisión: United States Announces $5.9 Billion in Commercial Deals and Commitments at the U.S.-Africa Business Summit -> cifras que no aparecen en las fuentes: 1000, 1900, 5900
+[Famosos] CDN: texto leído 1875 letras -> https://cdn.com.do/internacionales/israel-mata-a-dos-palestinas-en-gaza-ya-son-40-desde-eisenkot/
+[Famosos] ABC: texto leído 549 letras -> https://www.abc.es/internacional/israel-mata-dos-palestinos-gaza-fallecidos-gobierno-20261219103015-nt.html
+Cambiada de sección: Famosos -> Internacionales: Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot
+Revisión: corregida (quité "Al Día" no aplicaba; corregí "Gadi Eisenkot" a "Eisenkot" no—ver nota; atribuí a EFE y al Ministerio d
 Fuente no confiable, se salta: remolacha.net
-[Famosos] Diario Libre: texto leído 1332 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/19/muerte-de-raymond-peguero-en-san-jose-de-ocoa/3754317
-Cambiada de sección: Famosos -> República Dominicana: Acribillan a tiros a un joven en el centro de San José de Ocoa
-Revisión: corregida (quité "Acribillan"→ no aplica; ajusté "fuente policial confirmó a Diario Libre" a "una fuente policial" sin c
 [Famosos] Diario Libre: texto leído 5989 letras -> https://www.diariolibre.com/revista/buena-vida/2026/12/19/hyatt-vivid-punta-cana-una-experiencia-para-los-sentidos/3752888
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Hyatt Vivid Punta Cana, una experiencia que se disfruta con los cinco sentidos
-Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: elperiodico.com.do
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: reddenoticias.online
-Fuente no confiable, se salta: brujuladigital.net
-Fuente no confiable, se salta: hoy.com.py
-Fuente no confiable, se salta: trome.com
-Fuente no confiable, se salta: instyle.es
-Fuente no confiable, se salta: cronicadexalapa.com.mx
+Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: heraldodemexico.com.mx
-Fuente no confiable, se salta: diariodelyaqui.mx
 Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: heraldodemexico.com.mx
+[Famosos] Infobae: texto leído 7000 letras -> https://www.infobae.com/cultura/2026/12/20/queremos-que-el-algoritmo-te-invite-a-visitar-el-prado-sin-viajar-a-madrid-asi-trabaja-el-equipo-digital-de-uno-de-los-museos-mas-famosos-del-mundo/
+Cambiada de sección: Famosos -> Internacionales: “Queremos que el algoritmo te invite a visitar el Prado sin viajar a Madrid”: así trabaja el equipo digital de uno de los museos más famosos del mundo
+Revisión: corregida (se corrigió "Este lunes" sin cambiar fecha; se atribuyó a Infobae las afirmaciones de Pajares y la organizaci
 Fuente no confiable, se salta: anroca.com.ar
 Fuente no confiable, se salta: eldestapeweb.com
 Fuente no confiable, se salta: diariohuarpe.com
-Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: europafm.com
 Fuente no confiable, se salta: corrienteshoy.com
 Fuente no confiable, se salta: minutouno.com
 Fuente no confiable, se salta: los40.com.co
 Fuente no confiable, se salta: reduno.com.bo
-[Famosos] Revista Semana: texto leído 2414 letras -> https://www.semana.com/deportes/articulo/blessd-revela-cuanto-dinero-invirtio-en-el-deportivo-pereira-estamos-es-camellando/202600/
-[Famosos] MARCA: texto leído 4119 letras -> https://www.marca.com/co/2026/12/19/blessd-responde-criticas-abonos-deportivo-pereira-revela-inversion.html
-Cambiada de sección: Famosos -> Deportes: Blessd revela cuánto dinero invirtió en el Deportivo Pereira: “Estamos es camellando”
-Revisión: corregida (eliminé la cifra en COP y la conversión que no aparece en la fuente de forma consistente; atribuí el dato de 
 Fuente no confiable, se salta: tvn.cl
 Fuente no confiable, se salta: lasestrellas.tv
 Fuente no confiable, se salta: debate.com.mx
@@ -97,8 +105,6 @@ Fuente no confiable, se salta: yucatan.com.mx
 Fuente no confiable, se salta: periodicocorreo.com.mx
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: udgtv.com
-[Famosos] Infobae: texto leído 4057 letras -> https://www.infobae.com/entretenimiento/2026/12/19/jack-black-sugiere-que-podria-dejar-hollywood-tras-minecraft-2-asi-imagina-su-retiro-fuera-de-las-camaras/
-Revisión: corregida (la fecha de estreno de Jumanji: Open World en Argentina es 1 de enero de 2027 según la fuente, pero el borrad
 Fuente no confiable, se salta: xataka.com.mx
 Fuente no confiable, se salta: debate.com.mx
 Fuente no confiable, se salta: noticiasvenevision.com
@@ -114,41 +120,42 @@ Fuente no confiable, se salta: solarlatinclub.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: noticiascoopercom.co
 Fuente no confiable, se salta: minuto30.com
-Fuente no confiable, se salta: tribuna.cu
 [Famosos] HOLA: texto leído 5829 letras -> https://www.hola.com/decoracion/20261219941582/casa-raphael-natalia-figueroa-madrid/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Así es 'Los Martos', la exclusiva casa de Raphael y Natalia Figueroa a las afueras de Madrid: 2.400 m² de historia, decoración clásica y más de 40 años de recuerdos
-[Deportes] Lidom: texto leído 1715 letras -> https://lidom.com/estrellas-orientales/lidom-aplica-sancion-a-trevor-bauer-por-uso-de-sustancia-pegajosa-104137.html
-[Deportes] El Nuevo Diario: texto leído 1674 letras -> https://elnuevodiario.com.do/trevor-bauer-es-suspendido-por-un-juego-y-multado-con-rd20-mil-por-uso-de-sustancia-pegajosa/
-Rechazada por la revisión: LIDOM aplica sanción a Trevor Bauer por uso de sustancia pegajosa -> cifras que no aparecen en las fuentes: 20000
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-gigantes/2026/12/19/851493/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Gigantes, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-leones/2026/12/19/851470/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Leones, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/852638
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Nationals vs. Giants, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 251 letras -> https://www.mlb.com/video/lidom-live-aguilas-vs-gigantes-251778
+[Famosos] HOLA: texto leído 4903 letras -> https://www.hola.com/realeza/casa_inglesa/20261219942003/eugenia-york-mudanza-sorpresa-marido-3-hijos-lejos-reino-unido-motivo-peso/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Eugenia de York se muda por sorpresa con su marido y sus 3 hijos lejos de Reino Unido por un motivo de peso
 [Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851493?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: LIVE: Águilas Cibaeñas @ Gigantes del Cibao | 12/19/2026
-[Deportes] MLB.com: texto leído 5380 letras -> https://www.mlb.com/es/news/chris-davis-pitches-in-relief-vs-red-sox
-Revisión: corregida (corregí datos según MLB.com: Davis ponchó a Saltalamacchia, Middlebrooks conectó el elevado al jardín central
-Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Clarin.com: texto leído 2122 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_qpMq36HWEH.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este sábado 19 de diciembre de 2026
-Fuente no confiable, se salta: minuto30.com
+[Deportes] MLB.com: texto leído 269 letras -> https://www.mlb.com/es/video/lidom-live-aguilas-vs-gigantes-251778
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Aguilas Cibaenas vs Gigantes del Cibao
+[Deportes] Lidom: texto leído 1557 letras -> https://lidom.com/leones-del-escogido/santiago-por-algo-nos-dicen-los-duros-de-matar-104101.html
+Revisión: corregida (el manager se llama Ramón Santiago en la fuente, pero las citas en la fuente dicen "Peña" y el cuerpo de la f
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/toros-vs-estrellas/2026/12/19/851512/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Toros contra los Estrellas el 19/12/2026 gratis
+[Deportes] MLB.com: texto leído 320 letras -> https://www.mlb.com/es/video/rodriguez-y-amador-dan-jonrones-de-seguido
+No se pudo leer el artículo; no se publica para no salir corta: Aguilas anotan cuatro en la 9na entrada | 19/12/2026
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/news/leones-vencen-a-tigres-y-aseguran-el-primer-boleto-al-round-robin-en-la-lvbp
+[Deportes] Diario Libre: texto leído 2384 letras -> https://www.diariolibre.com/deportes/beisbol/2026/12/19/lidom-escogido-vence-al-licey-y-asegura-su-boleto-al-round-robin/3754429
+Revisión: corregida (se corrigió "4-for-3" a "3-for-4" en Gurriel Jr. y "4-for-2" a "2-for-4" en Casas; se cambió "Así lo reportó 
 [Precios y combustibles] Infobae: texto leído 3779 letras -> https://www.infobae.com/america/america-latina/2026/12/19/lula-da-silva-cuestiono-a-legisladores-del-congreso-tras-aprobar-el-presupuesto-de-2027-como-es-posible-gobernar-este-pais/
 Cambiada de sección: Precios y combustibles -> Internacionales: Lula da Silva cuestionó a legisladores del Congreso tras aprobar el Presupuesto de 2027: “¿Cómo es posible gobernar este país?”
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé la frase "Esto fue lo que dijo" del gancho que suena a relleno, quité "aun
-Rechazada por la revisión: Lula da Silva cuestionó a legisladores del Congreso tras aprobar el Presupuesto de 2027: “¿Cómo es posible gobernar este país?” -> cifras que no aparecen en las fuentes: 113, 121, 574, 687
+Rechazada por la revisión: Lula da Silva cuestionó a legisladores del Congreso tras aprobar el Presupuesto de 2027: “¿Cómo es posible gobernar este país?” -> cifras que no aparecen en las fuentes: 113, 121, 214, 283, 574, 687
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: bloomberglinea.com
+[Precios y combustibles] Clarin.com: texto leído 2122 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_qpMq36HWEH.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este sábado 19 de diciembre de 2026
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
 [Videojuegos] Nintendo: texto leído 915 letras -> https://www.nintendo.com/au/holiday-deals-sale/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Nintendo Holiday Deals Sale 2026 - Nintendo Australia
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me has pasado es la página de navegación de Nintendo (menús, enlaces y categorías de la tienda y del soporte), sin ninguna noticia concreta. No aparece en él ningún hecho, ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado como Versión 1 corresponde a la página de navegación de Nintendo (menús, enlaces y secciones de tienda y soporte). No contiene una noticia concreta sobre Danganro')
 [Videojuegos] PlayStation.Blog: texto leído 1031 letras -> https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
 Fuente oficial encontrada: PlayStation.Blog 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Share of the Week: Grand Theft Auto VI – Jason and Lucia
@@ -170,15 +177,12 @@ Fuente oficial encontrada: Nintendo
 La IA la descartó (no es noticia, rumor, opinión o publicidad): 31 in 1 Family Games Mega Collection
 [Videojuegos] Nintendo: texto leído 2292 letras -> https://www.nintendo.com/es-ar/store/products/pet-groomer-puppy-spa-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: La versión proporcionada es una página de tienda de Nintendo (descripción de producto), no una noticia. Se trata de la ficha de venta de un videojuego, redactada por su autor, sin hechos noticiosos co')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pet Groomer: Puppy Spa
 [Videojuegos] Nintendo: texto leído 2795 letras -> https://www.nintendo.com/es-mx/store/products/star-battle-space-warship-commander-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Star Battle: Space Warship Commander
-Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 3.
+Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 27 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 5 · ya vistas: 85 · ya cubiertas: 17 · no confiables: 57 · opinión: 0 · con texto leído: 46 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 23 · cambiadas de sección: 4 · largas: 6 · ocultas (cortas): 4
-Para Instagram (tendencia 2): Blessd revela cuánto invirtió en el Deportivo Pereira y responde a las críticas por los abonos
-Para Instagram (tendencia 2): A'ja Wilson y Bam Adebayo esperan su primer hijo
-Para Instagram (tendencia 2): Melania Trump llama "mentiras" las acusaciones de Massie sobre los archivos de Epstein
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 5 · ya vistas: 79 · ya cubiertas: 16 · no confiables: 63 · opinión: 0 · con texto leído: 43 · sin texto: 7 · medios juntados: 4 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 22 · cambiadas de sección: 7 · largas: 6 · ocultas (cortas): 4
