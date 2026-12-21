@@ -1,10 +1,14 @@
-Corrida: 2026-12-21 02:48 AM (hora RD)
+Corrida: 2026-12-21 03:48 AM (hora RD)
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:31180
-No se pudo leer el artículo; no se publica para no salir corta: Detalles de: Temas de salud mental.
+[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 4184 letras -> https://www.gob.do/servicios/registro-diseno-de-productos-mobiliarios-y-objetos-industriales
+Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
+Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir una noticia a partir de esta versión. El texto que recibí es la página de un trámite (requisitos para registrar un diseño de productos ante la Oficina Nacional de Derecho de Autor), ')
+[República Dominicana] Ministerio de Educación de la República Dominicana: texto leído 3284 letras -> https://www.ministeriodeeducacion.gob.do/comunicaciones/noticias/gobierno-mejora-las-condiciones-de-aprendizaje-de-700-estudiantes-con-ampliacion-de-escuela-en-dajabon
+[República Dominicana] Diario Libre: texto leído 1647 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/20/ampliacion-escuela-dajabon-beneficia-a-700-estudiantes/3754691
+Fuente oficial encontrada: Ministerio de Educación de la República Dominicana | para completar: Diario Libre
+Rechazada por la revisión: Gobierno mejora las condiciones de aprendizaje de 700 estudiantes con ampliación de escuela en Dajabón -> cifras que no aparecen en las fuentes: 127
 [República Dominicana] Museos RD: texto leído 1673 letras -> https://museosrd.gob.do/museos/museo-arqueologico-regional-de-altos-de-chavon/
 Fuente oficial encontrada: Museos RD 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Museo Arqueológico Regional de Altos de Chavón
@@ -14,30 +18,27 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Pertenecer al 
 [República Dominicana] DGII: texto leído 1216 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/recurso-gratuito-para-desarrolladores-y-contadores-api-pblica-y-buscador-rpido-de-rnc-dgii/6b281064abeeaf514801ae03
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Recurso gratuito para desarrolladores y contadores: API pública y buscador rápido de RNC (DGII)
-[República Dominicana] De Último Minuto: texto leído 1267 letras -> https://deultimominuto.com/estilo/page/110/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Estilo de Vida | Consejos, Tendencias y Recomendaciones
-[República Dominicana] CDN: texto leído 2951 letras -> https://cdn.com.do/internacionales/3-crecida-de-rios-inunda-ciudades-de-paraguay-y-desplaza-a-miles-de-familias/
-[República Dominicana] Diario Libre: texto leído 3107 letras -> https://www.diariolibre.com/mundo/america-latina/2026/12/20/se-extienden-inundaciones-en-paraguay-y-dejan-25-muertos/3754666
-Cambiada de sección: República Dominicana -> Internacionales: Inundaciones en Paraguay dejan 25 muertos y más de 34,000 familias desplazadas
-Revisión: corregida (corregí "un fenómeno" a "un fenómeno" en el texto inglés "a El Niño phenomenon" → "an El Niño phenomenon"; el
-[República Dominicana] CDN: texto leído 3435 letras -> https://cdn.com.do/internacionales/leon-xiv-pide-viviendas-accesibles-y-alojamientos-para-jovenes/
-Cambiada de sección: República Dominicana -> Internacionales: Papa León XIV pide facilitar viviendas y alojamientos accesibles para los jóvenes
-Revisión: corregida (corregí "a la vivienda de quienes no tienen un lugar donde vivir" para ajustar al texto fuente "a la vivienda
-[República Dominicana] CDN: texto leído 5825 letras -> https://cdn.com.do/internacionales/oms-confirma-tres-casos-de-mers-en-china-y-una-muerte/
-[República Dominicana] Infobae: texto leído 3779 letras -> https://www.infobae.com/america/mundo/2026/12/20/la-oms-informo-que-china-registro-tres-casos-de-coronavirus-mers-una-de-las-personas-infectadas-murio/
-Cambiada de sección: República Dominicana -> Internacionales: OMS confirma tres casos de MERS en China; uno de los pacientes murió
-Revisión: corregida (corregí edades de los pacientes según el informe de la OMS/Infobae, la fecha de notificación y el detalle de 
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/polideportivo/tenis/galardonan-la-copa-cap-cana-de-tenis/
+No se pudo leer el artículo; no se publica para no salir corta: Galardonan la Copa Cap Cana de tenis
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/dinero/consideran-abusivo-aumento-del-peaje-en-6-de-noviembre/
+No se pudo leer el artículo; no se publica para no salir corta: Consideran abusivo aumento del peaje en 6 de Noviembre
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/salud/retiran-del-mercado-mas-de-30-panes-por-presencia-de-fragmentos-de-aluminio/
+No se pudo leer el artículo; no se publica para no salir corta: Retiran del mercado más de 30 panes por presencia de fragmentos de aluminio
 [Dominicanos en EE.UU.] Portal Único de Servicios del Gobierno Dominicano: texto leído 2050 letras -> https://www.gob.do/servicios/programa-de-capacitaciones-para-el-desarrollo-y-fortalecimiento-de-las-capacidades-exportadoras
 Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Programa de Capacitaciones para el Desarrollo y Fortalecimiento de las Capacidades Exportadoras
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 5591 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/
 Fuente oficial encontrada: The White House (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories
-Rechazada por la revisión: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories -> cifras que no aparecen en las fuentes: 3600
-[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 800 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
+No encaja en ninguna sección, se salta: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories
+[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products
+Error IA: ValueError('respuesta sin el formato esperado: Como la única fuente disponible es un texto que, en su mayor parte, son avisos legales del sitio FederalRegister.gov y no el contenido completo de la noticia, no puedo redactar una nota confiable a pa')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1350 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Dominicanos en EE.UU.] Congress.gov: texto leído 0 letras -> https://www.congress.gov/committees/video/house-select-committee-on-the-strategic-competition-between-the-united-states-and-the-chinese-communist-party/hlzs00/0aTzvk8ADtU
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Welcomes Japan’s Adoption of Revised Three Strategic Documents
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 2496 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/
@@ -48,8 +49,8 @@ Fuente oficial encontrada: The White House (.gov)
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Delivers Remarks in Phoenix, AZ
 [Internacionales] The White House (.gov): texto leído 4738 letras -> https://www.whitehouse.gov/briefings-statements/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Estoy listo para redactar esta noticia, pero la versión 1 que me enviaste está incompleta: la página de la Casa Blanca termina en medio de un texto ("Presidential Message on the Seventh Birthday of th')
-[Internacionales] U.S. Department of State (.gov): texto leído 1438 letras -> https://online-auction.state.gov/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto de la Versión 1 que me pasaste está cortado y no contiene la noticia en sí: solo trae el menú de navegación de la página de la Casa Blanca y termina a mitad de un titular ("Pr')
+[Internacionales] U.S. Department of State (.gov): texto leído 1350 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
 [Internacionales] U.S. Department of State (.gov): texto leído 7000 letras -> https://online-auction.state.gov/en-US/Auction/Index/7442d193-97d8-4679-94a4-590a13b2907f/Page/15
@@ -62,7 +63,6 @@ Fuente no confiable, se salta: proceso.hn
 [Famosos] Diario Libre: texto leído 1621 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/20/faride-raful-9-1-1-recibio-mas-de-133-mil-llamadas-por-ruido-en-2026/3754896
 Cambiada de sección: Famosos -> República Dominicana: Más de 133 mil llamadas por ruido recibió el 9-1-1 en el Gran Santo Domingo este 2026, revela Faride
 Rechazada por la revisión: Más de 133 mil llamadas por ruido recibió el 9-1-1 en el Gran Santo Domingo este 2026, revela Faride -> cifras que no aparecen en las fuentes: 133000
-Fuente no confiable, se salta: lakalle.bluradio.com
 Fuente no confiable, se salta: noticiasrcn.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: televicentro.com
@@ -76,73 +76,66 @@ Fuente no confiable, se salta: oncenoticias.hn
 [Famosos] Acento: texto leído 7000 letras -> https://acento.com.do/cultura/aguinaldos-merengues-y-transculturacion-el-archivo-sonoro-de-la-navidad-dominicana-9810709.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aguinaldos, merengues y transculturación: El archivo sonoro de la Navidad dominicana
 Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: latinus.us
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: mundiario.com
-[Famosos] Infobae: texto leído 3434 letras -> https://www.infobae.com/entretenimiento/2026/12/21/jodie-foster-recuerda-como-fue-dirigir-a-robert-downey-jr-en-una-pelicula-antes-de-su-exito-en-marvel-era-magnetico/
-Revisión: corregida (el título en inglés no coincidía con el español —faltaba el cierre de comillas en ambos—; "reparto" y "el bor
-Fuente no confiable, se salta: chicmagazine.com.mx
-[Famosos] Diario AS: texto leído 4206 letras -> https://as.com/meristation/cine/hace-52-anos-el-cine-toco-techo-la-secuela-que-supero-lo-imposible-y-reescribio-la-historia-de-los-oscar-f202612-n/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Hace 52 años el cine tocó techo: la secuela que superó lo imposible y reescribió la historia de los Oscar
-Fuente no confiable, se salta: xataka.com.mx
-Fuente no confiable, se salta: mundoplus.tv
 Fuente no confiable, se salta: minuto60.com
 Fuente no confiable, se salta: unotv.com
-Fuente no confiable, se salta: latingrammy.com
 Fuente no confiable, se salta: diariodeavila.es
 Fuente no confiable, se salta: critica.com.pa
 Fuente no confiable, se salta: lapatilla.com
-Fuente no confiable, se salta: lafolkargentina.com.ar
+Fuente no confiable, se salta: caracol.com.co
 Fuente no confiable, se salta: vivirenelpoblado.com
 Fuente no confiable, se salta: debate.com.mx
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/arrestan-a-casper-smart-exnovio-de-jennifer-lopez-12400485
-No se pudo leer el artículo; no se publica para no salir corta: El exnovio de Jennifer Lopez fue detenido en su domicilio en Los Ángeles tras una llamada de emergencia realizada por su actual pareja
-[Famosos] People en Español: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Una niña de 12 años entre las cinco personas fallecidas tras consumir carne de hipopótamo infectada con ántrax
+Fuente no confiable, se salta: eldebate.com
+[Famosos] HOLA: texto leído 1328 letras -> https://www.hola.com/actualidad/20261221942134/ana-boyer-hijos-casas-jengibre-navidad/
+Revisión: corregida (corregí "dostipicos" a "típicos"; quité "auténticos chefs" por "chefs" para evitar la frase hecha; el resto d
+[Famosos] HOLA: texto leído 5492 letras -> https://www.hola.com/horoscopo/virgo/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Virgo hoy: predicción y características del signo
+[Famosos] HOLA: texto leído 5256 letras -> https://www.hola.com/horoscopo/acuario/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Acuario hoy: predicción y características del signo
+[Famosos] Infobae: texto leído 4156 letras -> https://www.infobae.com/teleshow/2026/12/20/maxi-lopez-en-medio-del-escandalo-por-la-estatua-de-wanda-nara-nego-el-regalo-y-crecen-las-especulaciones-me-molesta/
+Revisión: corregida (se quitó la atribución a Infobae del llanto/pedido de retirar el regalo y de los likes, que sí aparecen en la
+[Deportes] MLB.com: texto leído 3938 letras -> https://www.mlb.com/es/news/el-jonron-de-ken-griffey-jr-que-impacto-un-almacen-en-el-festival-de-jonrones-de-1993
+Revisión: corregida (Corregí "a unos 60 pies más allá de la cerca" aclarando que es la distancia del almacén respecto a la cerca, 
 [Deportes] MLB.com: texto leído 4433 letras -> https://www.mlb.com/es/news/cumpleanos-en-el-beisbol-del-20-de-diciembre
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Estos son los mejores jugadores nacidos el 20 de diciembre
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-leones/2026/12/20/851469/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas 9, Leones 3 Resultado Final (20/12/2026)
-[Deportes] MLB.com: texto leído 4375 letras -> https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 by the numbers: The Year in Prospects
 [Deportes] MLB.com: texto leído 4544 letras -> https://www.mlb.com/news/mlb-network-in-the-open-mental-health-special
 Rechazada por la revisión: Former players open up about mental health in MLB Network special -> cifras que no aparecen en las fuentes: 2017
+[Deportes] MLB.com: texto leído 4375 letras -> https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es un resumen estadístico de temporada publicado por MLB.com sobre el año 2026 en las ligas menores y las Grandes Ligas: cifras generales, datos de drafts, novatos y p')
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto es una lista de promociones de ligas menores de MLB.com, un artículo de servicio sobre entretenimiento en béisbol. No se trata de una noticia concreta con hechos de actualida')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto proporcionado es un artículo de promociones de equipos de ligas menores de MLB.com (un listado de promociones de la temporada 2026, no una noticia concreta de hechos re')
 [Deportes] MLB.com: texto leído 5254 letras -> https://www.mlb.com/news/ted-williams-washington-senators-texas-rangers-manager
 Rechazada por la revisión: When the great Ted Williams managed Rangers in their inaugural season -> cifras que no aparecen en las fuentes: 1971
-Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] Hoy Digital: texto leído 1177 letras -> https://hoy.com.do/economia/dolar-rd-conoce-tasas-compra-venta-20-diciembre_1112403.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en RD: conoce las tasas de compra y venta de este 20 de diciembre
-[Precios y combustibles] El Dia.com.do: texto leído 719 letras -> https://eldia.com.do/banco-central-pone-en-circulacion-dos-nuevas-obras/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Banco Central pone en circulación dos nuevas obras
-Revisión: corregida (eliminé "en un mundo"/relleno no presente; ajusté "encabezó" del inglés a "led" consistente; el borrador ya e
-[Precios y combustibles] Clarin.com: texto leído 2023 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-domingo-20-de-diciembre-de-2026_0_0wqU1GT7Av.html
-[Precios y combustibles] MARCA: texto leído 2769 letras -> https://www.marca.com/mx/actualidad/dinero/2026/12/20/precio-dolar-hoy-domingo-20-diciembre-2026-peso-vuelve-divisa-depreciada-mundo.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este domingo 20 de diciembre de 2026
-[Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/
-Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo se puede redactar una noticia a partir de este texto. La única versión disponible es la página de navegación de Nintendo (menús, enlaces de tienda y soporte), sin información concret')
+Fuente no confiable, se salta: facebook.com
+[Precios y combustibles] AlMomento.net: texto leído 3782 letras -> https://almomento.net/canasta-familiar-cierra-en-alza-en-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Canasta familiar cierra en alza en 2026
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] Cinco Días: texto leído 0 letras -> https://cincodias.elpais.com/aniversario/48-a/2026-12-21/crecer-descarbonizar-y-contener-costes-el-triple-reto-de-la-aviacion.html
+No se pudo leer el artículo; no se publica para no salir corta: Crecer, descarbonizar y contener costes: el triple reto de la aviación
+Fuente no confiable, se salta: proceso.com.do
+[Precios y combustibles] Diario Libre: texto leído 2256 letras -> https://www.diariolibre.com/economia/energia/2026/12/20/empresa-united-petroleum-inaugura-estacion-de-combustible-en-sosua/3754600
+La IA la descartó (no es noticia, rumor, opinión o publicidad): United Petroleum inaugura estación de servicio en Sosúa
 [Videojuegos] Pokemon.com: texto leído 718 letras -> https://www.pokemon.com/uk/pokemon-tcg/pokemon-cards/series/me06/90/
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Adventure Lantern | Delta Reign | TCG Card Database
+[Videojuegos] Pokemon.com: texto leído 757 letras -> https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/series/me06/102/
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Tate & Liza’s Training | Delta Reign | TCG Card Database
 [Videojuegos] Nintendo: texto leído 908 letras -> https://www.nintendo.com/es-co/store/products/beyblade-x-evobattle-digital-beybooster-vol-11-70050000085103-switch/
+[Videojuegos] Nintendo: texto leído 703 letras -> https://ec.nintendo.com/AU/en/aocs/70050000085104
 [Videojuegos] PlayStation Store: texto leído 717 letras -> https://store.playstation.com/en-my/product/JP0536-PPSA38805_00-00000000000VOL11
-Fuente oficial encontrada: Nintendo, PlayStation Store 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia como nota periodística porque no es una noticia concreta: las dos versiones son fichas de venta de un contenido digital (una ampliación para el juego BEYBLADE X EVOBATTL')
-[Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/danganronpa-2x2-switch-2/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
+Fuente oficial encontrada: Nintendo, Nintendo, PlayStation Store 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): BEYBLADE X EVOBATTLE DIGITAL BEYBOOSTER VOL.11
 [Videojuegos] Nintendo: texto leído 2023 letras -> https://www.nintendo.com/es-pe/store/products/fall-buddies-st-patricks-day-edition-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): FALL BUDDIES – St. Patrick’s Day Edition
-[Videojuegos] Nintendo: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: FALL BUDDIES – Luck Skin Pack
+Error IA: ValueError('respuesta sin el formato esperado: Este texto es una página de producto de Nintendo (la tienda de Nintendo) para un paquete de videojuego, no una noticia. Solo describe el contenido del paquete: el juego Fall Buddies y el pack de skins')
+[Videojuegos] Nintendo: texto leído 1136 letras -> https://share.music.nintendo.com/es-MX/MX/tracks/528eba37-9889-4751-93eb-aa5943f79d2d
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de Yoshi (Game Boy)
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 72 · ya cubiertas: 14 · no confiables: 34 · opinión: 0 · con texto leído: 38 · sin texto: 5 · medios juntados: 2 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 0 · error IA: 4 · descartadas por la IA: 21 · cambiadas de sección: 6 · largas: 5 · ocultas (cortas): 5
+7 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 90 · ya cubiertas: 16 · no confiables: 29 · opinión: 0 · con texto leído: 37 · sin texto: 5 · medios juntados: 0 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 0 · error IA: 6 · descartadas por la IA: 21 · cambiadas de sección: 1 · largas: 3 · ocultas (cortas): 4
