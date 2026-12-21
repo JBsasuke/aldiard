@@ -1,38 +1,25 @@
-Corrida: 2026-12-21 08:48 AM (hora RD)
+Corrida: 2026-12-21 09:48 AM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2848 letras -> https://presidencia.gob.do/noticias/ministerio-de-defensa-realiza-pruebas-finales-del-vehiculo-blindado-furia-bvd-2
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (se quitó la atribución de la frase sobre "más uso de recursos y talento nacional", que no aparece en la fuent
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2132 letras -> https://presidencia.gob.do/noticias/gobierno-entrega-ocho-viviendas-familias-afectadas-por-incendio-en-san-cristobal
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (la fuente dice "ocho viviendas" en total, pero el proyecto describe seis viviendas en tres dúplex más dos ind
-[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 4184 letras -> https://www.gob.do/servicios/registro-diseno-de-productos-mobiliarios-y-objetos-industriales
-Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esa noticia. El material que me pasas es una página de servicio del gobierno (requisitos para registrar un diseño de productos ante la ONDA), no una noticia: no descr')
-[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 2359 letras -> https://www.gob.do/servicios/consultas-a-la-superintendencia-del-mercado-de-valores
-Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Consultas a la Superintendencia del Mercado de Valores
-[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Exportación de Tabaco que incluye Aérea y marítima
-[República Dominicana] DGII: texto leído 1216 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/recurso-gratuito-para-desarrolladores-y-contadores-api-pblica-y-buscador-rpido-de-rnc-dgii/6b281064abeeaf514801ae03
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Recurso gratuito para desarrolladores y contadores: API pública y buscador rápido de RNC (DGII)
-[República Dominicana] De Último Minuto: texto leído 3606 letras -> https://deultimominuto.com/deportes/futbol/el-veredicto-por-la-muerte-de-maradona-se-conocera-este-martes/
-Cambiada de sección: República Dominicana -> Deportes: El veredicto por la muerte de Maradona se conocerá este martes
-Revisión: corregida (ajusté "Veredicto" a "El veredicto" en el título, "Maradona" a "Maradona" en el gancho sin cambio; corregí en
-[República Dominicana] De Último Minuto: texto leído 4391 letras -> https://deultimominuto.com/tecnologia/dji-osmo-mobile-9-filtracion/
-Error IA: ValueError('respuesta sin el formato esperado: La versión que pasaste está cortada justo al final del texto, así que no puedo confirmar lo que viene en la caja ni el cierre del artículo. Con la información disponible, puedo escribir la nota, pero ')
-[Dominicanos en EE.UU.] Portal Único de Servicios del Gobierno Dominicano: texto leído 2050 letras -> https://www.gob.do/servicios/programa-de-capacitaciones-para-el-desarrollo-y-fortalecimiento-de-las-capacidades-exportadoras
-Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Programa de Capacitaciones para el Desarrollo y Fortalecimiento de las Capacidades Exportadoras
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4535 letras -> https://presidencia.gob.do/noticias/superate-abre-nuevas-oficinas-en-villa-bisono-y-punal-santiago
+[República Dominicana] El Nuevo Diario: texto leído 2858 letras -> https://elnuevodiario.com.do/superate-abre-oficinas-en-villa-bisono-y-punal-de-santiago-para-atender-a-mas-de-8900-familias/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+Revisión: corregida (Eliminé la atribución de "ubicada en el ayuntamiento" a la Presidencia cuando no hay problema real; corregí "
+[República Dominicana] Presidencia de la República Dominicana: texto leído 2306 letras -> https://presidencia.gob.do/noticias/la-republica-dominicana-supera-los-11-millones-de-visitantes-y-reduce-la-pobreza-monetaria
+[República Dominicana] Periódico elDinero: texto leído 2014 letras -> https://eldinero.com.do/392443/republica-dominicana-supera-los-11-millones-de-visitantes-y-reduce-la-pobreza-monetaria/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Periódico elDinero
+Revisión: corregida (se quitó "que afectan el empleo y el bolsillo de las familias dominicanas" del IMPORTA por ser una afirmación
+[República Dominicana] Presidencia de la República Dominicana: texto leído 734 letras -> https://presidencia.gob.do/noticias/edesur-aumenta-capacidad-de-subestacion-electrica-de-azua-para-beneficiar-36-sectores
+[República Dominicana] Hoy Digital: texto leído 1289 letras -> https://hoy.com.do/el-pais/edesur-aumenta-capacidad-subestacion-azua-beneficiar-36-sectores_1112406.html
+[República Dominicana] El Nuevo Diario: texto leído 1117 letras -> https://elnuevodiario.com.do/edesur-aumenta-capacidad-electrica-en-azua-para-beneficiar-a-36-sectores/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Hoy Digital
+Revisión: corregida (quité "primeros" de "serán los primeros beneficiados" porque las fuentes no lo dicen; "beneficiarán"/"will be
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esta noticia a partir de la única fuente que me diste. El texto es una página de avisos del Federal Register (FederalRegister.gov) sobre una regla propuesta de la FDA, y e')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1350 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] Congress.gov: texto leído 0 letras -> https://www.congress.gov/committees/video/house-select-committee-on-the-strategic-competition-between-the-united-states-and-the-chinese-communist-party/hlzs00/L8os3ratEX8
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Welcomes Japan’s Adoption of Revised Three Strategic Documents
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3581 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-delivers-remarks-in-phoenix-az/
@@ -42,20 +29,18 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
 Fuente no confiable, se salta: newsinamerica.com
-Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1599 letras -> https://elnuevodiario.com.do/jce-informa-que-326877-dominicanos-en-el-exterior-han-renovado-su-cedula/
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 1051 letras -> https://almomento.net/jce-326877-dominicanos-exterior-han-renovado-su-cedula/
-Rechazada por la revisión: JCE informa que 326,877 dominicanos en el exterior han renovado su cédula -> cifras que no aparecen en las fuentes: 326, 326000, 877
+[Dominicanos en EE.UU.] N Digital: texto leído 4145 letras -> https://n.com.do/2026/12/20/dominicanos-que-han-puesto-en-alto-el-nombre-del-pais-en-el-extranjero/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dominicanos que han puesto en alto el nombre del país en el extranjero
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1877 letras -> https://elnuevodiario.com.do/fuerza-del-pueblo-en-pensilvania-ee-uu-asegura-que-trabajan-para-llevar-a-leonel-fernandez-al-poder/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dirigentes de la Fuerza del Pueblo en Pensilvania trabajan para llevar a Leonel Fernández al poder
 [Internacionales] U.S. Department of State (.gov): texto leído 7000 letras -> https://online-auction.state.gov/en-US/Auction/Index/7442d193-97d8-4679-94a4-590a13b2907f/Page/15
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): San Salvador Online Auction
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto proporcionado es el listado de una subasta en línea de bienes del Departamento de Estado de EE.UU. (muebles, electrodomésticos y equipos usados, en su mayoría dañados o')
 [Internacionales] U.S. Department of State (.gov): texto leído 801 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-21-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 21, 2026
-[Internacionales] Administración de Servicios Generales de Puerto Rico (.gov): texto leído 0 letras -> https://asg.pr.gov/subastas/documentos/jedi/25J-21985/2625665.pdf/?view=1
-No se pudo leer el artículo; no se publica para no salir corta: MINUTA NUM. 1 Número Pre-Subasta: 25J-21985 Nombre Pre-Subasta: PARA LA ADQUISICION DE SERVICIOS DE RECONSTRUCCION PARA ESTACI
+[Internacionales] mn.gov: texto leído 162 letras -> https://mn.gov/adresources/es/search/?query=FT-1000.3300&query_label=Asistencia%20de%20Beneficios%20para%20Inmigrantes&query_type=taxonomy&page=4
+No se pudo leer el artículo; no se publica para no salir corta: Asistencia de Beneficios para Inmigrantes
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: critica.com.pa
 Fuente no confiable, se salta: proceso.hn
@@ -66,53 +51,48 @@ Fuente no confiable, se salta: noticiasrcn.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: elviajero.com.do
 [Famosos] Listín Diario: texto leído 1595 letras -> https://listindiario.com/entretenimiento/farandula/20261221/supremo-declarado-ganador-casa-alofoke-3-recibe-10-millones-pesos_934502.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Supremo es declarado ganador de "La casa de Alofoke 3" y recibe 10 millones de pesos antes de la final
+Rechazada por la revisión: Supremo es declarado ganador de "La casa de Alofoke 3" y recibe 10 millones de pesos antes de la final -> cifras que no aparecen en las fuentes: 100000, 165000, 50000
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: tiempo.hn
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: ntelemicro.com
-[Famosos] Univision: texto leído 1763 letras -> https://www.univision.com/temas/entretenimiento/page/2114
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Entretenimiento - Página 2114
-[Famosos] Univision: texto leído 1752 letras -> https://www.univision.com/temas/entretenimiento/page/2115
-Error IA: ValueError('respuesta sin el formato esperado: Este texto es una página de índice de entretenimiento de Univision, no una noticia concreta. No contiene un hecho específico que podamos desarrollar como nota, sino una lista de titulares de farándula')
-[Famosos] Univision: texto leído 1902 letras -> https://www.univision.com/temas/entretenimiento/page/2116
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Entretenimiento - Página 2116
-[Famosos] Univision: texto leído 2168 letras -> https://www.univision.com/temas/entretenimiento/page/2118
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Entretenimiento - Página 2118
-[Deportes] Lidom: texto leído 1458 letras -> https://lidom.com/aguilas-cibaenas/steward-berroaestamos-en-el-momento-indicado-104320.html
-Revisión: corregida (corregí "pelotero" a "jardinero" en el texto en español por consistencia con la fuente y las demás referencia
+[Famosos] Telemundo: texto leído 4123 letras -> https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/temporada-2026/capitulo-354/tve/noticias-telemundo-en-la-noche-12-20-tmvo13256527
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Noticias Telemundo en la Noche 12/20
+[Famosos] Telemundo: texto leído 2169 letras -> https://www.telemundo.com/noticias/edicion-noticias-telemundo/ciencia-y-tecnologia/video/cerca-del-70-de-los-estadounidenses-teme-que-la-inteligencia-artificial-provoque-una-crisis-grave-tmvo13256441
+[Famosos] Infobae: texto leído 3469 letras -> https://www.infobae.com/estados-unidos/2026/12/20/siete-de-cada-10-estadounidenses-temen-una-crisis-grave-por-la-ia-en-el-proximo-ano/
+Cambiada de sección: Famosos -> Internacionales: Cerca del 70% de los estadounidenses teme que la inteligencia artificial provoque una crisis grave
+Revisión: corregida (quité "cabe"/relleno no presente; corregí "terrorista" ausente; ajusté atribuciones y "crisis" en el titular;
+[Famosos] Telemundo: texto leído 2214 letras -> https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/internacional/video/paquete-navideno-cruza-cuatro-veces-el-atlantico-sin-llegar-a-su-destino-en-reino-unido-tmvo13256513
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Paquete navideño cruza cuatro veces el Atlántico sin llegar a su destino en Reino Unido
+[Famosos] Telemundo: texto leído 4123 letras -> https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/temporada-2026/capitulo-353/tve/noticias-telemundo-en-la-noche-12-19-tmvo13256329
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto recibido es la portada de un noticiero televisivo (lista de titulares y clips de video), no una noticia concreta con hechos desarrollados. No hay suficiente información')
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/bravos-vs-tigres/2026/12/20/869888/final
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Bravos 9, Tigres 8 Resultado Final (20/12/2026)
 [Deportes] MLB.com: texto leído 4433 letras -> https://www.mlb.com/es/news/cumpleanos-en-el-beisbol-del-20-de-diciembre
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Estos son los mejores jugadores nacidos el 20 de diciembre
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLos textos que me pasaste son un artículo de MLB.com (un ranking de héroes de playoffs) y no tratan de un hecho noticioso concreto. Es una nota de análisis y listados sobre la boleta de')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material que me pasas es un artículo de MLB.com sobre un ranking de héroes de postemporada en la boleta de 2027 del Salón de la Fama, y solo hay una versión (PERIÓDICO) que, además, ')
 [Deportes] MLB.com: texto leído 4375 letras -> https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste no es suficiente para escribir una noticia confiable de Al Día RD. Solo hay una versión, de MLB.com (un periódico), y su contenido es un resumen estadístico de ')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/walter-johnson-on-the-best-game-of-his-career
+Revisión: corregida (corregí "Debutó... perdió 3–2... bunteaban" sin cambiar hechos; quité la frase de cierre con "talento terminó
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto proporcionado es una lista de promociones de ligas menores de béisbol (MLB.com) y no describe un hecho noticioso concreto y actual, sino un repaso de promociones de la ')
-[Deportes] MLB.com: texto leído 5254 letras -> https://www.mlb.com/news/ted-williams-washington-senators-texas-rangers-manager
-Rechazada por la revisión: When the great Ted Williams managed Rangers in their inaugural season -> cifras que no aparecen en las fuentes: 1971, 90
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: proceso.com.do
-Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] Diario Libre: texto leído 2256 letras -> https://www.diariolibre.com/economia/energia/2026/12/20/empresa-united-petroleum-inaugura-estacion-de-combustible-en-sosua/3754600
-La IA la descartó (no es noticia, rumor, opinión o publicidad): United Petroleum inaugura estación de servicio en Sosúa
-Fuente no confiable, se salta: comercioyjusticia.info
-[Precios y combustibles] AlMomento.net: texto leído 3782 letras -> https://almomento.net/canasta-familiar-cierra-en-alza-en-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Canasta familiar cierra en alza en 2026
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: eldestapeweb.com
-Es opinión o editorial, se salta: ¿Dónde están los ‘líderes’?
+La IA la descartó (no es noticia, rumor, opinión o publicidad): The best Minor League promos of 2026 -- one from every organization
+[Precios y combustibles] Periódico elDinero: texto leído 2588 letras -> https://eldinero.com.do/392456/conozca-la-tasa-de-cambio-del-dolar-en-los-principales-bancos-de-rd-6/
+Revisión: aprobada
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material es la página de navegación de Nintendo (menús, enlaces y categorías de la tienda y del soporte) y no describe ningún hecho noticioso concreto. Solo contiene el título "Dan')
-[Videojuegos] Nintendo: texto leído 2625 letras -> https://www.nintendo.com/en-ca/store/products/pixie-plates-xmas-edition-switch/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste material no es una noticia concreta. Es el contenido de la página de Nintendo (menús, enlaces de navegación y secciones de la tienda) y no informa de ningún hecho sobre el lanzamie')
+[Videojuegos] Nintendo: texto leído 4554 letras -> https://support.nintendo.com/ph/nso/expansion/acbaa-aoc/index.html
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pixie Plates: Xmas Edition
+La IA la descartó (no es noticia, rumor, opinión o publicidad): "Animal Crossing: New Horizons – Happy Home Paradise" Downloadable Content
+[Videojuegos] Nintendo: texto leído 770 letras -> https://www.nintendo.com/en-gb/News/2026/December/Check-out-these-free-demos-and-free-to-play-games-on-Nintendo-Switch-2-and-Nintendo-Switch--3267451.html
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Check out these free demos and free-to-play games on Nintendo Switch 2 and Nintendo Switch!
 [Videojuegos] Pokemon.com: texto leído 718 letras -> https://www.pokemon.com/uk/pokemon-tcg/pokemon-cards/series/me06/90/
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Adventure Lantern | Delta Reign | TCG Card Database
@@ -122,23 +102,22 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Tate & Liza’
 [Videojuegos] Pokemon.com: texto leído 7000 letras -> https://community.pokemon.com/en-us/discussion/27381/random-story-i-wrote-back-in-june
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Random story I wrote back in june
-[Videojuegos] Nintendo: texto leído 604 letras -> https://share.music.nintendo.com/es-ES/ES/officialPlaylists/ff618ded-a24e-42ed-9073-681e6cd1925f
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Temas para reproducir en bucle
 [Videojuegos] Nintendo: texto leído 5077 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Croc-s-World-Construction-Kit-3-3253493.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Croc's World Construction Kit 3
+[Videojuegos] Nintendo: texto leído 334 letras -> https://www.nintendo.com/es-mx/store/products/freaky-trip-winter-wave-switch/dlc/
+No se pudo leer el artículo; no se publica para no salir corta: Freaky Trip Winter Wave
 [Videojuegos] Nintendo: texto leído 908 letras -> https://www.nintendo.com/es-co/store/products/beyblade-x-evobattle-digital-beybooster-vol-11-70050000085103-switch/
 [Videojuegos] PlayStation: texto leído 1564 letras -> https://store.playstation.com/es-mx/product/JP0536-PPSA38805_00-000000000000VOL9
-[Videojuegos] Nintendo: texto leído 703 letras -> https://ec.nintendo.com/AU/en/aocs/70050000085104
-Fuente oficial encontrada: Nintendo, PlayStation, Nintendo 
+Fuente oficial encontrada: Nintendo, PlayStation 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): BEYBLADE X EVOBATTLE DIGITAL BEYBOOSTER VOL.11
 [Videojuegos] Nintendo: texto leído 2439 letras -> https://www.nintendo.com/es-pe/store/products/evo-pop-platinum-edition-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no es una noticia. Es la ficha de producto de un videojuego publicada por Nintendo: describe las características de "Evo Pop: Platinum Edition" y contiene enlaces de tienda, etiquetas y ad')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Evo Pop: Platinum Edition
 Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
+Consejo del día (divisas): Cuida tu dinero y tus remesas
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-6 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 6 · ya vistas: 78 · ya cubiertas: 12 · no confiables: 25 · opinión: 1 · con texto leído: 42 · sin texto: 3 · medios juntados: 0 · con fuente oficial: 22 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 2 · error IA: 9 · descartadas por la IA: 23 · cambiadas de sección: 2 · largas: 4 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Senado de EE. UU. confirma a Austin Holmes como embajador en Haití
+9 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 4 · ya vistas: 63 · ya cubiertas: 12 · no confiables: 15 · opinión: 0 · con texto leído: 39 · sin texto: 3 · medios juntados: 4 · con fuente oficial: 19 · aprobadas por la revisión: 1 · corregidas por la revisión: 5 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 3 · error IA: 5 · descartadas por la IA: 20 · cambiadas de sección: 2 · largas: 6 · ocultas (cortas): 3
+Para Instagram (tendencia 2): Edesur amplía la subestación eléctrica de Azua y beneficia a 36 sectores
