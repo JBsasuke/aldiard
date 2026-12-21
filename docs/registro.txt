@@ -1,121 +1,157 @@
-Corrida: 2026-12-21 04:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 140, 6000')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2492 letras -> https://presidencia.gob.do/noticias/ministro-de-cultura-juramenta-las-nuevas-directoras-del-teatro-nacional-y-bellas-artes
-[República Dominicana] N Digital: texto leído 2265 letras -> https://n.com.do/2026/12/21/ministro-de-cultura-juramenta-nuevas-directoras-del-teatro-nacional-y-de-bellas-artes/
-[República Dominicana] De Último Minuto: texto leído 2698 letras -> https://deultimominuto.com/uncategorized/salcedo-juramenta-directoras/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: De Último Minuto
-Revisión: corregida (quité "Las designaciones cumplen con" → "Las designaciones siguen", eliminé "hoy"/"ahora" sin respaldo en fue
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] repositorio.msp.gob.do: texto leído 393 letras -> https://repositorio.msp.gob.do/items/dde4baeb-5bdc-4aea-8cae-922b3ca79f64
-No se pudo leer el artículo; no se publica para no salir corta: Boletín Epidemiológico semanal: Semana epidemiológica No. 39, año 2017
-[República Dominicana] De Último Minuto: texto leído 1516 letras -> https://deultimominuto.com/nacionales/adela-tejada-encabeza/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí el título en español: faltaba el cierre de comillas; la fuente cita el nom
-Revisión: corregida (corregí el título en español: faltaba el cierre de comillas; la fuente cita el nombre del operativo entre com
-[República Dominicana] De Último Minuto: texto leído 4542 letras -> https://deultimominuto.com/deportes/espana-knicks-cerveceros-y-antonelli-protagonizan-los-grandes-acontecimientos-deportivos-de-2026/
-Cambiada de sección: República Dominicana -> Deportes: España, Knicks, Cerveceros y Antonelli protagonizan los grandes acontecimientos deportivos de 2026
-Revisión: corregida (eliminé la mención de Karl-Anthony Towns como "de ascendencia dominicana" en el texto de español y su equival
-[República Dominicana] De Último Minuto: texto leído 4267 letras -> https://deultimominuto.com/nacionales/chalecos-del-swat-avenida-ecologica/
-Revisión: corregida (eliminé la atribución errónea de que los agentes "pidieron" a Defensa sin matiz, reatribuí "Firulais" y el dr
+Corrida: 2026-12-21 05:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
+[República Dominicana] MIREX | Ministerio de Relaciones Exteriores: texto leído 3933 letras -> https://mirex.gob.do/mirex-asume-compromiso-estrategico-de-integridad-y-transparencia-en-la-gestion-publica/
+[República Dominicana] N Digital: texto leído 2431 letras -> https://n.com.do/2026/12/21/mirex-firma-compromiso-para-prevenir-corrupcion-y-fortalecer-transparencia-en-embajadas/
+[República Dominicana] El Nuevo Diario: texto leído 3895 letras -> https://elnuevodiario.com.do/mirex-refuerza-politica-de-transparencia-e-integridad-y-compromete-a-sus-embajadores-a-prevenir-la-corrupcion/
+Fuente oficial encontrada: MIREX | Ministerio de Relaciones Exteriores | para completar: El Nuevo Diario
+Revisión: corregida (quité "Conoce los detalles" del gancho por tono de relleno; el IMPORTA apuntaba a "gestión de recursos y serv
+[República Dominicana] DGII: texto leído 1181 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/puedo-seguir-facturando-en-el-facturador-de-la-dgii-gratuito-si-me-he-certificado-con-una-plataforma-externa/6b297ea33c2e0c8f6aff9120
+Fuente oficial encontrada: DGII 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Puedo seguir facturando en el facturador de la dgii gratuito si me he certificado con una plataforma externa?
+[República Dominicana] De Último Minuto: texto leído 2919 letras -> https://deultimominuto.com/internacionales/el-consejo-de-seguridad/
+No se pudo bajar la página: <HTTPError 406: 'Not Acceptable'>
+[República Dominicana] UN News: texto leído 1265 letras -> https://news.un.org/es/story/2026/12/1542316
+[República Dominicana] DW.com: texto leído 2046 letras -> https://www.dw.com/es/propuesta-catherine-pollard-como-secretaria-general-interina-de-la-onu/a-80273221
+[República Dominicana] EFE - Agencia de noticias: texto leído 2630 letras -> https://efe.com/mundo/2026-12-21/onu-consejo-seguridad-propone-catherine-pollard-secretaria-general-interina/
+Fuente oficial encontrada: UN News | para completar: De Último Minuto
+Cambiada de sección: República Dominicana -> Internacionales: El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU
+Revisión: corregida (se corrigió "por aclamación" en el inglés que decía "unanimously", que no aparece en las fuentes como unanimi
+[República Dominicana] De Último Minuto: texto leído 1606 letras -> https://deultimominuto.com/economia/el-oro-esta-us697-60-por-debajo/
+Cambiada de sección: República Dominicana -> Precios y combustibles: El oro está US$697.60 por debajo de lo que se proyectó en el Presupuesto de 2026
+Revisión: corregida (eliminé "muy por encima del nivel registrado" por ser un juicio no atribuido en la fuente y añadí la atribuci
+[República Dominicana] De Último Minuto: texto leído 3862 letras -> https://deultimominuto.com/nacionales/policia-desvincula-508-agentes/
+[República Dominicana] Diario Libre: texto leído 1694 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/21/cuantos-agentes-de-la-policia-han-sido-desvinculado-en-el-ano/3755545
+Revisión: corregida (atribución a Diario Libre del dato de 40 oficiales; "Ella" → "Raful" y aclaración de que el Consejo lo presid
+[República Dominicana] De Último Minuto: texto leído 1574 letras -> https://deultimominuto.com/entretenimiento/santiago-matias-anuncia/
+Cambiada de sección: República Dominicana -> Famosos: Santiago Matías anuncia “El Aguinaldo de La Casa de Alofoke 3” con recorrido por el Gran Santo Domingo
+Revisión: corregida (se ajustó la frase "de acuerdo con la imagen compartida por Matías" para atribuir el recorrido a la publicaci
+[República Dominicana] De Último Minuto: texto leído 2466 letras -> https://deultimominuto.com/internacionales/el-ministro-de-defensa-2/
+[República Dominicana] 20 Minutos: texto leído 2797 letras -> https://www.20minutos.es/internacional/nuevo-ministro-defensa-israel-reconoce-que-ha-frenado-una-orden-netanyahu-para-atacar-iran_7076429_0.html
+Cambiada de sección: República Dominicana -> Internacionales: El ministro de Defensa de Israel reconoce que frenó el ataque a Irán de Netanyahu
+Revisión: corregida (se corrigió el error en el borrador que llama "primer ministro, Gadi Eisenkot" a quien en las fuentes es líde
+[República Dominicana] De Último Minuto: texto leído 2295 letras -> https://deultimominuto.com/internacionales/motin-e-incendio-en-una-carcel/
+Cambiada de sección: República Dominicana -> Internacionales: Motín e incendio en una cárcel de Acapulco tras una inspección de las autoridades mexicanas
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "cabe destacar"-tipo relleno no presente; ajusté "Familias da su versión" 
+Revisión: corregida (eliminé "cabe destacar"-tipo relleno no presente; ajusté "Familias da su versión" no aplica; atribuí a la tes
+[República Dominicana] De Último Minuto: texto leído 2495 letras -> https://deultimominuto.com/internacionales/tres-detenidos-en-una-protesta/
+[República Dominicana] Infobae: texto leído 2221 letras -> https://www.infobae.com/america/agencias/2026/12/21/tres-detenidos-en-una-protesta-contra-el-gobierno-por-provocar-incendios-en-jerusalen/
+Cambiada de sección: República Dominicana -> Internacionales: Tres detenidos en una protesta contra el Gobierno por provocar incendios en Jerusalén
+Rechazada por la revisión: Tres detenidos en una protesta contra el Gobierno por provocar incendios en Jerusalén -> cifras que no aparecen en las fuentes: 200
+[Dominicanos en EE.UU.] En Salud Digital: texto leído 2280 letras -> https://ensaluddigital.gob.do/vicepresidenta-raquel-pena-entrega-ampliacion-emergencia-hospital-municipal-villa-altagracia/
+Fuente oficial encontrada: En Salud Digital 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Vicepresidenta Raquel Peña entrega ampliación Emergencia Hospital Municipal Villa Altagracia
+Rechazada por la revisión: Vicepresidenta Raquel Peña entrega ampliación Emergencia Hospital Municipal Villa Altagracia -> cifras que no aparecen en las fuentes: 97000
+[Dominicanos en EE.UU.] The White House (.gov): texto leído 3515 letras -> https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/
+[Dominicanos en EE.UU.] Senator Patty Murray (.gov): texto leído 7000 letras -> https://www.murray.senate.gov/senator-murray-slams-trump-and-jd-vances-new-rule-that-siphons-child-care-funding-away-from-single-parents-working-families-undercuts-safety-protections-and-denies-child-care-to-americ/
+Fuente oficial encontrada: The White House (.gov), Senator Patty Murray (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children's Accounts TODAY!
+Rechazada por la revisión: Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children's Accounts TODAY! -> cifras que no aparecen en las fuentes: 6250
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3581 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-delivers-remarks-in-phoenix-az/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Delivers Remarks in Phoenix, AZ
-Fuente no confiable, se salta: travelandleisure-es.com
-Fuente no confiable, se salta: newsinamerica.com
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 3451 letras -> https://elnuevodiario.com.do/dominicana-es-condenada-a-27-meses-de-prision-en-ee-uu-por-estafar-con-mas-de-us1m-al-seguro-de-desempleo/
-Revisión: corregida (cambié "Fiscal federal" por "fiscal federal" en minúscula, ajusté "Federal Prosecutor" a "federal prosecutor"
-[Dominicanos en EE.UU.] N Digital: texto leído 4145 letras -> https://n.com.do/2026/12/20/dominicanos-que-han-puesto-en-alto-el-nombre-del-pais-en-el-extranjero/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Dominicanos que han puesto en alto el nombre del país en el extranjero
-Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: diariodemorelos.com
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1877 letras -> https://elnuevodiario.com.do/fuerza-del-pueblo-en-pensilvania-ee-uu-asegura-que-trabajan-para-llevar-a-leonel-fernandez-al-poder/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Dirigentes de la Fuerza del Pueblo en Pensilvania trabajan para llevar a Leonel Fernández al poder
-Fuente no confiable, se salta: radiorsd.pe
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: newsinamerica.com
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1269 letras -> https://elnuevodiario.com.do/escritor-dominicano-omar-furment-lanzara-libro-sobre-los-enigmas-del-libro-los-angeles-que-descendieron-a-la-tierra/
-Revisión: corregida (se cambió "Libro de Enoc" por "Libro de Enoc" sin cambios de fondo; se ajustó "Día de Navidad" en el título y
-[Internacionales] The White House (.gov): texto leído 3515 letras -> https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/
-Fuente oficial encontrada: The White House (.gov) 
-Cambiada de sección: Internacionales -> República Dominicana: Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children's Accounts TODAY!
-Rechazada por la revisión: Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children's Accounts TODAY! -> cifras que no aparecen en las fuentes: 13000, 6250
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: t.co
+[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 3079 letras -> https://elnacional.com.do/nacionales/chu-vasquez-reaparece-fotografia-familiar-cirugia_589369.html
+Revisión: corregida (corregí la fecha de hospitalización: la fuente dice que ingresó el 9 de diciembre, pero que fue dado de alta 
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: revistamercado.do
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2294 letras -> https://elnuevodiario.com.do/la-seccional-del-pld-en-madrid-celebro-el-53-aniversario-de-su-fundacion/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La seccional del PLD en Madrid celebró el 53 aniversario de su fundación
 [Internacionales] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/cea/members-and-staff/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con los datos disponibles. La única versión que tengo es la página oficial de los miembros y el personal del Consejo de Asesores Económicos de la Casa Bl')
-[Internacionales] U.S. Department of State (.gov): texto leído 801 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-21-2026/
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 21, 2026
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. La única versión que me pasaste es la página oficial de los miembros y el personal del Consejo de Asesores Económicos de la Casa Blanca, que presenta bi')
+[Internacionales] Texas.gov: texto leído 0 letras -> https://www.sos.texas.gov/sites/default/files/form-library/documents/guia-certificado-de-apostilla.pdf
+No se pudo leer el artículo; no se publica para no salir corta: Guía para Certificado de Apostilla/Autenticación
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/Download_PDFS/HomePages/Cultiva%20Algas%20Para%20Sacar%20Ganancia%20Como%20Construir/TSlnLU706810
+No se pudo leer el artículo; no se publica para no salir corta: Cultiva Algas Para Sacar Ganancia Como Construir
 [Famosos] Diario Libre: texto leído 2663 letras -> https://www.diariolibre.com/revista/cultura/2026/12/21/leren-navidad-dominicana-y-su-importancia-en-la-gastronomia/3755410
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Del legado indígena al merengue de Johnny Ventura: la historia del lerén
 [Famosos] El Nacional — La voz de todos: texto leído 2286 letras -> https://elnacional.com.do/fama-y-vida/farandula/boda-puro-montaje-misterioso-anuncio-magali-febles-dice-casa-martes_589399.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Boda o puro montaje? El misterioso anuncio con el que Magali Febles dice que se casa este martes
-[Famosos] El Dia.com.do: texto leído 2342 letras -> https://eldia.com.do/luisa-maria-guell-y-jackeline-estevez-conquistan-hard-rock-cafe/
-Revisión: corregida (quité "encienden" y "destacó" → ajusté lenguaje de fuente; corregí "con su voz"→ "timbre" según fuente; quité
 Fuente no confiable, se salta: critica.com.pa
-[Famosos] Diario Libre: texto leído 2501 letras -> https://www.diariolibre.com/actualidad/sucesos/2026/12/21/feminicidios-en-republica-dominicana-alcanzan-cifra-alarmante/3755594
-Cambiada de sección: Famosos -> República Dominicana: Feminicidios cobran la vida de 93 mujeres y dejan 135 niños sin sus madres
-Revisión: corregida (se corrigió "seis años" a "cinco años" en el título y textos porque las fuentes dicen "cinco años" en el titu
 Fuente no confiable, se salta: instagram.com
-[Famosos] Diario Libre: texto leído 6201 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/21/los-dominicanos-con-permiso-de-residencia-por-arraigo-en-espana/3755403
-Cambiada de sección: Famosos -> Dominicanos en EE.UU.: El 84 % de los dominicanos con residencia por arraigo en España la obtuvo por vínculos familiares
-Rechazada por la revisión: El 84 % de los dominicanos con residencia por arraigo en España la obtuvo por vínculos familiares -> cifras que no aparecen en las fuentes: 680
 [Famosos] Noticias SIN: texto leído 2827 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/21/adav-reconoce-a-jose-pelletier-y-criticos-en-dia-del-artista-plastico-2193289/
 No encaja en ninguna sección, se salta: ADAV celebra el Día del Artista Plástico en Casa de Teatro y reconoce a José Pelletier, Mariam de Tolentino y Abil Peralta Agüero
-[Deportes] MLB.com: texto leído 268 letras -> https://www.mlb.com/es/video/red-sox-surprise-families-with-essentials
-No se pudo leer el artículo; no se publica para no salir corta: Red Sox surprise families with essentials
+[Famosos] Diario Libre: texto leído 6201 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/21/los-dominicanos-con-permiso-de-residencia-por-arraigo-en-espana/3755403
+Cambiada de sección: Famosos -> Dominicanos en EE.UU.: El 84 % de los dominicanos con residencia por arraigo en España la obtuvo por vínculos familiares
+Rechazada por la revisión: El 84 % de los dominicanos con residencia por arraigo en España la obtuvo por vínculos familiares -> cifras que no aparecen en las fuentes: 680, 7600
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/museo-de-arte-moderno-celebra-medio-siglo-de-legado-artistico/
+No se pudo leer el artículo; no se publica para no salir corta: Museo de Arte Moderno celebra medio siglo de legado artístico
+Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: lakalle.bluradio.com
+Fuente no confiable, se salta: los40.com.co
+Fuente no confiable, se salta: oncenoticias.hn
+Fuente no confiable, se salta: robbreportenespanol.com
+[Famosos] Hoy Digital: texto leído 1734 letras -> https://hoy.com.do/vivir/alegria/conciertos/omar-courtz-llegara-rd-2027-sera-esperado-concierto_1112498.html
+Revisión: corregida (eliminé "tendrá concierto" por lenguaje más natural, añadí atribución a Hoy Digital en las frases de la gira/
+[Deportes] Lidom: texto leído 248 letras -> https://lidom.com/videos/zoilo-abre-la-pizarra-para-los-toros-104394.html
+No se pudo leer el artículo; no se publica para no salir corta: Zoilo abre la pizarra para los Toros
 [Deportes] MLB.com: texto leído 1604 letras -> https://www.mlb.com/es/player/jimmy-rollins-459990
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
-[Deportes] MLB.com: texto leído 3702 letras -> https://www.mlb.com/news/mlb-and-marvel-bring-ebbets-field-to-life-in-avengers-doomsday
-Cambiada de sección: Deportes -> Famosos: How an alternate reality Ebbets Field came to life in 'Avengers: Doomsday' with help from MLB
-Revisión: corregida (Cambié "Ebbets Field renace" por "Ebbets Field reaparece" en español y "Returns" por "Reappears" en inglés; e
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es una página de estadísticas de MLB.com sobre Jimmy Rollins. Solo contiene menús de navegación, equipos y datos de ficha del jugador (posición B/T L/L, estatura 6\'2", peso 200 libras, pr')
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nSolo se recibió una versión de un artículo de MLB.com, que es un ranking de peloteros con mejor desempeño en playoffs de cara al Salón de la Fama 2027. No se incluyó ninguna otra versió')
 [Deportes] MLB.com: texto leído 4375 letras -> https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir la noticia tal como la pides, porque el texto que me pasaste está incompleto (se corta en mitad de una frase sobre Kade Anderson) y, además, las versiones de las que dispongo son de ')
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026
 La IA la descartó (no es noticia, rumor, opinión o publicidad): The best Minor League promos of 2026 -- one from every organization
-[Deportes] Baseball Savant: texto leído 2410 letras -> https://baseballsavant.mlb.com/gamefeed
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia: la única versión que tengo es la página de navegación de Baseball Savant (menús, pestañas y enlaces de estadísticas), sin ningún hecho concreto que informar. No aparece')
-[Precios y combustibles] Ministerio de Industria, Comercio y Mipymes: texto leído 0 letras -> https://micm.gob.do/transparencia/images/pdf/transparencia/base-legal-de-la-institucion/resoluciones/resoluciones/2026/res_precio/RES._NO.344-2026_PRECIO_COMB._LIQUIDOS_Y_GLP_14-20_NOV._2026.pdf
-No se pudo leer el artículo; no se publica para no salir corta: RESOLUCIÓN No. 3 4 4 - ? 0 2 6
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/power-rankings-2026-27-week-10
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Power Rankings, Week 10: Celtics ride win streak to No. 1 spot
 [Precios y combustibles] ProConsumidor.gob.do: texto leído 751 letras -> https://proconsumidor.gob.do/
 Fuente oficial encontrada: ProConsumidor.gob.do 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto corresponde a la portada de un sitio web (carrusel de noticias y enlaces de navegación), no a una noticia concreta con hechos desarrollados. Solo aparecen titulares y fechas,')
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: comercioyjusticia.info
-Fuente no confiable, se salta: bloomberglinea.com
-[Precios y combustibles] AlMomento.net: texto leído 3782 letras -> https://almomento.net/canasta-familiar-cierra-en-alza-en-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Canasta familiar cierra en alza en 2026
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado es la portada del sitio ProConsumidor.gob.do, con una lista de titulares y enlaces, y no una noticia concreta. No contiene los hechos, cifras ni detalles necesari')
+[Precios y combustibles] La Opinión: texto leído 2011 letras -> https://laopinion.com/2026/12/21/conoce-cuales-son-los-precios-de-compra-y-venta-del-dolar-estadounidense-hoy-lunes-21-de-diciembre-en-mexico-y-los-principales-paises/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Conoce cuáles son los precios de compra y venta del dólar estadounidense hoy lunes 21 de diciembre en México y los principales países
+Fuente no confiable, se salta: revistamercado.do
+[Precios y combustibles] El Nuevo Diario: texto leído 3071 letras -> https://elnuevodiario.com.do/gobierno-despliega-programas-sociales-alimentarios-y-de-seguridad-por-navidad-2026/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Gobierno despliega programas sociales, alimentarios y de seguridad por Navidad 2026
+Rechazada por la revisión: Gobierno despliega programas sociales, alimentarios y de seguridad por Navidad 2026 -> cifras que no aparecen en las fuentes: 200000, 27, 500000
+[Videojuegos] Nintendo: texto leído 254 letras -> https://www.nintendo.com/en-ca/store/sales-and-deals/play-the-hits/
+No se pudo leer el artículo; no se publica para no salir corta: Play the Hits - Sales & deals - Nintendo Store - Nintendo Official Site
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de navegación del sitio oficial de Nintendo, con menús y enlaces de la tienda y del soporte, y no describe ningún hecho concreto sobre el juego Danganronpa 2x2')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la página de un sitio oficial (la portada de Nintendo con menús de navegación) y no contiene una noticia concreta: no describe ningún hecho, cifra, fecha ni declaración. ')
 [Videojuegos] Nintendo: texto leído 4554 letras -> https://support.nintendo.com/ph/nso/expansion/acbaa-aoc/index.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Este material no es una noticia. Es una guía de instrucciones de Nintendo para descargar un contenido adicional (DLC) de "Animal Crossing: New Horizons" incluido con la suscripción Nintendo Switch Onl')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): "Animal Crossing: New Horizons – Happy Home Paradise" Downloadable Content
+[Videojuegos] Pokemon.com: texto leído 4323 letras -> https://www.pokemon.com/uk/features/have-snow-much-fun-with-this-winter-wonderland-pokemon-tcg-binder-layout
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Have Snow Much Fun with This Winter Wonderland Pokémon TCG Binder Layout
 [Videojuegos] Pokemon.com: texto leído 1911 letras -> https://community.pokemon.com/en-us/categories/pokemon-trading-card-game
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon Trading Card Game
-[Videojuegos] Pokemon.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: let me draw a pokemon card for you!
 [Videojuegos] Pokemon.com: texto leído 700 letras -> https://community.pokemon.com/en-us/discussion/27406/delete-a-mon-fire
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no es una noticia: es un post de un foro de fans de Pokémon (una encuesta o juego de "elimina un Pokémon de tipo Fuego") con comentarios de usuarios. No hay hechos noticiosos verificables,')
+Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir una noticia a partir de este material. Es una publicación de un foro de Pokémon.com en la que un usuario propone un juego de votación ("¿cuál eliminarías?") sobre tipos de Pokémon de')
 [Videojuegos] Pokemon.com: texto leído 650 letras -> https://community.pokemon.com/en-us/discussion/27404/gass-poinn-dana-saldo-gratisss
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): GASS POINN DANA SALDO GRATISSS
+[Videojuegos] Nintendo: texto leído 604 letras -> https://share.music.nintendo.com/es-ES/ES/officialPlaylists/ff618ded-a24e-42ed-9073-681e6cd1925f
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Temas para reproducir en bucle
 [Videojuegos] Nintendo: texto leído 888 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/-Versiones-de-prueba-y-juegos-de-instalacion-gratuita-para-Nintendo-Switch-2-y-Nintendo-Switch--3267451.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Versiones de prueba y juegos de instalación gratuita para Nintendo Switch 2 y Nintendo Switch!
 [Videojuegos] Nintendo: texto leído 3183 letras -> https://www.nintendo.com/es-mx/store/products/uboat-attack-cold-war-edition-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Uboat Attack: Cold War Edition
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
+Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 2.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 1 · ya vistas: 78 · ya cubiertas: 10 · no confiables: 15 · opinión: 0 · con texto leído: 35 · sin texto: 4 · medios juntados: 1 · con fuente oficial: 14 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 8 · descartadas por la IA: 14 · cambiadas de sección: 5 · largas: 9 · ocultas (cortas): 4
-Para Instagram (tendencia 3): Mexicano de 37 años muere bajo custodia del ICE en Tennessee; suman más de 30 muertes en 2026
-Para Instagram (tendencia 2): Nuevas directoras asumen el Teatro Nacional y Bellas Artes
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 85 · ya cubiertas: 11 · no confiables: 21 · opinión: 0 · con texto leído: 47 · sin texto: 5 · medios juntados: 4 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 5 · con video: 0 · con foto oficial: 2 · error IA: 7 · descartadas por la IA: 17 · cambiadas de sección: 10 · largas: 9 · ocultas (cortas): 5
+Para Instagram (tendencia 2): Policía separa a 508 agentes en cuatro meses, casi todos por corrupción
+Para Instagram (tendencia 2): Cancillería firma compromiso de integridad y pide a embajadores hacer lo mismo
