@@ -1,49 +1,37 @@
-Corrida: 2026-12-21 12:48 PM (hora RD)
+Corrida: 2026-12-21 01:48 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3405 letras -> https://presidencia.gob.do/noticias/el-intrant-inspecciona-167-terminales-por-navidad-y-ano-nuevo
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3122 letras -> https://presidencia.gob.do/noticias/sns-activa-medidas-hospitalarias-para-feriados-de-navidad
 Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (se quitó "Se prohibirá" por "no se transporten pasajeros de pie" del gancho/clave según fuente, se ajustó "re
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3577 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-encabeza-reunion-de-seguridad-ciudadana-para-evaluar-politicas-y
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Policía Nacional de la República Dominicana: texto leído 1695 letras -> https://www.policianacional.gob.do/presidente-abinader-encabeza-ultima-reunion-de-la-fuerza-de-tarea-conjunta-de-2026/
-[República Dominicana] N Digital: texto leído 3216 letras -> https://n.com.do/2026/12/21/abinader-encabeza-reunion-de-seguridad-ciudadana-para-evaluar-politicas/
-[República Dominicana] El Nuevo Diario: texto leído 3168 letras -> https://elnuevodiario.com.do/abinader-encabeza-reunion-de-seguridad-ciudadana-para-evaluar-avances-y-estrategias/
-Fuente oficial encontrada: Presidencia de la República Dominicana, Policía Nacional de la República Dominicana | para completar: N Digital
-Revisión: corregida (se corrigió que "por primera vez" no está en las fuentes y se quitó; se atribuyó a N Digital la mención de lo
+Revisión: corregida (quité "en Estados Unidos" del gancho sin fuente para la audiencia, dejé "República Dominicana" en el IMPORTA/
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4507 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-reconoce-profesionalidad-y-trabajo-favor-del-pais-de-periodistas
+[República Dominicana] AlMomento.net: texto leído 3009 letras -> https://almomento.net/abinader-reconoce-honestidad-y-profesionalidad-periodistas/
+[República Dominicana] Acento: texto leído 2679 letras -> https://acento.com.do/actualidad/abinader-agradece-labor-de-periodistas-que-cubren-el-palacio-nacional-9811751.html
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: AlMomento.net
+Revisión: corregida (se quitó "Lo hizo durante" redundancia y se ajustó "fortalecimiento" del título; se corrigió "A su vez" no pr
 [República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 2359 letras -> https://www.gob.do/servicios/consultas-a-la-superintendencia-del-mercado-de-valores
 Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consultas a la Superintendencia del Mercado de Valores
+[República Dominicana] Junta Central Electoral de la República Dominicana: texto leído 1462 letras -> https://jce.gob.do/Noticias/jce-informa-sobre-horario-especial-por-festividades-navidenas
+[República Dominicana] Acento: texto leído 1009 letras -> https://acento.com.do/actualidad/jce-establece-horario-especial-de-servicios-por-festividades-navidenas-9811774.html
+Fuente oficial encontrada: Junta Central Electoral de la República Dominicana | para completar: Acento
+Revisión: corregida (corregí "Oficialías" en el hook/sección sin cambios de datos; el borrador mezcla "Oficialías del Estado Civil
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:%2230226%22
-No se pudo leer el artículo; no se publica para no salir corta: Resultados de la búsqueda para 'an:"30226"'
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Policía Nacional de la República Dominicana: texto leído 0 letras -> https://www.policianacional.gob.do/policia-nacional-ocupa-93-bocinas-retiene-seis-vehiculos-e-incauta-dos-armas-de-fuego-durante-operativos-contra-el-ruido-excesivo-en-villa-duarte-y-la-avenida-espana/?replytocom=33604
-No se pudo leer el artículo; no se publica para no salir corta: - Policía Nacional de la República Dominicana
-[República Dominicana] De Último Minuto: texto leído 3017 letras -> https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/repartidores-ny/
-Cambiada de sección: República Dominicana -> Internacionales: Repartidores de Nueva York: 3 cambios que respalda Mamdani
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "Mamdani atribuyó..." sin cambios de fondo; ajusté "texto 518-A" a "Int. 5
-Revisión: corregida (eliminé "Mamdani atribuyó..." sin cambios de fondo; ajusté "texto 518-A" a "Int. 518-A" en inglés; quité "sin
-[República Dominicana] De Último Minuto: texto leído 6257 letras -> https://deultimominuto.com/nacionales/ley-mirabal-prision-violencia/
-Revisión: corregida (el título decía "hasta diez años de prisión por coacción política contra mujeres" como si fuera el proyecto c
-[Dominicanos en EE.UU.] Portal Único de Servicios del Gobierno Dominicano: texto leído 2050 letras -> https://www.gob.do/servicios/programa-de-capacitaciones-para-el-desarrollo-y-fortalecimiento-de-las-capacidades-exportadoras
-Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Programa de Capacitaciones para el Desarrollo y Fortalecimiento de las Capacidades Exportadoras
-[Dominicanos en EE.UU.] Municipalidad En Tus Manos: texto leído 872 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-el-llano/
-Fuente oficial encontrada: Municipalidad En Tus Manos 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ayuntamiento de El Llano
+[Dominicanos en EE.UU.] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=ccl=an%3A17764&sort_by=relevance&count=20&limit=au:Amaro%20Guzm%C3%A1n,%20Raymundo
+No se pudo leer el artículo; no se publica para no salir corta: Resultados de la búsqueda para 'ccl=an:17764'
+[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 3859 letras -> https://centralnoticias.gob.do/empresario-juan-tomas-diaz-aboga-por-tratado-libre-comercio-entre-rd-y-canada/
+[Dominicanos en EE.UU.] Listín Diario: texto leído 3849 letras -> https://listindiario.com/economia/20261220/empresario-juan-tomas-diaz-aboga-tratado-libre-comercio-rd-canada_934440.html
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: Listín Diario
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Empresario Juan Tomás Díaz aboga por tratado libre comercio entre RD y Canadá
+Revisión: corregida (corregí cifras y fechas según las fuentes: la visita fue del 18 al 22 de octubre de 2026 y el canciller es "V
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products
+Error IA: ValueError('respuesta sin el formato esperado: La información disponible es insuficiente para escribir una noticia confiable. El texto de la Versión 1 es una página del Federal Register sobre una propuesta de la FDA para modificar las reglas de lo')
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3581 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-delivers-remarks-in-phoenix-az/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Delivers Remarks in Phoenix, AZ
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: newsinamerica.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: noticias.cubitanow.com
 Fuente no confiable, se salta: rdedigital.com
 Fuente no confiable, se salta: canaldelsol.com
 [Dominicanos en EE.UU.] El Dia.com.do: texto leído 2132 letras -> https://eldia.com.do/fuerza-del-pueblo-en-pensilvania-afirma-que-su-crecimiento-impulsara-regreso-de-leonel-fernandez-al-poder/
@@ -52,103 +40,100 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Fuerza del Pue
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dirigentes de la Fuerza del Pueblo en Pensilvania trabajan para llevar a Leonel Fernández al poder
 [Internacionales] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/cea/members-and-staff/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste está incompleto y solo describe a los miembros del Consejo de Asesores Económicos de la Casa Blanca (su presidente, vicepresidente y miembros), sin ningún hecho')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Members and Staff – CEA
 [Internacionales] U.S. Department of State (.gov): texto leído 7000 letras -> https://online-auction.state.gov/en-US/Auction/Index/7442d193-97d8-4679-94a4-590a13b2907f/Page/15
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): San Salvador Online Auction
 [Internacionales] U.S. Department of State (.gov): texto leído 801 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-21-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 21, 2026
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] La Prensa Gráfica: texto leído 0 letras -> https://www.laprensagrafica.com/farandula/exnovio-de-jennifer-lopez-es-arrestado-en-eua-tras-llamada-a-emergencias-de-su-actual-pareja-20261221-0035.html
-No se pudo leer el artículo; no se publica para no salir corta: Exnovio de Jennifer Lopez es arrestado en EUA tras llamada a emergencias de su actual pareja
 Fuente no confiable, se salta: critica.com.pa
+[Famosos] Diario Libre: texto leído 1505 letras -> https://www.diariolibre.com/revista/farandula/2026/12/21/se-casa-magali-febles-la-publicacion-despierta-interrogantes/3755263
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Se casa Magali Febles? Una publicación despierta interrogantes en redes sociales
 Fuente no confiable, se salta: elaragueno.com.ve
-[Famosos] CDN: texto leído 1471 letras -> https://cdn.com.do/internacionales/al-menos-ocho-muertos-en-un-tiroteo-en-salvador/
-[Famosos] El Nuevo Diario: texto leído 1270 letras -> https://elnuevodiario.com.do/al-menos-ocho-muertos-tras-un-tiroteo-en-la-ciudad-brasilena-de-salvador/
-Cambiada de sección: Famosos -> Internacionales: Al menos ocho muertos tras un tiroteo en la ciudad brasileña de Salvador
-Revisión: corregida (se quitó "fuentes oficiales" de la atribución general porque las fuentes dicen "fuentes oficiales" solo para 
 Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: elpregonerord.com
-[Famosos] Acento: texto leído 1535 letras -> https://acento.com.do/cultura/saxofonista-dominicana-lleva-ritmos-caribenos-hasta-la-plaza-de-san-pedro-en-el-vaticano-9811388.html
-Cambiada de sección: Famosos -> Dominicanos en EE.UU.: Saxofonista dominicana lleva ritmos caribeños hasta la plaza de San Pedro en el Vaticano
-Revisión: corregida (quité "cerca de la basílica" del gancho, porque la fuente dice "plaza de San Pedro", no basílica; cambié "Su 
-Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: masvip.com.do
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/aila-proyecta-recibir-540000-pasajeros-durante-la-temporada-navidena/
+No se pudo leer el artículo; no se publica para no salir corta: AILA proyecta recibir 540,000 pasajeros durante la temporada navideña
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
+[Famosos] Infobae: texto leído 4521 letras -> https://www.infobae.com/colombia/2026/12/21/andrea-valdiri-explico-por-que-no-ha-necesitado-de-un-hombre-para-salir-adelante-nunca-he-tenido/
+Revisión: corregida (se corrigió el título con comilla de cierre faltante; se eliminó la cifra de USD 60.000 de la nómina porque, 
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: tiempo.hn
 Fuente no confiable, se salta: oncenoticias.hn
-Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: urbanstreet.com.pe
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: elperiodico.com.do
-[Famosos] El Nuevo Diario: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: La Perversa, Sexappeal, Lomiel, Bulova y Aramis Camilo celebran este sábado “Navidad para Ti” en el ensanche Luperón
 Fuente no confiable, se salta: ntelemicro.com
-Fuente no confiable, se salta: trome.com
-Fuente no confiable, se salta: popular.com.py
-Fuente no confiable, se salta: masencarnacion.com
-Fuente no confiable, se salta: trome.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] Milenio: texto leído 0 letras -> https://www.milenio.com/comunidad/autos-que-si-circulan-hoy-21-de-diciembre-cdmx-edomex
-[Famosos] El Universal: texto leído 3650 letras -> https://www.eluniversal.com.mx/autopistas/a-estos-autos-les-toca-verificacion-en-diciembre-2026-en-cdmx-y-edomex/
-Error IA: ValueError('respuesta sin el formato esperado: Lamento decirte que no puedo redactar esta noticia tal como está planteada. Las versiones que me diste no contienen una noticia concreta: la Versión 1 de Milenio solo trae un titular y una descripción')
-Fuente no confiable, se salta: corazon.cl
 [Famosos] Telemundo: texto leído 2056 letras -> https://www.telemundo.com/shows/hoy-dia/belleza-y-moda/video/glamour-entre-estrellas-los-looks-de-los-famosos-que-marcaron-la-boda-de-tini-y-rodrigo-de-paul-tmvo13256601
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Glamour entre estrellas: los looks de los famosos que marcaron la boda de Tini y Rodrigo de Paul
+Fuente no confiable, se salta: rayovallecano.es
+[Famosos] Infobae: texto leído 7000 letras -> https://www.infobae.com/peru/2026/12/21/por-que-debes-empezar-a-descongelar-hoy-tu-pavo-de-navidad-nelly-rossinelli-explica-como-hacerlo-correctamente-y-evitar-riesgos/
+Cambiada de sección: Famosos -> República Dominicana: ¿Por qué debes empezar a descongelar hoy tu pavo de Navidad? Nelly Rossinelli explica cómo hacerlo correctamente y evitar riesgos
+Revisión: corregida (eliminé "Según explicó a través de su cuenta de TikTok" por redundancia, corregí "Nelly Rossinelli recomendó"
+[Famosos] El Confidencial: texto leído 4657 letras -> https://www.elconfidencial.com/television/programas-tv/2026-12-21/el-escondite-grison-final-concursantes-famosos-premio-futuro-la1-tve_4489640/
+Revisión: corregida (se corrigió "Vicco, Asha y Ana Fernández... quedaron segundos" no; se cambió "Según el texto" por atribución 
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/leones-vs-aguilas/2026/12/27/869878/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones vs. Aguilas, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/bravos-vs-caribes/2026/12/27/869875/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Bravos vs. Caribes, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 1626 letras -> https://www.mlb.com/es/video/caden-scarborough-discusses-his-cutter-more
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo generar esta noticia a partir del texto que me pasaste. La única versión disponible es una página de MLB.com que contiene básicamente menús de navegación, listas de equipos y ')
 [Deportes] MLB.com: texto leído 4433 letras -> https://www.mlb.com/es/news/cumpleanos-en-el-beisbol-del-20-de-diciembre
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Estos son los mejores jugadores nacidos el 20 de diciembre
-[Deportes] MLB.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Heliot Ramos produce cuatro y Santurce remonta ante el líder Carolina
 [Deportes] MLB.com: texto leído 1993 letras -> https://www.mlb.com/es/news/samar-leyva-sacude-dos-cuadrangulares-en-triunfo-de-los-mayos
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Samar Leyva sacude dos cuadrangulares en triunfo de los Mayos
-[Deportes] MLB.com: texto leído 2584 letras -> https://www.mlb.com/es/news/aguilas-apalea-a-tiburones-y-se-acerca-al-cuarto-lugar-en-la-lvbp
-Rechazada por la revisión: Águilas apalea a Tiburones y se acerca al cuarto lugar en la LVBP -> cifras que no aparecen en las fuentes: 15
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl material recibido es un texto de MLB.com que trata sobre un ranking de jugadores de la boleta del Salón de la Fama 2027. Es un artículo de análisis y opinión sobre trayectorias, no u')
-[Deportes] MLB.com: texto leído 4375 letras -> https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers
+Revisión: corregida (corregí "4-3" a "4-3" sin cambio? No: en el texto español y en inglés se mantuvo; ajusté "4-for-3" a "4-for-4
+[Deportes] MLB.com: texto leído 5892 letras -> https://www.mlb.com/es/news/el-2026-fue-un-ano-para-el-recuerdo-en-torno-a-los-prospectos-veamos-los-numeros
+Revisión: corregida (corregí "siete países" sin cambiar; ajusté "Medias Blancas"/"Mellizos" a los nombres de la fuente, eliminé "c
+[Precios y combustibles] ProConsumidor.gob.do: texto leído 751 letras -> https://proconsumidor.gob.do/
+Fuente oficial encontrada: ProConsumidor.gob.do 
 Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+Fuente no confiable, se salta: revistamercado.do
+[Precios y combustibles] El Dia.com.do: texto leído 7000 letras -> https://eldia.com.do/borrador-automatico-9la-lucha-contra-la-pobreza-extrema-la-monetaria-multidimensional-la-territorial-2016-2026/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLo siento, no puedo redactar una noticia a partir de este material. El texto proporcionado es un artículo de opinión o análisis de fondo sobre la pobreza en la República Dominicana, no ')
+Fuente no confiable, se salta: noticias.cubitanow.com
 Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: comercioyjusticia.info
 [Precios y combustibles] AlMomento.net: texto leído 3782 letras -> https://almomento.net/canasta-familiar-cierra-en-alza-en-2026/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Canasta familiar cierra en alza en 2026
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: proceso.com.do
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: revistamercado.do
-[Precios y combustibles] El Dia.com.do: texto leído 7000 letras -> https://eldia.com.do/borrador-automatico-9la-lucha-contra-la-pobreza-extrema-la-monetaria-multidimensional-la-territorial-2016-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La lucha contra la pobreza extrema: la monetaria, multidimensional, la territorial 2016-2026.
-Fuente no confiable, se salta: noticias.cubitanow.com
+[Videojuegos] Nintendo: texto leído 348 letras -> https://www.nintendo.com/us/store/sales-and-deals/play-the-hits/
+No se pudo leer el artículo; no se publica para no salir corta: Play the Hits - Nintendo Sales & Deals – Digital Games & DLC | Nintendo Official Site
 [Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada de la tienda de Nintendo, no una noticia concreta. Solo contiene menús de navegación, enlaces y el título de un producto, sin hechos, fechas ni detalles que pe')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 for Nintendo Switch 2
+[Videojuegos] Nintendo: texto leído 4554 letras -> https://support.nintendo.com/ph/nso/expansion/acbaa-aoc/index.html
+Fuente oficial encontrada: Nintendo 
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no es una noticia. Es una página de instrucciones de Nintendo sobre cómo descargar el contenido descargable "Animal Crossing: New Horizons – Happy Home Paradise" para suscriptores de Ninte')
 [Videojuegos] Nintendo: texto leído 770 letras -> https://www.nintendo.com/en-gb/News/2026/December/Check-out-these-free-demos-and-free-to-play-games-on-Nintendo-Switch-2-and-Nintendo-Switch--3267451.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Check out these free demos and free-to-play games on Nintendo Switch 2 and Nintendo Switch!
-[Videojuegos] Nintendo: texto leído 2625 letras -> https://www.nintendo.com/en-ca/store/products/pixie-plates-xmas-edition-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pixie Plates: Xmas Edition
+[Videojuegos] Pokemon.com: texto leído 1648 letras -> https://community.pokemon.com/en-us/categories/pokemon-trading-card-game
+Fuente oficial encontrada: Pokemon.com 
+Error IA: ValueError('respuesta sin el formato esperado: Este material no es una noticia. Se trata de la portada de los foros oficiales de Pokémon.com, con una lista de categorías y varios hilos de usuarios sobre temas de juego, dibujo y sugerencias. No hay')
 [Videojuegos] Pokemon.com: texto leído 7000 letras -> https://community.pokemon.com/en-us/discussion/27381/random-story-i-wrote-back-in-june
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Random story I wrote back in june
-[Videojuegos] Pokemon.com: texto leído 3716 letras -> https://community.pokemon.com/en-us/discussion/27407/pokemon-champions-four-suggestions-for-future-updates
+[Videojuegos] Pokemon.com: texto leído 4323 letras -> https://www.pokemon.com/us/features/have-snow-much-fun-with-this-winter-wonderland-pokemon-tcg-binder-layout
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon Champions – Four Suggestions for Future Updates!
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Have Snow Much Fun with This Winter Wonderland Pokémon TCG Binder Layout
 [Videojuegos] Nintendo: texto leído 604 letras -> https://share.music.nintendo.com/es-ES/ES/officialPlaylists/ff618ded-a24e-42ed-9073-681e6cd1925f
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Temas para reproducir en bucle
 [Videojuegos] Nintendo: texto leído 5077 letras -> https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Croc-s-World-Construction-Kit-3-3253493.html
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\nSECCION: Ninguna\n\nMotivo: el texto proporcionado es la ficha de producto de un videojuego publicada por Nintendo (descripción comercial, con llamadas a la compra y términos legales de la')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Croc's World Construction Kit 3
 Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 1.
 Marcadores: 26 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 70 · ya cubiertas: 17 · no confiables: 38 · opinión: 0 · con texto leído: 37 · sin texto: 6 · medios juntados: 3 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 2 · error IA: 6 · descartadas por la IA: 20 · cambiadas de sección: 3 · largas: 6 · ocultas (cortas): 5
-Para Instagram (tendencia 3): Abinader encabeza reunión de seguridad ciudadana con medios y autoridades
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 72 · ya cubiertas: 12 · no confiables: 27 · opinión: 0 · con texto leído: 37 · sin texto: 5 · medios juntados: 3 · con fuente oficial: 20 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 4 · error IA: 6 · descartadas por la IA: 18 · cambiadas de sección: 2 · largas: 9 · ocultas (cortas): 5
+Para Instagram (tendencia 2): Empresario dominicano pide tratado de libre comercio con Canadá
