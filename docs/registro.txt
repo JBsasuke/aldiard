@@ -1,56 +1,62 @@
-Corrida: 2026-12-20 09:48 PM (hora RD)
+Corrida: 2026-12-20 10:48 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
 [República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
-[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 4184 letras -> https://www.gob.do/servicios/registro-diseno-de-productos-mobiliarios-y-objetos-industriales
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=61744&shelfbrowse_itemnumber=347648
+No se pudo leer el artículo; no se publica para no salir corta: Los secretos de la vida / Johnny R. Alcántara ; prólogo, Dr. Víctor Martins.
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:68490
+No se pudo leer el artículo; no se publica para no salir corta: Resultados de la búsqueda para 'an:68490'
+[República Dominicana] centralnoticias.gob.do: texto leído 1528 letras -> https://centralnoticias.gob.do/colaboradores-de-edeeste-llevan-regalos-alegria-y-felicidad-a-decenas-de-ninos-de-escasos-recursos-economicos-de-boca-chica/
+Fuente oficial encontrada: centralnoticias.gob.do 
+Revisión: corregida (eliminé la frase "es un ambiente festivo" y ajusté el texto a la fuente; cambié "unos 100 niños" a "unos 100"
+[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 2359 letras -> https://www.gob.do/servicios/consultas-a-la-superintendencia-del-mercado-de-valores
 Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. La única versión que me pasaste es la página de servicios de la Oficina Nacional de Derecho de Autor (ONDA) con los requisitos para registrar un diseño ')
-[República Dominicana] Punto Solidario: texto leído 5780 letras -> https://puntosolidario.gob.do/pertenecer-al-programa-alim%C3%A9ntate/
-Fuente oficial encontrada: Punto Solidario 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pertenecer al Programa Aliméntate
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Consultas a la Superintendencia del Mercado de Valores
+[República Dominicana] Portal Único de Servicios del Gobierno Dominicano: texto leído 1481 letras -> https://www.gob.do/servicios/exportacion-de-tabaco-que-incluye-aerea-y-maritima
+Fuente oficial encontrada: Portal Único de Servicios del Gobierno Dominicano 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Exportación de Tabaco que incluye Aérea y marítima
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:36391
+No se pudo leer el artículo; no se publica para no salir corta: Resultados de la búsqueda para 'an:36391'
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:32339
+No se pudo leer el artículo; no se publica para no salir corta: Mujer, autoestima y trabajo en Puerto Rico / Catalina Vicéns Salas.
 [República Dominicana] DGII: texto leído 1216 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/recurso-gratuito-para-desarrolladores-y-contadores-api-pblica-y-buscador-rpido-de-rnc-dgii/6b281064abeeaf514801ae03
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Recurso gratuito para desarrolladores y contadores: API pública y buscador rápido de RNC (DGII)
-[República Dominicana] DGII: texto leído 0 letras -> https://dgii.gov.do/servicios/Documents/RNC/TRA-RNC-ModificacionporCambioConsejoDirectivoRepresentante.pdf
-No se pudo leer el artículo; no se publica para no salir corta: Registro Nacional de Contribuyentes (RNC)
-[República Dominicana] De Último Minuto: texto leído 2343 letras -> https://deultimominuto.com/deportes/baloncesto/chris-duarte-aporta-12-puntos-en-noveno-triunfo-consecutivo-del-baskonia-en-la-acb/
-Cambiada de sección: República Dominicana -> Deportes: Chris Duarte aporta 12 puntos en noveno triunfo consecutivo del Baskonia en la ACB
-Revisión: corregida (se corrigió "Dominican guard" a "dominicano" en el inglés no aplica; los cambios reales: se quitó "Según los 
-[República Dominicana] De Último Minuto: texto leído 2671 letras -> https://deultimominuto.com/deportes/beisbol/gigantes-mantienen-sus-aspiraciones-de-clasificacion-tras-superar-a-los-toros-con-jonron-de-de-los-santos/
-Cambiada de sección: República Dominicana -> Deportes: Gigantes mantienen sus aspiraciones de clasificación tras superar a los Toros con jonrón de De Los Santos
-Revisión: corregida (corregí "4-3", "5-2", "4-2", "3-2" a "de 4-3" etc. como "4 de 3" no es válido; ajusté las líneas de bateo a "
-[República Dominicana] De Último Minuto: texto leído 1267 letras -> https://deultimominuto.com/estilo/page/110/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Estilo de Vida | Consejos, Tendencias y Recomendaciones
-[República Dominicana] De Último Minuto: texto leído 876 letras -> https://deultimominuto.com/peliculas/1209217-detective-conan-the-million-dollar-pentagram
-La IA la descartó (no es noticia, rumor, opinión o publicidad): The Million-Dollar Pentagram - De Último Minuto
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 5591 letras -> https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/
 Fuente oficial encontrada: The White House (.gov) 
-No encaja en ninguna sección, se salta: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se añadió el "Trump Accounts" y "no tax on tips" no aplica; se corrigió el nombre 
+Rechazada por la revisión: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories -> cifras que no aparecen en las fuentes: 3600
 [Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
 Fuente oficial encontrada: Federal Register (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nLas respuestas en formato solicitado no aplican aquí porque el texto de la única versión disponible es la portada genérica del sitio FederalRegister.gov, con avisos legales, un buscador')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es el encabezado y la navegación de un sitio web del Registro Federal de EE.UU. (federalregister.gov), con avisos legales sobre la versión electrónica, est')
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1350 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Dominicanos en EE.UU.] Congress.gov: texto leído 0 letras -> https://www.congress.gov/committees/video/house-select-committee-on-the-strategic-competition-between-the-united-states-and-the-chinese-communist-party/hlzs00/e_0yoFN7_48
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): United States Welcomes Japan’s Adoption of Revised Three Strategic Documents
 [Dominicanos en EE.UU.] The White House (.gov): texto leído 3581 letras -> https://www.whitehouse.gov/videos/vice-president-jd-vance-delivers-remarks-in-phoenix-az/
 Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Vice President JD Vance Delivers Remarks in Phoenix, AZ
 [Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 1579 letras -> https://online-auction.state.gov/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Online Auction Home Page
-Fuente no confiable, se salta: eljaya.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 1472 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/20/hallan-mujer-muerta-en-apartamento-de-el-bronx/3754621
-Revisión: corregida (quité "Hallazgo"/relleno no; cambié "Police investiga" por lo que dicen las fuentes, eliminé "la Policía inve
+[Dominicanos en EE.UU.] USGS (.gov): texto leído 282 letras -> https://earthquake.usgs.gov/earthquakes/eventpage/pr71539328/map
+No se pudo leer el artículo; no se publica para no salir corta: M 3.4 - 114 km NNE of Punta Cana, Dominican Republic
+[Internacionales] The White House (.gov): texto leído 4738 letras -> https://www.whitehouse.gov/briefings-statements/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: Lamentablemente, no puedo redactar la noticia con estos materiales: la versión 1 es la página de índice de whitehouse.gov (menús, enlaces y navegación), y el contenido informativo quedó cortado en "Pr')
 [Internacionales] The White House (.gov): texto leído 2496 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/
 Fuente oficial encontrada: The White House (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the Seventh Birthday of the United States Space Force
 [Internacionales] U.S. Department of State (.gov): texto leído 7000 letras -> https://online-auction.state.gov/en-US/Auction/Index/7442d193-97d8-4679-94a4-590a13b2907f/Page/15
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado no es una noticia. Es el listado de una subasta en línea de mobiliario y equipos de cocina del Departamento de Estado de EE.UU. (San Salvador Online Auction), con')
-[Internacionales] U.S. Department of State (.gov): texto leído 749 letras -> https://www.state.gov/bureaus-archive/office-of-the-spokesman/page/324
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Office of the Spokesman Releases
+La IA la descartó (no es noticia, rumor, opinión o publicidad): San Salvador Online Auction
 Fuente no confiable, se salta: facebook.com
 [Famosos] Diario Libre: texto leído 1621 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/20/faride-raful-9-1-1-recibio-mas-de-133-mil-llamadas-por-ruido-en-2026/3754896
 Cambiada de sección: Famosos -> República Dominicana: Más de 133 mil llamadas por ruido recibió el 9-1-1 en el Gran Santo Domingo este 2026, revela Faride
@@ -58,6 +64,7 @@ Rechazada por la revisión: Más de 133 mil llamadas por ruido recibió el 9-1-1
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: lakalle.bluradio.com
 Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: noticiasrcn.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
@@ -69,73 +76,81 @@ Fuente no confiable, se salta: oncenoticias.hn
 [Famosos] Acento: texto leído 7000 letras -> https://acento.com.do/cultura/aguinaldos-merengues-y-transculturacion-el-archivo-sonoro-de-la-navidad-dominicana-9810709.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Aguinaldos, merengues y transculturación: El archivo sonoro de la Navidad dominicana
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: ntelemicro.com
-[Famosos] BioBioChile: texto leído 1487 letras -> https://www.biobiochile.cl/noticias/espectaculos-y-tv/celebridades/2026/12/20/tengo-todo-en-regla-pero-me-da-miedo-doctora-polo-confiesa-temor-a-ser-detenida-por-el-ice.shtml
-La IA la descartó (no es noticia, rumor, opinión o publicidad): "Tengo todo en regla, pero me da miedo": Doctora Polo confiesa temor a ser detenida por el ICE
 Fuente no confiable, se salta: trome.com
 Fuente no confiable, se salta: corazon.cl
 Fuente no confiable, se salta: noticiascol.com
 Fuente no confiable, se salta: elpopular.pe
 Fuente no confiable, se salta: diariodelyaqui.mx
-[Famosos] La República: texto leído 2061 letras -> https://larepublica.pe/espectaculos/2026/12/20/dolor-en-la-tv-fallece-querido-presentador-de-canal-5-a-los-60-anos-tras-lucha-contra-el-cancer-1285660
-No encaja en ninguna sección, se salta: Dolor en la televisión: Muere querido presentador a los 60 años tras larga batalla contra el cáncer
+[Famosos] La República: texto leído 0 letras -> https://larepublica.pe/espectaculos/2026/12/20/dolor-en-la-tv-fallece-querido-presentador-de-canal-5-a-los-60-anos-tras-lucha-contra-el-cancer-1285660
+No se pudo leer el artículo; no se publica para no salir corta: Dolor en la televisión: Muere querido presentador a los 60 años tras larga batalla contra el cáncer
 Fuente no confiable, se salta: abcnoticias.mx
-Fuente no confiable, se salta: debate.com.mx
 Fuente no confiable, se salta: lasestrellas.tv
+[Famosos] El Financiero: texto leído 4393 letras -> https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/quien-es-el-eliminado-17-de-exatlon-mexico/
+Revisión: corregida (eliminé "Tanya Núñez... de Jalisco" como dato sin respaldo en las fuentes de exactitud, ajusté el perfil a lo
+Fuente no confiable, se salta: merca20.com
+Fuente no confiable, se salta: imdb.com
+Fuente no confiable, se salta: larazon.es
 Fuente no confiable, se salta: tvazteca.com
 Fuente no confiable, se salta: ifmnoticias.com
-[Famosos] El Periódico: texto leído 4347 letras -> https://www.elperiodico.com/es/gente/20261220/pablo-alboran-el-hormiguero-infancia-dinero-pablo-motos-dv-137541471
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pablo Alborán (37 años), sobre su infancia: "Si no hubiese tenido los padres que tengo, habría sido más complicado; cuando mis hermanos eran pequeños no había mucho dinero"
-Fuente no confiable, se salta: nmas.com.mx
 Fuente no confiable, se salta: musicaynoticias.cl
 Fuente no confiable, se salta: hch.tv
+Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: ambito.com
 Fuente no confiable, se salta: diariocambio22.mx
 Fuente no confiable, se salta: diezminutos.es
-Fuente no confiable, se salta: critica.com.pa
-[Famosos] Primera Hora: texto leído 1949 letras -> https://www.primerahora.com/entretenimiento/farandula/notas/tengo-miedo-actriz-de-rebelde-denuncia-abusos-de-su-expareja/
-Revisión: corregida (se quitó "Según explicó" redundante; "temo" correcto; se corrigió que la cita "Nadie merece vivir con miedo" 
-[Deportes] Lidom: texto leído 2259 letras -> https://lidom.com/aguilas-cibaenas/espinal-y-rodriguez-impulsan-a-las-aguilas-sobre-leones-104277.html
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "fue dedicado" en el sentido de homenaje, precisé que el Round Robin depen
-Revisión: corregida (corregí "fue dedicado" en el sentido de homenaje, precisé que el Round Robin depende de ganar el lunes, y ree
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-estrellas/2026/12/20/851513/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Estrellas, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 1627 letras -> https://www.mlb.com/es/video/jack-radel-it-s-my-job-to-get-better
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Jack Radel: 'It's my job to get better'
-[Deportes] MLB.com: texto leído 6190 letras -> https://www.mlb.com/es/news/los-10-records-mas-iconicos-en-la-historia-de-grandes-ligas
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los 10 récords más icónicos en la historia de Grandes Ligas
+Fuente no confiable, se salta: show.news
+Fuente no confiable, se salta: show.news
+Fuente no confiable, se salta: latinus.us
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: mundiario.com
+Fuente no confiable, se salta: chicmagazine.com.mx
+[Famosos] Diario AS: texto leído 4206 letras -> https://as.com/meristation/cine/hace-52-anos-el-cine-toco-techo-la-secuela-que-supero-lo-imposible-y-reescribio-la-historia-de-los-oscar-f202612-n/
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nRazón: el único texto proporcionado es una nota de cine de Diario AS (periódico) sobre el aniversario de *El Padrino II*. No es una noticia de actualidad sobre un hecho reciente, y la v')
+Fuente no confiable, se salta: mundoplus.tv
+Fuente no confiable, se salta: nosolocine.net
+[Famosos] Infobae: texto leído 3978 letras -> https://www.infobae.com/entretenimiento/2026/12/20/brad-pitt-regresa-como-cliff-booth-y-emily-in-paris-se-despide-con-su-ultima-temporada-en-netflix/
+Revisión: corregida (corregí el título y el gancho en inglés, que tenían una coma mal ubicada y una errata de sentido; eliminé "Al
+[Deportes] MLB.com: texto leído 1626 letras -> https://www.mlb.com/es/video/caden-scarborough-discusses-his-cutter-more
+Error IA: ValueError('respuesta sin el formato esperado: Según el texto que me pasó, no hay una noticia que pueda redactar. La versión 1 es la página de MLB.com con el titular "Caden Scarborough discusses his cutter, more" y una descripción de un video de d')
+[Deportes] MLB.com: texto leído 2157 letras -> https://www.mlb.com/es/news/rosario-comanda-ofensiva-y-triunfo-de-caneros-ante-mayos
+Revisión: corregida (se corrigió "4-3" a "4-3" no; cambios: "4-for-3" → "4-for-4" no aplica; ver abajo)
+[Deportes] MLB.com: texto leído 4375 letras -> https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNo puedo escribir una noticia a partir de estos textos: se trata de una nota de MLB.com que es una lista de promociones de ligas menores de béisbol, con evaluaciones subjetivas y sin un')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nNinguna noticia concreta puede extraerse de estas versiones: el texto es una lista de promociones de ligas menores del béisbol, sin un hecho noticioso central, y el contenido que alcanz')
 [Deportes] MLB.com: texto leído 5254 letras -> https://www.mlb.com/news/ted-williams-washington-senators-texas-rangers-manager
-Rechazada por la revisión: When the great Ted Williams managed Rangers in their inaugural season -> cifras que no aparecen en las fuentes: 1971, 90
+Rechazada por la revisión: When the great Ted Williams managed Rangers in their inaugural season -> cifras que no aparecen en las fuentes: 1971
+[Deportes] MLB.com: texto leído 521 letras -> https://www.mlb.com/twins/fans/twins-hall-of-fame-ballot
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Twins Hall of Fame Ballot
 Fuente no confiable, se salta: bloomberglinea.com
 [Precios y combustibles] Hoy Digital: texto leído 1177 letras -> https://hoy.com.do/economia/dolar-rd-conoce-tasas-compra-venta-20-diciembre_1112403.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Dólar en RD: conoce las tasas de compra y venta de este 20 de diciembre
 [Precios y combustibles] La República: texto leído 4901 letras -> https://larepublica.pe/economia/2026/12/20/juguetes-peruanos-conquistan-41-mercados-y-exportan-us8-millones-hnews-1278320
-No encaja en ninguna sección, se salta: Juguetes peruanos conquistan 41 mercados y exportan US$8 millones
+Cambiada de sección: Precios y combustibles -> Internacionales: Juguetes peruanos conquistan 41 mercados y exportan US$8 millones
+Rechazada por la revisión: Juguetes peruanos conquistan 41 mercados y exportan US$8 millones -> cifras que no aparecen en las fuentes: 1322, 200000, 218000, 22, 228000, 240000
 [Precios y combustibles] Clarin.com: texto leído 2023 letras -> https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-domingo-20-de-diciembre-de-2026_0_0wqU1GT7Av.html
 [Precios y combustibles] MARCA: texto leído 2769 letras -> https://www.marca.com/mx/actualidad/dinero/2026/12/20/precio-dolar-hoy-domingo-20-diciembre-2026-peso-vuelve-divisa-depreciada-mundo.html
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Euro hoy en República Dominicana: precio y cotización de la divisa este domingo 20 de diciembre de 2026
+[Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 for Nintendo Switch 2
 [Videojuegos] Pokemon.com: texto leído 718 letras -> https://www.pokemon.com/uk/pokemon-tcg/pokemon-cards/series/me06/90/
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Adventure Lantern | Delta Reign | TCG Card Database
 [Videojuegos] Nintendo: texto leído 908 letras -> https://www.nintendo.com/es-co/store/products/beyblade-x-evobattle-digital-beybooster-vol-11-70050000085103-switch/
-[Videojuegos] PlayStation Store: texto leído 717 letras -> https://store.playstation.com/en-my/product/JP0536-PPSA38805_00-00000000000VOL11
+[Videojuegos] PlayStation Store: texto leído 1457 letras -> https://store.playstation.com/en-us/product/JP0536-PPSA38805_00-000000000000VOL9
 Fuente oficial encontrada: Nintendo, PlayStation Store 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): BEYBLADE X EVOBATTLE DIGITAL BEYBOOSTER VOL.11
 [Videojuegos] Nintendo: texto leído 513 letras -> https://www.nintendo.com/es-cl/store/products/danganronpa-2x2-switch-2/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 para Nintendo Switch 2
-[Videojuegos] Nintendo: texto leído 2023 letras -> https://www.nintendo.com/es-pe/store/products/fall-buddies-st-patricks-day-edition-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): FALL BUDDIES – St. Patrick’s Day Edition
 Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 3.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-7 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 75 · ya cubiertas: 15 · no confiables: 35 · opinión: 0 · con texto leído: 37 · sin texto: 2 · medios juntados: 0 · con fuente oficial: 16 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 5 · descartadas por la IA: 23 · cambiadas de sección: 3 · largas: 5 · ocultas (cortas): 2
-Para Instagram (tendencia 2): Actriz de "Rebelde" denuncia violencia física, verbal y sexual de su expareja
-Para Instagram (tendencia 2): El Senado de EE.UU. rechaza al embajador de Trump en Colombia
-Para Instagram (tendencia 2): Trump pone fin al estatus de refugiado de somalíes y abre la vía a deportaciones
+10 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 61 · ya cubiertas: 12 · no confiables: 43 · opinión: 0 · con texto leído: 33 · sin texto: 7 · medios juntados: 0 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 17 · cambiadas de sección: 3 · largas: 4 · ocultas (cortas): 6
+Para Instagram (tendencia 2): Vladimir Guerrero Jr. debutará con los Tigres del Licey este lunes ante las Estrellas
+Para Instagram (tendencia 2): Senador republicano dice que Trump no tiene interés en invadir Cuba y apuesta por la diplomacia
+Para Instagram (tendencia 2): Gobernador de Florida: tropas en Cuba "no tendrían éxito" y el cambio debe venir del pueblo
