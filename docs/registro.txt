@@ -1,7 +1,4 @@
-Corrida: 2026-12-22 03:48 AM (hora RD)
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] repositorio.msp.gob.do: texto leído 393 letras -> https://repositorio.msp.gob.do/items/f794f964-771e-4d14-85e8-448c87c32577
-No se pudo leer el artículo; no se publica para no salir corta: Boletín Epidemiológico semanal: Semana epidemiológica No. 24, año 2012
+Corrida: 2026-12-22 04:48 AM (hora RD)
 [República Dominicana] DGII: texto leído 846 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-designacin-del-usuario-administrador-de-ecf-para-solicitud-de-emisor-electrnico/6b2945d129c82300b279347d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre designación del Usuario Administrador de e-CF para solicitud de Emisor Electrónico
@@ -16,58 +13,69 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre nota de débito para correción de ITBIS proveedor informal
 [República Dominicana] DGII: texto leído 1303 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/facilidades-de-pago-de-la-ley-3026-para-itbis-e-isr/6b295f1529c82300b27b6508
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEste texto no es una noticia. Es un mensaje de un contribuyente consultando a la DGII sobre cómo formalizar acuerdos de pago bajo la Ley 30-26, sin hechos informativos ni declaraciones ')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): FACILIDADES DE PAGO DE LA LEY 30-26 PARA ITBIS E ISR
 [República Dominicana] De Último Minuto: texto leído 2604 letras -> https://deultimominuto.com/entretenimiento/carlos-duran-asegura-exito/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Carlos Durán asegura éxito de La Casa de Alofoke 3 es resultado del trabajo y la planificación
-[República Dominicana] De Último Minuto: texto leído 4790 letras -> https://deultimominuto.com/nacionales/suspenden-por-30-dias-a-capitan/
-[República Dominicana] Ensegundos.do: texto leído 1959 letras -> https://ensegundos.do/2026/12/21/suspenden-sin-sueldo-al-capitan-que-ordeno-detener-a-periodistas-de-rnn/
-Revisión: corregida (cambié "Según el general, la medida también impide..." por lo que dice la fuente; corregí "Según la investiga
-[República Dominicana] De Último Minuto: texto leído 4321 letras -> https://deultimominuto.com/nacionales/grabar-senos-castigado-con-carcel/
-Revisión: corregida (cambié "Listín Diario" por "De Último Minuto" en la atribución, corregí "Artículo 134" a "artículo 133" para 
+[República Dominicana] De Último Minuto: texto leído 199 letras -> https://deultimominuto.com/author/carlosogandoalcantara/
+No se pudo leer el artículo; no se publica para no salir corta: - De Último Minuto
+[República Dominicana] De Último Minuto: texto leído 1609 letras -> https://deultimominuto.com/nacionales/abinader-viajara-a-florida/
+[República Dominicana] El Nuevo Diario: texto leído 1248 letras -> https://elnuevodiario.com.do/abinader-viajara-a-florida-para-participar-en-reunion-convocada-por-trump-sobre-seguridad-regional/
+Revisión: corregida (corregí "la cena fue convocada por Trump" para atribuirlo a Noboa/El Nuevo Diario, quité "dio a conocer" ambi
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/cibao-fc-entre-los-mejores-clubes-de-la-concacaf/
+No se pudo leer el artículo; no se publica para no salir corta: Cibao FC, entre los mejores clubes de la Concacaf
 [Dominicanos en EE.UU.] En Salud Digital: texto leído 2280 letras -> https://ensaluddigital.gob.do/vicepresidenta-raquel-pena-entrega-ampliacion-emergencia-hospital-municipal-villa-altagracia/
 Fuente oficial encontrada: En Salud Digital 
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Vicepresidenta Raquel Peña entrega ampliación Emergencia Hospital Municipal Villa Altagracia
 Rechazada por la revisión: Vicepresidenta Raquel Peña entrega ampliación Emergencia Hospital Municipal Villa Altagracia -> cifras que no aparecen en las fuentes: 97000
-[Dominicanos en EE.UU.] https://ae.usembassy.gov/: texto leído 4324 letras -> https://ae.usembassy.gov/travel-advisory-united-arab-emirates-december-2026/
-[Dominicanos en EE.UU.] U.S. Embassy in Trinidad & Tobago (.gov): texto leído 3978 letras -> https://tt.usembassy.gov/travel-advisory-trinidad-and-tobago-december-2026/
-Fuente oficial encontrada: https://ae.usembassy.gov/, U.S. Embassy in Trinidad & Tobago (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Travel Advisory- United Arab Emirates December 2026
-Revisión: corregida (eliminé "Esto dice cada aviso" del gancho por ser relleno; atribuí al Departamento de Estado las recomendacio
-[Dominicanos en EE.UU.] Federal Register (.gov): texto leído 7000 letras -> https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv
-Fuente oficial encontrada: Federal Register (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV
+Fuente no confiable, se salta: revistamercado.do
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2294 letras -> https://elnuevodiario.com.do/la-seccional-del-pld-en-madrid-celebro-el-53-aniversario-de-su-fundacion/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La seccional del PLD en Madrid celebró el 53 aniversario de su fundación
+Fuente no confiable, se salta: noticia.do
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: rdedigital.com
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 2132 letras -> https://eldia.com.do/fuerza-del-pueblo-en-pensilvania-afirma-que-su-crecimiento-impulsara-regreso-de-leonel-fernandez-al-poder/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Fuerza del Pueblo en Pensilvania afirma que su crecimiento impulsará regreso de Leonel Fernández al poder
+Fuente no confiable, se salta: legacy.com
+Fuente no confiable, se salta: travelandleisure-es.com
+[Dominicanos en EE.UU.] Listín Diario: texto leído 6544 letras -> https://listindiario.com/la-republica/ciudad/20261221/aila-proyecta-recibir-mas-43-mil-pasajeros-dias-23-24-diciembre_934552.html
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre
+Rechazada por la revisión: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre -> cifras que no aparecen en las fuentes: 43000
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: diariodemorelos.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: travelandleisure-es.com
-Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: revistamercado.do
-[Dominicanos en EE.UU.] Hoy Digital: texto leído 2010 letras -> https://hoy.com.do/deportes/eridson-garcia-mi-gran-sueno-darle-mi-pais-corona-mundial_1112543.html
-Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Eridson García: “Mi gran sueño es darle a mi país una corona mundial”
-Revisión: corregida (corregí "con la corona... avalada por la AMB" sin cambios de hechos; ajusté "dos títulos" a "dos títulos" con
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2294 letras -> https://elnuevodiario.com.do/la-seccional-del-pld-en-madrid-celebro-el-53-aniversario-de-su-fundacion/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La seccional del PLD en Madrid celebró el 53 aniversario de su fundación
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2223 letras -> https://elnuevodiario.com.do/hogar-crea-dominicano-gradua-a-27-residentes-en-programas-de-capacitacion-tecnica-impartidos-por-infotep/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Hogar Crea Dominicano gradúa a 27 residentes en programas de capacitación técnica impartidos por Infotep
-Revisión: corregida (se quitó "Conoce los detalles de la ceremonia" del gancho por ser frase de relleno; "entrega" cambiado a "ent
-[Internacionales] U.S. Department of State (.gov): texto leído 657 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-22-2026/
+[Internacionales] NOAA (.gov): texto leído 1208 letras -> https://www.ndbc.noaa.gov/station_page.php?station=41043
+Fuente oficial encontrada: NOAA (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Station 41043 - NE PUERTO RICO - 170 NM NNE of San Juan, PR
+[Internacionales] U.S. Department of State (.gov): texto leído 3591 letras -> https://www.state.gov/translations/spanish/aumento-de-restricciones-de-visado-para-proteger-los-intereses-de-ee-uu-de-la-coercion-y-corrupcion-del-pcc-en-nuestro-hemisferio/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 22, 2026
-[Internacionales] U.S. Department of Labor (.gov): texto leído 272 letras -> https://seasonaljobs.dol.gov/es/jobs/JO-A-300-26273-271422
-No se pudo leer el artículo; no se publica para no salir corta: ¡Vaya, este caso no se encontró!
-[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/fetch.php/T1ayAW/702319/Ejercicios%20De%20Kirchhoff%20Resueltos.pdf
-No se pudo leer el artículo; no se publica para no salir corta: Ejercicios De Kirchhoff Resueltos
+Revisión: corregida (se añadió la atribución a la declaración de Rubio y al Departamento en las acusaciones; se aclaró que las acu
 [Famosos] Diario Libre: texto leído 2663 letras -> https://www.diariolibre.com/revista/cultura/2026/12/21/leren-navidad-dominicana-y-su-importancia-en-la-gastronomia/3755410
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Del legado indígena al merengue de Johnny Ventura: la historia del lerén
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: canaldelsol.com
+[Famosos] CDN: texto leído 3178 letras -> https://cdn.com.do/internacionales/banglades-envia-mas-de-300-efectivos-a-haiti-contra-pandillas/
+[Famosos] Diario Libre: texto leído 2201 letras -> https://www.diariolibre.com/mundo/haiti/2026/12/21/mas-300-efectivos-de-banglades-llegan-a-haiti/3755667
+Cambiada de sección: Famosos -> Internacionales: Más de 300 efectivos de Bangladés llegan a Haití para combatir pandillas
+Revisión: corregida (quité "Según la Fuerza" y "De acuerdo con un comunicado" donde no hacía falta la atribución; corregí "Binuh" 
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: agencianova.com
@@ -78,61 +86,49 @@ Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: freep.com
-Fuente no confiable, se salta: latingrammy.com
-Fuente no confiable, se salta: corporate.televisaunivision.com
-Fuente no confiable, se salta: segundoasegundo.com
-Fuente no confiable, se salta: prensaoriente.com.ve
-Fuente no confiable, se salta: ociolatino.com
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: cubadebate.cu
-Fuente no confiable, se salta: los40.com
 [Famosos] HOLA: texto leído 6804 letras -> https://www.hola.com/actualidad/20261222938819/primeras-navidades-con-sus-bebes-de-ursula-corbero-fernando-alonso-alejandra-rubio-2026/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Las primeras Navidades con sus bebés de Úrsula Corberó, Fernando Alonso, Alejandra Rubio y otras celebrities que han ampliado la familia en este 2026
 [Famosos] HOLA: texto leído 2727 letras -> https://www.hola.com/us-es/celebrities/20261222942346/lauren-sanchez-bezos-cumpleanios-57-reflexiones/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Lauren Sanchez Bezos celebra su cumpleaños 57 con una profunda reflexión: 'Tu cerebro no está roto'
-[Famosos] HOLA: texto leído 3215 letras -> https://www.hola.com/us-es/celebrities/20261221942336/alondra-de-la-parra-video-apoyo-victimas-padre-manelick-de-la-parra-abuso-infantil/
-Revisión: corregida (se corrigió "Manelick de la Parra" a "Manelick de la Parra Vargas" en el gancho y se quitó "Mexican writer" r
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/migbelis-castellanos-muestra-rostro-hija-alma-12401991
-No se pudo leer el artículo; no se publica para no salir corta: Migbelis Castellanos muestra el rostro de su hija a punto de cumplir 3 meses de vida: “Aquí tienen el perfil de nuestra hermosa Alma”
 [Famosos] Infobae: texto leído 3638 letras -> https://www.infobae.com/teleshow/2026/12/21/la-foto-de-tini-stoessel-y-rodrigo-de-paul-tras-su-casamiento-que-desperto-rumores-de-embarazo/
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto recibido es una nota de Infobae sobre rumores de embarazo que se basan únicamente en una postura en una foto y en declaraciones previas de la cantante sobre su deseo de ser mad')
-[Deportes] MLB.com: texto leído 1644 letras -> https://www.mlb.com/es/video/leody-taveras-pega-jonron-solitario-x4754
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Leody Taveras pega jonrón solitario en la 4ta | 21/12/2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La foto de Tini Stoessel y Rodrigo de Paul tras su casamiento que despertó rumores de embarazo
+[Famosos] Infobae: texto leído 6353 letras -> https://www.infobae.com/teleshow/2026/12/21/todos-los-secretos-de-la-mega-boda-de-tini-stoessel-y-rodrigo-de-paul-su-emotiva-entrada-sola-la-torre-de-rapunzel-y-el-vals-moderno/
+Revisión: corregida (se quitó "cabe destacar" y similares no presentes; se corrigió la atribución de la entrada sola: Latorre dijo
+[Deportes] Lidom: texto leído 2113 letras -> https://lidom.com/toros-del-este/toros-derrotan-12-2-a-los-gigantes-y-sellan-la-clasificacion-de-las-aguilas-104424.html
+Revisión: corregida (se corrigió "clasificación amarilla" por "clasificación del conjunto amarillo" en el gancho, se corrigió el t
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/leones-vs-tigres/2026/12/21/869886/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Leones contra los Tigres el 21/12/2026 gratis
 [Deportes] MLB.com: texto leído 1604 letras -> https://www.mlb.com/es/player/jimmy-rollins-459990
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Jimmy Rollins Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] MLB.com: texto leído 2516 letras -> https://www.mlb.com/es/news/bravos-doblegan-a-cardenales-y-ganan-tercer-juego-al-hilo-en-la-lvbp
-Revisión: corregida (se cambió "jonrón de piernas" por "jonrón" en el gancho, claves y texto, y se corrigió la traducción de "insi
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/los-mochis-vs-obregon/2026/12/21/850285/final
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Los Mochis at Obregon, Probable Pitchers, Lineups, and more
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es la página de perfil de jugador de MLB.com (menús de navegación, listas de equipos y un perfil con estatura, peso y premios de Jimmy Rollins), sin hechos de act')
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot
-Rechazada por la revisión: Ranking the top playoff heroes on the 2027 Hall of Fame ballot -> cifras que no aparecen en las fuentes: 1998, 1999
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto proporcionado es un ranking de héroes de postemporada en MLB.com que aún está incompleto (se corta en la entrada de Cole Hamels) y no presenta un hecho noticioso concre')
 [Deportes] MLB.com: texto leído 4375 letras -> https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 by the numbers: The Year in Prospects
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto que me pasaste es un artículo de MLB.com que recopila estadísticas y hechos de la temporada 2026 de las ligas menores y el draft (récords, prospectos, rookies), en formato de r')
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: Lo que me pegaste no es una noticia. Es el contenido bruto de un archivo PDF (estructura interna, metadatos de GemBox, objetos y streams comprimidos) correspondiente a un "Injury Report" de la NBA. El')
 [Precios y combustibles] ProConsumidor.gob.do: texto leído 751 letras -> https://proconsumidor.gob.do/
 Fuente oficial encontrada: ProConsumidor.gob.do 
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEl texto proporcionado corresponde a la portada del sitio de Pro Consumidor, con varios titulares y enlaces a otras notas, y no a una noticia concreta. Por eso no es posible redactar un')
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nEsta fuente es la portada del sitio de Pro Consumidor (con titulares de otras noticias y enlaces), no una noticia concreta con hechos desarrollados. Por eso no puedo redactar una notici')
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: lapropuestadigital.com
+[Precios y combustibles] Noticias SIN: texto leído 3513 letras -> https://noticiassin.com/economia/2026/12/21/espana-prorroga-un-mes-los-descuentos-a-gasolina-y-diesel-2193243/
+Cambiada de sección: Precios y combustibles -> Internacionales: España prorroga los descuentos a la gasolina aprobados por el conflicto en Oriente Medio
+Revisión: corregida (se corrigió "un mes" en la prórroga de la rebaja fiscal: las fuentes dicen "hasta finales de enero de 2027", 
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: es-us.noticias.yahoo.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: ciudadoriental.com
-[Precios y combustibles] El Nuevo Diario: texto leído 3071 letras -> https://elnuevodiario.com.do/gobierno-despliega-programas-sociales-alimentarios-y-de-seguridad-por-navidad-2026/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Gobierno despliega programas sociales, alimentarios y de seguridad por Navidad 2026
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Eliminé "Por otro lado" y "Según el funcionario" repetido; quité "El Gobierno lanz
-Rechazada por la revisión: Gobierno despliega programas sociales, alimentarios y de seguridad por Navidad 2026 -> cifras que no aparecen en las fuentes: 200000, 500000
-[Precios y combustibles] El Dia.com.do: texto leído 7000 letras -> https://eldia.com.do/borrador-automatico-9la-lucha-contra-la-pobreza-extrema-la-monetaria-multidimensional-la-territorial-2016-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La lucha contra la pobreza extrema: la monetaria, multidimensional, la territorial 2016-2026
+[Precios y combustibles] El Nuevo Diario: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Gobierno despliega programas sociales, alimentarios y de seguridad por Navidad 2026
 [Videojuegos] Nintendo: texto leído 2502 letras -> https://www.nintendo.com/au/news-and-articles/cosy-games-on-nintendo-switch-2-and-nintendo-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cosy games on Nintendo Switch 2 and Nintendo Switch
-[Videojuegos] Nintendo: texto leído 4554 letras -> https://support.nintendo.com/ph/nso/expansion/acbaa-aoc/index.html
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): "Animal Crossing: New Horizons – Happy Home Paradise" Downloadable Content
-[Videojuegos] Pokemon.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Pokémon Trading Card Game
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no es una noticia: es una lista de recomendaciones de videojuegos "cozy" publicada por Nintendo en su sitio oficial, sin hechos noticiosos, fechas de evento ni declaraciones. Por eso marco')
 [Videojuegos] Pokemon.com: texto leído 700 letras -> https://community.pokemon.com/en-us/discussion/27406/delete-a-mon-fire
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El material que me pasaste no es una noticia: es una publicación de un foro de Pokémon.com en la que un usuario propone una pregunta de juego ("eliminar')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El material que me pasaste es una publicación de foros de Pokémon.com: una pregunta de un usuario y sus comentarios sobre qué Pokémon de tipo fuego elim')
 [Videojuegos] Pokemon.com: texto leído 869 letras -> https://community.pokemon.com/en-us/discussion/27414/delete-a-mon-water
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Delete a Mon (Water)
@@ -141,15 +137,12 @@ Fuente oficial encontrada: Pokemon.com
 La IA la descartó (no es noticia, rumor, opinión o publicidad): I have the solution!
 [Videojuegos] Nintendo: texto leído 3358 letras -> https://www.nintendo.com/es-mx/store/products/coloring-book-diamond-edition-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibo es solo la ficha de producto de Nintendo para Coloring Book: Diamond Edition, no una noticia. Es una descripción comercial publicada por la propia empresa, con características, precio de')
-[Videojuegos] Nintendo: texto leído 604 letras -> https://share.music.nintendo.com/es-ES/ES/officialPlaylists/ff618ded-a24e-42ed-9073-681e6cd1925f
-Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión es una página de portada y promoción de Nintendo Music, sin una noticia concreta: solo enlaces, una lista de reproducción de Pikmin y la información de suscripción. No describe ningún hec')
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia: es la ficha de producto oficial de Nintendo para el juego Coloring Book: Diamond Edition. Describe las características, los modos de juego y la clasificación del p')
 [Videojuegos] Nintendo: texto leído 888 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/-Versiones-de-prueba-y-juegos-de-instalacion-gratuita-para-Nintendo-Switch-2-y-Nintendo-Switch--3267451.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Versiones de prueba y juegos de instalación gratuita para Nintendo Switch 2 y Nintendo Switch!
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 105 · ya cubiertas: 17 · no confiables: 37 · opinión: 0 · con texto leído: 38 · sin texto: 6 · medios juntados: 2 · con fuente oficial: 18 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 20 · cambiadas de sección: 5 · largas: 7 · ocultas (cortas): 6
+10 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 137 · ya cubiertas: 19 · no confiables: 48 · opinión: 0 · con texto leído: 34 · sin texto: 4 · medios juntados: 2 · con fuente oficial: 15 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 8 · descartadas por la IA: 16 · cambiadas de sección: 4 · largas: 6 · ocultas (cortas): 4
