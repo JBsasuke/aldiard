@@ -1,19 +1,21 @@
-Corrida: 2026-12-22 12:48 PM (hora RD)
+Corrida: 2026-12-22 01:48 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
 [República Dominicana] Comisión Hípica Nacional: texto leído 2788 letras -> https://chn.gob.do/transparencia/index.php/compras-y-contrataciones/category/1493-junio
 Fuente oficial encontrada: Comisión Hípica Nacional 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Compras y contrataciones - JUNIO
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia: es una página del portal de compras de la Comisión Hípica Nacional que solo lista un proceso de contratación (CHN-CCC-PEPB-2026-0002, alquiler de vallas publicitar')
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 [República Dominicana] Dirección General de Contrataciones Públicas: texto leído 7000 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index?page=Login&Theme=DGCP&Country=DO&currentLanguage=es
 Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Buscar Proceso de Compra
+Error IA: ValueError('respuesta sin el formato esperado: No puedo escribir esta noticia porque el material que me pasaste no describe ningún hecho periodístico: es un listado de procesos de compra pública (licitaciones y procesos de contratación) de la Dire')
 [República Dominicana] Autoridad Portuaria Dominicana.: texto leído 2278 letras -> https://portuaria.gob.do/
 Fuente oficial encontrada: Autoridad Portuaria Dominicana. 
 Cambiada de sección: República Dominicana -> Precios y combustibles: Inicio - Autoridad Portuaria Dominicana.
 Rechazada por la revisión: Inicio - Autoridad Portuaria Dominicana. -> cifras que no aparecen en las fuentes: 30000, 7000, 84000
 [República Dominicana] Ministerio de Administración Pública: texto leído 5241 letras -> https://map.gob.do/transparencia/link-de-acceso-y-registro-al-portal-311-sobre-quejas-reclmaciones-sugerencias-y-denuncias/
 Fuente oficial encontrada: Ministerio de Administración Pública 
-Error IA: ValueError('respuesta sin el formato esperado: Tu mensaje incluye instrucciones para redactar una noticia, pero la única versión que me pasaste es la página de navegación del portal de transparencia del Ministerio de Administración Pública: menús,')
+Error IA: ValueError('respuesta sin el formato esperado: Lo que me pasaste no es una noticia. Es el texto de navegación del sitio web del Ministerio de Administración Público: menús, enlaces y categorías como "Inicio", "Base Legal", "Presupuesto" o "Compras')
+[República Dominicana] Revista de Investigación y Evaluación Educativa: texto leído 0 letras -> https://revie.gob.do/index.php/revie/citationstylelanguage/get/modern-language-association?submissionId=235&publicationId=192
+No se pudo leer el artículo; no se publica para no salir corta: MLA - Revista de Investigación y Evaluación Educativa
 [República Dominicana] DGII: texto leído 1181 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/puedo-seguir-facturando-en-el-facturador-de-la-dgii-gratuito-si-me-he-certificado-con-una-plataforma-externa/6b297ea33c2e0c8f6aff9120
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Puedo seguir facturando en el facturador de la dgii gratuito si me he certificado con una plataforma externa?
@@ -22,134 +24,132 @@ Fuente oficial encontrada: DGII
 La IA la descartó (no es noticia, rumor, opinión o publicidad): FACILIDADES DE PAGO DE LA LEY 30-26 PARA ITBIS E ISR
 [República Dominicana] DGII: texto leído 593 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/aclaracion-de-rectificativa-de-itbis/6b29881029c82300b27eee11
 Fuente oficial encontrada: DGII 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no es una noticia: es un mensaje de consulta de un contribuyente sobre cómo corregir una factura de ITBIS. No contiene hechos, anuncios ni declaraciones institucionales, así que no puedo ')
-[República Dominicana] De Último Minuto: texto leído 4132 letras -> https://deultimominuto.com/deportes/martin-valerio-respalda-draft/
-[República Dominicana] centralnoticias.gob.do: texto leído 3330 letras -> https://centralnoticias.gob.do/jurista-martin-valerio-apoya-un-draft-con-orden-y-reglas-claras-y-pide-que-el-estado-dominicano-participe-en-la-conversacion/
-Fuente oficial encontrada: centralnoticias.gob.do | para completar: De Último Minuto
-Cambiada de sección: República Dominicana -> Deportes: Martín Valerio respalda draft internacional de béisbol, pero exige reglas justas
-Revisión: corregida (eliminé relleno, corregí "Gobienro" en fuente no aplicable; en el borrador: quité "con experiencia en la MLB 
-[República Dominicana] De Último Minuto: texto leído 3095 letras -> https://deultimominuto.com/nacionales/habilitan-oficina-de-informacion/
-Revisión: corregida (quité la frase "Estas son las instituciones detrás de la iniciativa" del gancho por ser relleno; ajusté la at
-[Dominicanos en EE.UU.] ideice.gob.do: texto leído 567 letras -> https://ideice.gob.do/documentacion/publicaciones-id-286-informe-de-evaluacion-de-resultados-del-programa-english-for-a-better-life
-Fuente oficial encontrada: ideice.gob.do 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Informe de evaluación de resultados del programa English for a Better Life
-No se pudo bajar la página: <HTTPError 470: ''>
-[Dominicanos en EE.UU.] Procuraduría General de la República Dominicana: texto leído 0 letras -> https://pgr.gob.do/tres-personas-de-una-red-de-trata-de-personas-con-fines-de-explotacion-sexual-deberan-cumplir-medidas-de-coercion/
-No se pudo leer el artículo; no se publica para no salir corta: Tres personas de una red de trata de personas con fines de explotación sexual deberán cumplir medidas de coerción
-Fuente no confiable, se salta: revistamercado.do
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ACLARACION DE RECTIFICATIVA DE ITBIS
+[República Dominicana] De Último Minuto: texto leído 1507 letras -> https://deultimominuto.com/nacionales/brito-sobre-caso-francheska/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Brito pide “sacarle el bofe” a taxista acusado del crimen a Francheska Peralta para que diga dónde está el cuerpo
+[Dominicanos en EE.UU.] Municipalidad En Tus Manos: texto leído 1023 letras -> https://municipalidadentusmanos.gob.do/ayuntamiento/ayuntamiento-de-villa-riva/
+Fuente oficial encontrada: Municipalidad En Tus Manos 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ayuntamiento de Villa Riva
 Fuente no confiable, se salta: legacy.com
 Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: ultimasnoticias.com.do
-[Dominicanos en EE.UU.] Diario Libre: texto leído 2951 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/22/embajada-de-ee-uu-en-rd-anuncia-cierre-por-festividades/3756172
-Revisión: corregida (el borrador decía que la suspensión duraba "hasta el 1 de enero de 2027", pero la fuente dice que el cierre d
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: travelandleisure-es.com
 [Dominicanos en EE.UU.] Listín Diario: texto leído 6544 letras -> https://listindiario.com/la-republica/ciudad/20261221/aila-proyecta-recibir-mas-43-mil-pasajeros-dias-23-24-diciembre_934552.html
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre
-Rechazada por la revisión: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre -> cifras que no aparecen en las fuentes: 43000
-Fuente no confiable, se salta: travelandleisure-es.com
+Rechazada por la revisión: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre -> cifras que no aparecen en las fuentes: 43000, 498
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: travelandleisure-es.com
+Fuente no confiable, se salta: robbreportenespanol.com
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: ultimasnoticias.com.do
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3797 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/22/bebe-de-padre-dominicano-nacida-con-libra-llega-a-casa-para-navidad/3755553
-Revisión: corregida (quité "Su familia la recibió como el mejor regalo de Navidad" del lead porque la fuente solo atribuye "regalo
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2294 letras -> https://elnuevodiario.com.do/la-seccional-del-pld-en-madrid-celebro-el-53-aniversario-de-su-fundacion/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): La seccional del PLD en Madrid celebró el 53 aniversario de su fundación
-[Internacionales] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/
-Fuente oficial encontrada: The White House (.gov) 
-Revisión: corregida (se quitó la última frase dirigida al usuario, que no pertenece a la nota; se atribuyó "fortalecer la fuerza l
+[Dominicanos en EE.UU.] CDN: texto leído 2338 letras -> https://cdn.com.do/nacionales/desvio-temporal-en-navarrete-facilitara-los-viajes-navidenos/
+[Dominicanos en EE.UU.] Diario Libre: texto leído 1746 letras -> https://www.diariolibre.com/actualidad/ciudad/2026/12/22/mopc-habilita-desvio-provisional-en-navarrete-por-fiestas-navidenas/3756045
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Habilitan carriles en Circunvalación de Navarrete para facilitar tránsito hacia Puerto Plata en Navidad
+Revisión: corregida (se eliminó "con medidas de seguridad" no usado; se corrigió "Navidad" en el gancho, se atribuyó la fecha y el
+Fuente no confiable, se salta: revistamercado.do
+[Internacionales] U.S. Department of State (.gov): texto leído 657 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-22-2026/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 22, 2026
+[Internacionales] Clinical Info HIV.GOV (.gov): texto leído 844 letras -> https://clinicalinfo.hiv.gov/es/guidelines-search?guideline%5B0%5D=title_bookpart%3AGuidance%20for%20Caring%20for%20People%20With%20HIV%20Displaced%20by%20Disasters&guideline%5B1%5D=title_bookpart%3AGuidelines%20for%20Caring%20for%20Persons%20with%20HIV%20in%20Disaster%20Areas&guideline%5B2%5D=title_bookpart%3AHIV%20Clinical%20Guidelines%3A%20Adult%20and%20Adolescent%20Opportunistic%20Infections&guideline%5B3%5D=title_bookpart%3AHIV%20Clinical%20Guidelines%3A%20Pediatric%20ARV&page=4
+Fuente oficial encontrada: Clinical Info HIV.GOV (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): HIV/AIDS Treatment Guidelines Search Results
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Internacionales] Secretaria Distrital de Hacienda: texto leído 0 letras -> https://www.haciendabogota.gov.co/es/noticias/se-amplia-plazo-para-acceder-alivios-2026
+[Internacionales] Bogota.gov.co: texto leído 4196 letras -> https://bogota.gov.co/mi-ciudad/hacienda/2026-12/se-amplia-plazo-alivios-tributarios-bogota-hasta-23-de-diciembre-2026
+[Internacionales] City Tv: texto leído 6227 letras -> https://citytv.eltiempo.com/noticias/economia/bogota-amplia-el-plazo-para-acogerse-los-alivios-tributarios-cuales-pagos-estan-cobijados-en-la-prorroga_98353
+Fuente oficial encontrada: Bogota.gov.co | para completar: City Tv
+Cambiada de sección: Internacionales -> República Dominicana: Se amplía plazo para acceder a Alivios 2026
+Revisión: corregida (corregí la fecha de cierre a 23 de diciembre según las fuentes, quité "100 % del capital" y "40 %" como condi
 Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: superregional.com
+[Famosos] Diario Libre: texto leído 5581 letras -> https://www.diariolibre.com/revista/cultura/2026/12/22/art-basel-miami-beach-entre-tradicion-y-experimentacion/3756351
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste se corta antes de terminar: solo llega hasta la mitad de la versión 1 de Diario Libre, en la parte sobre Bony Ramírez ("La artista fi..."). No hay versiones adicio')
 Fuente no confiable, se salta: ciudadoriental.com
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: robbreportenespanol.com
-[Famosos] Listin Diario: texto leído 989 letras -> https://listindiario.com/entretenimiento/conciertos/20261219/anuncian-concierto-omar-courtz-santo-domingo-abril-2027_934332.html
-Revisión: corregida (Se quitó "la productora" y se dejó "la empresa de espectáculos"/"the promoter" para atribuir correctamente; s
 Fuente no confiable, se salta: agencianova.com
+Fuente no confiable, se salta: tunota.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: trome.com
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: popular.com.py
-Fuente no confiable, se salta: newsdigitales.com
-Fuente no confiable, se salta: perfil.com
-Fuente no confiable, se salta: eldestapeweb.com
-Fuente no confiable, se salta: lahora.cl
 [Famosos] Telemundo: texto leído 2129 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/elena-rose-fuerza-regida-y-madison-anderson-llevan-alegria-y-regalos-a-ninos-en-navidad-tmvo13256953
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Elena Rose, Fuerza Regida y Madison Anderson llevan alegría y regalos a niños en Navidad
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión de Telemundo es solo una página de portada con descripciones genéricas y titulares de otras noticias. No contiene una noticia concreta: el único contenido real es que Elena Rose, Fuerza R')
 Fuente no confiable, se salta: lasestrellas.tv
+Fuente no confiable, se salta: pilaradiario.com
 Fuente no confiable, se salta: sdpnoticias.com
 Fuente no confiable, se salta: debate.com.mx
-[Famosos] Vanitatis: texto leído 7000 letras -> https://www.vanitatis.elconfidencial.com/famosos/2026-12-22/mari-trini-pionera-feminismo-musica-techo-cristal_4316722/
-Rechazada por la revisión: El pueblo donde Mari Trini se refugió de la depresión: "Era una mujer sencilla, una vecina más" -> cifras que no aparecen en las fuentes: 1960
-Fuente no confiable, se salta: lasestrellas.tv
-[Famosos] Cadena SER: texto leído 3302 letras -> https://cadenaser.com/andalucia/2026/12/22/wisin-llevara-los-grandes-exitos-del-regueton-a-iconica-occident-sevilla-fest-el-3-de-julio-de-2027-radio-sevilla/
-Revisión: corregida (se quitó "según informa Cadena SER" y "de acuerdo con el mismo medio" del texto principal, pues la atribución
-[Deportes] Lidom: texto leído 251 letras -> https://lidom.com/videos/fuerte-cuadrangular-de-francisco-urbaez-104511.html
-No se pudo leer el artículo; no se publica para no salir corta: Fuerte cuadrangular de Francisco Urbaez
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/871986/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Ponce vs. Mayaguez, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/871988/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Carolina vs. Caguas, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/871985/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Santurce vs. San Juan, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 1604 letras -> https://www.mlb.com/es/player/jimmy-rollins-459990
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Jimmy Rollins Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] MLB.com: texto leído 3799 letras -> https://www.mlb.com/news/bill-mueller-grand-slams-both-sides-of-the-plate-red-sox
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "Bill Mueller" de Dodgers en 2005 a fecha de salida; eliminé "Los Medias R
-Revisión: corregida (corregí "Bill Mueller" de Dodgers en 2005 a fecha de salida; eliminé "Los Medias Rojas ganaron... caluroso ju
-[Precios y combustibles] El Dia.com.do: texto leído 6220 letras -> https://eldia.com.do/se-acerca-el-fin-del-congelamiento-de-los-combustibles/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Se acerca el fin del congelamiento de los combustibles
-Revisión: corregida (la cifra de subsidios de RD$60,000 millones se atribuye a El Dia.com.do y corregida según la fuente; se atrib
+[Famosos] Telemundo: texto leído 2090 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/tini-stoessel-habria-lanzado-una-polemica-frase-en-plena-fiesta-de-su-boda-con-rodrigo-de-paul-tmvo13256993
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Tini Stoessel habría lanzado una polémica frase en plena fiesta de su boda con Rodrigo De Paul
+[Famosos] Vanitatis: texto leído 5793 letras -> https://www.vanitatis.elconfidencial.com/famosos/2026-12-22/candela-tiffon-joan-manuel-serrat-esposa-edad_3989134/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Candela Tiffón, la historia de amor prohibida de Joan Manuel Serrat
+Fuente no confiable, se salta: el-carabobeno.com
+Fuente no confiable, se salta: noticiasrcn.com
+Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: facebook.com
+[Famosos] Infobae: texto leído 5352 letras -> https://www.infobae.com/colombia/2026/12/22/marc-anthony-ryan-castro-silvestre-dangond-entre-los-nuevos-confirmados-para-supermetro-concierto-del-carnaval-de-barranquilla-2027/
+No encaja en ninguna sección, se salta: Marc Anthony, Ryan Castro, Silvestre Dangond entre los nuevos confirmados para SuperMetro Concierto del Carnaval de Barranquilla 2027
+Fuente no confiable, se salta: elvigia.net
+Fuente no confiable, se salta: extra.ec
+Fuente no confiable, se salta: exafm.com
+Fuente no confiable, se salta: tvazteca.com
+[Famosos] TVNotas: texto leído 3864 letras -> https://www.tvnotas.com.mx/espectaculos-mexico/recuerdas-la-telenovela-navidad-sin-fin-asi-lucen-sus-protagonistas-actualmente-en-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Recuerdas la telenovela ‘Navidad sin fin’? Así lucen sus protagonistas actualmente en 2026
+[Deportes] Lidom: texto leído 3671 letras -> https://lidom.com/tigres-del-licey/licey-clasifica-con-triunfo-14-6-sobre-estrellas-que-aseguran-el-titulo-de-la-serie-regular-104274.html
+Revisión: corregida (corregí "Tigres del Licey alcanzaron 25 victorias y clasificaron" sin error; ajusté "Triston Casas ... grand 
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/giants-vs-rockies/2027/09/25/853722/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Giants vs. Rockies, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/los-equipos-de-mlb-que-mas-mejoraron-sus-sistemas-de-sucursales-en-2026
+Revisión: corregida (se verificó cada dato contra la fuente; se quitó la mención a los Gigantes y a los Cardenales, que no aparece
+Fuente no confiable, se salta: el19digital.com
+Es opinión o editorial, se salta: El espejismo del PIB en 2026
+Fuente no confiable, se salta: revistamercado.do
+Es opinión o editorial, se salta: Canasta familiar cierra en alza en 2026
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: bloomberglinea.com
 [Precios y combustibles] Ensegundos.do: texto leído 1144 letras -> https://ensegundos.do/2026/12/22/rd-proyecta-ingresos-externos-por-us52500-millones-al-cierre-de-2026/
-Rechazada por la revisión: RD proyecta ingresos externos por US$52,500 millones al cierre de 2026 -> cifras que no aparecen en las fuentes: 525
-Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] El Dia.com.do: texto leído 6842 letras -> https://eldia.com.do/gestion-de-riesgos-y-estabilidad-financiera-prioridades-ante-el-panorama-economico-de-2027/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Gestión de riesgos y estabilidad financiera, prioridades ante el panorama económico de 2027
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió "Para República Dominicana... 4.4% y 4.0%" que el borrador atribuía a 
-Revisión: corregida (Se corrigió "Para República Dominicana... 4.4% y 4.0%" que el borrador atribuía a la Superintendencia en el p
+[Precios y combustibles] Infobae: texto leído 3747 letras -> https://www.infobae.com/el-salvador/2026/12/22/el-salvador-proyecta-un-record-de-14-mil-millones-de-dolares-en-exportaciones-totales-al-cierre-del-2026/
+No encaja en ninguna sección, se salta: RD proyecta ingresos externos por US$52,500 millones al cierre de 2026
 [Videojuegos] Nintendo: texto leído 770 letras -> https://www.nintendo.com/en-gb/News/2026/December/Check-out-these-free-demos-and-free-to-play-games-on-Nintendo-Switch-2-and-Nintendo-Switch--3267451.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Check out these free demos and free-to-play games on Nintendo Switch 2 and Nintendo Switch!
 [Videojuegos] Pokemon.com: texto leído 700 letras -> https://community.pokemon.com/en-us/discussion/27406/delete-a-mon-fire
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. El texto que me pasaste es un hilo de foro en el que un usuario plantea un juego ("Delete a Mon!"), no un hecho noticioso: no describe ningún acontecimi')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo escribir esta noticia. La única versión que tengo es una publicación de un foro de Pokémon.com en la que un usuario pregunta qué Pokémon de tipo Fuego eliminaría. No describe ')
 [Videojuegos] Pokemon.com: texto leído 869 letras -> https://community.pokemon.com/en-us/discussion/27414/delete-a-mon-water
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El material que me pasaste es un hilo de comentarios de un foro de Pokémon.com ("Delete a Mon (Water)"), donde los usuarios opinan sobre qué Pokémon de ')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Delete a Mon (Water)
+[Videojuegos] Pokemon.com: texto leído 3571 letras -> https://community.pokemon.com/en-us/categories/tcg-pocket-bugs-feedback
+Fuente oficial encontrada: Pokemon.com 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon TCG Pocket Bugs & Feedback
 [Videojuegos] Pokemon.com: texto leído 3324 letras -> https://community.pokemon.com/en-us/
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon Community Forums — Pokémon Forums
 [Videojuegos] Nintendo: texto leído 3358 letras -> https://www.nintendo.com/es-mx/store/products/coloring-book-diamond-edition-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Coloring Book: Diamond Edition
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia concreta: es la ficha de producto de un videojuego publicada por Nintendo. Describe características, modos de juego y precio de "Coloring Book: Diamond Edition", pe')
 [Videojuegos] Nintendo: texto leído 2816 letras -> https://www.nintendo.com/es-pe/store/products/supermarket-owner-simulator-business-store-evolution-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Supermarket Owner Simulator: Business – Store Evolution
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esta noticia como pediste, porque la única versión que tengo es la ficha de producto de Nintendo de un videojuego, no una noticia sobre un hecho reciente. Esa ficha solo d')
 [Videojuegos] Nintendo: texto leído 2314 letras -> https://www.nintendo.com/es-co/store/products/for-the-warp-void-echoes-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): For The Warp: Void Echoes
 Traducidas al inglés: 1 (quedan 0 por traducir)
-Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 1.
+Instagram: 37 usadas en 24 horas, quedan 5; esta corrida sube hasta 1.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 2 · ya vistas: 78 · ya cubiertas: 30 · no confiables: 47 · opinión: 0 · con texto leído: 32 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 2 · error IA: 4 · descartadas por la IA: 13 · cambiadas de sección: 5 · largas: 10 · ocultas (cortas): 5
-Para Instagram (tendencia 3): Omar Courtz regresa a Santo Domingo con concierto en abril de 2027
+6 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 102 · ya cubiertas: 31 · no confiables: 47 · opinión: 2 · con texto leído: 35 · sin texto: 3 · medios juntados: 2 · con fuente oficial: 19 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 1 · error IA: 8 · descartadas por la IA: 18 · cambiadas de sección: 4 · largas: 4 · ocultas (cortas): 2
+Para Instagram (tendencia 3): Cadena perpetua para el marido que drogó y facilitó abusos contra su esposa en Inglaterra
