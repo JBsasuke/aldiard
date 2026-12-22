@@ -129,6 +129,16 @@ MAX_IG_24H = 42
 
 ARCHIVO = "docs/noticias.json"
 ARCHIVO_CONSEJOS = "docs/consejos.json"
+# Lo que la IA ya descartó (páginas que no son noticia, rechazadas, errores) se recuerda 7 días
+# para no volver a pagar la IA por lo mismo cada hora.
+ARCHIVO_DESCARTADAS = "docs/descartadas.json"
+DIAS_DESCARTADAS = 7
+DESCARTADAS = []
+# Páginas oficiales que no son noticias (transparencia, licitaciones, foros de ayuda, alertas de embajadas, agendas):
+# se saltan sin gastar IA.
+NO_NOTICIA = (r"/transparencia|compras-y-contrataciones|/Public/Tendering|comprasdominicana\.gob\.do|"
+              r"ayuda\.dgii\.gov\.do|/security-alert|public-schedule|municipalidadentusmanos\.gob\.do/ayuntamiento|"
+              r"^security alert|^public schedule|^compras y contrataciones|^inicio\s*[-|–]")
 
 # Títulos que no son noticias de verdad (se saltan)
 BASURA = (r"^en vivo\b|\ben vivo -|gu[ií]a deportiva|resultados de (las )?loter|"
@@ -547,8 +557,11 @@ def redactar(versiones):
     pedido = INSTRUCCIONES.replace("LARGO_AQUI", largo) + "\n\n" + datos
     ultimo = None
     for _ in range(2):  # si la primera respuesta viene mal, se intenta una vez más
+        t = pedir_ia(pedido, 4000)
+        if re.match(r"\s*CONFIABLE:\s*no\b", t, re.I):
+            return {"confiable": False}  # dijo que no es noticia: no hace falta el resto ni volver a preguntar
         try:
-            return leer_formato(pedir_ia(pedido, 4000))
+            return leer_formato(t)
         except ValueError as err:
             ultimo = err
     raise ultimo
@@ -705,11 +718,16 @@ def otras_versiones(titulo, dom_principal, vistos, seccion=None):
 
 CUENTA = {"tasa/combustibles (usamos datos propios)": 0, "ya vistas": 0, "ya cubiertas": 0, "no confiables": 0, "opinión": 0, "con texto leído": 0,
           "sin texto": 0, "medios juntados": 0, "con fuente oficial": 0, "aprobadas por la revisión": 0, "corregidas por la revisión": 0,
-          "rechazadas por la revisión": 0, "con video": 0, "con foto oficial": 0, "error IA": 0, "descartadas por la IA": 0, "cambiadas de sección": 0, "largas": 0, "ocultas (cortas)": 0}
+          "rechazadas por la revisión": 0, "con video": 0, "con foto oficial": 0, "error IA": 0, "descartadas por la IA": 0, "no son noticia (sin IA)": 0, "cambiadas de sección": 0, "largas": 0, "ocultas (cortas)": 0}
+
+def descartar(link, titulo, motivo):
+    """Recuerda una noticia que no se publicó, para no volver a gastar IA en ella."""
+    DESCARTADAS.append({"link": link, "titulo": titulo, "motivo": motivo, "fecha": ahora().isoformat()})
 
 def buscar(guardadas):
     vistos = ({n["link"] for n in guardadas} | {n["titulo"] for n in guardadas}
-              | {n.get("titulo_original", "") for n in guardadas})
+              | {n.get("titulo_original", "") for n in guardadas}
+              | {d["link"] for d in DESCARTADAS} | {d["titulo"] for d in DESCARTADAS})
     # noticias ya publicadas (no cuentan las ocultas: si un periódico no dejó leerla, se intenta con otro)
     recientes = [n.get("titulo_original") or n["titulo"] for n in guardadas
                  if fecha(n) > ahora() - timedelta(hours=30) and not n.get("oculta")]
@@ -742,6 +760,10 @@ def buscar(guardadas):
                     continue
                 if re.search(BASURA, titulo, re.I) or len(titulo.split()) < 4:
                     continue
+                if re.search(NO_NOTICIA, titulo, re.I) or re.search(NO_NOTICIA, link, re.I):
+                    CUENTA["no son noticia (sin IA)"] += 1
+                    vistos.update((link, titulo))
+                    continue
                 if es_tasa_o_precios_de_periodico(titulo):
                     CUENTA["tasa/combustibles (usamos datos propios)"] += 1
                     vistos.update((link, titulo))
@@ -761,7 +783,7 @@ def buscar(guardadas):
                 for ent, d, f, t in grupo:
                     vistos.update((ent.get("link", ""), t))
                     url_real, texto = leer_articulo(ent.get("link", ""))
-                    if url_real and re.search(OPINION, url_real, re.I):
+                    if url_real and (re.search(OPINION, url_real, re.I) or re.search(NO_NOTICIA, url_real, re.I)):
                         continue
                     print(f"[{seccion}] {f}: texto leído {len(texto)} letras -> {url_real or 'sin enlace'}")
                     CUENTA["con texto leído" if len(texto) >= 500 else "sin texto"] += 1
@@ -797,16 +819,19 @@ def buscar(guardadas):
                 except Exception as err:
                     CUENTA["error IA"] += 1
                     print("Error IA:", repr(err)[:400])
+                    descartar(link, titulo, "error IA")
                     continue
                 if not r["confiable"]:
                     CUENTA["descartadas por la IA"] += 1
                     print("La IA la descartó (no es noticia, rumor, opinión o publicidad):", titulo)
+                    descartar(link, titulo, "no es noticia")
                     continue
                 sec_final = seccion
                 sec_ia = seccion_de_ia(r.get("seccion", ""))
                 if sec_ia == "Ninguna":
                     CUENTA["descartadas por la IA"] += 1
                     print("No encaja en ninguna sección, se salta:", titulo)
+                    descartar(link, titulo, "sin sección")
                     continue
                 if sec_ia and sec_ia != seccion:
                     CUENTA["cambiadas de sección"] += 1
@@ -820,6 +845,7 @@ def buscar(guardadas):
                 except Rechazada as motivo:
                     CUENTA["rechazadas por la revisión"] += 1
                     print("Rechazada por la revisión:", titulo, "->", str(motivo)[:200])
+                    descartar(link, titulo, "rechazada")
                     continue
                 CUENTA["medios juntados"] += len(versiones) - 1
                 if not es_larga(r):
@@ -2280,6 +2306,8 @@ def principal():
     # las que se ocultaron por "cortas" con el error de los párrafos pegados se vuelven a intentar una vez
     guardadas = [n for n in guardadas if not (n.get("oculta") == "corta" and not n.get("v"))]
     consejos = cargar(ARCHIVO_CONSEJOS)
+    limite = (ahora() - timedelta(days=DIAS_DESCARTADAS)).isoformat()
+    DESCARTADAS[:] = [d for d in cargar(ARCHIVO_DESCARTADAS) if d.get("fecha", "") >= limite]
     nuevas = noticias_de_datos(guardadas) + buscar(guardadas)
     todas = (nuevas + guardadas)[:MAX_GUARDADAS]
     todas = [n for n in todas if not re.search(BASURA, n["titulo"], re.I)]  # saca las viejas tipo "En Vivo"
@@ -2304,6 +2332,7 @@ def principal():
     limpiar_imagenes(todas, consejos)
     guardar(ARCHIVO, todas)
     guardar(ARCHIVO_CONSEJOS, consejos)
+    guardar(ARCHIVO_DESCARTADAS, DESCARTADAS[-3000:])
     generar_html(todas, consejos)
     print(f"{len(nuevas)} noticias nuevas, {len(todas)} en total")
     print("RESUMEN DE LA CORRIDA:", " · ".join(f"{k}: {v}" for k, v in CUENTA.items()))
