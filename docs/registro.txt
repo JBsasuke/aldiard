@@ -1,124 +1,118 @@
-Corrida: 2026-12-22 09:48 AM (hora RD)
+Corrida: 2026-12-22 10:48 AM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 1620 letras -> https://presidencia.gob.do/noticias/mopc-anuncia-desvio-temporal-en-navarrete-para-facilitar-desplazamientos-durante-las
+[República Dominicana] El Nuevo Diario: texto leído 1205 letras -> https://elnuevodiario.com.do/mopc-anuncia-desvio-temporal-en-navarrete-para-facilitar-desplazamientos-durante-las-fiestas-navidenas/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+Revisión: corregida (se cambió "Ministerio de Obras Públicas y Comunicaciones" en la sección de "Digesett" y "Comipol" sin cambios
 [República Dominicana] Presidencia de la República Dominicana: texto leído 1636 letras -> https://www.presidencia.gob.do/noticias/coraasan-y-voluntariado-gotas-de-vida-entregan-juguetes-ninos-del-hospital-infantil-dr
 Fuente oficial encontrada: Presidencia de la República Dominicana 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Coraasan y Voluntariado Gotas de Vida entregan juguetes a niños del Hospital Infantil Dr. Arturo Grullón
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 4412 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/OpportunityDetail/Index?noticeUID=DO1.NTC.1813038
-Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia: el único material que me pasaste es un registro de contratación pública (un aviso de adjudicación de la Dirección General de Contrataciones Públicas) y ')
-[República Dominicana] Ministerio de Turismo de la República Dominicana: texto leído 104 letras -> https://qualitur.mitur.gob.do/provincias/distrito-nacional/page/2/
-No se pudo leer el artículo; no se publica para no salir corta: Distrito Nacional – Página 2
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3193 letras -> https://presidencia.gob.do/noticias/ministerio-de-hacienda-y-economia-paga-rd-705-millones-contratistas-del-codia-bajo-ley-16
+[República Dominicana] Acento: texto leído 1487 letras -> https://acento.com.do/economia/hacienda-entrega-rd-70-millones-a-contratistas-del-codia-por-deudas-de-hasta-30-anos-9811640.html
+[República Dominicana] Ensegundos.do: texto leído 1591 letras -> https://ensegundos.do/2026/12/21/hacienda-entrega-rd70-5-millones-a-contratistas-del-codia/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Ensegundos.do
+Rechazada por la revisión: Ministerio de Hacienda y Economía paga RD 70.5 millones a contratistas del Codia bajo Ley 16-26 -> cifras que no aparecen en las fuentes: 18
+No se pudo bajar la página: URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 0 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/OpportunityDetail/Index?noticeUID=DO1.NTC.1813038
+No se pudo leer el artículo; no se publica para no salir corta: - Dirección General de Contrataciones Públicas
+[República Dominicana] Comisión Hípica Nacional: texto leído 2788 letras -> https://chn.gob.do/transparencia/index.php/compras-y-contrataciones/category/1493-junio
+Fuente oficial encontrada: Comisión Hípica Nacional 
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es solo una página de navegación de un portal de compras (menús, enlaces, listados de licitaciones) y no contiene una noticia concreta: lo único que se menciona es el título de un procedi')
+[República Dominicana] Autoridad Portuaria Dominicana.: texto leído 2278 letras -> https://portuaria.gob.do/
+Fuente oficial encontrada: Autoridad Portuaria Dominicana. 
+Cambiada de sección: República Dominicana -> Precios y combustibles: Inicio - Autoridad Portuaria Dominicana.
+Rechazada por la revisión: Inicio - Autoridad Portuaria Dominicana. -> cifras que no aparecen en las fuentes: 30000, 7000, 84000
 [República Dominicana] DGII: texto leído 846 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-designacin-del-usuario-administrador-de-ecf-para-solicitud-de-emisor-electrnico/6b2945d129c82300b279347d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre designación del Usuario Administrador de e-CF para solicitud de Emisor Electrónico
 [República Dominicana] DGII: texto leído 1181 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/puedo-seguir-facturando-en-el-facturador-de-la-dgii-gratuito-si-me-he-certificado-con-una-plataforma-externa/6b297ea33c2e0c8f6aff9120
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Puedo seguir facturando en el facturador de la dgii gratuito si me he certificado con una plataforma externa?
-[República Dominicana] DGII: texto leído 754 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/mi-esposa-extranjera-falleci-recientemente-el-artculo-767-del-cdigo-civil-dominicano-fue-expulsado/6b293c31191a4aa6deca72f9
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Mi esposa extranjera falleció recientemente. El artículo 767 del Código Civil Dominicano fue expulsado.
 [República Dominicana] DGII: texto leído 602 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-nota-de-dbito-para-correcin-de-itbis-proveedor-informal/6b294d1a29c82300b279c4f8
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre nota de débito para correción de ITBIS proveedor informal
-[República Dominicana] DGII: texto leído 1303 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/facilidades-de-pago-de-la-ley-3026-para-itbis-e-isr/6b295f1529c82300b27b6508
-Fuente oficial encontrada: DGII 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): FACILIDADES DE PAGO DE LA LEY 30-26 PARA ITBIS E ISR
-[República Dominicana] De Último Minuto: texto leído 3486 letras -> https://deultimominuto.com/internacionales/las-relaciones-de-cuba-y-ee-uu/
-[República Dominicana] EFE - Agencia de noticias: texto leído 4830 letras -> https://efe.com/mundo/2026-12-22/cuba-relacion-eeuu-salida-militar-dialogo-2026/
-Cambiada de sección: República Dominicana -> Internacionales: Las relaciones de Cuba y EE.UU. tocan fondo en 2026: entre la opción militar y un diálogo discreto
-Revisión: corregida (se quitó la atribución a Trump de la frase "pronto será libre" en el gancho y se corrigió la atribución de la
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: robbreportenespanol.com
+Fuente no confiable, se salta: travelandleisure-es.com
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2294 letras -> https://elnuevodiario.com.do/la-seccional-del-pld-en-madrid-celebro-el-53-aniversario-de-su-fundacion/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La seccional del PLD en Madrid celebró el 53 aniversario de su fundación
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: rdedigital.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1517 letras -> https://elnuevodiario.com.do/lapiz-conciente-el-verdero-koflah-y-omarlin-el-patry-presentan-corazon-frio/
+Cambiada de sección: Dominicanos en EE.UU. -> Famosos: Lápiz Conciente, El Verdero Koflah y Omarlin El Patry presentan “Corazón Frío”
+Revisión: corregida (se añadió la atribución a El Nuevo Diario en el gancho/texto en español e inglés, se corrigió la cita de "El 
+Fuente no confiable, se salta: legacy.com
+Fuente no confiable, se salta: directoriocubano.info
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: travelandleisure-es.com
 [Dominicanos en EE.UU.] Listín Diario: texto leído 6544 letras -> https://listindiario.com/la-republica/ciudad/20261221/aila-proyecta-recibir-mas-43-mil-pasajeros-dias-23-24-diciembre_934552.html
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre
 Rechazada por la revisión: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre -> cifras que no aparecen en las fuentes: 43000
 Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: robbreportenespanol.com
-Fuente no confiable, se salta: travelandleisure-es.com
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: ultimasnoticias.com.do
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2294 letras -> https://elnuevodiario.com.do/la-seccional-del-pld-en-madrid-celebro-el-53-aniversario-de-su-fundacion/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La seccional del PLD en Madrid celebró el 53 aniversario de su fundación
-Fuente no confiable, se salta: revistamercado.do
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1909 letras -> https://elnuevodiario.com.do/familia-de-hombre-que-necesita-un-trasplante-de-corazon-pide-ayuda-economica-para-costearlo/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Familia de hombre que necesita un trasplante de corazón pide ayuda económica para costearlo
-Revisión: corregida (se ajustó "pide ayuda" a "piden la colaboración" en el titular no fue necesario; se eliminó la atribución a "
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: rdedigital.com
-Fuente no confiable, se salta: legacy.com
-Fuente no confiable, se salta: directoriocubano.info
 [Internacionales] U.S. Department of State (.gov): texto leído 657 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-22-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 22, 2026
 [Internacionales] Clinical Info HIV.GOV (.gov): texto leído 844 letras -> https://clinicalinfo.hiv.gov/es/guidelines-search?guideline%5B0%5D=title_bookpart%3AGuidance%20for%20Caring%20for%20People%20With%20HIV%20Displaced%20by%20Disasters&guideline%5B1%5D=title_bookpart%3AGuidelines%20for%20Caring%20for%20Persons%20with%20HIV%20in%20Disaster%20Areas&guideline%5B2%5D=title_bookpart%3AHIV%20Clinical%20Guidelines%3A%20Adult%20and%20Adolescent%20Opportunistic%20Infections&guideline%5B3%5D=title_bookpart%3AHIV%20Clinical%20Guidelines%3A%20Pediatric%20ARV&page=4
 Fuente oficial encontrada: Clinical Info HIV.GOV (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): HIV/AIDS Treatment Guidelines Search Results
-[Internacionales] mn.gov: texto leído 162 letras -> https://mn.gov/adresources/es/search/?query=PH-7000&query_label=Respiro&query_type=taxonomy&page=161
-No se pudo leer el artículo; no se publica para no salir corta: Respiro | Minnesota Aging and Disability Resources
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Internacionales] Chattanooga.gov: texto leído 0 letras -> https://chattanooga.gov/es/things-to-do/calendar/cpl-works-american-job-center-career-assistance-190
+No se pudo leer el artículo; no se publica para no salir corta: CPL Works! Centro de Empleo Americano Asistencia Profesional
 [Famosos] Diario Libre: texto leído 2663 letras -> https://www.diariolibre.com/revista/cultura/2026/12/21/leren-navidad-dominicana-y-su-importancia-en-la-gastronomia/3755410
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Del legado indígena al merengue de Johnny Ventura: la historia del lerén
-[Famosos] CDN: texto leído 4774 letras -> https://cdn.com.do/internacionales/ee-uu-prepara-despliegue-militar-en-guantanamo-en-medio-de-tensiones/
-[Famosos] Telemundo Miami (51): texto leído 6041 letras -> https://www.telemundo51.com/noticias/eeuu/eeuu-envio-tropas-guantanamo-tensiones-cuba/2862746/
-Cambiada de sección: Famosos -> Internacionales: EE. UU. prepara despliegue militar en Guantánamo en medio de tensiones con Cuba
-Revisión: corregida (quité la frase "Los funcionarios hablaron bajo condición de anonimato" del párrafo y la reubiqué; corregí "no
-[Famosos] CDN: texto leído 4294 letras -> https://cdn.com.do/internacionales/cadena-perpetua-para-exconcejal-ingles-por-violar-a-su-esposa/
-[Famosos] EFE - Agencia de noticias: texto leído 3626 letras -> https://efe.com/mundo/2026-12-21/cadena-perpetua-marido-primer-caso-pelicot-inglaterra/
-[Famosos] El Confidencial: texto leído 2720 letras -> https://www.elconfidencial.com/mundo/2026-12-21/condenado-cadena-perpetua-abuso-sexual-1tps_4489502/
-Cambiada de sección: Famosos -> Internacionales: Cadena perpetua para el marido del primer 'caso Pelicot' en Inglaterra
-Revisión: corregida (quité "cabe destacar"-tipo relleno, precisé "reconocidos" por "identificados", corregí "Dean Hamilton" sin er
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: ciudadoriental.com
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: cachicha.com
-Fuente no confiable, se salta: urbanstreet.com.pe
+[Famosos] CDN: texto leído 2538 letras -> https://cdn.com.do/entretenimiento/insolito/anuel-aa-sera-padre-por-quinta-vez-y-espera-un-nino/
+[Famosos] Diario Libre: texto leído 1365 letras -> https://www.diariolibre.com/revista/farandula/2026/12/22/anuel-aa-sera-padre-por-quinta-vez-y-revela-el-sexo-del-bebe/3756133
+Revisión: corregida (corregí "cuatro madres distintas" a cinco hijos con cuatro madres distintas? No: el borrador dice cinco hijos
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: remolacha.net
-[Famosos] Telemundo: texto leído 1462 letras -> https://www.telemundo.com/deportes/futbol-estelar-liga-mx/video/tigres-anuncia-a-tiago-nunes-como-nuevo-entrenador-para-el-clausura-2027-tmvo13256847
-[Famosos] Infobae: texto leído 3226 letras -> https://www.infobae.com/mexico/2026/12/21/quien-es-tiago-nunes-nuevo-director-tecnico-de-tigres-de-cara-al-clausura-2027/
-[Famosos] MILENIO: texto leído 1372 letras -> https://www.milenio.com/futbol/liga-mx/tiago-nunes-dirige-su-primer-entrenamiento-con-tigres
-Cambiada de sección: Famosos -> Deportes: Tigres anuncia a Tiago Nunes como nuevo entrenador para el Clausura 2027
-Revisión: corregida (se quitó "dirigió a Athletico... Copa de Brasil" como "Copa do Brasil" a "Copa de Brasil" según fuente; se co
-[Famosos] Telemundo: texto leído 3080 letras -> https://www.telemundo.com/deportes/futbol-estelar-liga-mx/diego-alonso-regresa-a-la-liga-mx-para-ser-nuevo-entrenador-del-toluca-rcna615791
-[Famosos] El Observador: texto leído 5929 letras -> https://www.elobservador.com.uy/futbol-internacional/diego-alonso-hablo-el-mundial-2022-la-seleccion-uruguaya-nos-sentimos-muy-tristes-lo-que-paso-el-final-dijo-al-ser-presentado-toluca-mira-el-video-n6067949
-[Famosos] Infobae: texto leído 4176 letras -> https://www.infobae.com/mexico/deportes/2026/12/21/diego-alonso-acepta-que-llega-a-toluca-con-la-obligacion-de-ganar-titulos-y-destaca-carino-por-la-liga-regreso-con-mucha-mas-experiencia/
-Cambiada de sección: Famosos -> Deportes: Diego Alonso regresa a la Liga MX para ser nuevo entrenador del Toluca
-Revisión: corregida (corregí la cifra de títulos de Mohamed a los seis que dicen las fuentes, aclaré que Alonso no sustituye al ar
-Video de YouTube agregado: Presentación de Diego Alonso 🎙️ | Nuevo director técnico del Toluca 👹
-[Famosos] Telemundo: texto leído 3474 letras -> https://www.telemundo.com/deportes/futbol-estelar-liga-mx/la-liga-mx-rompio-records-de-asistencia-en-el-apertura-2026-rcna615824
-Cambiada de sección: Famosos -> Deportes: La Liga MX rompió récords de asistencia en el Apertura 2026
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (cambié "La final entre Cruz Azul y Chivas se jugó con miles..." por la versión que
-Rechazada por la revisión: La Liga MX rompió récords de asistencia en el Apertura 2026 -> cifras que no aparecen en las fuentes: 546000
-[Deportes] Lidom: texto leído 1727 letras -> https://lidom.com/noticias/pipe-urueta-destaca-reaccion-ofensiva-del-licey-104473.html
-Revisión: corregida (el borrador confunde al dirigente: en la fuente es Luis Urueta, pero el título y el texto lo llaman "Pipe Uru
+Fuente no confiable, se salta: es-us.vida-estilo.yahoo.com
+[Famosos] Univision: texto leído 2069 letras -> https://www.univision.com/famosos/muere-richard-portnow-actor-de-los-soprano-causa
+Revisión: corregida (se eliminó el título incompleto, se corrigió "West California" tal como aparece en las fuentes, se corrigiero
 [Deportes] MLB.com: texto leído 1604 letras -> https://www.mlb.com/es/player/jimmy-rollins-459990
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Jimmy Rollins Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] MLB.com: texto leído 2850 letras -> https://www.mlb.com/es/news/caneros-toman-el-liderato-de-la-segunda-vuelta-en-la-mexicana-del-pacifico
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cañeros vencen a Yaquis y toman el liderato de la 2da vuelta en la LMP
-[Deportes] MLB.com: texto leído 6019 letras -> https://www.mlb.com/news/mlb-most-improved-farm-systems-2026
-Revisión: corregida (Eric Hartman "tiene un nuevo... " — corregí "outfielder" a "jardinero"; corregí "Joshua Báez" con "tres jonro
-[Precios y combustibles] CDN: texto leído 4035 letras -> https://cdn.com.do/internacionales/yakutia-enfrenta-una-ola-de-frio-de-hasta-60-grados-bajo-cero/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esto tal como está planteado: la única versión que me pasaste es de CDN, y el texto está cortado al final y mezclado con elementos de la página (botones como "Resume')
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/los-mayores-heroes-de-postemporada-en-la-boleta-del-salon-de-la-fama
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no\n\nMotivo: el texto que me pasaste es una nota de MLB.com que trata sobre una lista de jugadores que figuran en la boleta del Salón de la Fama, con análisis de sus desempeños en postempora')
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste está incompleto: solo llega hasta la Versión 1, cortado en mitad de la descripción de Cole Hamels, y no incluye las versiones de otros medios ni la fuente ofici')
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "VERSIÓN 1" no es una noticia: es el contenido bruto de un archivo PDF (encabezados como %PDF-1.4, objetos, streams comprimidos y datos binarios de imágenes). Por eso no puedo redac')
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/power-rankings-2026-27-week-10
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Power Rankings, Week 10: Celtics ride win streak to No. 1 spot
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/21/26 02:15 PM
+[Precios y combustibles] ProConsumidor.gob.do: texto leído 751 letras -> https://proconsumidor.gob.do/
+[Precios y combustibles] El Nacional — La voz de todos: texto leído 2179 letras -> https://elnacional.com.do/economia/pro-consumidor-inspeccionara-lechoneras-carnicerias-aumento-consumo-cerdo_589394.html
+Fuente oficial encontrada: ProConsumidor.gob.do | para completar: El Nacional — La voz de todos
+Cambiada de sección: Precios y combustibles -> República Dominicana: Pro Consumidor reforzará la vigilancia en lechoneras y carnicerías durante la Navidad
+Revisión: corregida (quité frases de relleno tipo "bajo mayor vigilancia" y "cabe destacar"-style wording, ajusté el titular y el 
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: el19digital.com
@@ -132,14 +126,12 @@ Rechazada por la revisión: RD proyecta ingresos externos por US$52,500 millones
 [Videojuegos] Nintendo: texto leído 770 letras -> https://www.nintendo.com/en-gb/News/2026/December/Check-out-these-free-demos-and-free-to-play-games-on-Nintendo-Switch-2-and-Nintendo-Switch--3267451.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Check out these free demos and free-to-play games on Nintendo Switch 2 and Nintendo Switch!
-[Videojuegos] Nintendo: texto leído 0 letras -> https://www.nintendo.com/zelda-movie/region-selector/index.html
-No se pudo leer el artículo; no se publica para no salir corta: The Legend of Zelda - Region Selector
 [Videojuegos] Pokemon.com: texto leído 700 letras -> https://community.pokemon.com/en-us/discussion/27406/delete-a-mon-fire
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia como pide, porque el texto que me pasaste no describe ningún hecho noticioso. Es un hilo de foro de la web oficial de Pokémon en el que un usuario plantea una encuesta o')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El material que me pasaste es un hilo de foro sobre un juego de "eliminar Pokémon" (publicado en Pokemon.com), y no describe ningún hecho noticioso: no ')
 [Videojuegos] Pokemon.com: texto leído 869 letras -> https://community.pokemon.com/en-us/discussion/27414/delete-a-mon-water
 Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Delete a Mon (Water)
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El texto que me pasas es un hilo de comentarios de un foro de Pokémon.com ("Delete a Mon (Water)"), donde usuarios opinan sobre qué Pokémon de tipo agua')
 [Videojuegos] Pokemon.com: texto leído 3101 letras -> https://community.pokemon.com/en-us/
 Fuente oficial encontrada: Pokemon.com 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon Community Forums — Pokémon Forums
@@ -149,10 +141,9 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Coloring Book:
 [Videojuegos] Nintendo: texto leído 2314 letras -> https://www.nintendo.com/es-co/store/products/for-the-warp-void-echoes-switch/
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): For The Warp: Void Echoes
-Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 1.
-Consejo del día (divisas): Cuida tu dinero entre dos países
+Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 107 · ya cubiertas: 22 · no confiables: 45 · opinión: 1 · con texto leído: 39 · sin texto: 3 · medios juntados: 8 · con fuente oficial: 15 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 1 · con foto oficial: 0 · error IA: 3 · descartadas por la IA: 17 · cambiadas de sección: 9 · largas: 8 · ocultas (cortas): 3
-Para Instagram (tendencia 3): Diego Alonso vuelve a la Liga MX como técnico del Toluca
+7 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 114 · ya cubiertas: 21 · no confiables: 47 · opinión: 1 · con texto leído: 35 · sin texto: 2 · medios juntados: 3 · con fuente oficial: 17 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 4 · con video: 0 · con foto oficial: 1 · error IA: 6 · descartadas por la IA: 15 · cambiadas de sección: 5 · largas: 5 · ocultas (cortas): 2
+Para Instagram (tendencia 3): Tiago Nunes llega a Tigres para dirigir el Clausura 2027
