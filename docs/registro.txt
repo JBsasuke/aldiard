@@ -1,99 +1,113 @@
-Corrida: 2026-12-22 05:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3128 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-inaugura-en-elias-pina-primera-plaza-comunitaria-de-inclusion
-[República Dominicana] Z Digital: texto leído 2927 letras -> https://z101digital.com/abinader-inaugura-en-elias-pina-la-primera-plaza-comunitaria-de-inclusion-social/
-[República Dominicana] El Nuevo Diario: texto leído 2530 letras -> https://elnuevodiario.com.do/abinader-inaugura-plaza-comunitaria-en-banica-con-servicios-de-13-instituciones/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Z Digital
-Revisión: corregida (eliminé "ocupa 14,000 m²" sin cambio de cifra; corregí "Abinader inauguró" en el texto ya estaba bien; ajusté
+Corrida: 2026-12-22 06:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 1, 2, 6000')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 Es opinión o editorial, se salta: Buscar Proceso de Compra
 Es opinión o editorial, se salta: Link de Acceso y Registro al Portal 311 sobre Quejas, Reclmaciones, Sugerencias y Denuncias
-Es opinión o editorial, se salta: E41 por el facturador gratuito
-Es opinión o editorial, se salta: CA5469 ¿Cuál es la fecha que debe considerarse para declarar el ITBIS de las operaciones sustentadas en comprobantes fiscales electrónicos (e-CF)?
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'koh
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 1920 letras -> https://koha2.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=61035&shelfbrowse_itemnumber=339848
+Fuente oficial encontrada: Biblioteca Nacional Pedro Henríquez Ureña 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Manual de prácticas laboratorio de farmacología / Providencia Hernández [y otros tres].
+Es opinión o editorial, se salta: Facturacion electronica y retenciones
 Es opinión o editorial, se salta: Puedo ser uno de los tres clientes que solicita la DGII para la certificación de un software para emitir e-NCF?
-[República Dominicana] De Último Minuto: texto leído 3054 letras -> https://deultimominuto.com/entretenimiento/britney-spears-defiend/
-[República Dominicana] Telemundo: texto leído 4164 letras -> https://www.telemundo.com/noticias/noticias-telemundo/curiosidades/britney-spears-memorias-fines-comerciales-aborto-justin-timberlake-rcna615996
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[República Dominicana] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/entretenimiento/article318680431.html
-Cambiada de sección: República Dominicana -> Famosos: Britney Spears defiende a Justin Timberlake y dice que escribió sus memorias «con fines comerciales»
-Revisión: corregida (se corrigió el título en español que tenía una comilla de cierre faltante, se eliminó la frase "bastante tont
-[República Dominicana] De Último Minuto: texto leído 1470 letras -> https://deultimominuto.com/nacionales/betty-geronimo-anuncia/
-Revisión: corregida (ajustado el título para que el "partido" de la fuente se mantenga como "su organización política" sin cambiar
-[República Dominicana] De Último Minuto: texto leído 2316 letras -> https://deultimominuto.com/nacionales/sangre-solicita-donantes-urgente/
-Revisión: corregida (se corrigió "tras caer desde una altura considerable" para mantener la atribución; se quitó "Esto es lo que s
-Es opinión o editorial, se salta: Ayuntamiento de Villa Riva
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: elviajero.com.do
+[República Dominicana] De Último Minuto: texto leído 4798 letras -> https://deultimominuto.com/nacionales/abinader-entrega-401-titulos/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (cambié "Hoy su vida..." a comillas bien cerradas no aplica; corregí el gancho en i
+Rechazada por la revisión: Abinader entrega 401 títulos de propiedad en San Juan -> cifras que no aparecen en las fuentes: 17000, 190000
+[República Dominicana] De Último Minuto: texto leído 6000 letras -> https://deultimominuto.com/deportes/beisbol/ramon-santiago-destaca-resiliencia-del-escogido-y-asegura-que-saldra-a-buscar-el-segundo-lugar-ante-el-licey/
+Cambiada de sección: República Dominicana -> Deportes: Ramón Santiago destaca resiliencia del Escogido y asegura que saldrá a buscar el segundo lugar ante el Licey
+Revisión: corregida (quitado "Yo creo"/"el peligro" no; corregido: "Santiago afirmó..." ok; se eliminó la frase "Santiago manifest
+[República Dominicana] De Último Minuto: texto leído 7000 letras -> https://deultimominuto.com/deportes/beisbol/audo-vicente-informa-brayan-bello-no-lanzara-con-el-licey-explica-los-planes-de-los-tigres-para-el-draft-de-reingreso/
+Cambiada de sección: República Dominicana -> Deportes: Audo Vicente informa Brayan Bello no lanzará con el Licey; explica los planes de los Tigres para el Draft de Reingreso
+Revisión: corregida (Brayan Bello no lanzará "en la semifinal": la fuente dice que no lanzará como abridor por el límite de entrad
 Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: swingcompleto.com
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: diariodigitalrd.com
+[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 3891 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/wilfrido-vargas-pondra-sabor-merengue-despedida-ano-miami_589509.html
+Cambiada de sección: Dominicanos en EE.UU. -> Famosos: Wilfrido Vargas pondrá el sabor del merengue a la despedida de año en Miami
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió "The Countdown Miami 2027" → sin cambio en nombres; se eliminó "sobre 
+Rechazada por la revisión: Wilfrido Vargas pondrá el sabor del merengue a la despedida de año en Miami -> cifras que no aparecen en las fuentes: 100000, 80000
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: directoriocubano.info
-Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: revistamercado.do
-[Internacionales] U.S. Embassy in the Dominican Republic (.gov): texto leído 1800 letras -> https://do.usembassy.gov/es/la-embajada-de-ee-uu-y-las-agencias-consulares-estaran-cerradas-del-23-al-25-diciembre-del-30-diciembre-al-1-de-enero-y-4-de-enero/
-Fuente oficial encontrada: U.S. Embassy in the Dominican Republic (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Mensaje STEP – Cierres de la Embajada de EE. UU. y las Agencias Consulares
-[Internacionales] Gobierno del Estado de México: texto leído 184 letras -> https://pagosytramites.edomex.gob.mx/agua/
-No se pudo leer el artículo; no se publica para no salir corta: Pago de Agua del Estado de México
-No se pudo bajar la página: URLError(ConnectionResetError(104, 'Connection reset by peer'))
-[Internacionales] CDMX: texto leído 0 letras -> https://www.proteccioncivil.cdmx.gob.mx/comunicacion/nota/122226-02
-No se pudo leer el artículo; no se publica para no salir corta: AVISO ESPECIAL: CONDICIONES METEOROLÓGICAS PARA EL 24 Y 25 DE DICIEMBRE DE 2026
-[Famosos] Diario Libre: texto leído 2227 letras -> https://www.diariolibre.com/revista/sociales/2026/12/22/little-caesars-celebra-una-decada-en-republica-dominicana/3756500
-No encaja en ninguna sección, se salta: Little Caesars celebra una década en República Dominicana con la entrega de un Toyota Yaris Cross 20
-Fuente no confiable, se salta: elseis.do
-[Famosos] N Digital: texto leído 7000 letras -> https://n.com.do/2026/12/22/los-artistas-internacionales-que-llevaron-sus-conciertos-a-republica-dominicana-durante-2026/
-Revisión: corregida (se quitó "Katy Perry" del título, gancho y claves porque las fuentes la ubican en el Festival Presidente, no 
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: elviajero.com.do
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2756 letras -> https://elnuevodiario.com.do/rector-de-la-uasd-recibe-a-la-consul-dominicana-en-las-islas-canarias/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Rector de la UASD recibe a la cónsul dominicana en las Islas Canarias
+Revisión: corregida (se quitó "en su despacho" no; se ajustó "según un comunicado" a "según un comunicado" sin cambio; se corrigió
+Fuente no confiable, se salta: swingcompleto.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+[Internacionales] The White House (.gov): texto leído 2754 letras -> https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states/
+Fuente oficial encontrada: The White House (.gov) 
+Revisión: corregida (quité la frase "Para República Dominicana, la medida no menciona impactos directos" del IMPORTA/WHY porque no
+[Famosos] Diario Libre: texto leído 5438 letras -> https://www.diariolibre.com/actualidad/sucesos/2026/12/22/la-glorificacion-del-bajo-mundo-en-rd-de-las-redes-a-la-muerte/3756418
+Cambiada de sección: Famosos -> República Dominicana: La glorificación de la vida delictiva en RD lleva a un desenlace mortal
+Revisión: corregida (fechas de Pete Gatillo ajustadas al 19 de diciembre según la fuente; "Johan Gabriel Perdomo" y "Ñego" ajustad
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: ciudadoriental.com
+Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: televicentro.com
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: robertocavada.com
-[Famosos] Infobae: texto leído 3817 letras -> https://www.infobae.com/honduras/2026/12/22/supremo-el-creador-de-contenido-hondureno-de-la-casa-de-alofoke-3-fue-declarado-ganador-antes-de-la-final-y-con-un-premio-millonario/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (la fuente de Infobae dice que la declaración de ganador fue anunciada por Santiago
-Revisión: corregida (la fuente de Infobae dice que la declaración de ganador fue anunciada por Santiago Matías y que el premio "eq
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/el-mejor-segunda-base-de-todos-los-tiempos-de-cada-equipo-de-mlb
-Rechazada por la revisión: ¿Quién es el mejor segunda base en la historia de cada equipo? -> cifras que no aparecen en las fuentes: 1937, 1995, 2014, 2019
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/city-park-project-offers-vast-improvements-for-pirates-fans-bradenton-area
-Revisión: corregida (se corrigió el cargo de Podobnik a "vicepresidente de operaciones de Florida y República Dominicana", se quit
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_15PM.pdf
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/22/26 03:15 PM
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_15PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí en la versión 1 no es una noticia: es el contenido binario (un PDF) de un reporte de lesiones de la NBA, con metadatos, imágenes codificadas y datos comprimidos, sin texto legible. No ha')
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/nba-celebrates-world-basketball-day-as-players-teams-expand-access-for-youth-around-world
-Revisión: corregida (eliminé "y aportarán" duplicado y ajusté el tono; cifras, nombres y fechas coinciden con las fuentes)
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/a-y-e/ramon-orlando-despedira-el-ano-bailando-en-su-unica-fiesta-en-la-capital/
+No se pudo leer el artículo; no se publica para no salir corta: Ramón Orlando despedirá el año bailando en su única fiesta en la capital
+Fuente no confiable, se salta: ciudadoriental.com
+Fuente no confiable, se salta: elpregonerord.com
+[Famosos] El Nuevo Diario: texto leído 2164 letras -> https://elnuevodiario.com.do/luz-garcia-se-activa-con-6ta-temporada-luces-de-navidad-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Luz García se activa con 6ta temporada “Luces De Navidad” 2026.
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: remolacha.net
+[Famosos] HOLA: texto leído 4028 letras -> https://www.hola.com/actualidad/20261222942548/paula-vazquez-enamorada-tras-ruptura-ignacio-sagnier/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Paula Vázquez, enamorada de nuevo a los 52 años tras su ruptura con Ignacio Sagnier: todos los detalles
+[Famosos] HOLA: texto leído 6804 letras -> https://www.hola.com/actualidad/20261222938819/primeras-navidades-con-sus-bebes-de-ursula-corbero-fernando-alonso-alejandra-rubio-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Las primeras Navidades con sus bebés de Úrsula Corberó, Fernando Alonso, Alejandra Rubio y otras celebrities que han ampliado la familia en este 2026
+[Famosos] HOLA: texto leído 2727 letras -> https://www.hola.com/us-es/celebrities/20261222942346/lauren-sanchez-bezos-cumpleanios-57-reflexiones/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Lauren Sanchez Bezos celebra su cumpleaños 57 con una profunda reflexión: 'Tu cerebro no está roto'
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/mayaguez-vs-san-juan/2026/12/22/871993/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Mayaguez contra los San Juan el 22/12/2026 gratis
+[Deportes] MLB.com: texto leído 301 letras -> https://www.mlb.com/es/video/jonron-solitario-de-yordany-de-los-santos
+No se pudo leer el artículo; no se publica para no salir corta: Jonrón solitario de Yordany De Los Santos
+[Deportes] MLB.com: texto leído 258 letras -> https://www.mlb.com/video/lidom-live-estrellas-vs-gigantes-251807
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851485?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: LIVE: Estrellas Orientales @ Gigantes del Cibao | 12/22/2026
+[Deportes] MLB.com: texto leído 4717 letras -> https://www.mlb.com/es/news/shin-soo-choo-hit-de-oro-gaviota-cleveland-2009
+Revisión: corregida (se corrigió "Con dos en base" en CLAVES, porque el texto de las fuentes dice que DeRosa abrió con sencillo y 
+[Deportes] NBA.com: texto leído 1462 letras -> https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie
+[Deportes] La Nación: texto leído 5603 letras -> https://www.lanacion.com.ar/usa/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season-nid22122026/
+Rechazada por la revisión: NBA Board of Governors awards Las Vegas expansion team to Nancy and Bill Laurie -> cifras que no aparecen en las fuentes: 10500, 13000, 2500
+[Deportes] NBA.com: texto leído 1819 letras -> https://www.nba.com/watch/video/phx-at-min-12-21-26
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es la página de navegación de NBA.com (menús, calendario, tiendas y enlaces) con el título de un partido programado, PHX at MIN 12/21/26, sin resultado, declaraci')
 Fuente no confiable, se salta: radiolv11.com.ar
-Es opinión o editorial, se salta: El espejismo del PIB en 2026
 Fuente no confiable, se salta: el19digital.com
+Es opinión o editorial, se salta: El espejismo del PIB en 2026
+Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: seunonoticias.mx
 Es opinión o editorial, se salta: Canasta familiar cierra en alza en 2026
-Fuente no confiable, se salta: radiolv11.com.ar
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: surtidoreslatam.com
-[Videojuegos] Pokemon.com: texto leído 446 letras -> https://access.pokemon.com/login
-No se pudo leer el artículo; no se publica para no salir corta: Play! Pokémon-account - Pokemon.com
-[Videojuegos] PlayStation.Blog: texto leído 7000 letras -> https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/
+[Precios y combustibles] CDN: texto leído 2598 letras -> https://cdn.com.do/economicas/inespre-amplia-a-15-productos-el-combo-navideno-de-rd1000/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Inespre amplía a 15 productos su combo de RD$1,000
+Revisión: corregida (se quitó "temporada navideña"→ se mantuvo; se corrigió "cierre temporal" sin cambio de fondo; se atribuyó el 
+[Videojuegos] PlayStation.Blog: texto leído 4747 letras -> https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/
 Fuente oficial encontrada: PlayStation.Blog 
-Revisión: corregida (eliminé "Dino Crisis 2 ... cambia" no; ajusté el gancho y la cláusula "Importa" por no estar en las fuentes; 
-[Videojuegos] Nintendo: texto leído 1336 letras -> https://www.nintendo.com/es-mx/store/products/sopa-tale-of-the-stolen-potato-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): SOPA - Tale of the Stolen Potato
+Revisión: corregida (eliminé "Según la publicación" repetido y ajusté redacción en el texto español; el inglés ya coincidía; verif
 Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 12 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 124 · ya cubiertas: 21 · no confiables: 33 · opinión: 8 · con texto leído: 18 · sin texto: 4 · medios juntados: 3 · con fuente oficial: 4 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 2 · error IA: 1 · descartadas por la IA: 4 · no son noticia (sin IA): 4 · cambiadas de sección: 1 · largas: 9 · ocultas (cortas): 3
-Para Instagram (tendencia 3): Britney Spears sale en defensa de Justin Timberlake y dice que escribió sus memorias "con fines comerciales
-Para Instagram (tendencia 3): Condenan a 10 años de prisión a Leopoldo Luque por la muerte de Diego Maradona
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 113 · ya cubiertas: 26 · no confiables: 37 · opinión: 6 · con texto leído: 19 · sin texto: 5 · medios juntados: 0 · con fuente oficial: 4 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 2 · error IA: 1 · descartadas por la IA: 6 · no son noticia (sin IA): 3 · cambiadas de sección: 6 · largas: 8 · ocultas (cortas): 4
+Para Instagram (tendencia 2): Inespre amplía a 15 productos su combo de RD$1,000
+Para Instagram (tendencia 2): Betty Gerónimo entregará más de 3,000 canastas navideñas a dirigentes de su partido
