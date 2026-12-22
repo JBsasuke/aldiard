@@ -1,4 +1,14 @@
-Corrida: 2026-12-22 07:45 AM (hora RD)
+Corrida: 2026-12-22 08:48 AM (hora RD)
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[República Dominicana] Dirección General de Contrataciones Públicas: texto leído 4412 letras -> https://comunidad.comprasdominicana.gob.do/Public/Tendering/OpportunityDetail/Index?noticeUID=DO1.NTC.1813038
+Fuente oficial encontrada: Dirección General de Contrataciones Públicas 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): - Dirección General de Contrataciones Públicas
+[República Dominicana] Comisión Hípica Nacional: texto leído 2788 letras -> https://chn.gob.do/transparencia/index.php/compras-y-contrataciones/category/1493-junio
+Fuente oficial encontrada: Comisión Hípica Nacional 
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es solo la página de compras de la Comisión Hípica Nacional y no contiene una noticia. Lo que muestra es el listado de junio de 2026 con un único proceso: la contratación de un servicio d')
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:75995
+No se pudo leer el artículo; no se publica para no salir corta: ¡Es la tierra más hermosa que ojos jamás hayan visto! / Maria Teresa Ruiz de Catrain; ilustraciones Tania Marmolejo.
 [República Dominicana] DGII: texto leído 846 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/consulta-sobre-designacin-del-usuario-administrador-de-ecf-para-solicitud-de-emisor-electrnico/6b2945d129c82300b279347d
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre designación del Usuario Administrador de e-CF para solicitud de Emisor Electrónico
@@ -14,28 +24,17 @@ La IA la descartó (no es noticia, rumor, opinión o publicidad): Consulta sobre
 [República Dominicana] DGII: texto leído 1303 letras -> https://ayuda.dgii.gov.do/conversations/discusiones/facilidades-de-pago-de-la-ley-3026-para-itbis-e-isr/6b295f1529c82300b27b6508
 Fuente oficial encontrada: DGII 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): FACILIDADES DE PAGO DE LA LEY 30-26 PARA ITBIS E ISR
-[República Dominicana] De Último Minuto: texto leído 4296 letras -> https://deultimominuto.com/historia/biografias/francisca-cabrini/
-No encaja en ninguna sección, se salta: Francisca Cabrini, la maestra italiana que fundó 67 instituciones para atender a los inmigrantes
-[República Dominicana] De Último Minuto: texto leído 3927 letras -> https://deultimominuto.com/estilo/efemerides/santome-y-cambronal/
-Rechazada por la revisión: Un día como hoy, Santomé y Cambronal frenaron la ofensiva haitiana de 1855 -> cifras que no aparecen en las fuentes: 170
-[República Dominicana] De Último Minuto: texto leído 4417 letras -> https://deultimominuto.com/historia/biografias/srinivasa-ramanujan/
-Cambiada de sección: República Dominicana -> Famosos: Srinivasa Ramanujan, el matemático que cambió su vida con una carta a Cambridge
-Revisión: corregida (corregí "Madrás"→ sin cambio; ajusté el título y el gancho para que coincidan con las fuentes ("empleado" en 
-[República Dominicana] De Último Minuto: texto leído 4086 letras -> https://deultimominuto.com/nacionales/feminicidios-aumentan-69-rd-2026/
-Revisión: corregida (se corrigió "el lunes" por "este lunes" según fuente sin cambiar sentido; se atribuyó la serie 2020–2025 y la
-[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 3192 letras -> https://centralnoticias.gob.do/dominicanos-del-gsd-abarrotan-las-principales-zonas-comerciales-para-hacer-sus-compras-navidenas/
-Fuente oficial encontrada: centralnoticias.gob.do 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Dominicanos del GSD abarrotan las principales zonas comerciales para hacer sus compras navideñas
-Revisión: corregida (eliminé "Las autoridades y" en el párrafo 5 porque la fuente solo cita a comerciantes; quité "y de la economí
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 2132 letras -> https://eldia.com.do/fuerza-del-pueblo-en-pensilvania-afirma-que-su-crecimiento-impulsara-regreso-de-leonel-fernandez-al-poder/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Fuerza del Pueblo en Pensilvania afirma que su crecimiento impulsará regreso de Leonel Fernández al poder
+[República Dominicana] De Último Minuto: texto leído 2495 letras -> https://deultimominuto.com/internacionales/prision-implicado-abusos/
+Cambiada de sección: República Dominicana -> Internacionales: Condenan a ocho años de prisión a otro implicado en caso de abusos sexuales contra mujer drogada por su esposo en Inglaterra
+Revisión: corregida (cambié "violada" a "agredida sexualmente" donde el borrador afirmaba violación consumada sin base, ya que el 
 Fuente no confiable, se salta: legacy.com
+Fuente no confiable, se salta: directoriocubano.info
+Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: travelandleisure-es.com
 [Dominicanos en EE.UU.] Listín Diario: texto leído 6544 letras -> https://listindiario.com/la-republica/ciudad/20261221/aila-proyecta-recibir-mas-43-mil-pasajeros-dias-23-24-diciembre_934552.html
 Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre
 Rechazada por la revisión: AILA proyecta recibir más de 43 mil pasajeros durante los días 23 y 24 de diciembre -> cifras que no aparecen en las fuentes: 43000
-Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: revistamercado.do
@@ -44,41 +43,40 @@ Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: travelandleisure-es.com
+Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: ultimasnoticias.com.do
 [Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2294 letras -> https://elnuevodiario.com.do/la-seccional-del-pld-en-madrid-celebro-el-53-aniversario-de-su-fundacion/
 La IA la descartó (no es noticia, rumor, opinión o publicidad): La seccional del PLD en Madrid celebró el 53 aniversario de su fundación
 Fuente no confiable, se salta: noticia.do
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: rdedigital.com
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 2132 letras -> https://eldia.com.do/fuerza-del-pueblo-en-pensilvania-afirma-que-su-crecimiento-impulsara-regreso-de-leonel-fernandez-al-poder/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Fuerza del Pueblo en Pensilvania afirma que su crecimiento impulsará regreso de Leonel Fernández al poder
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Internacionales] careers.state.gov: texto leído 0 letras -> https://careers.state.gov/fso-practice-test-main-instructions/
+No se pudo leer el artículo; no se publica para no salir corta: FSOT Practice Test Main Instructions
 [Internacionales] U.S. Department of State (.gov): texto leído 657 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/public-schedule-december-22-2026/
 Fuente oficial encontrada: U.S. Department of State (.gov) 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Public Schedule – December 22, 2026
-[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/sites/virtual-library/Marianela%20Lirico%20En%20La%20Casa%20Dj%20Starz%20Dembow%20Intro/TxNyXS700048
-No se pudo leer el artículo; no se publica para no salir corta: Marianela Lirico En La Casa Dj Starz Dembow Intro
-[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/sites/virtual-library/La%20Historia%20De%20Caballo%20Loco/T4U0Bg707940
-No se pudo leer el artículo; no se publica para no salir corta: La Historia De Caballo Loco
+[Internacionales] Clinical Info HIV.GOV (.gov): texto leído 844 letras -> https://clinicalinfo.hiv.gov/es/guidelines-search?guideline%5B0%5D=title_bookpart%3AGuidance%20for%20Caring%20for%20People%20With%20HIV%20Displaced%20by%20Disasters&guideline%5B1%5D=title_bookpart%3AGuidelines%20for%20Caring%20for%20Persons%20with%20HIV%20in%20Disaster%20Areas&guideline%5B2%5D=title_bookpart%3AHIV%20Clinical%20Guidelines%3A%20Adult%20and%20Adolescent%20Opportunistic%20Infections&guideline%5B3%5D=title_bookpart%3AHIV%20Clinical%20Guidelines%3A%20Pediatric%20ARV&page=4
+Fuente oficial encontrada: Clinical Info HIV.GOV (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): HIV/AIDS Treatment Guidelines Search Results
 [Famosos] Diario Libre: texto leído 2663 letras -> https://www.diariolibre.com/revista/cultura/2026/12/21/leren-navidad-dominicana-y-su-importancia-en-la-gastronomia/3755410
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Del legado indígena al merengue de Johnny Ventura: la historia del lerén
-Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: ciudadoriental.com
-Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: t.co
-[Famosos] El Nacional — La voz de todos: texto leído 3137 letras -> https://elnacional.com.do/fama-y-vida/farandula/vakero-confiesa-penso-quitarse-vida-hoy-hablar_589436.html
-Revisión: corregida (se quitó la cita "Hoy puedo hablar de eso con mis propias palabras" del tono; se atribuyó la afirmación de Al
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: robbreportenespanol.com
-Fuente no confiable, se salta: agencianova.com
-Fuente no confiable, se salta: cachicha.com
 Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: urbanstreet.com.pe
 Fuente no confiable, se salta: remolacha.net
@@ -86,62 +84,72 @@ Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-[Famosos] Billboard: texto leído 4861 letras -> https://www.billboard.com/espanol/noticias/olivia-rodrigo-you-seem-pretty-sad-no-1-billboard-200-6-semanas-1236411073/
-Cambiada de sección: Famosos -> Videojuegos: Olivia Rodrigo 'you seem pretty sad' 6 semanas No. 1 en Billboard 200
-Revisión: corregida (corregí la cifra de cuatro etapas separadas a tres en el top: la fuente dice que la de diciembre es la cuarta
-[Famosos] Billboard: texto leído 7000 letras -> https://www.billboard.com/espanol/noticias/muere-frankie-valli-cantante-de-four-seasons-92-anos-1236411000/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] The New York Times: texto leído 0 letras -> https://www.nytimes.com/es/2026/12/21/espanol/cultura/muere-frankie-valli-four-seasons.html
-[Famosos] El Nuevo Día: texto leído 3732 letras -> https://www.elnuevodia.com/noticias/estados-unidos/notas/muere-a-los-92-anos-el-legendario-cantante-estadounidense-frankie-valli/
-Revisión: corregida (eliminé la frase de relleno "Su muerte llega en un año en que..." no, la mantuve; corregí "Franceso Stephen C
-Video de YouTube agregado: Frankie Valli - Can't Take My Eyes Off You (Live)
+[Famosos] Univision: texto leído 1680 letras -> https://www.univision.com/temas/entretenimiento/page/2107
+Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia concreta: es una página de listado de entretenimiento de Univision (portada/sección) con titulares sueltos, varios de ellos sin desarrollo y con textos promocionale')
+[Famosos] Univision: texto leído 1754 letras -> https://www.univision.com/temas/entretenimiento/page/2108
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Famosos] Univision: texto leído 1156 letras -> https://www.univision.com/temas/entretenimiento/page/2843
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+[Famosos] Univision: texto leído 1090 letras -> https://www.univision.com/temas/entretenimiento/page/2837
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no sirve como base de una noticia. Es una página de índice de la sección de entretenimiento de Univision, con titulares sueltos y sin hechos completos, fechas ni fuentes verificables sobr')
+[Famosos] Univision: texto leído 395 letras -> https://www.univision.com/famosos/lili-estefan-presume-uno-de-los-26-arboles-de-navidad-de-su-casa-video-vertical
+No se pudo leer el artículo; no se publica para no salir corta: ¡Lili Estefan presume “uno de los 26” árboles de Navidad de su casa!
+[Deportes] Lidom: texto leído 2633 letras -> https://lidom.com/leones-del-escogido/escogido-derrota-8-5-a-las-aguilas-que-aseguran-su-clasificacion-104432.html
+[Deportes] AlMomento.net: texto leído 1601 letras -> https://almomento.net/licey-toros-y-escogido-ganan-aguilas-aseguran-clasificacion/
+Revisión: corregida (quité la atribución a Listín Diario, que no aparece en las fuentes; corregí "dobló" a "conectó doble" en el t
 [Deportes] MLB.com: texto leído 1604 letras -> https://www.mlb.com/es/player/jimmy-rollins-459990
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Jimmy Rollins Estadísticas, Edad, Posición, Estatura, Peso, Fantasía y Noticias
-[Deportes] MLB.com: texto leído 1876 letras -> https://www.mlb.com/es/news/cancel-guia-con-tablazo-el-triunfo-de-criollos-sobre-senadores-en-p-r
-Revisión: corregida (fecha "el lunes" no aparece en la fuente, se quitó; corregido "cuatro hits" a "cuatro hits" sin cambio; cifra
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia: es la página de perfil de un jugador en MLB.com, con menús de navegación, lista de equipos, calendarios y datos biográficos de Jimmy Rollins (posición, estatura, ')
 [Deportes] MLB.com: texto leído 2850 letras -> https://www.mlb.com/es/news/caneros-toman-el-liderato-de-la-segunda-vuelta-en-la-mexicana-del-pacifico
 La IA la descartó (no es noticia, rumor, opinión o publicidad): Cañeros vencen a Yaquis y toman el liderato de la 2da vuelta en la LMP
 [Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste está incompleto: solo llega hasta la versión 1 (MLB.com), cortada a mitad de la frase sobre Cole Hamels, y no incluye las demás versiones que mencionas. Además, lo')
-[Deportes] MLB.com: texto leído 4375 letras -> https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers
-Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que me pasaste termina en la versión 1 y está cortado a mitad de la frase ("postseaso"). Además, solo hay una versión disponible, y no aparece ninguna otra fuente, así que no ')
+[Deportes] MLB.com: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: 2026 by the numbers: The Year in Prospects
 [Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que me pegaste no es una noticia. Es el contenido bruto de un archivo PDF (encabezados como %PDF-1.4, objetos, streams comprimidos y datos de imagen en binario) de un informe de lesiones de la NBA,')
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: ciudadoriental.com
-Fuente no confiable, se salta: el19digital.com
-[Precios y combustibles] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/la-lucha-contra-la-pobreza-extrema-la-monetaria-multidimensional-la-territorial-2016-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La lucha contra la pobreza extrema: La monetaria, multidimensional, la territorial 2016-2026.
-Fuente no confiable, se salta: revistamercado.do
-Es opinión o editorial, se salta: Canasta familiar cierra en alza en 2026
+Error IA: ValueError('respuesta sin el formato esperado: Lo que me pasaste no es una noticia. Es el contenido bruto de un archivo PDF (el "Injury Report" de la NBA del 21/12/26, 6:00 PM), con su estructura interna, metadatos, objetos y flujos binarios compr')
+[Precios y combustibles] ProConsumidor.gob.do: texto leído 751 letras -> https://proconsumidor.gob.do/
+Fuente oficial encontrada: ProConsumidor.gob.do 
+Error IA: ValueError('respuesta sin el formato esperado: CONFIABLE: no')
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: bloomberglinea.com
-[Videojuegos] Nintendo: texto leído 2502 letras -> https://www.nintendo.com/au/news-and-articles/cosy-games-on-nintendo-switch-2-and-nintendo-switch/
+[Precios y combustibles] CDN: texto leído 2721 letras -> https://cdn.com.do/internacionales/mexico-recibe-desde-guatemala-a-presunto-lider-de-lev-tahor/
+[Precios y combustibles] Prensa Libre: texto leído 2988 letras -> https://www.prensalibre.com/guatemala/justicia/mexico-recibe-a-yoel-alter-presunto-lider-de-lev-tahor-extraditado-desde-guatemala-por-trata-de-personas/
+Cambiada de sección: Precios y combustibles -> Internacionales: México recibe en extradición a presunto líder de secta Lev Tahor desde Guatemala
+Revisión: corregida (se atribuyó a Prensa Libre la fecha del lunes 21 de diciembre y la entrega en La Aurora; se eliminó la atribu
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: ciudadoriental.com
+Fuente no confiable, se salta: el19digital.com
+Fuente no confiable, se salta: revistamercado.do
+[Precios y combustibles] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/la-lucha-contra-la-pobreza-extrema-la-monetaria-multidimensional-la-territorial-2016-2026/
+Error IA: ValueError('respuesta sin el formato esperado: Este texto no contiene una noticia concreta: es un artículo de análisis o columna sobre la pobreza en República Dominicana, con reflexiones generales y un cuadro sin cerrar. Por las reglas que me dist')
+[Videojuegos] Nintendo: texto leído 770 letras -> https://www.nintendo.com/en-gb/News/2026/December/Check-out-these-free-demos-and-free-to-play-games-on-Nintendo-Switch-2-and-Nintendo-Switch--3267451.html
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cosy games on Nintendo Switch 2 and Nintendo Switch
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Check out these free demos and free-to-play games on Nintendo Switch 2 and Nintendo Switch!
 [Videojuegos] Pokemon.com: texto leído 700 letras -> https://community.pokemon.com/en-us/discussion/27406/delete-a-mon-fire
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El material que me pasaste es una publicación de un foro de usuarios de Pokémon.com, un juego de preguntas entre aficionados ("¿cuál Pokémon de tipo fue')
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. El material que me pasaste es un único hilo de foro (una publicación de un usuario en los foros de Pokémon.com con un juego de "eliminar un Pokémon de t')
 [Videojuegos] Pokemon.com: texto leído 869 letras -> https://community.pokemon.com/en-us/discussion/27414/delete-a-mon-water
 Fuente oficial encontrada: Pokemon.com 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es un hilo de comentarios en el foro oficial de Pokémon.com, con mensajes de usuarios que eligen qué Pokémon de tipo agua borrarían, sin ningún hecho de interés p')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Delete a Mon (Water)
 [Videojuegos] Nintendo: texto leído 3358 letras -> https://www.nintendo.com/es-mx/store/products/coloring-book-diamond-edition-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Lamentablemente no puedo redactar esta noticia a partir de los textos que me compartiste, porque el único material disponible es la ficha de producto oficial de Nintendo para Coloring Book: Diamond Ed')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Coloring Book: Diamond Edition
 [Videojuegos] Nintendo: texto leído 888 letras -> https://www.nintendo.com/es-es/Noticias/2026/Diciembre/-Versiones-de-prueba-y-juegos-de-instalacion-gratuita-para-Nintendo-Switch-2-y-Nintendo-Switch--3267451.html
 Fuente oficial encontrada: Nintendo 
 La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Versiones de prueba y juegos de instalación gratuita para Nintendo Switch 2 y Nintendo Switch!
+[Videojuegos] Nintendo: texto leído 385 letras -> https://www.nintendo.com/es-cl/store/products/paint-for-kids-happy-impressions-edition-switch/dlc/
+No se pudo leer el artículo; no se publica para no salir corta: Paint For Kids Happy Impressions Edition
 [Videojuegos] Nintendo: texto leído 2314 letras -> https://www.nintendo.com/es-co/store/products/for-the-warp-void-echoes-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia: es una ficha de producto de la tienda de Nintendo para el videojuego "For The Warp: Void Echoes", con su descripción, características y datos técnicos. No hay acon')
+La IA la descartó (no es noticia, rumor, opinión o publicidad): For The Warp: Void Echoes
 Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-9 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 7 · ya vistas: 122 · ya cubiertas: 20 · no confiables: 52 · opinión: 1 · con texto leído: 32 · sin texto: 3 · medios juntados: 2 · con fuente oficial: 13 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 2 · con video: 1 · con foto oficial: 1 · error IA: 7 · descartadas por la IA: 15 · cambiadas de sección: 4 · largas: 7 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Muere Frankie Valli, voz de "Can't Take My Eyes Off You", a los 92 años
+8 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 120 · ya cubiertas: 21 · no confiables: 50 · opinión: 0 · con texto leído: 34 · sin texto: 5 · medios juntados: 2 · con fuente oficial: 16 · aprobadas por la revisión: 0 · corregidas por la revisión: 3 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 11 · descartadas por la IA: 17 · cambiadas de sección: 3 · largas: 3 · ocultas (cortas): 5
+Para Instagram (tendencia 3): Mirtha Legrand regresa a la TV y anuncia que este es su último programa
