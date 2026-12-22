@@ -1,37 +1,36 @@
-Corrida: 2026-12-22 06:48 PM (hora RD)
+Corrida: 2026-12-22 07:48 PM (hora RD)
 No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 1, 2, 6000')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2644 letras -> https://presidencia.gob.do/
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidencia de la República Dominicana
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 Es opinión o editorial, se salta: Buscar Proceso de Compra
 Es opinión o editorial, se salta: Link de Acceso y Registro al Portal 311 sobre Quejas, Reclmaciones, Sugerencias y Denuncias
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'koh
-[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 1920 letras -> https://koha2.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=61035&shelfbrowse_itemnumber=339848
-Fuente oficial encontrada: Biblioteca Nacional Pedro Henríquez Ureña 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Manual de prácticas laboratorio de farmacología / Providencia Hernández [y otros tres].
 Es opinión o editorial, se salta: Facturacion electronica y retenciones
-Es opinión o editorial, se salta: Puedo ser uno de los tres clientes que solicita la DGII para la certificación de un software para emitir e-NCF?
-[República Dominicana] De Último Minuto: texto leído 4798 letras -> https://deultimominuto.com/nacionales/abinader-entrega-401-titulos/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (cambié "Hoy su vida..." a comillas bien cerradas no aplica; corregí el gancho en i
-Rechazada por la revisión: Abinader entrega 401 títulos de propiedad en San Juan -> cifras que no aparecen en las fuentes: 17000, 190000
-[República Dominicana] De Último Minuto: texto leído 6000 letras -> https://deultimominuto.com/deportes/beisbol/ramon-santiago-destaca-resiliencia-del-escogido-y-asegura-que-saldra-a-buscar-el-segundo-lugar-ante-el-licey/
-Cambiada de sección: República Dominicana -> Deportes: Ramón Santiago destaca resiliencia del Escogido y asegura que saldrá a buscar el segundo lugar ante el Licey
-Revisión: corregida (quitado "Yo creo"/"el peligro" no; corregido: "Santiago afirmó..." ok; se eliminó la frase "Santiago manifest
-[República Dominicana] De Último Minuto: texto leído 7000 letras -> https://deultimominuto.com/deportes/beisbol/audo-vicente-informa-brayan-bello-no-lanzara-con-el-licey-explica-los-planes-de-los-tigres-para-el-draft-de-reingreso/
-Cambiada de sección: República Dominicana -> Deportes: Audo Vicente informa Brayan Bello no lanzará con el Licey; explica los planes de los Tigres para el Draft de Reingreso
-Revisión: corregida (Brayan Bello no lanzará "en la semifinal": la fuente dice que no lanzará como abridor por el límite de entrad
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: ultimasnoticias.com.do
+Es opinión o editorial, se salta: E41 por el facturador gratuito
+Es opinión o editorial, se salta: EXENTO DE RETENCION DE ITBIS CON FACTURACION ELECTRONICA
+[República Dominicana] De Último Minuto: texto leído 3127 letras -> https://deultimominuto.com/internacionales/sheinbaum-considera/
+[República Dominicana] BioBioChile: texto leído 2725 letras -> https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/22/sheinbaum-considera-violacion-de-derechos-humanos-muerte-de-mexicano-custodiado-por-ice.shtml
+[República Dominicana] ABC: texto leído 763 letras -> https://www.abc.es/sociedad/sheinbaum-considera-violacion-derechos-humanos-muerte-mexicano-20261222173442-nt.html
+Cambiada de sección: República Dominicana -> Internacionales: Sheinbaum considera una «violación de derechos humanos» la muerte de un mexicano custodiado por el ICE en EE.UU.
+Revisión: corregida (eliminé "es importante señalar"-tipo relleno y frases de estilo IA; precisé que la violación de derechos huma
+[República Dominicana] De Último Minuto: texto leído 1534 letras -> https://deultimominuto.com/entretenimiento/rauw-alejandro-confirma-es-papa/
+Cambiada de sección: República Dominicana -> Famosos: Rauw Alejandro confirma paternidad con emotivo mensaje para su hijo
+Revisión: corregida (quité "Según el medio Último Minuto" sobre la cita ya que la fuente es la publicación del artista reportada p
+[República Dominicana] De Último Minuto: texto leído 5110 letras -> https://deultimominuto.com/internacionales/putin-presiona-a-armenia/
+[República Dominicana] EFE - Agencia de noticias: texto leído 4812 letras -> https://efe.com/mundo/2026-12-22/putin-armenia-ingreso-union-europea-ue/
+Cambiada de sección: República Dominicana -> Internacionales: Putin presiona a Armenia para que decida ya en 2027 sobre el ingreso en la Unión Europea (UE)
+Revisión: corregida (corregí la cifra de la cumbre y la atribución de la declaración conjunta; cambié "presidentes" por "líderes";
+[República Dominicana] De Último Minuto: texto leído 2724 letras -> https://deultimominuto.com/estilo/little-caesars-cierra-10-anos/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Little Caesars cierra en grande sus 10 años en el país con su campaña “Crazy x RD”
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+Es opinión o editorial, se salta: Instituto Nacional de Formación Técnico Profesional (INFOTEP) -
+Es opinión o editorial, se salta: Ayuntamiento de Villa Riva
+Es opinión o editorial, se salta: Viaja inteligente: Cómo aprovechar tu tarjeta de crédito sin afectar tus finanzas
 Fuente no confiable, se salta: diariodigitalrd.com
-[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 3891 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/wilfrido-vargas-pondra-sabor-merengue-despedida-ano-miami_589509.html
-Cambiada de sección: Dominicanos en EE.UU. -> Famosos: Wilfrido Vargas pondrá el sabor del merengue a la despedida de año en Miami
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (Se corrigió "The Countdown Miami 2027" → sin cambio en nombres; se eliminó "sobre 
-Rechazada por la revisión: Wilfrido Vargas pondrá el sabor del merengue a la despedida de año en Miami -> cifras que no aparecen en las fuentes: 100000, 80000
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: directoriocubano.info
+Fuente no confiable, se salta: lanoticia.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: revistamercado.do
@@ -41,73 +40,84 @@ Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: elviajero.com.do
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2756 letras -> https://elnuevodiario.com.do/rector-de-la-uasd-recibe-a-la-consul-dominicana-en-las-islas-canarias/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Rector de la UASD recibe a la cónsul dominicana en las Islas Canarias
-Revisión: corregida (se quitó "en su despacho" no; se ajustó "según un comunicado" a "según un comunicado" sin cambio; se corrigió
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: swingcompleto.com
-Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
-[Internacionales] The White House (.gov): texto leído 2754 letras -> https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states/
-Fuente oficial encontrada: The White House (.gov) 
-Revisión: corregida (quité la frase "Para República Dominicana, la medida no menciona impactos directos" del IMPORTA/WHY porque no
-[Famosos] Diario Libre: texto leído 5438 letras -> https://www.diariolibre.com/actualidad/sucesos/2026/12/22/la-glorificacion-del-bajo-mundo-en-rd-de-las-redes-a-la-muerte/3756418
-Cambiada de sección: Famosos -> República Dominicana: La glorificación de la vida delictiva en RD lleva a un desenlace mortal
-Revisión: corregida (fechas de Pete Gatillo ajustadas al 19 de diciembre según la fuente; "Johan Gabriel Perdomo" y "Ñego" ajustad
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: ultimasnoticias.com.do
+[Internacionales] Chattanooga.gov: texto leído 729 letras -> https://chattanooga.gov/es/things-to-do/calendar/family-storytime-eastgate-ages-0-5-113
+Fuente oficial encontrada: Chattanooga.gov 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Family Storytime Eastgate (Ages 0-5)
+[Internacionales] | Banco de la República: texto leído 447 letras -> https://www.banrep.gov.co/es/operaciones-cambiarias
+No se pudo leer el artículo; no se publica para no salir corta: Regulación y operaciones cambiarias
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[Internacionales] ICETEX: texto leído 1527 letras -> https://web.icetex.gov.co/group/portal/~/control_panel/manage?p_p_id=com_liferay_sharing_web_portlet_SharingPortlet&p_p_lifecycle=0&p_p_state=pop_up&_com_liferay_sharing_web_portlet_SharingPortlet_mvcRenderCommandName=%2Fsharing%2Fshare&p_p_auth=jbGU1RqP
+Fuente oficial encontrada: ICETEX 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): créditos educativos, becas, fondos y noticias
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: televicentro.com
-Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: masvip.com.do
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/a-y-e/ramon-orlando-despedira-el-ano-bailando-en-su-unica-fiesta-en-la-capital/
-No se pudo leer el artículo; no se publica para no salir corta: Ramón Orlando despedirá el año bailando en su única fiesta en la capital
 Fuente no confiable, se salta: ciudadoriental.com
 Fuente no confiable, se salta: elpregonerord.com
-[Famosos] El Nuevo Diario: texto leído 2164 letras -> https://elnuevodiario.com.do/luz-garcia-se-activa-con-6ta-temporada-luces-de-navidad-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Luz García se activa con 6ta temporada “Luces De Navidad” 2026.
 Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: remolacha.net
-[Famosos] HOLA: texto leído 4028 letras -> https://www.hola.com/actualidad/20261222942548/paula-vazquez-enamorada-tras-ruptura-ignacio-sagnier/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Paula Vázquez, enamorada de nuevo a los 52 años tras su ruptura con Ignacio Sagnier: todos los detalles
-[Famosos] HOLA: texto leído 6804 letras -> https://www.hola.com/actualidad/20261222938819/primeras-navidades-con-sus-bebes-de-ursula-corbero-fernando-alonso-alejandra-rubio-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Las primeras Navidades con sus bebés de Úrsula Corberó, Fernando Alonso, Alejandra Rubio y otras celebrities que han ampliado la familia en este 2026
-[Famosos] HOLA: texto leído 2727 letras -> https://www.hola.com/us-es/celebrities/20261222942346/lauren-sanchez-bezos-cumpleanios-57-reflexiones/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Lauren Sanchez Bezos celebra su cumpleaños 57 con una profunda reflexión: 'Tu cerebro no está roto'
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/mayaguez-vs-san-juan/2026/12/22/871993/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Mayaguez contra los San Juan el 22/12/2026 gratis
-[Deportes] MLB.com: texto leído 301 letras -> https://www.mlb.com/es/video/jonron-solitario-de-yordany-de-los-santos
-No se pudo leer el artículo; no se publica para no salir corta: Jonrón solitario de Yordany De Los Santos
-[Deportes] MLB.com: texto leído 258 letras -> https://www.mlb.com/video/lidom-live-estrellas-vs-gigantes-251807
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851485?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: LIVE: Estrellas Orientales @ Gigantes del Cibao | 12/22/2026
-[Deportes] MLB.com: texto leído 4717 letras -> https://www.mlb.com/es/news/shin-soo-choo-hit-de-oro-gaviota-cleveland-2009
-Revisión: corregida (se corrigió "Con dos en base" en CLAVES, porque el texto de las fuentes dice que DeRosa abrió con sencillo y 
-[Deportes] NBA.com: texto leído 1462 letras -> https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie
-[Deportes] La Nación: texto leído 5603 letras -> https://www.lanacion.com.ar/usa/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season-nid22122026/
-Rechazada por la revisión: NBA Board of Governors awards Las Vegas expansion team to Nancy and Bill Laurie -> cifras que no aparecen en las fuentes: 10500, 13000, 2500
-[Deportes] NBA.com: texto leído 1819 letras -> https://www.nba.com/watch/video/phx-at-min-12-21-26
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia. Es la página de navegación de NBA.com (menús, calendario, tiendas y enlaces) con el título de un partido programado, PHX at MIN 12/21/26, sin resultado, declaraci')
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/lupillo-rivera-se-caso-pareja-primeras-imagenes-12405766
+No se pudo leer el artículo; no se publica para no salir corta: ¡Lupillo Rivera se casó con su pareja Erika Batres! Las imágenes y detalles de la inesperada boda
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/veronica-schneider-regreso-telemundo-triunfa-netflix-la-ultima-semana-de-jesus-productora-familiar-12403693
+No se pudo leer el artículo; no se publica para no salir corta: ENTREVISTA: Verónica Schneider, en su mejor momento; la actriz vuelve a Telemundo por la puerta grande y triunfa en Netflix con ‘La última semana de Jesús’: “No quiero parar de crecer, de vivir, de aprender, de aprovechar cada momento”
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/lourdes-stephen-celebra-navidad-hijo-michael-victor-nuevo-comienzo-12406967
+No se pudo leer el artículo; no se publica para no salir corta: EXCLUSIVA: Lourdes Stephen mira al futuro con esperanza y celebra la Navidad junto a su gran amor, su hijo Michael Víctor: “La afronto con mucha serenidad e ilusión. Hay etapas que nos invitan a descubrir nuevas maneras de ser felices”
+[Famosos] Infobae: texto leído 6694 letras -> https://www.infobae.com/teleshow/2026/12/22/claudio-rigoli-y-elisa-comparin-se-casaron-por-civil-el-beso-de-los-novios-y-el-curioso-ritual-del-tiramisu/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Claudio Rígoli y Elisa Comparin se casaron por civil: el beso de los novios y el curioso ritual del tiramisú
+[Famosos] Infobae: texto leído 3706 letras -> https://www.infobae.com/teleshow/2026/12/22/paulo-dybala-explico-por-que-el-y-oriana-sabatini-no-fueron-a-la-boda-de-rodrigo-de-paul-y-tini-stoessel/
+Cambiada de sección: Famosos -> Deportes: Paulo Dybala explicó por qué faltaron con Oriana Sabatini a la boda de Rodrigo De Paul y Tini Stoessel
+Revisión: corregida (la fuente dice que Dybala no pudo asistir porque ambos tenían compromisos; el borrador omitió que Oriana "ya 
+[Famosos] Infobae: texto leído 4350 letras -> https://www.infobae.com/teleshow/2026/12/22/nancy-pazos-hablo-sin-filtros-sobre-su-retoque-estetico-parezco-de-30-y-pico/
+Revisión: corregida (se corrigió el título sin cierre de comillas, se alinearon las citas con la fuente, se quitó la mención de "D
+[Deportes] Lidom: texto leído 3710 letras -> https://lidom.com/lidom/cortes-y-valdez-al-monticulo-en-ultimo-dia-de-temporada-104531.html
+Revisión: corregida (corregí la serie particular Águilas-Toros: las fuentes dicen 5-4 para las Águilas, no 5-4 en la versión ingle
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/869882
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Leones vs. Tiburones, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 320 letras -> https://www.mlb.com/es/video/cortes-poncha-a-seis-en-tres-entradas-en-blanco
+No se pudo leer el artículo; no se publica para no salir corta: Cortés poncha a seis en tres entradas en blanco
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/giants-vs-twins/2027/09/23/853069/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Giants vs. Twins, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 233 letras -> https://www.mlb.com/video/lidom-live-aguilas-vs-toros-251811
+No se pudo leer el artículo; no se publica para no salir corta: LIVE: Águilas Cibaeñas @ Toros del Este | 12/22/2026
+[Deportes] NBA.com: texto leído 1826 letras -> https://www.nba.com/game/sac-vs-orl-0022600412/play-by-play
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sacramento Kings vs Orlando Magic Dec 21, 2026 Play-by-Play
+Es opinión o editorial, se salta: Ministerio de Industria, Comercio y Mipymes
 Fuente no confiable, se salta: radiolv11.com.ar
+Fuente no confiable, se salta: nodal.am
 Fuente no confiable, se salta: el19digital.com
 Es opinión o editorial, se salta: El espejismo del PIB en 2026
-Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: seunonoticias.mx
 Es opinión o editorial, se salta: Canasta familiar cierra en alza en 2026
-[Precios y combustibles] CDN: texto leído 2598 letras -> https://cdn.com.do/economicas/inespre-amplia-a-15-productos-el-combo-navideno-de-rd1000/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Inespre amplía a 15 productos su combo de RD$1,000
-Revisión: corregida (se quitó "temporada navideña"→ se mantuvo; se corrigió "cierre temporal" sin cambio de fondo; se atribuyó el 
-[Videojuegos] PlayStation.Blog: texto leído 4747 letras -> https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/
-Fuente oficial encontrada: PlayStation.Blog 
-Revisión: corregida (eliminé "Según la publicación" repetido y ajusté redacción en el texto español; el inglés ya coincidía; verif
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
+[Videojuegos] PlayStation.Blog: texto leído 108 letras -> https://blog.playstation.com/tag/ps-plus-classics/
+No se pudo leer el artículo; no se publica para no salir corta: All posts tagged "PS Plus Classics"
+[Videojuegos] XBOX Wire: texto leído 7000 letras -> https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/
+Fuente oficial encontrada: XBOX Wire 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Simple Tools, Impossible Creations
+[Videojuegos] XBOX Wire: texto leído 7000 letras -> https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/
+Fuente oficial encontrada: XBOX Wire 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026 XBOX Console Experience Wrap Up | Official XBOX Podcast
+Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 3.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-12 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 113 · ya cubiertas: 26 · no confiables: 37 · opinión: 6 · con texto leído: 19 · sin texto: 5 · medios juntados: 0 · con fuente oficial: 4 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 2 · error IA: 1 · descartadas por la IA: 6 · no son noticia (sin IA): 3 · cambiadas de sección: 6 · largas: 8 · ocultas (cortas): 4
-Para Instagram (tendencia 2): Inespre amplía a 15 productos su combo de RD$1,000
-Para Instagram (tendencia 2): Betty Gerónimo entregará más de 3,000 canastas navideñas a dirigentes de su partido
+15 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 130 · ya cubiertas: 27 · no confiables: 41 · opinión: 11 · con texto leído: 16 · sin texto: 9 · medios juntados: 3 · con fuente oficial: 4 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 0 · error IA: 0 · descartadas por la IA: 7 · no son noticia (sin IA): 4 · cambiadas de sección: 4 · largas: 6 · ocultas (cortas): 9
+Para Instagram (tendencia 3): México exige investigación tras la muerte de un connacional bajo custodia del ICE
+Para Instagram (tendencia 2): Bánica estrena su primera plaza comunitaria con servicios públicos reunidos en un solo lugar
+Para Instagram (tendencia 2): Gobierno reactiva proyecto del Puerto de Manzanillo con decreto 923-26
