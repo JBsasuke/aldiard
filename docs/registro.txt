@@ -1,34 +1,27 @@
-Corrida: 2026-12-22 08:33 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 0 letras -> sin enlace
-[República Dominicana] Acento: texto leído 1849 letras -> https://acento.com.do/actualidad/abinader-encabeza-desfile-por-el-171-aniversario-de-la-batalla-de-santome-en-san-juan-9812317.html
-[República Dominicana] El Nacional — La voz de todos: texto leído 4434 letras -> https://elnacional.com.do/nacionales/san-juan-conmemora-desfile-171-anos-batalla-santome_589500.html
-Revisión: corregida (cambié "primera vez en 41 años" en el gancho por la formulación de las fuentes sobre los 41 años desde la últ
-[República Dominicana] Presidencia de la República Dominicana: texto leído 7000 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-entrega-en-san-juan-800-kits-de-estufas-de-un-total-de-12677
-[República Dominicana] Hoy Digital: texto leído 4872 letras -> https://hoy.com.do/el-pais/luis-abinader-entrega-800-kits-estufas-familias-san-juan_1112627.html
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Hoy Digital
-Revisión: corregida (quité la cifra "800 kits" del gancho y del texto para ajustarla a las fuentes; quité "en condiciones más dign
-[República Dominicana] DGII: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Facturacion electronica y retenciones
+Corrida: 2026-12-22 09:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+Es opinión o editorial, se salta: Buscar Proceso de Compra
+Es opinión o editorial, se salta: Link de Acceso y Registro al Portal 311 sobre Quejas, Reclmaciones, Sugerencias y Denuncias
+[República Dominicana] Banco Central de la República Dominicana: texto leído 2156 letras -> https://www.bancentral.gov.do/a/d/2708-letras-del-banco-central
+Fuente oficial encontrada: Banco Central de la República Dominicana 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. La única fuente que me has pasado es la página de navegación del sitio del Banco Central de la República Dominicana: menús, enlaces, redes sociales y un list')
 Es opinión o editorial, se salta: E41 por el facturador gratuito
-[República Dominicana] De Último Minuto: texto leído 3390 letras -> https://deultimominuto.com/nacionales/procuraduria-habilito/
-Revisión: corregida (se corrigió que la fecha de la carta y la consulta son del 15 de diciembre y el 3 de enero según la fuente, s
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-Es opinión o editorial, se salta: Instituto Nacional de Formación Técnico Profesional (INFOTEP) -
-[Dominicanos en EE.UU.] Municipalidad En Tus Manos: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Ayuntamiento de Villa Riva
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 766 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Secretary Rubio’s Call with Brazilian Foreign Minister Vieira
-Revisión: corregida (se corrigió "este martes" por la fecha de la fuente, 22 de diciembre de 2026, sin día de la semana; se quitó 
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: elviajero.com.do
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: swingcompleto.com
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
+[República Dominicana] De Último Minuto: texto leído 1827 letras -> https://deultimominuto.com/nacionales/rd-alcanza-12-millones-visitantes/
+[República Dominicana] El Nuevo Diario: texto leído 1553 letras -> https://elnuevodiario.com.do/republica-dominicana-alcanza-por-primera-vez-los-12-millones-de-visitantes-en-un-ano/
+Rechazada por la revisión: República Dominicana alcanza por primera vez los 12 millones de visitantes en un año -> cifras que no aparecen en las fuentes: 1039
+[República Dominicana] De Último Minuto: texto leído 3808 letras -> https://deultimominuto.com/internacionales/haitianos-militares-salvadorenos/
+No encaja en ninguna sección, se salta: Haitianos proponen recaudar US$5 millones para familias de militares salvadoreños fallecidos
+[República Dominicana] De Último Minuto: texto leído 2670 letras -> https://deultimominuto.com/internacionales/democratas-citan-secretario/
+[República Dominicana] AlMomento.net: texto leído 2070 letras -> https://almomento.net/eu-democratas-citan-secretario-de-defensa-explicar-guerra-iran/
+Cambiada de sección: República Dominicana -> Internacionales: Demócratas citan al secretario de Guerra para responder en enero sobre la guerra en Irán
+Revisión: corregida (cambié "2027" por "enero" según Último Minuto y AlMomento, que no dan año; quité la fecha de 2027 inventada p
+[República Dominicana] De Último Minuto: texto leído 2910 letras -> https://deultimominuto.com/estilo/festival-presidente-impulsa/
+Revisión: corregida (se quitó "Un grupo... viajó"? no; se ajustó el gancho y el texto para atribuir la cobertura y los datos solo 
+[República Dominicana] De Último Minuto: texto leído 3980 letras -> https://deultimominuto.com/tecnologia/google-deepmind/
+No encaja en ninguna sección, se salta: DeepMind desarrolla sistema para frenar ataques contra agentes de inteligencia artificial
+[Dominicanos en EE.UU.] Department of Justice (.gov): texto leído 0 letras -> https://www.justice.gov/usao-ma/pr/operators-transnational-elder-fraud-scheme-sentenced
+No se pudo leer el artículo; no se publica para no salir corta: District of Massachusetts | Operators of Transnational Elder Fraud Scheme Sentenced
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: remolacha.net
@@ -38,6 +31,8 @@ Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: superregional.com
+[Dominicanos en EE.UU.] Diario Libre: texto leído 7000 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/22/aerolineas-flexibilizan-cambios-ante-tormenta-de-nieve-en-ee-uu/3756303
+Revisión: corregida (se corrigió "John F. Kennedy" a "Aeropuerto Internacional John F. Kennedy"... ver abajo; se eliminó la frase 
 Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: lanoticia.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
@@ -46,119 +41,74 @@ Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: agencianova.com
-[Internacionales] The White House (.gov): texto leído 2496 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Presidential Message on the Seventh Birthday of the United States Space Force
-[Internacionales] NC Broadband (.gov): texto leído 0 letras -> https://www.ncbroadband.gov/salud-digital-one-pager/download?attachment
-No se pudo leer el artículo; no se publica para no salir corta: Acceso a la Salud Digital
-[Internacionales] Bogota.gov.co: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Cierre acceso sur de la estación Calle 72 – Areandina para avanzar con obras del Metro de Bogotá
-[Famosos] Diario Libre: texto leído 2591 letras -> https://www.diariolibre.com/revista/cultura/2026/12/22/fedoarcu-celebra-50-anos-de-arte-y-cultura-dominicana/3756556
-Cambiada de sección: Famosos -> Deportes: Fedoarcu celebra 50 años de promoción del arte y la cultura
-Revisión: corregida (se quitó "Pienso que" no; se corrigió el encabezado de "Pedro Julio Quezada" sin cambios; se ajustó el texto 
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: ciudadoriental.com
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: elviajero.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+[Internacionales] The White House (.gov): texto leído 4752 letras -> https://www.whitehouse.gov/briefings-statements/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia concreta: es la página de archivo de comunicados y declaraciones de la Casa Blanca (menús de navegación, categorías y enlaces), sin hechos, fechas, cifras ni decla')
+[Internacionales] NOAA (.gov): texto leído 865 letras -> https://www.ndbc.noaa.gov/station_page.php?station=51209
+Fuente oficial encontrada: NOAA (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Station 51209 - Aunuu, American Samoa (189)
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Internacionales] Miami-Dade County (.gov): texto leído 0 letras -> https://www.miamidade.gov/global/release-sp.page?Mduid_release=rel1797951348379807
+No se pudo leer el artículo; no se publica para no salir corta: Elección Especial programada para el 26 de enero de 2027, incluye las Primarias Republicanas para el Distrito 39 del Senado Estatal y los Distritos 111 y 112 de la Cámara de Representantes, así como la Elección Especial para el Puesto 2 del Concejo Mun
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: tiempo.hn
 Fuente no confiable, se salta: televicentro.com
+[Famosos] AS Colombia: texto leído 3638 letras -> https://colombia.as.com/tikitakas/andrea-valdiri-influencer-nunca-he-tenido-a-un-hombre-que-resuelva-todo-y-diga-yo-me-encargo-de-las-ninas-y-de-tu-viaje-te-lo-pago-f202612-n/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité la mención "nunca ha tenido una pareja que cubra todos sus gastos"... en rea
+Revisión: corregida (quité la mención "nunca ha tenido una pareja que cubra todos sus gastos"... en realidad sí está en las fuente
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: ciudadoriental.com
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: imdb.com
-Fuente no confiable, se salta: es-us.vida-estilo.yahoo.com
-Fuente no confiable, se salta: es.hollywoodreporter.com
-[Famosos] El Mundo: texto leído 4049 letras -> https://www.elmundo.es/loc/celebrities/2026/12/22/6b2a6940e85ecea0328b45ab.html
-Rechazada por la revisión: Aspen: de campamento minero abandonado a nevada pasarela navideña de Hollywood -> cifras que no aparecen en las fuentes: 1940
+[Famosos] Infobae: texto leído 3881 letras -> https://www.infobae.com/peru/2026/12/23/magaly-medina-elogia-la-reinvencion-de-ethel-pozo-tras-su-salida-de-america-hoy/
+Revisión: corregida (corregí "Peruvian" no aparece en el borrador; ajusté "Magaly Medina" como "la conductora" ya presente; quité 
+[Deportes] MLB.com: texto leído 2869 letras -> https://www.mlb.com/news/these-2026-draft-picks-could-break-out-in-2027
+La IA la descartó (no es noticia, rumor, opinión o publicidad): These 2026 Draft picks could break out in 2027
+[Deportes] NBA.com: texto leído 1913 letras -> https://www.nba.com/watch/video/game-recap-nuggets-126-clippers-88-dec-21
+Error IA: ValueError('respuesta sin el formato esperado: Mis disculpas, pero no puedo redactar esta noticia con la información que me diste. La única versión que aparece es una página de NBA.com con menús y listas de navegación, y del texto útil solo se des')
+Fuente no confiable, se salta: momentodeportivord.com
+Fuente no confiable, se salta: momentodeportivord.com
+Fuente no confiable, se salta: momentodeportivord.com
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] Lecturas: texto leído 0 letras -> https://www.lecturas.com/actualidad/actores-americanos-coinciden-sobre-javier-bardem-me-daba-mucho-respeto-conocerle-pero-resulto-ser-supercarinoso-es-enorme-oso-peluche_203237
-No se pudo leer el artículo; no se publica para no salir corta: Hollywood se pone de acuerdo sobre Javier Bardem: “Me daba mucho respeto conocerle, pero resultó ser supercariñoso. Es un enorme oso de peluche”
-Fuente no confiable, se salta: imdb.com
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: sensacine.com.mx
-Fuente no confiable, se salta: soycarmin.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] Milenio: texto leído 0 letras -> https://amp.milenio.com/tecnologia/x-twitter-cae-hoy-22-diciembre-2026-fallas-mexico
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] Milenio: texto leído 0 letras -> https://www.milenio.com/tecnologia/x-twitter-cae-hoy-22-diciembre-2026-fallas-mexico
-[Famosos] El Tiempo: texto leído 4435 letras -> https://www.eltiempo.com/tecnosfera/apps/usuarios-reportan-fallas-en-x-antes-twitter-este-martes-22-de-diciembre-hay-problemas-para-reproducir-los-videos-de-la-plataforma-3611281
-Cambiada de sección: Famosos -> Internacionales: ¿Se cayó X? Usuarios reportan FALLAS en la red social HOY 22 de diciembre
-Revisión: corregida (eliminé la afirmación de que "miles" de usuarios reportaron fallas en el gancho y el inglés, que no coincide 
-Fuente no confiable, se salta: teleantioquia.co
-Fuente no confiable, se salta: hoy.com.py
-Fuente no confiable, se salta: elinformadorchile.cl
-Fuente no confiable, se salta: trome.com
-Fuente no confiable, se salta: lacuarta.com
-Fuente no confiable, se salta: popular.com.py
-Fuente no confiable, se salta: independentespanol.com
-Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: debate.com.mx
-[Famosos] El Espectador: texto leído 6815 letras -> https://www.elespectador.com/revista-vea/famosos/el-inesperado-destino-de-daniella-reyes-no-queria-ser-actriz-y-hoy-conquista-netflix/
-Revisión: corregida (se quitó la afirmación de que estudió "en una empresa del sector salud" sin cambio de fuente — la fuente sí l
-Fuente no confiable, se salta: diariodemorelos.com
-Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: pilaradiario.com
-Fuente no confiable, se salta: sensacine.com.mx
-Fuente no confiable, se salta: diariolasamericas.com
-Fuente no confiable, se salta: corazon.cl
-Fuente no confiable, se salta: el-carabobeno.com
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: elvigia.net
-Fuente no confiable, se salta: extra.ec
-Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: lasestrellas.tv
-[Famosos] El Universal: texto leído 3337 letras -> https://www.eluniversal.com.mx/espectaculos/pasquel-reconoce-el-talento-de-luismi/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pasquel reconoce el talento de Luismi
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/851535?ins=previa
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/video/lidom-live-escogido-vs-aguilas-251797
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Leones del Escogido vs Aguilas Cibaenas
-[Deportes] Lidom: texto leído 1486 letras -> https://lidom.com/tigres-del-licey/pipe-urueta-prioriza-el-campeonato-sobre-los-records-personales-104572.html
-Revisión: corregida (quité la frase "Para mí esto es los jugadores" no, esa es textual; cambié "sin embargo" no aplica; ajusté "Má
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/estrellas-vs-gigantes/2026/12/22/851485/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Estrellas 7, Gigantes 4 Resultado Final (22/12/2026)
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/851485/final/box
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Estrellas vs. Gigantes, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 4544 letras -> https://www.mlb.com/news/mlb-network-in-the-open-mental-health-special
-Rechazada por la revisión: Former players open up about mental health in MLB Network special -> cifras que no aparecen en las fuentes: 2017
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/starting-5-december-22-2026
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia tal como está planteada: el material que me pasas es una sola versión (NBA.com, marcada como PERIÓDICO) y es un resumen de múltiples partidos de la NBA, no una noticia d')
-Es opinión o editorial, se salta: Ministerio de Industria, Comercio y Mipymes
+[Deportes] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/lidom-hoy-22-diciembre-2026/
+[Deportes] Acento: texto leído 2942 letras -> https://acento.com.do/deportes/round-robin-de-lidom-2026-2027-estos-son-los-cuatro-equipos-clasificados-9812338.html
+[Deportes] Sporting News: texto leído 1323 letras -> https://www.sportingnews.com/es/mlb/news/round-robin-lidom-2027-juegos-resultados-posiciones-calendario/b0843f283c1fbf9766260c66
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "dos mejores" por "dos mejores" sin cambio... ver abajo; ajusté la atribuc
+Revisión: corregida (corregí "dos mejores" por "dos mejores" sin cambio... ver abajo; ajusté la atribución de la fecha/formato de 
+Fuente no confiable, se salta: atardecer.com.do
+[Deportes] El Nacional — La voz de todos: texto leído 4053 letras -> https://elnacional.com.do/deportes/debut-vladdy-uribe-impacta-pelota-dominicana_589463.html
+Revisión: corregida (la nota original decía "bases llenas" en el quinto y el borrador dice lo mismo, pero el texto de fuente dice 
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: radiolv11.com.ar
-Fuente no confiable, se salta: surtidoreslatam.com
-[Precios y combustibles] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/uber-o-carro-propio-el-dilema-economico-de-la-clase-media-dominicana/
-Cambiada de sección: Precios y combustibles -> República Dominicana: ¿Uber o carro propio? El dilema económico de la clase media dominicana
-Rechazada por la revisión: ¿Uber o carro propio? El dilema económico de la clase media dominicana -> cifras que no aparecen en las fuentes: 130500, 33230, 500, 97270, 972700
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: radiolv11.com.ar
-Fuente no confiable, se salta: nodal.am
-Fuente no confiable, se salta: radioabcstereo.com
-Fuente no confiable, se salta: el19digital.com
-Es opinión o editorial, se salta: El espejismo del PIB en 2026
-[Videojuegos] Pokemon.com: texto leído 3096 letras -> https://www.pokemon.com/uk/features/pokemon-center-2026-awards-show
-Fuente oficial encontrada: Pokemon.com 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pokémon Center 2026 Awards Show
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Videojuegos] PlayStation.Blog: texto leído 7000 letras -> https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/
-Fuente oficial encontrada: PlayStation.Blog 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today
-[Videojuegos] XBOX Wire: texto leído 7000 letras -> https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/
+[Precios y combustibles] El Nuevo Diario: texto leído 2107 letras -> https://elnuevodiario.com.do/cena-navidena-en-colmados-supera-los-rd7500/
+Revisión: corregida (se corrigió "Así lo establece un levantamiento" no aplica; se ajustaron atribuciones y se eliminaron frases d
+[Videojuegos] XBOX Wire: texto leído 7000 letras -> https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/
 Fuente oficial encontrada: XBOX Wire 
-Revisión: corregida (ajusté "Diablo IV" y el resto a las fuentes; quité la frase "sin costo extra" mal atribuida a Game Pass en CL
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Gear Up For The Holidays With XBOX Accessories
+[Videojuegos] XBOX Wire: texto leído 3419 letras -> https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/
+Fuente oficial encontrada: XBOX Wire 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S
+[Videojuegos] Rockstar Games: texto leído 0 letras -> https://signin.rockstargames.com/tpa/np/login?cid=socialclub&lang=en-US
+No se pudo leer el artículo; no se publica para no salir corta: PlayStation Network - Rockstar Games
+[Videojuegos] Nintendo: texto leído 565 letras -> https://share.music.nintendo.com/es-ES/ES/tracks/0e3d3fa7-e0c6-4763-9cfd-d0b86c719a51
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de ARMS
 Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 3.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-17 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 136 · ya cubiertas: 27 · no confiables: 78 · opinión: 4 · con texto leído: 19 · sin texto: 12 · medios juntados: 5 · con fuente oficial: 6 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 3 · error IA: 1 · descartadas por la IA: 4 · no son noticia (sin IA): 2 · cambiadas de sección: 4 · largas: 9 · ocultas (cortas): 8
-Para Instagram (tendencia 3): Abinader encabeza desfile en San Juan por 171 años de la batalla de Santomé
-Para Instagram (tendencia 3): Usuarios reportan fallas en X y problemas para reproducir videos
-Para Instagram (tendencia 2): Abinader entrega 800 kits de estufas en San Juan para sustituir el fogón de leña y carbón
+11 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 121 · ya cubiertas: 27 · no confiables: 41 · opinión: 3 · con texto leído: 22 · sin texto: 4 · medios juntados: 3 · con fuente oficial: 6 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 3 · descartadas por la IA: 7 · no son noticia (sin IA): 3 · cambiadas de sección: 1 · largas: 8 · ocultas (cortas): 3
+Para Instagram (tendencia 3): Estrellas, Escogido, Licey y Águilas avanzan al Round Robin de la Lidom
+Para Instagram (tendencia 2): Bogotá extiende hasta el 23 de diciembre el plazo de los alivios tributarios
+Para Instagram (tendencia 2): Habilitan dos carriles en elevado de Navarrete para agilizar tránsito navideño
