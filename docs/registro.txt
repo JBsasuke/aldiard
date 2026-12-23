@@ -1,38 +1,39 @@
-Corrida: 2026-12-22 09:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6000')
+Corrida: 2026-12-22 10:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6000')
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 Es opinión o editorial, se salta: Buscar Proceso de Compra
 Es opinión o editorial, se salta: Link de Acceso y Registro al Portal 311 sobre Quejas, Reclmaciones, Sugerencias y Denuncias
-[República Dominicana] Banco Central de la República Dominicana: texto leído 2156 letras -> https://www.bancentral.gov.do/a/d/2708-letras-del-banco-central
-Fuente oficial encontrada: Banco Central de la República Dominicana 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. La única fuente que me has pasado es la página de navegación del sitio del Banco Central de la República Dominicana: menús, enlaces, redes sociales y un list')
 Es opinión o editorial, se salta: E41 por el facturador gratuito
-[República Dominicana] De Último Minuto: texto leído 1827 letras -> https://deultimominuto.com/nacionales/rd-alcanza-12-millones-visitantes/
-[República Dominicana] El Nuevo Diario: texto leído 1553 letras -> https://elnuevodiario.com.do/republica-dominicana-alcanza-por-primera-vez-los-12-millones-de-visitantes-en-un-ano/
-Rechazada por la revisión: República Dominicana alcanza por primera vez los 12 millones de visitantes en un año -> cifras que no aparecen en las fuentes: 1039
-[República Dominicana] De Último Minuto: texto leído 3808 letras -> https://deultimominuto.com/internacionales/haitianos-militares-salvadorenos/
-No encaja en ninguna sección, se salta: Haitianos proponen recaudar US$5 millones para familias de militares salvadoreños fallecidos
-[República Dominicana] De Último Minuto: texto leído 2670 letras -> https://deultimominuto.com/internacionales/democratas-citan-secretario/
-[República Dominicana] AlMomento.net: texto leído 2070 letras -> https://almomento.net/eu-democratas-citan-secretario-de-defensa-explicar-guerra-iran/
-Cambiada de sección: República Dominicana -> Internacionales: Demócratas citan al secretario de Guerra para responder en enero sobre la guerra en Irán
-Revisión: corregida (cambié "2027" por "enero" según Último Minuto y AlMomento, que no dan año; quité la fecha de 2027 inventada p
-[República Dominicana] De Último Minuto: texto leído 2910 letras -> https://deultimominuto.com/estilo/festival-presidente-impulsa/
-Revisión: corregida (se quitó "Un grupo... viajó"? no; se ajustó el gancho y el texto para atribuir la cobertura y los datos solo 
-[República Dominicana] De Último Minuto: texto leído 3980 letras -> https://deultimominuto.com/tecnologia/google-deepmind/
-No encaja en ninguna sección, se salta: DeepMind desarrolla sistema para frenar ataques contra agentes de inteligencia artificial
-[Dominicanos en EE.UU.] Department of Justice (.gov): texto leído 0 letras -> https://www.justice.gov/usao-ma/pr/operators-transnational-elder-fraud-scheme-sentenced
-No se pudo leer el artículo; no se publica para no salir corta: District of Massachusetts | Operators of Transnational Elder Fraud Scheme Sentenced
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: ultimasnoticias.com.do
+[República Dominicana] De Último Minuto: texto leído 1473 letras -> https://deultimominuto.com/deportes/beisbol/gigantes-del-cibao-presenta-listado-de-36-jugadores-disponibles-para-el-draft-de-reingreso/
+[República Dominicana] Listín Diario: texto leído 1264 letras -> https://listindiario.com/el-deporte/beisbol/20261222/noelvi-marte-wily-peralta-deyvison-santos-encabezan-jugadores-gigantes-draft-reingreso_934764.html
+Cambiada de sección: República Dominicana -> Deportes: Gigantes del Cibao presenta listado de 36 jugadores disponibles para el Draft de reingreso
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó "que quedan" por "disponibles" para ajustarse a la fuente, se eliminó "no
+Revisión: corregida (se quitó "que quedan" por "disponibles" para ajustarse a la fuente, se eliminó "nombres conocidos" del gancho
+[República Dominicana] De Último Minuto: texto leído 2036 letras -> https://deultimominuto.com/economia/loteria-sorteo-navidad-2026/
+[República Dominicana] El Nacional — La voz de todos: texto leído 2062 letras -> https://elnacional.com.do/nacionales/quienes-ganaron-premios-sorteo-navidad-loteria-nacional-beneficio-uasd_589496.html
+Revisión: corregida (se reemplazó "Ciudades"/"clave" sin cambios de cifras; se eliminó "Los ganadores" por "Los participantes" en 
+[República Dominicana] De Último Minuto: texto leído 2747 letras -> https://deultimominuto.com/internacionales/muere-centella-joven/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] La Prensa Gráfica: texto leído 0 letras -> https://www.laprensagrafica.com/tendencias/joven-luchadora-mexicana-de-la-wwe-muere-en-accidente-de-transito-20261222-0080.html
+Cambiada de sección: República Dominicana -> Deportes: Muere Centella, joven luchadora mexicana, en accidente de tránsito a los 25 años
+Revisión: corregida (se quitó "la luchadora mexicana" del título por "joven"? no; se corrigió que Octagón y otros luchadores "habr
+[República Dominicana] De Último Minuto: texto leído 3643 letras -> https://deultimominuto.com/nacionales/tc-condena-affe-gutierrez-10/
+[República Dominicana] AlMomento.net: texto leído 2763 letras -> https://almomento.net/tc-obliga-al-estado-pagar-10-9-millones-pesos-a-affe-gutierrez/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (cambié "garantía de tutela judicial" no; cambié "fijó" por "fijó" se mantiene; cor
+Revisión: corregida (cambié "garantía de tutela judicial" no; cambié "fijó" por "fijó" se mantiene; corregí "el Estado deberá paga
+[República Dominicana] De Último Minuto: texto leído 3527 letras -> https://deultimominuto.com/entretenimiento/christian-allexis-define-el-20/
+Cambiada de sección: República Dominicana -> Famosos: Christian Allexis define el 2026 como un año de siembra y anuncia se prepara para nuevos proyectos musicales
+Rechazada por la revisión: Christian Allexis define el 2026 como un año de siembra y anuncia se prepara para nuevos proyectos musicales -> cifras que no aparecen en las fuentes: 1991, 1992
+[República Dominicana] De Último Minuto: texto leído 4579 letras -> https://deultimominuto.com/nacionales/remodelacion-ciudad-colonial/
+Revisión: corregida (se corrigió "Según el mismo medio" a "De Último Minuto" en la atribución de las cifras; se quitó "Comerciante
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+Es opinión o editorial, se salta: Instituto Nacional de Formación Técnico Profesional (INFOTEP) -
+Es opinión o editorial, se salta: Viaja inteligente: Cómo aprovechar tu tarjeta de crédito sin afectar tus finanzas
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: superregional.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 7000 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/22/aerolineas-flexibilizan-cambios-ante-tormenta-de-nieve-en-ee-uu/3756303
-Revisión: corregida (se corrigió "John F. Kennedy" a "Aeropuerto Internacional John F. Kennedy"... ver abajo; se eliminó la frase 
 Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: lanoticia.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
@@ -40,75 +41,121 @@ Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: agencianova.com
 Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: remolacha.net
-[Internacionales] The White House (.gov): texto leído 4752 letras -> https://www.whitehouse.gov/briefings-statements/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Esta versión no contiene una noticia concreta: es la página de archivo de comunicados y declaraciones de la Casa Blanca (menús de navegación, categorías y enlaces), sin hechos, fechas, cifras ni decla')
-[Internacionales] NOAA (.gov): texto leído 865 letras -> https://www.ndbc.noaa.gov/station_page.php?station=51209
-Fuente oficial encontrada: NOAA (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Station 51209 - Aunuu, American Samoa (189)
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] Miami-Dade County (.gov): texto leído 0 letras -> https://www.miamidade.gov/global/release-sp.page?Mduid_release=rel1797951348379807
-No se pudo leer el artículo; no se publica para no salir corta: Elección Especial programada para el 26 de enero de 2027, incluye las Primarias Republicanas para el Distrito 39 del Senado Estatal y los Distritos 111 y 112 de la Cámara de Representantes, así como la Elección Especial para el Puesto 2 del Concejo Mun
-Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: ultimasnoticias.com.do
+[Internacionales] USGS (.gov): texto leído 282 letras -> https://earthquake.usgs.gov/earthquakes/eventpage/nc75481921
+No se pudo leer el artículo; no se publica para no salir corta: M 0.6 - 2 km N of The Geysers, CA
+[Internacionales] Oficina del Inspector General (OIG) (.gov): texto leído 868 letras -> https://www.oig.pr.gov/informes-collection/informe-especial-oig-ie-27-030-administracion-de-servicios-medicos-de-puerto-rico
+Fuente oficial encontrada: Oficina del Inspector General (OIG) (.gov) 
+Revisión: aprobada
 Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: robertocavada.com
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: tiempo.hn
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: televicentro.com
-[Famosos] AS Colombia: texto leído 3638 letras -> https://colombia.as.com/tikitakas/andrea-valdiri-influencer-nunca-he-tenido-a-un-hombre-que-resuelva-todo-y-diga-yo-me-encargo-de-las-ninas-y-de-tu-viaje-te-lo-pago-f202612-n/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité la mención "nunca ha tenido una pareja que cubra todos sus gastos"... en rea
-Revisión: corregida (quité la mención "nunca ha tenido una pareja que cubra todos sus gastos"... en realidad sí está en las fuente
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: ciudadoriental.com
-[Famosos] Infobae: texto leído 3881 letras -> https://www.infobae.com/peru/2026/12/23/magaly-medina-elogia-la-reinvencion-de-ethel-pozo-tras-su-salida-de-america-hoy/
-Revisión: corregida (corregí "Peruvian" no aparece en el borrador; ajusté "Magaly Medina" como "la conductora" ya presente; quité 
-[Deportes] MLB.com: texto leído 2869 letras -> https://www.mlb.com/news/these-2026-draft-picks-could-break-out-in-2027
-La IA la descartó (no es noticia, rumor, opinión o publicidad): These 2026 Draft picks could break out in 2027
-[Deportes] NBA.com: texto leído 1913 letras -> https://www.nba.com/watch/video/game-recap-nuggets-126-clippers-88-dec-21
-Error IA: ValueError('respuesta sin el formato esperado: Mis disculpas, pero no puedo redactar esta noticia con la información que me diste. La única versión que aparece es una página de NBA.com con menús y listas de navegación, y del texto útil solo se des')
-Fuente no confiable, se salta: momentodeportivord.com
-Fuente no confiable, se salta: momentodeportivord.com
-Fuente no confiable, se salta: momentodeportivord.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Deportes] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/lidom-hoy-22-diciembre-2026/
-[Deportes] Acento: texto leído 2942 letras -> https://acento.com.do/deportes/round-robin-de-lidom-2026-2027-estos-son-los-cuatro-equipos-clasificados-9812338.html
-[Deportes] Sporting News: texto leído 1323 letras -> https://www.sportingnews.com/es/mlb/news/round-robin-lidom-2027-juegos-resultados-posiciones-calendario/b0843f283c1fbf9766260c66
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "dos mejores" por "dos mejores" sin cambio... ver abajo; ajusté la atribuc
-Revisión: corregida (corregí "dos mejores" por "dos mejores" sin cambio... ver abajo; ajusté la atribución de la fecha/formato de 
-Fuente no confiable, se salta: atardecer.com.do
-[Deportes] El Nacional — La voz de todos: texto leído 4053 letras -> https://elnacional.com.do/deportes/debut-vladdy-uribe-impacta-pelota-dominicana_589463.html
-Revisión: corregida (la nota original decía "bases llenas" en el quinto y el borrador dice lo mismo, pero el texto de fuente dice 
+Fuente no confiable, se salta: 7dias.com.do
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: hoy.com.py
+Fuente no confiable, se salta: elinformadorchile.cl
+Fuente no confiable, se salta: trome.com
+Fuente no confiable, se salta: lacuarta.com
+Fuente no confiable, se salta: popular.com.py
+Fuente no confiable, se salta: independentespanol.com
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: diariodemorelos.com
+Fuente no confiable, se salta: lasestrellas.tv
+Fuente no confiable, se salta: quepasajujuy.com.ar
+Fuente no confiable, se salta: nmas.com.mx
+Fuente no confiable, se salta: pilaradiario.com
+Fuente no confiable, se salta: diariolasamericas.com
+Fuente no confiable, se salta: corazon.cl
+Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: elvigia.net
+Fuente no confiable, se salta: exafm.com
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: lasestrellas.tv
+Fuente no confiable, se salta: sdpnoticias.com
+Fuente no confiable, se salta: formulatv.com
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: lasestrellas.tv
+Fuente no confiable, se salta: formulatv.com
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: bloomberglinea.com
+[Famosos] Univision: texto leído 7000 letras -> https://www.univision.com/noticias/estados-unidos/muere-clint-eastwood-leyenda-del-cine-en-ho-a-los-96-anos
+[Famosos] IGN Latinoamérica: texto leído 4913 letras -> https://latam.ign.com/clint-eastwood/115876/muere-clint-eastwood-a-los-96-anos-adios-a-la-leyenda-de-hollywood-y-ganador-del-oscar
+[Famosos] HOLA: texto leído 3498 letras -> https://www.hola.com/us-es/celebrities/20261223942630/muere-clint-eastwood-leyenda-hollywood-trayectoria/
+Revisión: corregida (ajusté la fecha de "Million Dollar Baby" a 2005 según las fuentes, corregí la cita de la familia a Univision/
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: mujerhoy.com
+Fuente no confiable, se salta: latingrammy.com
+Fuente no confiable, se salta: consequence.net
+Fuente no confiable, se salta: mixradio.co
+Fuente no confiable, se salta: diariouno.pe
+Fuente no confiable, se salta: ecuadorchequea.com
+Fuente no confiable, se salta: 7dias.com.do
+Fuente no confiable, se salta: elpais.com.co
+Fuente no confiable, se salta: andina.pe
+Fuente no confiable, se salta: hojaderutadigital.mx
+[Famosos] HOLA: texto leído 2998 letras -> https://www.hola.com/us-es/celebrities/20261222942624/rauw-alejandro-confirma-paternidad-presenta-bebe-pareja-fotos/
+[Famosos] Telemundo Puerto Rico: texto leído 1332 letras -> https://www.telemundopr.com/entretenimiento/entretenimiento-destacados/este-amor-es-por-siempre-mi-nino-rauw-alejandro-comparte-fotos-junto-a-su-hijo/2871832/
+Rechazada por la revisión: ¡Ya es papá! Rauw Alejandro comparte las primeras fotos con su bebé -> cifras que no aparecen en las fuentes: 65000
+[Famosos] HOLA: texto leído 3083 letras -> https://www.hola.com/us-es/celebrities/20261222942566/aislinn-derbez-habla-beso-mauricio-ochmann-concierto-yuri-video/
+[Famosos] El Espectador: texto leído 5261 letras -> https://www.elespectador.com/revista-vea/famosos/aislinn-derbez-rompio-el-silencio-sobre-su-beso-con-mauricio-ochmann-hubo-reconciliacion/
+Revisión: corregida (ajusté atribuciones a El Espectador y HOLA, quité frases de relleno y corregí el título en español y en inglé
+[Deportes] Lidom: texto leído 247 letras -> https://lidom.com/videos/lineup-navideo-leones-del-escogido-104545.html
+No se pudo leer el artículo; no se publica para no salir corta: Lineup Navideño Leones del Escogido
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/851416/final/box
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Toros, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/871996/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Carolina 9, Ponce 2 Resultado Final (22/12/2026)
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/caribes-vs-tigres/2026/12/22/869890/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Caribes contra los Tigres el 22/12/2026 gratis
+[Deportes] MLB.com: texto leído 252 letras -> https://www.mlb.com/es/video/lmp-live-venados-vs-charros-251809
+No se pudo leer el artículo; no se publica para no salir corta: LMP LIVE: Venados @ Charros | 22/12/2026
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/mlb-prospects-rising-stock-after-2026-season
+Revisión: corregida (Taitn Gray: se corrigió que fue primera base en el colegio, no "ambidiestro"; se corrigió que es switch-hitte
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: radiolv11.com.ar
-[Precios y combustibles] El Nuevo Diario: texto leído 2107 letras -> https://elnuevodiario.com.do/cena-navidena-en-colmados-supera-los-rd7500/
-Revisión: corregida (se corrigió "Así lo establece un levantamiento" no aplica; se ajustaron atribuciones y se eliminaron frases d
-[Videojuegos] XBOX Wire: texto leído 7000 letras -> https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/
-Fuente oficial encontrada: XBOX Wire 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Gear Up For The Holidays With XBOX Accessories
-[Videojuegos] XBOX Wire: texto leído 3419 letras -> https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/
-Fuente oficial encontrada: XBOX Wire 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S
-[Videojuegos] Rockstar Games: texto leído 0 letras -> https://signin.rockstargames.com/tpa/np/login?cid=socialclub&lang=en-US
-No se pudo leer el artículo; no se publica para no salir corta: PlayStation Network - Rockstar Games
-[Videojuegos] Nintendo: texto leído 565 letras -> https://share.music.nintendo.com/es-ES/ES/tracks/0e3d3fa7-e0c6-4763-9cfd-d0b86c719a51
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de ARMS
+Fuente no confiable, se salta: radioabcstereo.com
+Es opinión o editorial, se salta: El espejismo del PIB en 2026
+Fuente no confiable, se salta: seunonoticias.mx
+Fuente no confiable, se salta: prensa-latina.cu
+Fuente no confiable, se salta: radiolv11.com.ar
+[Precios y combustibles] Infobae: texto leído 3421 letras -> https://www.infobae.com/peru/2026/12/22/como-ahorrar-en-combustible-en-lima-estos-son-los-grifos-con-los-precios-mas-bajos-de-gasolina-y-diesel/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¿Cómo ahorrar en combustible en Lima? Estos son los grifos con los precios más bajos de gasolina y diésel este martes 22
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: revistamercado.do
+[Videojuegos] Infobae: texto leído 3976 letras -> https://www.infobae.com/tecno/2026/12/23/estos-son-los-3-juegos-gratis-para-ps5-y-ps4-que-se-pueden-obtener-en-playstation-store/
+[Videojuegos] LEVELUP: texto leído 4401 letras -> https://www.levelup.com/noticias/la-playstation-store-esta-regalando-3-juegos-para-ps5-y-ps4-y-puedes-conseguirlos-gratis-sin-la-necesidad-de-tener-ps-plus/
+Revisión: corregida (cambié "sin costo" repetido en el TEXTO, corregí "tanques y aerodeslizadores" para mantener "hovercrafts" en 
 Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 3.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 121 · ya cubiertas: 27 · no confiables: 41 · opinión: 3 · con texto leído: 22 · sin texto: 4 · medios juntados: 3 · con fuente oficial: 6 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 3 · descartadas por la IA: 7 · no son noticia (sin IA): 3 · cambiadas de sección: 1 · largas: 8 · ocultas (cortas): 3
-Para Instagram (tendencia 3): Estrellas, Escogido, Licey y Águilas avanzan al Round Robin de la Lidom
-Para Instagram (tendencia 2): Bogotá extiende hasta el 23 de diciembre el plazo de los alivios tributarios
-Para Instagram (tendencia 2): Habilitan dos carriles en elevado de Navarrete para agilizar tránsito navideño
+16 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 146 · ya cubiertas: 33 · no confiables: 89 · opinión: 6 · con texto leído: 21 · sin texto: 7 · medios juntados: 8 · con fuente oficial: 1 · aprobadas por la revisión: 1 · corregidas por la revisión: 9 · rechazadas por la revisión: 2 · con video: 0 · con foto oficial: 0 · error IA: 0 · descartadas por la IA: 1 · no son noticia (sin IA): 3 · cambiadas de sección: 3 · largas: 10 · ocultas (cortas): 6
+Para Instagram (tendencia 3): Muere Clint Eastwood a los 96 años, leyenda del cine de Hollywood
+Para Instagram (tendencia 2): TC deja firme indemnización de RD$10.9 millones contra la Procuraduría a favor de Affe Gutiérrez
+Para Instagram (tendencia 2): Lotería Nacional reparte millonarios premios en sorteo navideño a beneficio de la UASD
