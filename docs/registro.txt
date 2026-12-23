@@ -1,141 +1,123 @@
-Corrida: 2026-12-23 03:48 PM (hora RD)
-Noticia con datos propios: Dólar hoy en RD: dónde comprar y dónde vender más barato
-[República Dominicana] Presidencia de la República Dominicana: texto leído 6306 letras -> https://presidencia.gob.do/noticias/edeeste-moderniza-las-redes-electricas-en-la-ciudad-colonial
-[República Dominicana] Periódico elDinero: texto leído 5968 letras -> https://eldinero.com.do/392718/edeeste-moderniza-las-redes-electricas-en-la-ciudad-colonial/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: Periódico elDinero
-Revisión: corregida (corregí "kilómetros" a mayúscula al inicio de la línea de claves en inglés, quité "Según el comunicado" por a
-No se pudo bajar la página: <HTTPError 470: ''>
-[República Dominicana] Procuraduría General de la República Dominicana: texto leído 0 letras -> https://pgr.gob.do/ministerio-publico-somete-a-consulta-publica-el-proyecto-de-reglamento-del-registro-nacional-de-agresores-sexuales/
-[República Dominicana] Acento: texto leído 1465 letras -> https://acento.com.do/actualidad/ministerio-publico-somete-a-consulta-publica-reglamento-para-crear-registro-nacional-de-agresores-sexuales-9812958.html
-Revisión: corregida (quité "Así pueden participar los ciudadanos" del gancho, cambié "Procuraduría" por "Ministerio Público" en el
-Es opinión o editorial, se salta: MINISTERIO DE CULTURA DIRECCION Fl NANCI ERA/ DEPARTAMENTO DE PRESUPUESTO Ano 2024 Ejecuci6n de Gastos y Aplicaciones Financiera
+Corrida: 2026-12-23 04:48 PM (hora RD)
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+Es opinión o editorial, se salta: Registro de Proveedores del Estado (RPE) Constancia de inscripción
 Es opinión o editorial, se salta: Consulta Técnica Vinculante sobre la Retención del ISR en Servicios de Infraestructura en la Nube
-Es opinión o editorial, se salta: NO PUEDO ACCEDER A FACTTURADOR GRATUITO
-[República Dominicana] De Último Minuto: texto leído 1648 letras -> https://deultimominuto.com/nacionales/mirex-logra-retorno-de-12/
-Revisión: corregida (se quitó la frase "Cabe destacar" inexistente; se corrigió "Mirex" a "MIREX" en inglés y se alineó el inglés 
-Es opinión o editorial, se salta: Flujo de Actividad - Mercados Dominicanos de Abasto Agropecuario (MERCADOM)-Organizaciones
+[República Dominicana] De Último Minuto: texto leído 2141 letras -> https://deultimominuto.com/entretenimiento/kennedy-escritor-pulitzer-muere/
+[República Dominicana] Infobae: texto leído 2581 letras -> https://www.infobae.com/america/agencias/2026/12/23/william-kennedy-ganador-del-pulitzer-por-ironweed-muere-a-los-98-anos/
+Cambiada de sección: República Dominicana -> Internacionales: Muere a los 98 años William Kennedy, escritor estadounidense ganador del Pulitzer
+Revisión: corregida (se quitó "según el diario Times Union" del primer párrafo porque el dato de la granja y los problemas de salu
+[República Dominicana] De Último Minuto: texto leído 2660 letras -> https://deultimominuto.com/economia/universitarios-emprendimiento/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Hult Prize invita a universitarios dominicanos a competir por US$1 millón para impulsar sus ideas de emprendimiento
+[República Dominicana] De Último Minuto: texto leído 875 letras -> https://deultimominuto.com/nacionales/accidente-autobus-autopista/
+Revisión: corregida (se quitaron "pérdidas humanas" por "víctimas mortales" para alinear con la fuente; se cambió "se espera que l
+Salió corta (3 párrafos, 58 palabras, 875 letras leídas); se oculta: Autobús de pasajeros sufre accidente en la autopista Joaquín Balaguer
+[República Dominicana] De Último Minuto: texto leído 1986 letras -> https://deultimominuto.com/internacionales/descarrilamiento-de-tren-en-tokio/
+[República Dominicana] 20 Minutos: texto leído 1502 letras -> https://www.20minutos.es/internacional/descarrilamiento-parcial-un-tren-pasajeros-tokio-deja-cinco-heridos_7076961_0.html
+No encaja en ninguna sección, se salta: Descarrilamiento de tren en Tokio deja al menos cinco personas heridas
+[República Dominicana] De Último Minuto: texto leído 5846 letras -> https://deultimominuto.com/nacionales/victor-daza-ayuntamientos/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se ajustó la atribución de "Último Minuto" para incluir la reunión y el contexto; 
+Revisión: corregida (se ajustó la atribución de "Último Minuto" para incluir la reunión y el contexto; se eliminó la cita de "Pres
+[República Dominicana] De Último Minuto: texto leído 4468 letras -> https://deultimominuto.com/internacionales/violencia-haiti-carrefour/
+Cambiada de sección: República Dominicana -> Internacionales: Violencia de pandillas provoca éxodo de más de 10,000 personas en Carrefour, Haití
+Revisión: corregida (quité "Violencia de pandillas obliga a huir" → "obligan"? no; corregí: "Médicos Sin Fronteras" mayúsculas, "C
+[República Dominicana] De Último Minuto: texto leído 2888 letras -> https://deultimominuto.com/internacionales/tormenta-invernal-estados-unidos/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/internacionales/tormenta-invernal-azota-gran-parte-de-ee-uu-y-complica-viajes-navidenos/
+Cambiada de sección: República Dominicana -> Internacionales: Tormenta invernal azota a Estados Unidos y deja un muerto y miles sin electricidad
+Revisión: corregida (conversión de unidades en el inglés: 80 km → 50 millas; 5-10 cm → 2-4 pulgadas; eliminé "Ante este panorama" 
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 Es opinión o editorial, se salta: Instituto Nacional de Formación Técnico Profesional (INFOTEP) -
-Fuente no confiable, se salta: cubanosporelmundo.com
 Fuente no confiable, se salta: argentina.ladevi.info
 Fuente no confiable, se salta: ultimasnoticias.com.do
-[Dominicanos en EE.UU.] Noticias SIN: texto leído 2480 letras -> https://noticiassin.com/vida-y-estilo/arte/2026/12/23/monarca-ulje-celebra-su-primer-getaway-en-republica-dominicana-2194852/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Monarca Ulje reúne a 40 mujeres en experiencia por la costa norte y celebra el orgullo de sus raíces dominicanas
+Fuente no confiable, se salta: asturiasmundial.com
+[Dominicanos en EE.UU.] Infobae: texto leído 3929 letras -> https://www.infobae.com/america/america-latina/2026/12/23/al-menos-seis-muertos-y-35-mineros-atrapados-por-el-desborde-de-rios-en-bolivia/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Dominicanos en EE.UU.] EL PAÍS: texto leído 0 letras -> https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html
+[Dominicanos en EE.UU.] La República: texto leído 0 letras -> https://larepublica.pe/mundo/2026/12/22/inundaciones-en-bolivia-dejan-seis-muertos-35-mineros-atrapados-y-450-familias-afectadas-825858
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Al menos seis muertos y 35 mineros atrapados por el desborde de ríos en Bolivia
+Revisión: corregida (quité "Según Infobae" del texto en español y su equivalente en inglés, porque la fuente no es una atribución 
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: lanaciondominicana.com
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
-[Dominicanos en EE.UU.] AlMomento.net: texto leído 4477 letras -> https://almomento.net/n-jersey-critican-designaciones-de-personas-sin-vinculo-con-prm/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): N. JERSEY: Critican designaciones de personas sin vínculo con PRM
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: remolacha.net
-[Internacionales] The White House (.gov): texto leído 3564 letras -> https://www.whitehouse.gov/videos/vice-president-vance-joins-turning-points-americafest/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. La única fuente que me pasaste es la página de navegación de la Casa Blanca, con menús, enlaces y un video, y de ahí no se desprende ningún hecho inform')
-[Internacionales] U.S. Department of State (.gov): texto leído 2761 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala
+[Internacionales] The White House (.gov): texto leído 0 letras -> https://www.whitehouse.gov/wp-content/uploads/2026/12/education-freedom-tax-credit.pdf
+No se pudo leer el artículo; no se publica para no salir corta: New K-12 Scholarships for your Child
+[Internacionales] U.S. Department of State (.gov): texto leído 612 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/on-the-death-of-mahmood-habibi
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-Revisión: corregida (quité "cabe destacar"/relleno; el borrador dice "veinte" personas pero la fuente lista 20 nombres, se mantien
-Fuente no confiable, se salta: remolacha.net
+Revisión: corregida (eliminé "murió mientras estaba bajo custodia de los talibanes" y su equivalente en inglés, que la fuente no c
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: canaldelsol.com
-[Famosos] Listín Diario: texto leído 1425 letras -> https://listindiario.com/entretenimiento/musica/20261223/suspenden-presentacion-raulin-rodriguez-casa-alofoke-3-debido-fuerte-virus-gripal_934809.html
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "gripe" a "virus gripal" según la fuente, "artistas" a "artista" en "segui
-Revisión: corregida (corregí "gripe" a "virus gripal" según la fuente, "artistas" a "artista" en "seguidores del artistas", "repro
-Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: tiempo.hn
-Fuente no confiable, se salta: diez.hn
-Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: deportestvc.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: vigilanteinformativo.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: 7dias.com.do
-[Famosos] El Nuevo Diario: texto leído 2635 letras -> https://elnuevodiario.com.do/la-navidad-tambien-se-comparte-el-show-del-mediodia-lleva-comida-y-esperanza-a-familias-vulnerables/
-Cambiada de sección: Famosos -> República Dominicana: ¡La Navidad también se comparte! El Show del Mediodía lleva comida y esperanza a familias vulnerables
-Revisión: corregida (se corrigieron el nombre de la fundación a "Cruz Jiminián" en la mención del almuerzo, se atribuyó al Nuevo D
-Fuente no confiable, se salta: laparadoja.com.mx
-Fuente no confiable, se salta: diezminutos.es
-Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: sdpnoticias.com
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: diezminutos.es
-Fuente no confiable, se salta: tvazteca.com
-[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/us-es/celebrities/20261223942806/clint-eastwood-esposas-romances-ocho-hijos/
-[Famosos] 20 Minutos: texto leído 5260 letras -> https://www.20minutos.es/gente/los-amores-clint-eastwood-dos-matrimonios-relaciones-paralelas-ocho-hijos-con-seis-mujeres_7077043_0.html
-[Famosos] La Nación: texto leído 7000 letras -> https://www.lanacion.com.ar/espectaculos/personajes/clint-eastwood-los-amores-de-un-don-juan-que-nunca-pudo-ser-fiel-nid23122026/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (fechas de divorcio y matrimonio ajustadas a Hola; Dina Ruiz conocida en 1992 según
-Revisión: corregida (fechas de divorcio y matrimonio ajustadas a Hola; Dina Ruiz conocida en 1992 según 20 Minutos, no 1993; atrib
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/rangers-vs-blue-jays/2027/07/23/852204/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Rangers vs. Blue Jays, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/dodgers/news/respuesta-de-mlb-a-la-consulta-del-congreso-sobre-el-cierre-patronal
-Revisión: corregida (eliminé "en definitiva"-type filler: quité "Manfred también sostiene"→ ajusté redacción; corregí "Los legisla
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/estrellas-vs-tigres/2026/12/30/876316/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Estrellas vs. Tigres, lanzadores probables, alineaciones, y más
-[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/starting-5-december-23-2026
-Revisión: corregida (corregí "Christmas Eve" → la fuente dice que los juegos son "before Christmas" y que el día de Navidad es en 
-Fuente no confiable, se salta: radiolv11.com.ar
-Fuente no confiable, se salta: primicias.net
-Fuente no confiable, se salta: radioabcstereo.com
-Fuente no confiable, se salta: agencianova.com
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: elseis.do
-[Precios y combustibles] Periódico elDinero: texto leído 3493 letras -> https://eldinero.com.do/392729/subsidios-a-los-combustibles-elevan-el-deficit-fiscal/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Subsidios a los combustibles elevan el déficit fiscal
-Revisión: corregida (corregí "dos puntos porcentuales" a "dos puntos del PIB" en la ruta de inversión pública no fue necesario; lo
+[Famosos] De Último Minuto: texto leído 2946 letras -> https://deultimominuto.com/entretenimiento/luz-garcia-26/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Luz García se activa con 6ta temporada “Luces De Navidad” 2026
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: vidaextra.com
+Fuente no confiable, se salta: latinus.us
+[Famosos] Quién: texto leído 1320 letras -> https://www.quien.com/espectaculos/2026/12/23/rosalia-publica-polemico-mensaje-navideno-luego-de-que-su-ex-rauw-alejandro-revelara-que-ya-es-papa
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Rosalía publica polémico mensaje navideño luego de que su ex, Rauw Alejandro, revelara que ya es papá
+Fuente no confiable, se salta: flooxernow.com
+Fuente no confiable, se salta: europafm.com
+Fuente no confiable, se salta: redboing.com
+Fuente no confiable, se salta: atardecer.com.do
+Fuente no confiable, se salta: elnacional.cat
+Fuente no confiable, se salta: huffingtonpost.es
+Fuente no confiable, se salta: exitoina.perfil.com
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/liliana-rodriguez-y-lilibeth-morillo-rotas-de-dolor-ante-inesperada-muerte-12409453
+No se pudo leer el artículo; no se publica para no salir corta: Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada muerte
+[Famosos] Infobae: texto leído 5345 letras -> https://www.infobae.com/teleshow/2026/12/23/adabel-guerrero-paso-por-el-quirofano-y-explico-los-motivos-estoy-muy-dolorida/
+Revisión: corregida (corregí "cuarto de siglo"-tipo detalles no; principalmente: quité "en las semanas previas" por imprecisión te
+[Famosos] Infobae: texto leído 4736 letras -> https://www.infobae.com/teleshow/2026/12/23/los-cambios-que-se-vienen-en-lam-angel-de-brito-adelanto-nuevas-figuras-y-quienes-seguiran-en-el-programa/
+Revisión: corregida (eliminé la atribución de "según la nota" al rol de Dumas y la atribuí a Infobae; corregí "Carla" en la afirma
+[Deportes] Lidom: texto leído 165 letras -> https://lidom.com/videos/draft-de-reingreso-2026-104653.html
+No se pudo leer el artículo; no se publica para no salir corta: Draft de Reingreso 2026
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-toros/2026/12/22/851416/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas 1, Toros 5 Resultado Final (22/12/2026)
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/braves-vs-rangers/2027/06/30/852296/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Braves vs. Rangers, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 5262 letras -> https://www.mlb.com/news/2027-hall-of-fame-ballot-jake-arrieta-and-wade-davis-historic-peaks
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Me pides reescribir una noticia a partir de versiones de medios ajenos, con el encargo de que no se parezca a los originales, y e')
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_00PM.pdf
+Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí es un PDF en bruto (código interno del archivo: objetos, streams comprimidos, metadatos de GemBox), no el texto de una noticia. Ese contenido binario no tiene hechos legibles sobre un su')
+[Deportes] NBA.com: texto leído 1171 letras -> https://www.nba.com/news/christmas-day-to-feature-most-viewed-social
+Revisión: corregida (se corrigieron los cargos de Luka Dončić, Tyrese Maxey, Klay Thompson y Cooper Flagg que no coincidían con la
+Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: bloomberglinea.com
-Fuente no confiable, se salta: surtidoreslatam.com
-[Videojuegos] Nintendo: texto leído 3521 letras -> https://www.nintendo.com/es-cl/store/products/knights-and-guns-supremacy-edition-switch/
+[Precios y combustibles] La Opinión: texto leído 1993 letras -> https://laopinion.com/2026/12/23/conoce-cuales-son-los-precios-de-compra-y-venta-del-dolar-estadounidense-hoy-miercoles-23-de-diciembre-en-mexico-y-los-principales-paises/
+[Precios y combustibles] MARCA: texto leído 2776 letras -> https://www.marca.com/mx/actualidad/dinero/2026/12/23/precio-dolar-hoy-miercoles-23-diciembre-2026-peso-roza-20-unidades-previo-navidad.html
+[Precios y combustibles] El Comercio Perú: texto leído 2567 letras -> https://elcomercio.pe/mag/respuestas/co/precio-del-dolar-en-colombia-hoy-miercoles-23-de-diciembre-2026-trm-tipo-de-cambio-usd-a-cop-compra-y-venta-nnda-nnrt-noticia/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Conoce cuáles son los precios de compra y venta del dólar estadounidense hoy miércoles 23 de diciembre en México y los principales países
+Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: agencianova.com
+Fuente no confiable, se salta: radioabcstereo.com
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: vigilanteinformativo.com
+[Videojuegos] The Pokémon Company International Official Press Site: texto leído 285 letras -> https://press.pokemon.com/en/Items/Details/Pokemon-Brand-Fact-Sheet?focusOnFileCollectionId=Pokemon-Brand-Fact-Sheet-December-2026
+No se pudo leer el artículo; no se publica para no salir corta: Pokémon Brand Fact Sheet - Assets
+[Videojuegos] Nintendo: texto leído 2233 letras -> https://www.nintendo.com/es-mx/store/products/poker-texas-and-omaha-holdem-value-edition-switch/
 Fuente oficial encontrada: Nintendo 
-Error IA: ValueError('respuesta sin el formato esperado: Esta fuente no contiene una noticia: es la ficha de producto de Nintendo para el paquete del videojuego Knights & Guns Supremacy Edition. Describe las características del juego (armas, enemigos, fases')
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: generacionxbox.com
-Fuente no confiable, se salta: comunidadxbox.com
-Fuente no confiable, se salta: profesionalreview.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: larazon.es
-Fuente no confiable, se salta: news.lavx.hu
-Fuente no confiable, se salta: generacionxbox.com
-Fuente no confiable, se salta: imdb.com
-Fuente no confiable, se salta: nintenduo.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: vidaextra.com
-Fuente no confiable, se salta: tarreo.com
-Fuente no confiable, se salta: notebookcheck.org
-[Videojuegos] Vandal: texto leído 1706 letras -> https://vandal.elespanol.com/noticia/2026357021/el-futuro-de-gta-6-en-2027-la-cacareada-version-para-pc-gta-online-y-una-posible-expansion-para-un-jugador/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): GTA 6 ha conquistado 2026, pero lo mejor podría estar por llegar en 2027: PC, GTA Online y ¿una expansión?
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: motorpasion.com
-Fuente no confiable, se salta: profesionalreview.com
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: ramenparados.com
-Fuente no confiable, se salta: generacionxbox.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: expert.com.ua
-Fuente no confiable, se salta: elmon.cat
-Fuente no confiable, se salta: nintenduo.com
-Fuente no confiable, se salta: nintenderos.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: andaluciainformacion.es
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
-Fuente no confiable, se salta: nintenduo.com
-Fuente no confiable, se salta: nintenderos.com
-Fuente no confiable, se salta: nintenduo.com
-Traducidas al inglés: 1 (quedan 0 por traducir)
-Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 2.
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Poker - Texas & Omaha Hold'em Value Edition
+[Videojuegos] Nintendo: texto leído 2353 letras -> https://www.nintendo.com/es-mx/store/products/street-basketball-value-edition-switch/
+Fuente oficial encontrada: Nintendo 
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con los datos proporcionados. La única versión que recibí es la descripción de producto de una ficha de tienda de Nintendo (Street Basketball Value Editi')
+Instagram: 35 usadas en 24 horas, quedan 7; esta corrida sube hasta 1.
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 160 · ya cubiertas: 29 · no confiables: 78 · opinión: 5 · con texto leído: 18 · sin texto: 3 · medios juntados: 4 · con fuente oficial: 4 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 2 · error IA: 2 · descartadas por la IA: 3 · no son noticia (sin IA): 4 · cambiadas de sección: 2 · largas: 10 · ocultas (cortas): 2
-Para Instagram (tendencia 3): Edeeste retira postes y cables aéreos de 12 calles de la Ciudad Colonial
-Para Instagram (tendencia 3): Clint Eastwood, de dos matrimonios y ocho hijos con seis mujeres
+16 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 158 · ya cubiertas: 24 · no confiables: 42 · opinión: 3 · con texto leído: 23 · sin texto: 9 · medios juntados: 4 · con fuente oficial: 3 · aprobadas por la revisión: 0 · corregidas por la revisión: 10 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 1 · error IA: 3 · descartadas por la IA: 6 · no son noticia (sin IA): 5 · cambiadas de sección: 4 · largas: 9 · ocultas (cortas): 7
+Para Instagram (tendencia 3): Lluvias e inundaciones en Bolivia dejan seis muertos y 35 mineros atrapados
