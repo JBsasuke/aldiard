@@ -1,69 +1,71 @@
-Corrida: 2026-12-23 04:48 AM (hora RD)
-No se pudo bajar la página: URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))
+Corrida: 2026-12-23 05:48 AM (hora RD)
+[República Dominicana] Ayuntamiento Municipal Santo Domingo Oeste: texto leído 313 letras -> https://ayuntamientosdo.gob.do/mas-verde-limpio-y-ordenado-luce-nuestro-municipio/
+No se pudo leer el artículo; no se publica para no salir corta: ¡Más verde, limpio y ordenado luce nuestro municipio!
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 Es opinión o editorial, se salta: Buscar Proceso de Compra
 Es opinión o editorial, se salta: Link de Acceso y Registro al Portal 311 sobre Quejas, Reclmaciones, Sugerencias y Denuncias
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Policía Nacional de la República Dominicana: texto leído 0 letras -> https://www.policianacional.gob.do/wp-content/plugins/revslider/
+No se pudo leer el artículo; no se publica para no salir corta: - Policía Nacional de la República Dominicana
+[República Dominicana] centralnoticias.gob.do: texto leído 3231 letras -> https://centralnoticias.gob.do/conatra-asume-a-coordinamoto-como-organizacion-afiliada/
+[República Dominicana] N Digital: texto leído 3216 letras -> https://n.com.do/2026/12/22/conatra-asume-a-coordinamoto-como-organizacion-afiliada-para-impulsar-la-organizacion-del-sector-motoconcho/
+Fuente oficial encontrada: centralnoticias.gob.do | para completar: N Digital
+Revisión: corregida (eliminé "Coordinamoto" → mantuve; corregí "CONATRA asumirá" → sin cambio; cambié "Dominican Confederation of 
 Es opinión o editorial, se salta: E41 por el facturador gratuito
-Es opinión o editorial, se salta: CA5469 ¿Cuál es la fecha que debe considerarse para declarar el ITBIS de las operaciones sustentadas en comprobantes fiscales electrónicos (e-CF)?
 Es opinión o editorial, se salta: EXENTO DE RETENCION DE ITBIS CON FACTURACION ELECTRONICA
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/internacionales/catherine-pollard-sera-la-primera-mujer-en-dirigir-la-onu-de-forma-interina/
-[República Dominicana] Infobae: texto leído 5609 letras -> https://www.infobae.com/america/mundo/2026/12/23/la-onu-prepara-la-designacion-de-catherine-pollard-como-secretaria-general-interina-ante-la-falta-de-acuerdo-sobre-el-sucesor-de-guterres/
-Cambiada de sección: República Dominicana -> Internacionales: Catherine Pollard será la primera mujer en dirigir la ONU de forma interina
-Revisión: corregida (corregí "prepara a Catherine Pollard" por "prepara el nombramiento" en el titular para respetar la fuente; qu
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/clima/indomet-preve-chubascos-aislados-desde-temprano-en-varias-provincias/
-No se pudo leer el artículo; no se publica para no salir corta: Indomet prevé chubascos aislados desde temprano en varias provincias
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/cultura/asi-luce-la-restaurada-ciudad-colonial-de-santo-domingo-la-mas-antigua/
-[República Dominicana] Infobae: texto leído 3268 letras -> https://www.infobae.com/republica-dominicana/2026/12/22/en-fotos-asi-luce-la-restaurada-ciudad-colonial-de-santo-domingo-la-mas-antigua-de-america/
-Revisión: corregida (se cambió "de 62 millones" en el gancho y "la mayor" no aparece; se corrigió el año de fundación de "agosto d
-[República Dominicana] Acento TV: texto leído 1720 letras -> https://acentotv.acento.com.do/notas-breves/jet-set-nuevo-reves-judicial-para-los-espaillat-y-revision-del-caso-senasa-67422.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Jet Set: nuevo revés judicial para los Espaillat y revisión del caso Senasa
+[República Dominicana] De Último Minuto: texto leído 2347 letras -> https://deultimominuto.com/internacionales/trump-apoyaria-una-intervencion/
+[República Dominicana] Infobae: texto leído 3735 letras -> https://www.infobae.com/estados-unidos/2026/12/23/trump-dijo-que-apoyaria-una-intervencion-de-israel-en-gaza-contra-hamas-si-el-grupo-terrorista-no-entrega-las-armas/
+[República Dominicana] LaSexta: texto leído 3084 letras -> https://www.lasexta.com/noticias/internacional/trump-recibe-eisenkot-asegura-apoyaria-intervencion-israel-gaza-hamas-entrega-armas_202612236b2b69dd182d56027db72fbb.html
+Cambiada de sección: República Dominicana -> Internacionales: Trump apoyaría una intervención de Israel en Gaza si Hamás no entrega las armas
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "Trump llegó" no; ajusté "Hamás no entrega sus armas" a "no entrega las ar
+Revisión: corregida (corregí "Trump llegó" no; ajusté "Hamás no entrega sus armas" a "no entrega las armas", eliminé "Sus declarac
+[República Dominicana] El Caribe: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Advierten riesgos en vía de Navarrete
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
 Es opinión o editorial, se salta: Instituto Nacional de Formación Técnico Profesional (INFOTEP) -
 Es opinión o editorial, se salta: Viaja inteligente: Cómo aprovechar tu tarjeta de crédito sin afectar tus finanzas
-[Dominicanos en EE.UU.] U.S. Department of State (.gov): texto leído 3043 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere
-Fuente oficial encontrada: U.S. Department of State (.gov) 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Additional Visa Restrictions to Protect U.S. Interests from CCP Coercion and Corruption in Our Hemisphere
-Revisión: corregida (se corrigió "jefe interino de Magistrados" a "magistrado interino" según la fuente ("acting Chief of the Magi
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
+[Dominicanos en EE.UU.] Ministerio de Vivienda, Hábitat y Edificaciones (MIVHED): texto leído 0 letras -> https://mivhed.gob.do/wp-content/uploads/2026/12/Listado-de-solicitudes-OAI-MIVHED-2022-2026.xlsx
+No se pudo leer el artículo; no se publica para no salir corta: Datos - Vivienda y Edificaciones
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: elviajero.com.do
 Fuente no confiable, se salta: revistamercado.do
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[Dominicanos en EE.UU.] CDN: texto leído 0 letras -> https://cdn.com.do/estilos-de-vida/little-caesars-cierra-campana-por-sus-10-anos-en-rd-con-un-auto/
-No se pudo leer el artículo; no se publica para no salir corta: Little Caesars cierra en grande sus 10 años en el país con su campaña “Crazy x RD"
+Fuente no confiable, se salta: superregional.com
+[Dominicanos en EE.UU.] CDN: texto leído 4425 letras -> https://cdn.com.do/nacionales/abinader-asistira-a-cumbre-del-escudo-de-las-americas-en-florida/
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 1631 letras -> https://almomento.net/abinader-acepta-invitacion-de-trump-a-reunion-escudo-de-las-americas/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Abinader asistirá a nueva cumbre del Escudo de las Américas en Florida
+Revisión: corregida (se quitó la afirmación de que la cumbre es "de seguridad y narcotráfico" como tema único sin atribución; se a
+Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: lanaciondominicana.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-[Internacionales] Office of the Historian (.gov): texto leído 427 letras -> https://history.state.gov/historicaldocuments/frus1969-76v17/pg379
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1969–1976, Volume XVII, China, 1969–1972
-[Internacionales] BibloRed, Red Distrital de Bibliotecas Públicas de Bogotá: texto leído 1859 letras -> https://www.biblored.gov.co/noticias/nuevos-juegos-ejemplares-colecciones-bibliotecas-publicas-Bogota
-Fuente oficial encontrada: BibloRed, Red Distrital de Bibliotecas Públicas de Bogotá 
-No encaja en ninguna sección, se salta: 5.500 nuevos libros y juegos didácticos llegaron a BibloRed para fortalecer la lectura en Bogotá
-Fuente no confiable, se salta: usatoday.com
-[Internacionales] Telemundo: texto leído 5379 letras -> https://www.telemundo.com/noticias/noticias-telemundo/elecciones-estados-unidos-2026/resultados-mississippi
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Elecciones de mitad de mandato 2026 en Mississippi: Resultados en vivo
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+[Internacionales] U.S. Department of State (.gov): texto leído 1805 letras -> https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/canada-large-aircraft-infrared-countermeasures/
+Fuente oficial encontrada: U.S. Department of State (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Canada – Large Aircraft Infrared Countermeasures
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Internacionales] Library of Congress (.gov): texto leído 0 letras -> https://hdl.loc.gov/loc.gdc/scd0001.0011897038A
+No se pudo leer el artículo; no se publica para no salir corta: Apuntes para la historia de la guerra entre México y los Estados Unidos.
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Internacionales] Employment Development Department | California (.gov): texto leído 0 letras -> https://edd.ca.gov/es/jobs-and-training/job-fairs-and-workshops/20261229--veterans-job-club-meeting---kern/
+No se pudo leer el artículo; no se publica para no salir corta: Veterans Job Club Meeting
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: robertocavada.com
-[Famosos] El Nuevo Diario: texto leído 1856 letras -> https://elnuevodiario.com.do/2026-el-ano-en-que-la-musica-convirtio-a-republica-dominicana-en-un-gran-escenario/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 2026: el año en que la música convirtió a República Dominicana en un gran escenario
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: tiempo.hn
 Fuente no confiable, se salta: elpregonerord.com
@@ -72,60 +74,65 @@ Fuente no confiable, se salta: elheraldoslp.com.mx
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: diariodigitalrd.com
 Fuente no confiable, se salta: masvip.com.do
-[Famosos] El Nacional — La voz de todos: texto leído 972 letras -> https://elnacional.com.do/fama-y-vida/farandula/anuel-aa-suma-quinto-hijo-familia-espera-nino-pareja_589515.html
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó "Se prepara para recibir" por redundancia y se ajustó "urbano" a "urbano 
-Revisión: corregida (se quitó "Se prepara para recibir" por redundancia y se ajustó "urbano" a "urbano puertorriqueño" sin cambiar
-Fuente no confiable, se salta: elpregonerord.com
+[Famosos] El Nuevo Diario: texto leído 989 letras -> https://elnuevodiario.com.do/plataforma-reconocidos-celebrara-su-tradicional-concierto-de-navidad-gratuito-en-cristo-rey/
+Revisión: corregida (quité "cabe destacar"/"Con esta iniciativa"→ ajuste de frases genéricas, cambié "dirigido" a "aimed" sin camb
 Fuente no confiable, se salta: 7dias.com.do
 Fuente no confiable, se salta: elpregonerord.com
+[Famosos] El Nuevo Diario: texto leído 2076 letras -> https://elnuevodiario.com.do/stephanie-bauger-asume-con-gratitud-y-compromiso-la-direccion-general-de-bellas-artes/
+[Famosos] El Nacional — La voz de todos: texto leído 2384 letras -> https://elnacional.com.do/fama-y-vida/stephanie-bauger-asume-direccion-bellas-artes-compromiso-fortalecer-institucion_589512.html
+Cambiada de sección: Famosos -> República Dominicana: Stephanie Bauger asume con gratitud y compromiso la Dirección General de Bellas Artes
+Revisión: corregida (quité "busca fortalecer" por tono más natural no es necesario; ajusté la frase final de la sección español a 
 Fuente no confiable, se salta: reddenoticias.online
-[Famosos] HOLA: texto leído 5587 letras -> https://www.hola.com/horoscopo/libra/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Libra hoy: predicción y características del signo
-[Famosos] Infobae: texto leído 4668 letras -> https://www.infobae.com/teleshow/2026/12/22/marcelo-tinelli-y-agata-lescano-distanciados-las-senales-en-redes-y-las-imagenes-que-desaparecieron/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Marcelo Tinelli y Ágata Lescano, distanciados: las señales en redes y las imágenes que desaparecieron
-[Famosos] Billboard: texto leído 7000 letras -> https://www.billboard.com/espanol/musica/top-5-mexicano-de-top-new-latin-artists-entrevista-1236411951/
-Cambiada de sección: Famosos -> Deportes: Top 5 mexicano de Top New Latin Artists sobre qué los llevó a la cima
-Revisión: corregida (se corrigió que Herencia de Grandes está en el primer lugar, no "encabeza" sin posición clara; se eliminó "lo
-[Famosos] Billboard: texto leído 7000 letras -> https://www.billboard.com/espanol/musica/alvaro-de-luna-prayers-y-mas-artistas-en-nuestro-radar-1236412165/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Desde 2022 hace carrera como solista" → mantuve la fecha de debut; corregí 
-Revisión: corregida (quité "Desde 2022 hace carrera como solista" → mantuve la fecha de debut; corregí "Azulejos" a "Azulejos" sin
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-leones/2026/12/29/876318/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Leones, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-aguilas/2026/12/28/876319/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Aguilas, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 2822 letras -> https://www.mlb.com/news/bing-crosby-1960-world-series-game-7
-Revisión: corregida (se corrigió "Crowner" a "Singer" en el gancho inglés; se corrigió "1960 (no 1960 cenicienta)" no aplica; se a
-Video de YouTube agregado: 1960 World Series Game 7 (FULL GAME)
-[Deportes] NBA.com: texto leído 6133 letras -> https://www.nba.com/news/2027-basketball-hall-of-fame-nominees
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con los datos que me diste. La única versión que incluiste es un texto de NBA.com que anuncia los candidatos al Salón de la Fama del Baloncesto para la C')
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_30PM.pdf
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/22/26 07:30 PM
-[Deportes] NBA.com: texto leído 5386 letras -> https://www.nba.com/news/milwaukee-bucks-relieve-jon-horst-of-his-role-as-gm
-Revisión: corregida (corregí "Tendón de Aquiles" a minúscula, quité "Según informó la agencia AP" para atribuir correctamente la f
+[Famosos] Billboard: texto leído 1538 letras -> https://www.billboard.com/espanol/noticias/andre-3000-bts-hey-ya-video-tiktok-1236412220/
+Revisión: corregida (corregí el título y el gancho para que coincidan con la fuente: el texto dice que André 3000 "mantiene la cal
+[Deportes] Lidom: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas y resultado del juego Estrellas Orientales vs Gigantes del Cibao
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/rangers-vs-royals/2027/08/18/853487/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Rangers vs. Royals, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 3702 letras -> https://www.mlb.com/news/mlb-and-marvel-bring-ebbets-field-to-life-in-avengers-doomsday
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Wonder what Ebbets Field would look like today? Here’s one take
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_00PM.pdf
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/22/26 08:00 PM
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
+Fuente no confiable, se salta: si.com
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Deportes] UEFA.com: texto leído 845 letras -> https://es.uefa.com/womenschampionsleague/match/2051610--man-city-vs-benfica/matchinfo/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Man City vs Benfica | Información del partido | UEFA Women's Champions League 2026/27
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: m.dongqiudi.com
+[Deportes] www.laprensa.hn: texto leído 3738 letras -> https://www.laprensa.hn/deportes/sorteo-champions-en-vivo-hoy-bombos-hora-transmision-arriaga-real-madrid-barcelona-BO31842892
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sorteo Champions League: definidos los rivales del Real Madrid y Barcelona
 Es opinión o editorial, se salta: Ministerio de Industria, Comercio y Mipymes
-Fuente no confiable, se salta: radiolv11.com.ar
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: radiolv11.com.ar
 Fuente no confiable, se salta: superregional.com
-[Precios y combustibles] Acento: texto leído 7000 letras -> https://acento.com.do/economia/las-mujeres-facturan-la-paradoja-de-una-mayor-educacion-y-menores-ingresos-9812407.html
-Cambiada de sección: Precios y combustibles -> República Dominicana: ¿Las mujeres facturan? La paradoja de una mayor educación y menores ingresos
-Rechazada por la revisión: ¿Las mujeres facturan? La paradoja de una mayor educación y menores ingresos -> cifras que no aparecen en las fuentes: 172000
 Fuente no confiable, se salta: radioabcstereo.com
 Es opinión o editorial, se salta: La parodia ecológica de las fundas plásticas
-[Videojuegos] Nintendo: texto leído 396 letras -> https://www.nintendo.com/es-cl/store/products/paper-io-2-festive-edition-switch/dlc/
-No se pudo leer el artículo; no se publica para no salir corta: Paper io 2: Festive Edition
-Fuente no confiable, se salta: nintenderos.com
-Fuente no confiable, se salta: nintenduo.com
+Fuente no confiable, se salta: radiolv11.com.ar
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: es-us.noticias.yahoo.com
-[Videojuegos] FayerWayer: texto leído 2328 letras -> https://www.fayerwayer.com/entretenimiento/2026/12/22/como-jugar-super-mario-party-jamboree-en-linea-con-amigos-que-no-tienen-el-juego-en-switch-2/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "Nintendo publicó"→"Nintendo lanzó" no; ajusté "Lo nuevo es que ahora tamb
-Revisión: corregida (eliminé "Nintendo publicó"→"Nintendo lanzó" no; ajusté "Lo nuevo es que ahora también funciona a distancia" s
+Fuente no confiable, se salta: notebookcheck.org
+Fuente no confiable, se salta: generacionxbox.com
+Fuente no confiable, se salta: meteoraweb.com
+Fuente no confiable, se salta: profesionalreview.com
+Fuente no confiable, se salta: minuto60.com
+Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: larazon.es
+Fuente no confiable, se salta: players4players.com
+Fuente no confiable, se salta: tarreo.com
+Fuente no confiable, se salta: facebook.com
+[Videojuegos] IGN Latinoamérica: texto leído 2337 letras -> https://latam.ign.com/grand-theft-auto-vi/115874/primer-vistazo-oficial-videoclip-gta-6-travis-scott-manni-l-perez
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Primer vistazo oficial al videoclip de Burn This Shit Down, el tema de GTA 6 de Travis Scott con Manni L. Perez
+[Videojuegos] EFE - Agencia de noticias: texto leído 4875 letras -> https://efe.com/mundo/2026-12-23/jugar-gta-vi-iran-prohibicion-restricciones/
+[Videojuegos] ABC: texto leído 733 letras -> https://www.abc.es/bienestar/jugar-gta-iran-odisea-prohibiciones-restricciones-20261222175436-nt.html
+Rechazada por la revisión: Jugar a GTA VI en Irán, una odisea entre prohibiciones y restricciones -> cifras que no aparecen en las fuentes: 25
+[Videojuegos] Eurogamer.es: texto leído 2733 letras -> https://www.eurogamer.es/gta-6-lista-todas-misiones-principales-historia-capitulos-grand-theft-auto-vi
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Lista de todas las misiones principales de historia y capítulos de GTA 6
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 23 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-15 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 8 · ya vistas: 187 · ya cubiertas: 30 · no confiables: 50 · opinión: 9 · con texto leído: 18 · sin texto: 8 · medios juntados: 2 · con fuente oficial: 2 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 1 · con video: 1 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 7 · no son noticia (sin IA): 5 · cambiadas de sección: 4 · largas: 9 · ocultas (cortas): 6
+14 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 184 · ya cubiertas: 28 · no confiables: 62 · opinión: 8 · con texto leído: 20 · sin texto: 8 · medios juntados: 5 · con fuente oficial: 2 · aprobadas por la revisión: 0 · corregidas por la revisión: 6 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 1 · error IA: 0 · descartadas por la IA: 7 · no son noticia (sin IA): 5 · cambiadas de sección: 3 · largas: 6 · ocultas (cortas): 8
