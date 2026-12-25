@@ -1,42 +1,46 @@
-Corrida: 2026-12-25 12:48 AM (hora RD)
+Corrida: 2026-12-25 01:48 AM (hora RD)
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-Es opinión o editorial, se salta: - Dirección General de Contrataciones Públicas
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] DIRECCIÓN GENERAL DE MIGRACIÓN: texto leído 0 letras -> https://migracion.gob.do/foro/Debate/dgm-agents-intervene-in-sectors-of-moca-in-an-interdiction-operation/
+No se pudo leer el artículo; no se publica para no salir corta: DGM agents intervene in sectors of Moca in an interdiction operation
 Es opinión o editorial, se salta: Consulta sobre adelanto de ITBIS en gastos de alimentación del personal por jornada extendida
 Es opinión o editorial, se salta: Transferencia de 2 cuotas sociales de una SRL entre esposos en comunidad de bienes (sin divorcio): impuesto y requisitos
-[República Dominicana] De Último Minuto: texto leído 2954 letras -> https://deultimominuto.com/economia/comercio-crecimiento-diciembre/
-[República Dominicana] El Dia.com.do: texto leído 1476 letras -> https://eldia.com.do/borrador-automatico-9comercio-dominicano-registra-crecimiento-de-entre-12-y-17-en-ventas-durante-diciembre-de-2026/
-Revisión: corregida (eliminé "Las ventas del comercio crecen" redundancias menores; ajusté "pago del salario de Navidad" a "pago o
-[República Dominicana] De Último Minuto: texto leído 3452 letras -> https://deultimominuto.com/nacionales/lechonera-santiago-cerdo-asado/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó "Ahora" del inicio del párrafo de familia en español y se ajustó "Ahora" 
-Revisión: corregida (se quitó "Ahora" del inicio del párrafo de familia en español y se ajustó "Ahora" a "Now" sin cambios de fond
-[República Dominicana] De Último Minuto: texto leído 3872 letras -> https://deultimominuto.com/en/style/tourism/dominican-republic-from-the-independence-of-1844-to-the-formation-of-the-current-country/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia a partir del texto que me pasaste. La versión disponible es un artículo de contexto histórico sobre la independencia dominicana de 1844, la Guerra de la Resta')
-[República Dominicana] De Último Minuto: texto leído 3423 letras -> https://deultimominuto.com/en/style/tourism/santo-domingo-oeste-from-the-haina-sugar-mills-to-the-herrera-industry/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Santo Domingo Oeste, from the Haina sugar mills to the Herrera industry
-[República Dominicana] El Dia.com.do: texto leído 5460 letras -> https://eldia.com.do/los-consejos-de-expertos-para-mantenerte-en-forma-en-las-fiestas-incluso-si-cortas-la-dieta-y-el-ejercicio/
-[República Dominicana] BBC: texto leído 6132 letras -> https://www.bbc.com/mundo/articles/cmx22x17z2g4o
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)
-[República Dominicana] El Dia.com.do: texto leído 3069 letras -> https://eldia.com.do/la-telera-infaltable-en-nochebuena-y-en-el-recalentado/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): La telera, infaltable en Nochebuena y en el recalentado
+[República Dominicana] De Último Minuto: texto leído 5668 letras -> https://deultimominuto.com/nacionales/justicia/narcotrafico-acusan-canadiense/
+[República Dominicana] AlMomento.net: texto leído 2249 letras -> https://almomento.net/fiscalia-acusa-a-canadiense-de-narco-y-lavado-activos-en-la-rd/
+[República Dominicana] N Digital: texto leído 4754 letras -> https://n.com.do/2026/12/24/ministerio-publico-acusa-a-canadiense-por-narcotrafico-y-lavado-de-activos-en-samana/
+Revisión: corregida (ajusté "dinero" y "movimientos" a "sumas"/"operaciones" donde el texto original daba lugar a imprecisión; cor
+[República Dominicana] De Último Minuto: texto leído 2231 letras -> https://deultimominuto.com/nacionales/gilba-navidad-prudencia-union/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sonia Gilba llama a celebrar la Navidad con prudencia, unión familiar y solidaridad
+[República Dominicana] Noticias SIN: texto leído 3534 letras -> https://noticiassin.com/vida-y-estilo/farandula/2026/12/24/famosos-que-fallecieron-en-2026-y-dejaron-huella-en-el-entretenimiento-2195567/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Famosos que fallecieron en 2026: figuras que dejaron huella en el mundo del entretenimiento
+[República Dominicana] Noticias SIN: texto leído 3158 letras -> https://noticiassin.com/mundo/2026/12/24/caguaripano-pide-liberar-a-todos-los-presos-politicos-en-venezuela-2195586/
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[República Dominicana] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/noticias/america-latina/venezuela-es/article318723850.html
+Cambiada de sección: República Dominicana -> Internacionales: Exmilitar indultado en Venezuela rompe el silencio: "que se libere hasta el último"
+Revisión: corregida (se corrigió el nombre de la presidenta interina "Delcy Rodríguez" donde faltaba atribución; se atribuyó al vi
+[República Dominicana] Noticias SIN: texto leído 2993 letras -> https://noticiassin.com/mundo/asia/2026/12/24/taiwan-preve-impacto-limitado-por-el-control-de-chips-en-ee-uu-2195405/
+Cambiada de sección: República Dominicana -> Internacionales: Taiwán prevé un impacto "limitado" de las nuevas normas sobre control de chips en EE.UU.
+Revisión: corregida (se cambió "Cámara de Representantes" por "Cámara Baja" en el claim de la aprobación para ajustarlo a la fuent
+[República Dominicana] Noticias SIN: texto leído 1799 letras -> https://noticiassin.com/pais/nacional/2026/12/24/compras-de-nochebuena-abarrotan-el-mercado-de-dajabon-2195538/
+Revisión: corregida (eliminé frases de relleno como "Desde las primeras horas", "Algunos consumidores destacaron la importancia de
+[Dominicanos en EE.UU.] Dirección General de Contrataciones Públicas: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Buscar Proceso de Compra
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: criptonoticias.com
 Fuente no confiable, se salta: asturiasmundial.com
 Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: labazuca.com
 Fuente no confiable, se salta: extradigital.com.do
-Fuente no confiable, se salta: extradigital.com.do
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 4479 letras -> https://almomento.net/quienes-habitaron-el-bronx-antes-que-los-dominicanos/
+Revisión: corregida (eliminé la cifra de 1639 atribuida a fuentes que no la sostienen como dato; atribuí las cifras de 2000/2010/2
 Fuente no confiable, se salta: ultimasnoticias.com.do
-[Dominicanos en EE.UU.] CDN: texto leído 2177 letras -> https://cdn.com.do/internacionales/estados-unidos/nueva-york-retrasa-hasta-finales-de-junio-sus-primarias-por-el-coronavirus/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Nueva York retrasa hasta finales de junio sus primarias por el coronavirus
-Revisión: corregida (quité "La decisión se toma por el coronavirus, según informó EFE." por ser atribución redundante y reescribí 
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: lapropuestadigital.com
 Es opinión o editorial, se salta: El país que vuelve a la mesa
-Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: gritaradio.com
 Fuente no confiable, se salta: extradigital.com.do
 Fuente no confiable, se salta: eluniversaldigital.net
 Fuente no confiable, se salta: extradigital.com.do
@@ -45,13 +49,14 @@ Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: ntelemicro.com
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: panoramaecuador.com
-[Internacionales] U.S. Department of State (.gov): texto leído 2761 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala
+[Internacionales] The White House (.gov): texto leído 3584 letras -> https://www.whitehouse.gov/videos/president-trump-participates-in-signing-time-dec-23-2026/
+Fuente oficial encontrada: The White House (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): President Trump Participates in Signing Time, Dec. 23, 2026
+[Internacionales] U.S. Department of State (.gov): texto leído 612 letras -> https://www.state.gov/releases/office-of-the-spokesman/2026/12/on-the-death-of-mahmood-habibi
 Fuente oficial encontrada: U.S. Department of State (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala
-[Internacionales] Office of the Historian (.gov): texto leído 443 letras -> https://history.state.gov/historicaldocuments/frus1969-76v30/pg494
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1969–1976, Volume XXX, Greece; Cyprus; Turkey, 1973–1976
-[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/index.jsp/T1DdT9/706822/Manual%20De%20La%20Bruja%20Novata.pdf
-No se pudo leer el artículo; no se publica para no salir corta: Manual De La Bruja Novata
+La IA la descartó (no es noticia, rumor, opinión o publicidad): On the Death of Mahmood Habibi
+[Internacionales] Office of the Historian (.gov): texto leído 438 letras -> https://history.state.gov/historicaldocuments/frus1961-63v07/pg884
+No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1961–1963, Volume VII, Arms Control and Disarmament
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: elseis.do
@@ -65,19 +70,14 @@ Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: tiempo.hn
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: noticias247.hn
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: gritaradio.com
-Fuente no confiable, se salta: los40.com.co
-Fuente no confiable, se salta: exafm.com
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: elvocero.com
-Fuente no confiable, se salta: gritaradio.com
-Fuente no confiable, se salta: exafm.com
 Fuente no confiable, se salta: heraldodemexico.com.mx
 Fuente no confiable, se salta: americatv.com.pe
 Fuente no confiable, se salta: lasestrellas.tv
@@ -87,6 +87,8 @@ Fuente no confiable, se salta: noticias.cubitanow.com
 Fuente no confiable, se salta: panoramaweb.com.mx
 Fuente no confiable, se salta: es.hollywoodreporter.com
 Fuente no confiable, se salta: mundiario.com
+Fuente no confiable, se salta: karlobag.eu
+Fuente no confiable, se salta: elsaltodiario.com
 Fuente no confiable, se salta: mundoplus.tv
 Fuente no confiable, se salta: eleconomista.com.ar
 Fuente no confiable, se salta: imagenradio.com.mx
@@ -98,54 +100,34 @@ Fuente no confiable, se salta: mujerhoy.com
 Fuente no confiable, se salta: diariodenavarra.es
 Fuente no confiable, se salta: diariolasamericas.com
 Fuente no confiable, se salta: gritaradio.com
-[Famosos] Infobae: texto leído 4111 letras -> https://www.infobae.com/teleshow/2026/12/24/juan-el-hermano-de-mauro-icardi-rompio-el-silencio-sobre-el-embarazo-de-la-china-suarez/
-Revisión: corregida (se cambió "Juan" a nombre completo "Juan Icardi" en el texto, se eliminó la atribución incorrecta de "el herm
-[Famosos] Infobae: texto leído 3843 letras -> https://www.infobae.com/teleshow/2026/12/24/silvia-perez-y-sus-fotos-en-bikini-belleza-natural-a-los-71-anos-bendecida-y-agradecida/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Silvia Pérez y sus fotos en bikini, belleza natural a los 71 años: “Bendecida y agradecida”
-[Famosos] Infobae: texto leído 3641 letras -> https://www.infobae.com/teleshow/2026/12/24/maru-botana-comento-una-foto-de-franco-colapinto-y-reavivo-los-rumores-de-romance-con-su-hija-sofia-sola/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Maru Botana comentó una foto de Franco Colapinto y reavivó los rumores de romance con su hija Sofía Solá
-[Famosos] Infobae: texto leído 3690 letras -> https://www.infobae.com/teleshow/2026/12/24/wanda-nara-festejo-el-cumpleanos-de-su-papa-en-punta-del-este-el-video-con-sus-hijos-y-las-fotos-retro-de-zaira/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Wanda Nara festejó el cumpleaños de su papá en Punta del Este: el video con sus hijos y las fotos retro de Zaira
-[Famosos] Infobae: texto leído 4867 letras -> https://www.infobae.com/teleshow/2026/12/24/nicole-neumann-llego-a-disney-con-sus-hijos-y-manu-urcera-para-celebrar-la-navidad-la-tierna-postal-de-cruz/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Nicole Neumann llegó a Disney con sus hijos y Manu Urcera para celebrar Navidad: la tierna postal del pequeño Cruz
-[Famosos] Infobae: texto leído 2994 letras -> https://www.infobae.com/entretenimiento/2026/12/24/la-emotiva-eleccion-de-paul-mccartney-para-su-cena-de-navidad-tres-personas-que-siguen-en-su-memoria/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Es su primer material original en solitario en cinco años" → se mantuvo; aj
-Revisión: corregida (quité "Es su primer material original en solitario en cinco años" → se mantuvo; ajusté "Lennon murió baleado"
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/852925
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Rangers vs. Yankees, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/este-scout-y-cultivador-de-arboles-de-navidad-fue-clave-en-la-firma-de-jackie-robinson
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto de la versión 1 se corta antes de terminar: solo aparece la parte inicial de la nota, y mi sistema de reglas exige basar la noticia en hechos que aparezcan completos en los te')
-[Deportes] NBA.com: texto leído 123 letras -> https://www.nba.com/watch/video/game-recap-clippers-114-warriors-109-dec-23
-No se pudo leer el artículo; no se publica para no salir corta: Game Recap: Clippers 114, Warriors 109 (Dec. 23)
-[Deportes] NBA.com: texto leído 124 letras -> https://www.nba.com/watch/video/game-recap-celtics-107-trail-blazers-104-dec-23
-No se pudo leer el artículo; no se publica para no salir corta: Game Recap: Celtics 107, Trail Blazers 104 (Dec. 23)
-[Deportes] Diario Libre: texto leído 2159 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/24/desaparecido-carlos-alfonso-rosario-valerio-se-fue-a-rusia/3758270
-Cambiada de sección: Deportes -> República Dominicana: Hombre reportado como desaparecido en La Vega viajó a Rusia, revela investigación
-Revisión: corregida (cambié "determinaron que... habría viajado" por "establecieron que... habría viajado"? — no: el cambio real f
-[Deportes] Diario Libre: texto leído 3210 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/24/tormenta-en-ee-uu-causa-retrasos-de-vuelos-en-rd/3758167
-[Deportes] AlMomento.net: texto leído 2005 letras -> https://almomento.net/tormenta-provoca-retrasos-y-cancelaciones-de-vuelos-eu-y-rd/
-Cambiada de sección: Deportes -> República Dominicana: Tormenta en EE. UU. provoca retrasos y cancelaciones de vuelos en Punta Cana y Las Américas
-Revisión: corregida (corregí el título en inglés que decía "Santo Domingo" en vez de "Las Américas"; cambié "Christmas Eve" ya cor
-Fuente no confiable, se salta: surtidoreslatam.com
+[Famosos] HOLA: texto leído 2913 letras -> https://www.hola.com/us-es/realeza/20261224942898/meghan-markle-hija-lilibet-video-hogar-reino-unido-navidad/
+[Famosos] Infobae: texto leído 3608 letras -> https://www.infobae.com/espana/2026/12/24/meghan-markle-publica-el-video-mas-entranable-de-la-princesa-lilibet-en-su-hogar-en-los-costwods-una-intima-escena-y-una-despeinada-melena-pelirroja/
+Revisión: corregida (cambié "Según la publicación, las imágenes fueron grabadas desde afuera" para atribuir a la fuente; el borrad
+[Famosos] Infobae: texto leído 4972 letras -> https://www.infobae.com/teleshow/2026/12/24/la-familia-lopilato-anticipo-la-navidad-con-looks-tematicos-afecto-y-una-mesa-compartida-previando-christmas/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La familia Lopilato anticipó la Navidad con looks temáticos, afecto y una mesa compartida: “Previando Christmas”
+[Famosos] Billboard: texto leído 371 letras -> https://www.billboard.com/espanol/noticias/page/71/
+No se pudo leer el artículo; no se publica para no salir corta: ‘Drop Dead’ de Olivia Rodrigo debuta en el No. 1 del Billboard Hot 100
+[Famosos] Univision: texto leído 832 letras -> https://www.univision.com/temas/famosos/page/1890
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Famosos - Página 1890
+[Famosos] Univision: texto leído 1750 letras -> https://www.univision.com/temas/entretenimiento/page/2083
+Error IA: ValueError('respuesta sin el formato esperado: Esta página de Univision es un índice de portada con varios titulares de entretenimiento, no una noticia concreta. Por eso la respuesta es la siguiente:\n\nCONFIABLE: no\n\nAl no haber una noticia concret')
+[Famosos] Univision: texto leído 1874 letras -> https://www.univision.com/temas/entretenimiento/page/2084
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Entretenimiento - Página 2084
+[Deportes] NBA.com: texto leído 828 letras -> https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers
+Revisión: corregida (se cambió "alero" por "delantero" en el texto en español para seguir la fuente, que dice "forward"; se ajustó
+[Deportes] NBA.com: texto leído 1423 letras -> https://www.nba.com/news/knicks-extend-karl-anthony-towns
+[Deportes] La Nación: texto leído 1514 letras -> https://www.lanacion.com.ar/usa/knicks-and-karl-anthony-towns-agree-to-4-year-220-million-extension-ap-source-says-nid24122026/
+Revisión: corregida (se quitó la atribución de "seis veces All-Star" en el apartado de ESPN/AP sin cambio de hecho; se aclaró que 
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: facebook.com
-[Precios y combustibles] Infobae: texto leído 3219 letras -> https://www.infobae.com/america/america-latina/2026/12/25/lula-da-silva-reconocio-que-el-costo-de-vida-y-la-inseguridad-seran-los-proximos-retos-de-su-nuevo-mandato/
-[Precios y combustibles] El Comercio Perú: texto leído 3878 letras -> https://elcomercio.pe/mundo/latinoamerica/lula-da-silva-senala-el-costo-de-vida-y-la-inseguridad-como-los-grandes-retos-de-su-proximo-mandato-brasil-navidad-geraldo-alckmin-ultimas-noticia/
-Cambiada de sección: Precios y combustibles -> Internacionales: Lula da Silva reconoció que el costo de vida y la inseguridad serán los próximos retos de su nuevo mandato
-Revisión: corregida (Se quitó la atribución a Infobae del párrafo inicial y se distribuyó correctamente; se corrigió "cuarto manda
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: news.microsoft.com
-Fuente no confiable, se salta: fomoera.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: generacionxbox.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: diariodelyaqui.mx
-Fuente no confiable, se salta: fomoera.com
+Fuente no confiable, se salta: surtidoreslatam.com
+[Videojuegos] The Pokémon Company International Official Press Site: texto leído 285 letras -> https://press.pokemon.com/en/Items/Details/Pokemon-Brand-Fact-Sheet?focusOnFileCollectionId=Pokemon-Brand-Fact-Sheet-December-2026
+No se pudo leer el artículo; no se publica para no salir corta: Pokémon Brand Fact Sheet - Assets
 Fuente no confiable, se salta: fomoera.com
 Fuente no confiable, se salta: es-us.noticias.yahoo.com
 Fuente no confiable, se salta: imdb.com
@@ -153,30 +135,41 @@ Fuente no confiable, se salta: ixbt.games
 Fuente no confiable, se salta: radiorock.com.br
 Fuente no confiable, se salta: tarreo.com
 Fuente no confiable, se salta: softonic.com
-Fuente no confiable, se salta: elchapuzasinformatico.com
+Fuente no confiable, se salta: muycomputer.com
 Fuente no confiable, se salta: ixbt.games
 Fuente no confiable, se salta: fomoera.com
 Fuente no confiable, se salta: impactotic.co
 Fuente no confiable, se salta: kopodo.com
 Fuente no confiable, se salta: nintenderos.com
 Fuente no confiable, se salta: eldesmarque.com
-Fuente no confiable, se salta: generacionxbox.com
+[Videojuegos] Infobae: texto leído 3875 letras -> https://www.infobae.com/tecno/2026/12/24/asegura-que-termino-el-gta-vi-despues-de-jugar-durante-43-horas-consecutivas-quien-es-y-como-lo-consiguio/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. El texto que me pasaste es una única versión (Infobae, marcada como PERIÓDICO) y termina de forma cortada ("El cas"), así que no ')
 Fuente no confiable, se salta: ramenparados.com
 Fuente no confiable, se salta: eleconomista.com.mx
+Fuente no confiable, se salta: generacionxbox.com
 Fuente no confiable, se salta: es.gamegpu.com
 Fuente no confiable, se salta: fomoera.com
+Fuente no confiable, se salta: duplos.cl
 Fuente no confiable, se salta: notebookcheck.org
+Fuente no confiable, se salta: tarreo.com
 Fuente no confiable, se salta: heraldodemexico.com.mx
 Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: tarreo.com
 Fuente no confiable, se salta: impactotic.co
 Fuente no confiable, se salta: fomoera.com
 Fuente no confiable, se salta: nintenderos.com
 Fuente no confiable, se salta: nintenduo.com
 Fuente no confiable, se salta: sinembargo.mx
 Fuente no confiable, se salta: culturageek.com.ar
+Fuente no confiable, se salta: news.microsoft.com
+Fuente no confiable, se salta: fomoera.com
+Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: generacionxbox.com
+Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: diariodelyaqui.mx
+Fuente no confiable, se salta: generacionxbox.com
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 20 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
 13 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 15 · ya vistas: 171 · ya cubiertas: 34 · no confiables: 113 · opinión: 4 · con texto leído: 22 · sin texto: 5 · medios juntados: 3 · con fuente oficial: 1 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 0 · error IA: 2 · descartadas por la IA: 8 · no son noticia (sin IA): 1 · cambiadas de sección: 4 · largas: 8 · ocultas (cortas): 5
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 15 · ya vistas: 169 · ya cubiertas: 28 · no confiables: 110 · opinión: 3 · con texto leído: 21 · sin texto: 6 · medios juntados: 5 · con fuente oficial: 2 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 0 · error IA: 2 · descartadas por la IA: 7 · no son noticia (sin IA): 1 · cambiadas de sección: 2 · largas: 8 · ocultas (cortas): 5
