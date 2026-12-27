@@ -1,156 +1,111 @@
-Corrida: 2026-12-27 10:48 AM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900')
+Corrida: 2026-12-27 12:48 PM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí el orden de "quién paga más" en el texto: RM (60.90) está después de Cambi
+Noticia con datos propios: Dólar hoy en RD: dónde cambiar y dónde conviene vender
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-Es opinión o editorial, se salta: Flujo de Actividad - Dirección de Estrategia y Comunicación Gubernamental (DIECOM)-Organizaciones
+No se pudo bajar la página: <HTTPError 470: ''>
+Es opinión o editorial, se salta: LISTADO DE PARTICIPANTES COMPRA DE PAPEL Y CARTÓN PARA USO INSTITUCIONAL DIRIGIDO A MIPYMES . 2DO.
 Es opinión o editorial, se salta: SOBRE LA AMNISTIA FISCAL
 Es opinión o editorial, se salta: Presupuesto de Gastos - NOVIEMBRE
-No se pudo bajar la página: <HTTPError 404: 'Not Found'>
-[República Dominicana] De Último Minuto: texto leído 0 letras -> https://deultimominuto.com/en/tito-rojas-biografia-de-el-gallo-salsero/
-No se pudo leer el artículo; no se publica para no salir corta: Tito Rojas: biografía de «El Gallo Salsero»
-[República Dominicana] De Último Minuto: texto leído 877 letras -> https://deultimominuto.com/internacionales/accidente-de-helicoptero/
-[República Dominicana] El Mundo: texto leído 955 letras -> https://www.elmundo.es/internacional/2026/12/27/6b30c7a8e4d4d8222b8b4585.html
-Cambiada de sección: República Dominicana -> Internacionales: Accidente de helicóptero deja cuatro muertos en Nepal
-Revisión: corregida (eliminé "según los reportes" atribuyendo "no hubo sobrevivientes" sin fuente institucional y lo atribuí a Reu
-[República Dominicana] De Último Minuto: texto leído 2394 letras -> https://deultimominuto.com/tecnologia/llamadas-de-whatsapp-calendar-outlook/
-No encaja en ninguna sección, se salta: WhatsApp prueba cómo agendar llamadas desde Google Calendar y Outlook
-[República Dominicana] De Último Minuto: texto leído 2046 letras -> https://deultimominuto.com/historia/equipos-deportivos/historia-aguilas-cibaenas/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Historia de las Águilas Cibaeñas: origen, campeonatos y legado
-[República Dominicana] De Último Minuto: texto leído 2127 letras -> https://deultimominuto.com/historia/equipos-deportivos/historia-estrellas-orientales/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Historia de las Estrellas Orientales: origen, campeonatos y legado
-[República Dominicana] Diario Libre: texto leído 2375 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/26/alertas-por-tormenta-costa-este-en-estados-unidos/3759147
-Cambiada de sección: República Dominicana -> Internacionales: Millones de estadounidenses enfrentarán el paso de otra tormenta invernal
-Revisión: corregida (se corrigió "la gobernadora… indicó" en lugar de atribuir el aviso de inundaciones a la "tormenta anterior" s
-[Dominicanos en EE.UU.] INAIPI: texto leído 752 letras -> https://www.inaipi.gob.do/videos/video-vida-y-obra-de-juan-pablo-duarte/
-Fuente oficial encontrada: INAIPI 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Video: Vida y obra de Juan Pablo Duarte
+[República Dominicana] De Último Minuto: texto leído 1355 letras -> https://deultimominuto.com/nacionales/carolina-mejia-celebra/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Carolina Mejía celebra los 32 años de su hijo Juan de Jesús con emotivo mensaje
+[República Dominicana] De Último Minuto: texto leído 1439 letras -> https://deultimominuto.com/historia/biografias/biografia-kany-garcia/
+Cambiada de sección: República Dominicana -> Famosos: Biografía de Kany García: de Puerto Rico al Quisqueya
+Revisión: corregida (se corrigió "Objetivo Fama" en la cláusula del accidente: la fuente dice que el accidente ocurrió la noche de
+[República Dominicana] De Último Minuto: texto leído 1963 letras -> https://deultimominuto.com/nacionales/embajada-deee-uu-en-rd/
+Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Embajada deEE.UU. en RD cerrará servicios consulares por festividades de fin de año
+Revisión: corregida (eliminé "cabe destacar"-tipo relleno: reescribí el texto para quitar la frase "decisión aplica"; ajusté el tí
+[República Dominicana] De Último Minuto: texto leído 2487 letras -> https://deultimominuto.com/tecnologia/google-discover-encuesta-ventas/
+No encaja en ninguna sección, se salta: Google Discover pregunta a usuarios si ven demasiadas ofertas
+[República Dominicana] De Último Minuto: texto leído 1190 letras -> https://deultimominuto.com/internacionales/limpian-la-fontana-de-trevi/
+No encaja en ninguna sección, se salta: Limpian la Fontana de Trevi y recogen monedas lanzadas por turistas en Roma
+[República Dominicana] De Último Minuto: texto leído 2341 letras -> https://deultimominuto.com/nacionales/automovil-queda-destruido/
+Revisión: corregida (quité "Sus ocupantes sobrevivieron" del gancho por no estar en las fuentes; la fuente dice que se salvaron "d
+Fuente no confiable, se salta: swingcompleto.com
+Fuente no confiable, se salta: expansion.mx
+Fuente no confiable, se salta: robertocavada.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2438 letras -> https://elnuevodiario.com.do/itla-busca-alianza-con-miami-dade-college-para-fortalecer-formacion-en-inteligencia-artificial/
+[Dominicanos en EE.UU.] CDN: texto leído 2621 letras -> https://cdn.com.do/nacionales/itla-y-miami-dade-college-exploran-alianza-para-formar-en-ia/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: ITLA busca alianza con Miami Dade College para fortalecer formación en inteligencia artificial
+Revisión: corregida (quité "Como primer paso" por no estar en fuentes, reemplacé "siente las bases" por "sienten las bases"... ver
+Fuente no confiable, se salta: cubanosporelmundo.com
+Fuente no confiable, se salta: aqui.madrid
+Fuente no confiable, se salta: prensa-latina.cu
+Fuente no confiable, se salta: emisorasunidas.com
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: expansion.mx
+Fuente no confiable, se salta: diarioelsalvador.com
 Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: proceso.com.do
-Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: superregional.com
-[Dominicanos en EE.UU.] Diario Libre: texto leído 1912 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/27/operativo-policial-en-centro-comercial-de-nueva-jersey-por-disparos/3759343
-No encaja en ninguna sección, se salta: Desalojan centro comercial de Nueva Jersey tras reportes de disparos
 Fuente no confiable, se salta: expansion.mx
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: proceso.com.do
 Fuente no confiable, se salta: elperiodico.com.do
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: expansion.mx
-Fuente no confiable, se salta: cubanosporelmundo.com
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: reddenoticias.online
-Fuente no confiable, se salta: aqui.madrid
-Fuente no confiable, se salta: emisorasunidas.com
-Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: expansion.mx
-Fuente no confiable, se salta: diarioelsalvador.com
-Fuente no confiable, se salta: prensamercosur.org
-Fuente no confiable, se salta: lapropuestadigital.com
-[Internacionales] NOAA (.gov): texto leído 1437 letras -> https://www.ndbc.noaa.gov/station_page.php?station=46088
-Fuente oficial encontrada: NOAA (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Station 46088 (LLNR 16337) - NEW DUNGENESS - 17 NM NE of Port Angeles, WA
+[Internacionales] Office of the Historian (.gov): texto leído 430 letras -> https://history.state.gov/historicaldocuments/frus1942v03/pg266
+No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, Diplomatic Papers, 1942, Europe, Volume III
 No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
-[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/weixin-122763762
-No se pudo leer el artículo; no se publica para no salir corta: ETH/CNY - Características y detalles
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
-Fuente no confiable, se salta: independentespanol.com
-Fuente no confiable, se salta: minuto60.com
-Fuente no confiable, se salta: facebook.com
-[Internacionales] La República: texto leído 0 letras -> https://larepublica.pe/latinos-en-usa/2026/12/26/buenas-noticias-incrementaran-salario-minimo-en-16-estados-de-eeuu-desde-el-1-de-enero-del-2027-los-nuevos-montos-que-ganaras-por-hora-593086
-No se pudo leer el artículo; no se publica para no salir corta: Buenas noticias | Incrementarán salario mínimo en 16 estados de EE.UU. desde el 1 de enero: Los nuevos montos que ganarás por hora
-[Famosos] CDN: texto leído 2674 letras -> https://cdn.com.do/internacionales/delcy-rodriguez-anuncia-3-355-viviendas-para-afectados-por-sismos/
-[Famosos] La Vanguardia: texto leído 2815 letras -> https://www.lavanguardia.com/internacional/20261227/11717530/delcy-rodriguez-anuncia-entrega-3-355-viviendas-afectados-seismos-venezuela.html
-[Famosos] AlMomento.net: texto leído 1549 letras -> https://almomento.net/venezuela-delcy-entregara-viviendas-afectados-por-seismos/
-Cambiada de sección: Famosos -> Internacionales: Delcy Rodríguez anuncia la entrega de 3.355 viviendas para afectados por los seísmos
-Rechazada por la revisión: Delcy Rodríguez anuncia la entrega de 3.355 viviendas para afectados por los seísmos -> cifras que no aparecen en las fuentes: 355
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/page-122710215.html
+No se pudo leer el artículo; no se publica para no salir corta: app de casino - Información de la aplicación
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/detail-122738284.aspx
+No se pudo leer el artículo; no se publica para no salir corta: Apex wallet login – App Details
+[Famosos] Diario Libre: texto leído 4907 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/27/operativo-navidad-de-cruz-roja-dominicana-para-emergencias/3759379
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. Lo que recibí es un texto de un solo medio (Diario Libre) que aparece cortado, y mis instrucciones piden reescribir noticias comb')
+Fuente no confiable, se salta: periodicocubano.com
+[Famosos] CDN: texto leído 2453 letras -> https://cdn.com.do/internacionales/fontana-de-trevi-15-millones-al-ano-para-ayuda-social/
+No encaja en ninguna sección, se salta: 1.5 millones de euros al año: la fortuna que extraen de la Fontana de Trevi
+[Famosos] El Dia.com.do: texto leído 1290 letras -> https://eldia.com.do/merengueros-el-festival-va-esta-noche-en-el-faro-a-colon-con-grandes-atracciones-del-genero/
+Cambiada de sección: Famosos -> República Dominicana: Merengueros El Festival va esta noche en el Faro a Colón con grandes atracciones del género
+Revisión: corregida (se corrigió "Zulinka y Miguel" en el inglés para mantener el español; se tradujo "Kukiká en la Calle" sin cam
 Fuente no confiable, se salta: periodicocubano.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: noticialdia.com
 Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: noticias.cubitanow.com
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: okdiario.com
-Fuente no confiable, se salta: sdpnoticias.com
-Fuente no confiable, se salta: guides.justwatch.com
-Fuente no confiable, se salta: nacionflix.com
-Fuente no confiable, se salta: oem.com.mx
-Fuente no confiable, se salta: uniradiobaja.com
-Fuente no confiable, se salta: adnmichoacan.com
+[Famosos] El Nuevo Día: texto leído 2437 letras -> https://www.elnuevodia.com/entretenimiento/farandula/notas/alexandra-fuentes-rompe-en-llanto-al-recibir-una-sorpresa-para-su-familia/
+Revisión: corregida (eliminé la atribución de "expolítico Kike" como dato propio del borrador — en la fuente es la carta/publicaci
+Fuente no confiable, se salta: trome.com
+Fuente no confiable, se salta: informador.mx
+[Famosos] Infobae: texto leído 7000 letras -> https://www.infobae.com/peru/2026/12/24/los-famosos-que-nos-dejaron-en-2026-actores-musicos-y-figuras-de-la-cultura-peruana-que-marcaron-generaciones/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los famosos que nos dejaron en 2026: actores, músicos y figuras de la cultura peruana que marcaron generaciones
+Fuente no confiable, se salta: que.es
 Fuente no confiable, se salta: debate.com.mx
-[Famosos] Infobae: texto leído 7000 letras -> https://www.infobae.com/peru/2026/12/24/las-separaciones-mas-sonadas-de-la-farandula-peruana-en-2026-parejas-que-terminaron-sus-relaciones/
-Revisión: corregida (se corrigió "Katia Condos y el periodista Federico Salazar" no hay error; se cambió "Varias de las parejas...
-[Famosos] La República: texto leído 0 letras -> https://larepublica.pe/espectaculos/2026/12/27/paul-michael-deja-atras-su-historia-con-pamela-lopez-y-sorprende-al-presentar-a-su-nueva-pareja-en-navidad-1964304
-[Famosos] Infobae: texto leído 4542 letras -> https://www.infobae.com/peru/2026/12/26/paul-michael-sorprende-en-navidad-quien-es-la-misteriosa-mujer-que-el-cantante-presento-en-sus-redes-sociales/
-Revisión: corregida (se atribuyó a Infobae lo que solo esa fuente publica, incluyendo la fuente de la reaparición en Navidad, el p
-[Deportes] Lidom: texto leído 3317 letras -> https://lidom.com/aguilas-cibaenas/luis-enrique-pena-el-mamut-encontro-en-una-segunda-oportunidad-la-fuerza-para-volver-al-beisbol-104771.html
-Revisión: corregida (se cambió "Mamút" a «Mamút» con comillas latinas en el título español para seguir el estilo de las fuentes; s
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/player/jorge-alcala-660896
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia con los datos que me diste. La única versión incluida es una página de estadísticas y perfil de MLB.com sobre el lanzador Jorge Alcala, con su historial ')
-[Deportes] NBA.com: texto leído 1826 letras -> https://www.nba.com/game/phx-vs-dal-0022600444/play-by-play
-[Deportes] Diario AS: texto leído 478 letras -> https://as.com/resultados/baloncesto/nba/2026_2027/directo/regular_a_62_6a7ece394097a71/previa/
-[Deportes] EL PAÍS: texto leído 1065 letras -> https://elpais.com/deportes/resultados/baloncesto/nba/2026_2027/directo/regular-a-62-6a7ece394097a71/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Phoenix Suns vs Dallas Mavericks Dec 26, 2026 Play-by-Play
-Fuente no confiable, se salta: blazers.com
-Fuente no confiable, se salta: celtics.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: meridiano.net
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: momentodeportivord.com
-Fuente no confiable, se salta: momentodeportivord.com
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: swingcompleto.com
-Es opinión o editorial, se salta: Así avanzó el Listín en el 2026
-[Deportes] Listín Diario: texto leído 6117 letras -> https://listindiario.com/la-republica/20261227/misas-lenguas-extranjeras-comunidad-encuentra-hogar-santo-domingo_935091.html
-Cambiada de sección: Deportes -> República Dominicana: Misas en lenguas extranjeras: una comunidad que encuentra su hogar en Santo Domingo
-Revisión: corregida (eliminé la afirmación de que "cada domingo dos parroquias" celebran misa en inglés, que no coincide con las f
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-Es opinión o editorial, se salta: Reporte del COE: una Primera fase de mal augurio
-Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: idealista.com
+Fuente no confiable, se salta: larazon.es
+Fuente no confiable, se salta: mendozatoday.com.ar
+[Famosos] Excélsior: texto leído 5314 letras -> https://www.excelsior.com.mx/espectaculos/quienes-terminaron-romance-famosos-que-separaron-2026
+Revisión: corregida (quité "Ariana Grande y Ethan Slater" del texto en español porque en las fuentes el anuncio público fue en jun
+[Deportes] Lidom: texto leído 4896 letras -> https://lidom.com/lidom/jesus-made-y-emil-morales-debutantes-mas-cotizados-104782.html
+Revisión: corregida (corregí "10 jugadores" a la cifra de la lista; reatribuí el ranking a MLB Pipeline como fuente explícita de L
+[Deportes] Lidom: texto leído 2075 letras -> https://lidom.com/tigres-del-licey/noelvi-marte-llega-con-entusiasmo-y-dispuesto-a-aportar-104789.html
+Revisión: corregida (eliminé "según informó Lidom" en la entrada; mantuve la atribución; corregí "dijo que se sentiría satisfecho"
 Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: lapropuestadigital.com
-[Precios y combustibles] El Dia.com.do: texto leído 4959 letras -> https://eldia.com.do/pepe-abreu-plantea-adelantar-revision-de-salarios/
-Cambiada de sección: Precios y combustibles -> República Dominicana: Pepe Abreu plantea adelantar revisión de salarios ante brecha entre sueldos y canasta familiar
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "entrevista"→ se mantiene; corregí la atribución de "la ley permite" y las
-Revisión: corregida (eliminé "entrevista"→ se mantiene; corregí la atribución de "la ley permite" y las cifras de porcentaje de in
-Fuente no confiable, se salta: noticia.do
-Fuente no confiable, se salta: directoriocubano.info
 Fuente no confiable, se salta: revistamercado.do
 Es opinión o editorial, se salta: Gestión económica, un año que se va y otro que viene
 Fuente no confiable, se salta: proceso.com.do
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: generacionxbox.com
-Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: xboxmaniac.es
-Fuente no confiable, se salta: comunidadxbox.com
-Fuente no confiable, se salta: duplos.cl
-Fuente no confiable, se salta: nintenderos.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: jeu.video
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: generacionxbox.com
-[Videojuegos] Hobbyconsolas: texto leído 2880 letras -> https://www.hobbyconsolas.com/videojuegos/como-conseguir-coche-mas-rapido-gta-6-no-te-fies-su-aspecto-inicial-alcanza-una-velocidad-9-9_7075574_0.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cómo conseguir el coche más rápido de GTA 6: no te fíes de su aspecto inicial, alcanza una velocidad de 9,9
-Fuente no confiable, se salta: jeu.video
+Fuente no confiable, se salta: directoriocubano.info
+Fuente no confiable, se salta: bloomberglinea.com
+Fuente no confiable, se salta: lapropuestadigital.com
+[Precios y combustibles] Acento: texto leído 3522 letras -> https://acento.com.do/economia/republica-dominicana-lidero-exportaciones-de-bebidas-del-caribe-en-2025-con-33-del-mercado-9814154.html
+Revisión: corregida (quité "Las cifras muestran" y "Detrás quedaron" por sonar a relleno, reemplacé "la historia es distinta" por 
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: t.co
-[Videojuegos] Diario Libre: texto leído 4898 letras -> https://www.diariolibre.com/revista/cultura/2026/12/27/lanzamientos-de-videojuegos-mas-esperados-2027/3759302
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los videojuegos más esperados de 2027 incluyen títulos emblemáticos
 Fuente no confiable, se salta: fantasymundo.com
-Fuente no confiable, se salta: generacionxbox.com
-[Videojuegos] Vandal: texto leído 3264 letras -> https://vandal.elespanol.com/noticia/2026361008/construye-el-mejor-castillo-de-arena-con-este-relajante-lanzamiento-de-steam-que-esta-encantando-a-los-jugadores/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Construye el mejor castillo de arena con este relajante lanzamiento de Steam que puedes conseguir con descuento
-Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 1.
+[Videojuegos] Ensegundos.do: texto leído 2661 letras -> https://ensegundos.do/2026/12/27/los-videojuegos-mas-esperados-de-2027-regresan-final-fantasy-god-of-war-y-kingdom-hearts-595eedef3c6f0531/
+[Videojuegos] BioBioChile: texto leído 4829 letras -> https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/27/god-of-war-final-fantasy-kingdom-hearts-megaman-y-otros-34-grandes-juegos-que-vuelven-en-2027.shtml
+[Videojuegos] El Mundo: texto leído 635 letras -> https://www.elmundo.es/papel/2026/12/27/6b3117a1fdddff54078b457e-video.html
+Revisión: corregida (ajusté "Metroid Ravenous" y otros nombres según fuentes, corregí "Tomb Raider: Legacy of Atlantis" como remak
+Instagram: 29 usadas en 24 horas, quedan 13; esta corrida sube hasta 2.
 Marcadores: 16 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-10 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 4 · ya vistas: 166 · ya cubiertas: 37 · no confiables: 80 · opinión: 6 · con texto leído: 23 · sin texto: 5 · medios juntados: 2 · con fuente oficial: 2 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 1 · descartadas por la IA: 10 · no son noticia (sin IA): 1 · cambiadas de sección: 5 · largas: 7 · ocultas (cortas): 3
-Para Instagram (tendencia 3): Apresan a hombre acusado de matar a otro tras una discusión pasional en Los Mina
+15 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 84 · ya cubiertas: 18 · no confiables: 46 · opinión: 4 · con texto leído: 20 · sin texto: 3 · medios juntados: 3 · con fuente oficial: 0 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 0 · error IA: 1 · descartadas por la IA: 5 · no son noticia (sin IA): 2 · cambiadas de sección: 4 · largas: 11 · ocultas (cortas): 3
+Para Instagram (tendencia 3): Final Fantasy VII, God of War y Kingdom Hearts marcan el regreso de grandes sagas en 2027
+Para Instagram (tendencia 3): República Dominicana incauta 70,000 galones de diésel que iban rumbo a Cuba
