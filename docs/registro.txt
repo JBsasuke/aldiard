@@ -1,99 +1,89 @@
-Corrida: 2026-12-28 02:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100')
+Corrida: 2026-12-28 03:48 PM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la compra de Banesco, BHD y Banreservas al rango real; la venta de Banco L
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 40, 5900, 6100, 6200')
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4167 letras -> https://presidencia.gob.do/noticias/gobierno-reafirma-que-republica-dominicana-es-un-oasis-de-paz-y-democracia-la-vez-que
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (se corrigió "tras la misma" y "Al término" sin cambios de fondo; se atribuyó la posición oficial a Bisonó com
-[República Dominicana] De Último Minuto: texto leído 2306 letras -> https://deultimominuto.com/nacionales/embajador-eeuu-cuba/
-Cambiada de sección: República Dominicana -> Internacionales: “No nos debemos inmiscuir”: embajador cubano sobre posición de RD ante ataque de EE. UU.
-Revisión: corregida (quité "Sus palabras generaron debate" del gancho y de la versión en inglés, porque las fuentes no lo menciona
-Salió corta (0 párrafos, 0 palabras, 2306 letras leídas); se oculta: “No nos debemos inmiscuir”: embajador cubano sobre posición de RD ante ataque de EE. UU.
-[República Dominicana] De Último Minuto: texto leído 2639 letras -> https://deultimominuto.com/nacionales/el-defensor-del-pueblo-busca/
-Revisión: corregida (quité "Ulloa poco concluyó"? no; cambié "Dominican Ombudsman" por "Ombudsman" en el título inglés por ser red
-[República Dominicana] De Último Minuto: texto leído 2348 letras -> https://deultimominuto.com/nacionales/embajador-cubano-en-rd-a-paises/
-Cambiada de sección: República Dominicana -> Internacionales: “Estados Unidos no tiene amigos”: embajador cubano en RD a países que respaldan ataque en La Habana
-Revisión: corregida (se quitó la frase "Que nos dejen vivir en paz" como cita directa: la fuente dice que lo repitió tres veces, p
-[República Dominicana] De Último Minuto: texto leído 1583 letras -> https://deultimominuto.com/nacionales/policia-localiza-sanos-y-salvos-2/
-[República Dominicana] N Digital: texto leído 1137 letras -> https://n.com.do/2026/12/28/pn-localiza-a-enfermera-y-adolescente-de-16-anos-reportados-desaparecidos-en-santiago/
+[República Dominicana] Ministerio de Vivienda, Hábitat y Edificaciones (MIVHED): texto leído 0 letras -> https://mivhed.gob.do/wp-content/uploads/2026/12/Listado-de-solicitudes-OAI-MIVHED-2022-2026.csv
+No se pudo leer el artículo; no se publica para no salir corta: Listado de solicitudes OAI, MIVHED, 2022-2026 - Mived
+[República Dominicana] De Último Minuto: texto leído 3087 letras -> https://deultimominuto.com/nacionales/policia-apresa-personas-santiago/
+Revisión: corregida (cambié "Hospital" por el nombre completo ya presente en fuentes sin cambio; corregí el título y el gancho par
+Salió corta (0 párrafos, 0 palabras, 3087 letras leídas); se oculta: Policía apresa a 18 personas y ocupa armas ilegales, drogas y vehículos robados en Santiago
+[República Dominicana] De Último Minuto: texto leído 1615 letras -> https://deultimominuto.com/nacionales/hombre-senalado-por-la-muerte/
+[República Dominicana] El Nuevo Diario: texto leído 1141 letras -> https://elnuevodiario.com.do/hallan-muerto-en-los-alcarrizos-a-hombre-que-previamente-habria-matado-su-pareja-en-haina/
+Revisión: corregida (corregí el nombre de la víctima a "Yudelkis/Yuderkis" según fuentes, aclaré que la víctima fue baleada en la 
+[República Dominicana] De Último Minuto: texto leído 2447 letras -> https://deultimominuto.com/entretenimiento/lenyi-radio-pide-ayuda/
+Cambiada de sección: República Dominicana -> Famosos: Lenyi Radio pide ayuda para recuperar mochila con cámaras y micrófonos que perdió en Cristo Rey
+Revisión: corregida (quité "el pasado 25 de diciembre" → "el 25 de diciembre" en el lead no cambió nada; cambios reales: se elimin
+[República Dominicana] De Último Minuto: texto leído 1849 letras -> https://deultimominuto.com/internacionales/diaz-canel-cuba-defendera-soberania/
+[República Dominicana] N Digital: texto leído 799 letras -> https://n.com.do/2026/12/28/diaz-canel-asegura-que-cuba-no-atacara-a-estados-unidos-pero-defendera-su-soberania/
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/pn-localiza-a-enfermera-y-adolescente-reportados-desaparecidos-en-santiago/
-Revisión: corregida (eliminé "¿Dónde estaban?" del gancho y la frase "Muestra que..." se mantuvo; ajusté "sanos y salvos" a "en bu
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 673 letras -> https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/
-Fuente oficial encontrada: The White House (.gov) 
-Revisión: corregida (eliminé "según informó la Casa Blanca" del texto en español y en inglés porque la fuente es la Casa Blanca, p
+[República Dominicana] Proceso: texto leído 3139 letras -> https://www.proceso.com.mx/internacional/2026/12/28/diaz-canel-advierte-a-trump-cuba-no-atacara-a-eu-386255.html
+Cambiada de sección: República Dominicana -> Internacionales: Díaz-Canel asegura que Cuba no atacará a EE. UU., pero defenderá su soberanía ante cualquier agresión
+Revisión: corregida (se quitó "Según Proceso" y la atribución de la ruptura diplomática y de la llamada a la ONU a Proceso; se atr
+[República Dominicana] De Último Minuto: texto leído 2298 letras -> https://deultimominuto.com/entretenimiento/mdl-entertainment-myke-towers/
+Error IA: ValueError('respuesta sin el formato esperado: Esta versión es un comunicado de prensa de la propia empresa (MDL Entertainment), publicado por un medio, no una noticia verificada por una fuente independiente ni una fuente oficial. Además, el texto')
+[República Dominicana] De Último Minuto: texto leído 1614 letras -> https://deultimominuto.com/el-tiempo/tiempo-en-miami-28-dic-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Tiempo en Miami hoy 28 de diciembre de 2026: sol y riesgo elevado de corrientes de resaca
+[República Dominicana] CDN: texto leído 4317 letras -> https://cdn.com.do/internacionales/estados-unidos/ee-uu-desplaza-16-aviones-cisterna-a-florida-por-tensiones-con-cuba/
+Cambiada de sección: República Dominicana -> Internacionales: EE.UU. desplaza una veintena de aviones cisterna a Florida en medio de tensiones con Cuba
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "según informaron este domingo" del CDN no aplica; ajusté la atribución de
+Revisión: corregida (eliminé "según informaron este domingo" del CDN no aplica; ajusté la atribución de la presencia de aviones en
+[República Dominicana] CDN: texto leído 3186 letras -> https://cdn.com.do/internacionales/cubanos-relatan-la-incursion-y-los-ataques-en-cuba/
+Cambiada de sección: República Dominicana -> Internacionales: "Nos despertaron las bombas" : cubanos relatan el ataque estadounidense
+Revisión: corregida (quité "Los detalles, en el texto." del gancho, cambié "Sánchez" a "Sánchez" sin cambios necesarios en el cuer
+[Dominicanos en EE.UU.] Autoridad Portuaria Dominicana.: texto leído 3066 letras -> https://portuaria.gob.do/rd-recibe-cerca-de-95-mil-cruceristas-durante-navidad-y-se-encamina-a-un-cierre-historico-de-ano/
+Fuente oficial encontrada: Autoridad Portuaria Dominicana. 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: RD recibe cerca de 95 mil cruceristas durante Navidad y se encamina a un cierre histórico de año
+Rechazada por la revisión: RD recibe cerca de 95 mil cruceristas durante Navidad y se encamina a un cierre histórico de año -> cifras que no aparecen en las fuentes: 60000, 94000, 95000
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: lanaciondominicana.com
 Fuente no confiable, se salta: diariodigitalrd.com
+Fuente no confiable, se salta: aviacionnews.com
 Fuente no confiable, se salta: proceso.com.do
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: eljaya.com
+[Dominicanos en EE.UU.] Diario Libre: texto leído 4190 letras -> https://www.diariolibre.com/deportes/baloncesto/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba/3760447
+Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Rafael Castro estira a 18 los dominicanos que han llegado a la NBA
+Revisión: corregida (se corrigió la mención a la lista de Diario Libre, que es de dominicanos que han disputado partidos; se quitó
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: cdndeportes.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: lapropuestadigital.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] Library of Congress (.gov): texto leído 0 letras -> https://hdl.loc.gov/loc.gdc/scd0001.0011897038A
-No se pudo leer el artículo; no se publica para no salir corta: Apuntes para la historia de la guerra entre México y los Estados Unidos.
-[Internacionales] Gobierno del Estado de México: texto leído 183 letras -> https://pagosytramites.edomex.gob.mx/agua/
-No se pudo leer el artículo; no se publica para no salir corta: Pago de Agua del Estado de México
-Fuente no confiable, se salta: dallasnews.com
-Fuente no confiable, se salta: usatoday.com
-Fuente no confiable, se salta: elpasotimes.com
-Fuente no confiable, se salta: latimes.com
-Fuente no confiable, se salta: ewtnnews.com
-Fuente no confiable, se salta: telemundoaustin.com
-Fuente no confiable, se salta: yaleclimateconnections.org
-Fuente no confiable, se salta: holanews.com
-Fuente no confiable, se salta: oem.com.mx
-Fuente no confiable, se salta: fomoera.com
-Fuente no confiable, se salta: facebook.com
-[Internacionales] La República: texto leído 0 letras -> https://larepublica.pe/latinos-en-usa/2026/12/28/grave-acusacion-contra-el-ice-dos-mujeres-mexicanas-denuncian-que-fueron-victimas-de-agresion-sexual-por-parte-de-agentes-en-eeuu-1674176
-No se pudo leer el artículo; no se publica para no salir corta: Grave acusación contra el ICE | Dos mujeres mexicanas denuncian que fueron víctimas de agresión sexual por parte de agentes en EE.UU.
-[Famosos] CDN: texto leído 1992 letras -> https://cdn.com.do/internacionales/schumer-afirma-que-trump-ataco-cuba-sin-consultar-al-congreso/
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Famosos] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/noticias/estados-unidos/article318757718.html
-[Famosos] El Comercio Perú: texto leído 872 letras -> https://elcomercio.pe/mundo/eeuu/el-lider-democrata-del-senado-de-estados-unidos-dice-que-donald-trump-no-consulto-al-congreso-sobre-ataque-a-cuba-chuck-schumer-ultimas-noticia/
-Cambiada de sección: Famosos -> Internacionales: Chuck Schumer afirma que Trump no consultó al Congreso sobre ataque a Cuba
-Revisión: corregida (se agregó la fecha y el lugar de la declaración según CDN/AFP, se quitó "New York Democrat" por no estar en e
-[Famosos] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/cartilla-civica-para-el-pueblo-dominicano-1951-autoria-propaganda-politica-y-participacion-de-los-artistas/
-Cambiada de sección: Famosos -> República Dominicana: Cartilla Cívica para el Pueblo Dominicano (1951): Autoría, propaganda política y participación de los artistas
-Rechazada por la revisión: Cartilla Cívica para el Pueblo Dominicano (1951): Autoría, propaganda política y participación de los artistas -> cifras que no aparecen en las fuentes: 0
+[Internacionales] County Of Sonoma (.gov): texto leído 501 letras -> https://calendar.sonomacounty.gov/sonomacounty/260235000?utm_source=bewith&utm_medium=calendar
+Fuente oficial encontrada: County Of Sonoma (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): LEGO Build Club & Rubik's Cube Corner
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/detail-122870978.aspx
+No se pudo leer el artículo; no se publica para no salir corta: BetonWin mercado libre – App Details
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/archive-122833643.aspx
+No se pudo leer el artículo; no se publica para no salir corta: remesas con criptomonedas – App Details
+[Famosos] Diario Libre: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Embajador cubano en RD niega que su gobierno desarrolle armamento militar para atacar a EE. UU.
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: elpais.hn
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: monitorlatino.com
-[Famosos] El Nuevo Diario: texto leído 4125 letras -> https://elnuevodiario.com.do/alberto-zayas-cierra-el-2026-con-el-ano-mas-grande-de-su-carrera-las-ceremonias-del-centenario-dos-documentales-y-grandes-escenarios/
-Revisión: corregida (corregí la fecha del Juego y quité atribuciones no sustentadas: "Premios Soberano" sin título exacto, "medall
+Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: elpais.hn
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: canal4tenerife.tv
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: caracol.com.co
-Fuente no confiable, se salta: rtvc.es
-Fuente no confiable, se salta: noticiasdeaqui.co
-Fuente no confiable, se salta: onsevilla.com
-Fuente no confiable, se salta: lamejor.com.mx
 Fuente no confiable, se salta: facebook.com
 Fuente no confiable, se salta: oem.com.mx
 Fuente no confiable, se salta: formulatv.com
 Fuente no confiable, se salta: oem.com.mx
+[Famosos] El Universal: texto leído 2498 letras -> https://www.eluniversal.com.mx/espectaculos/irina-baeva-celebra-el-cumpleanos-de-giovanni-medina-en-medio-de-las-especulaciones-de-separacion/
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió "Irina Baeva felicita... desde la Antártida" de "Irina Baeva felicita.
+Revisión: corregida (se corrigió "Irina Baeva felicita... desde la Antártida" de "Irina Baeva felicita... en su cumpleaños"; se at
 Fuente no confiable, se salta: quinto-poder.mx
-Fuente no confiable, se salta: heraldousa.com
 Fuente no confiable, se salta: gobiznext.com
+Fuente no confiable, se salta: panoramaweb.com.mx
 Fuente no confiable, se salta: fotogramas.es
 Fuente no confiable, se salta: kinoafisha.info
 Fuente no confiable, se salta: forbesargentina.com
@@ -102,29 +92,27 @@ Fuente no confiable, se salta: vietnam.vn
 Fuente no confiable, se salta: articulo14.es
 Fuente no confiable, se salta: escribiendocine.com
 Fuente no confiable, se salta: fmmundo.com
+Fuente no confiable, se salta: elosceolastar.com
 Fuente no confiable, se salta: canariasenpleno.com
-[Famosos] La Nación: texto leído 3697 letras -> https://assets.nacion.com/viva/ataque-de-estados-unidos-a-cuba-famosos-se-dividen/73E22YAE3ZDG3L7AQ6GO5IWFSI/story/
-[Famosos] La Nación Costa Rica: texto leído 3697 letras -> https://www.nacion.com/viva/ataque-de-estados-unidos-a-cuba-famosos-se-dividen/73E22YAE3ZDG3L7AQ6GO5IWFSI/story/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Ataque de Estados Unidos a Cuba: famosos se dividen entre la celebración y la indignación
+Fuente no confiable, se salta: xn--eltequeo-j3a.com
 Fuente no confiable, se salta: indiehoy.com
-Fuente no confiable, se salta: diariosigloxxi.com
-Fuente no confiable, se salta: que.es
-Fuente no confiable, se salta: caracol.com.co
-Fuente no confiable, se salta: rtvc.es
-Fuente no confiable, se salta: lavoz.com.ar
-[Famosos] HOLA: texto leído 4656 letras -> https://www.hola.com/us-es/celebrities/20261228943203/famosos-reaccionan-ataques-contra-cuba/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Famosos se pronuncian y expresan su postura ante los ataques contra Cuba
-[Famosos] HOLA: texto leído 3938 letras -> https://www.hola.com/actualidad/20261228943250/cristina-saavedra-auroras-boreales-salida-television-cambios-personales-y-profesionales/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Cristina Saavedra recupera la sonrisa bajo las auroras boreales tras los años más duros de su vida: "Un día mirarás al cielo..."
-[Deportes] Lidom: texto leído 1581 letras -> https://lidom.com/leones-del-escogido/ramon-santiago-resalta-la-resiliencia-del-escogido-104907.html
-Revisión: corregida (eliminé "y permitió una carrera" duplicado no; corregí "Santiago credited the bullpen..." para alinear con la
-[Deportes] MLB.com: texto leído 273 letras -> https://www.mlb.com/es/video/solida-apertura-de-luis-payan-x6693
-No se pudo leer el artículo; no se publica para no salir corta: Sólida apertura de Luis Payán
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/jalisco-vs-nayarit/2026/12/26/850251
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Jalisco at Nayarit, Probable Pitchers, Lineups, and more
-[Deportes] Diario Libre: texto leído 2024 letras -> https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-erik-gonzalez-quiere-decir-adios-al-juego-de-pelota-como-ss/3759575
-Revisión: corregida (la ortografía y los datos ya coincidían con las fuentes; corregí la atribución de los 58 hits, que la fuente 
-Fuente no confiable, se salta: bloomberglinea.com
+[Famosos] N Digital: texto leído 2230 letras -> https://n.com.do/2026/12/28/myke-towers-estrena-el-padrino-tras-visita-a-rd-y-vuelve-a-sus-raices-en-el-rap/
+Revisión: corregida (ajusté "estrenó" y "reencontrarse" para fidelidad a la fuente, atribuí a N Digital lo del "reencuentro" y la 
+Video de YouTube agregado: Myke Towers - EL PADRINO (Official Music Video)
+[Deportes] MLB.com: texto leído 287 letras -> https://www.mlb.com/es/video/naranjeros-producen-4-con-2-jonrones
+No se pudo leer el artículo; no se publica para no salir corta: Tolentino y Calhoun dan jonrones en el 3ro | 28/12/2026
+[Deportes] NBA.com: texto leído 112 letras -> https://www.nba.com/watch/video/game-recap-cavaliers-123-wizards-104-dec-27
+No se pudo leer el artículo; no se publica para no salir corta: Game Recap: Cavaliers 123, Wizards 104 (Dec. 27)
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Deportes] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/mbappe-lamine-yamal-putellas-y-cristiano-figuras-de-los-globe-soccer/
+[Deportes] El Universo: texto leído 2438 letras -> https://www.eluniverso.com/deportes/futbol/globe-soccer-awards-2026-kylian-mbappe-lamine-yamal-alexia-putellas-y-cristiano-ronaldo-entre-los-grandes-ganadores-nota/
+[Deportes] Infobae: texto leído 6200 letras -> https://www.infobae.com/america/agencias/2026/12/28/mbappe-lamine-yamal-y-alexia-lideran-el-palmares-de-los-globe-soccer-awards-2026/
+Revisión: corregida (corregí el nombre del entrenador de LaLiga a Hansi Flick ya estaba bien; cambié el mejor entrenador de selecc
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Deportes] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/centro-leon-inaugura-exposicion-sobre-riqueza-espiritual-de-la-navidad/
+No se pudo leer el artículo; no se publica para no salir corta: Centro León inaugura exposición sobre riqueza espiritual de la Navidad
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/las-revelaciones-de-liga-menor-en-el-2026-uno-por-cada-equipo
+Revisión: corregida (corregí la cifra del ranking de Flemming a puesto 28 según fuentes, ya que el borrador no decía la ubicación 
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: latribuna.hn
 Fuente no confiable, se salta: elpregonerord.com
@@ -135,21 +123,34 @@ Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: beritajejaring.co.id
-Fuente no confiable, se salta: nintenduo.com
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: nintenderos.com
-Fuente no confiable, se salta: profesionalreview.com
-Fuente no confiable, se salta: tarreo.com
-Fuente no confiable, se salta: nextn.es
-Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: ixbt.games
 Fuente no confiable, se salta: generacionxbox.com
-[Videojuegos] Hobbyconsolas: texto leído 4609 letras -> https://www.hobbyconsolas.com/videojuegos/microsoft-no-vendera-xbox-asegura-un-nuevo-informe-pero-no-se-descarta-convertirla-una-subsidiaria-mientras-project-helix-podria-presentarse-verano-2027_7078477_0.html
-Revisión: corregida (eliminé la atribución de "Corden lo dijo en su informe" donde la fuente habla de podcast; ajusté que la infor
-Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 2.
+Fuente no confiable, se salta: es.gamegpu.com
+[Videojuegos] Infobae: texto leído 5174 letras -> https://www.infobae.com/malditos-nerds/2026/12/28/halo-llega-a-90-millones-de-ventas-mientras-prepara-su-regreso-al-cine/
+Rechazada por la revisión: Halo llega a 90 millones de ventas mientras prepara su regreso al cine -> cifras que no aparecen en las fuentes: 75
+Fuente no confiable, se salta: profesionalreview.com
+Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: generacionxbox.com
+Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: generacionxbox.com
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
+Fuente no confiable, se salta: profesionalreview.com
+Fuente no confiable, se salta: notebookcheck.org
+Fuente no confiable, se salta: tarreo.com
+Fuente no confiable, se salta: generacionxbox.com
+Fuente no confiable, se salta: geeknetic.es
+Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: root-nation.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: hellofriki.com
+[Videojuegos] Hobbyconsolas: texto leído 2884 letras -> https://www.hobbyconsolas.com/videojuegos/intergalactic-afina-su-fecha-estreno-ps5-podria-estar-listo-menos-un-ano-segun-nuevas-filtraciones_7078437_0.html
+Revisión: corregida (la fuente principal es Hobbyconsolas, no Bonus-XP; Bonus-XP solo aparece como fuente de la confirmación de "v
+Traducidas al inglés: 1 (quedan 0 por traducir)
+Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
 Marcadores: 18 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-16 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 153 · ya cubiertas: 26 · no confiables: 90 · opinión: 0 · con texto leído: 18 · sin texto: 7 · medios juntados: 4 · con fuente oficial: 2 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 2 · error IA: 0 · descartadas por la IA: 3 · no son noticia (sin IA): 5 · cambiadas de sección: 4 · largas: 10 · ocultas (cortas): 6
-Para Instagram (tendencia 4): Caricom advierte del "grave impacto" de una acción militar de EE.UU. contra Cuba
-Para Instagram (tendencia 3): Policía localiza sanos y salvos a enfermera y adolescente desaparecidos en Santiago
+19 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 169 · ya cubiertas: 30 · no confiables: 74 · opinión: 0 · con texto leído: 21 · sin texto: 8 · medios juntados: 5 · con fuente oficial: 2 · aprobadas por la revisión: 0 · corregidas por la revisión: 12 · rechazadas por la revisión: 2 · con video: 1 · con foto oficial: 0 · error IA: 1 · descartadas por la IA: 2 · no son noticia (sin IA): 5 · cambiadas de sección: 6 · largas: 11 · ocultas (cortas): 8
+Para Instagram (tendencia 4): Rafael Castro debuta en la NBA con los Atlanta Hawks y suma 18 dominicanos en la liga
+Para Instagram (tendencia 4): Rafael Castro, el dominicano de 23 años que debuta en la NBA con los Hawks
