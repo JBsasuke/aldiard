@@ -1,27 +1,30 @@
-Corrida: 2026-12-28 01:48 AM (hora RD)
+Corrida: 2026-12-28 02:48 AM (hora RD)
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
 Es opinión o editorial, se salta: Flujo de Actividad - Instituto Dominicano de Meteorología (INDOMET)-Organizaciones
-Es opinión o editorial, se salta: Flujo de Actividad - Suprema Corte de Justicia y Consejo del Poder Judicial (PJ)-Organizaciones
-[República Dominicana] Datos.gob.do: texto leído 5908 letras -> https://datos.gob.do/es/organization/activity/instituto-nacional-del-cancer-rosa-emilia-sanchez-perez-de-tavarez-incart?after=1628621796.653312
-Fuente oficial encontrada: Datos.gob.do 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Flujo de Actividad - Instituto Nacional del Cáncer Rosa Emilia Sánchez Pérez de Tavares (INCART)-Organizaciones
-Es opinión o editorial, se salta: Flujo de Actividad - Centro de Educación Médica de Amistad Dominico Japonesa (CEMADOJA)-Organizaciones
-[República Dominicana] centralnoticias.gob.do: texto leído 4497 letras -> https://centralnoticias.gob.do/caasd-aumenta-produccion-de-agua-potable-a-mas-de-520-millones-de-galones-diarios-durante-2026/
-[República Dominicana] Corporación de Acueducto y Alcantarillado de Santo Domingo: texto leído 4767 letras -> https://portal.caasd.gob.do/noticias/caasd-aumenta-produccion-de-agua-potable-a-mas-de-520-millones-de-galones-diarios-durante-2026/
-[República Dominicana] Diario Libre: texto leído 4703 letras -> https://www.diariolibre.com/actualidad/ciudad/2026/12/27/caasd-produce-102-mm-de-galones-mas-de-agua-al-dia-que-en-2025/3759584
-[República Dominicana] Noticias SIN: texto leído 3168 letras -> https://noticiassin.com/pais/nacional/2026/12/27/caasd-eleva-a-540-millones-la-produccion-de-agua-potable-en-2026-2196187/
-Fuente oficial encontrada: centralnoticias.gob.do, Corporación de Acueducto y Alcantarillado de Santo Domingo | para completar: Diario Libre
-Rechazada por la revisión: CAASD aumenta producción de agua potable a más de 520 millones de galones diarios durante 2026 -> cifras que no aparecen en las fuentes: 100
-[República Dominicana] Noticias SIN: texto leído 3234 letras -> https://noticiassin.com/pais/nacional/2026/12/27/pimentel-juramenta-docentes-en-la-vega-y-llama-a-defender-a-la-fp-2196326/
-Revisión: corregida (se quitó "vinculada al PLD" del lugar de la atribución para mantenerla en la fuente; se corrigió "Eugenio Mar
-[República Dominicana] Noticias SIN: texto leído 1918 letras -> https://noticiassin.com/tag/estados-y-stickers-de-whatsapp/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo redactar esta noticia. La versión que me pasaste es la portada de un sitio de noticias (menús, listas de secciones y un enlace a "últimas noticias"), y no contiene ninguna noticia ')
-[República Dominicana] Noticias SIN: texto leído 1917 letras -> https://noticiassin.com/tag/epidemia-de-dengue-2027/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): epidemia de dengue 2027
-[República Dominicana] CDN: texto leído 3305 letras -> https://cdn.com.do/internacionales/milei-critica-el-socialismo-y-pide-liberar-a-cuba/
-[República Dominicana] El Universal: texto leído 3207 letras -> https://www.eluniversal.com.mx/mundo/milei-promete-apoyar-la-liberacion-de-cuba-arremete-contra-el-fracaso-del-socialismo-y-el-regimen-castrista/
-Cambiada de sección: República Dominicana -> Internacionales: Milei arremete contra el régimen cubano y pide la liberación de la isla
-Revisión: corregida (se corrigió "pidió" a "prometió apoyar" en el título y se atribuyeron a Milei las frases sobre el 95 % y el "
+[República Dominicana] Museos RD: texto leído 1380 letras -> https://museosrd.gob.do/evento/noche-larga-de-museos-version-navidad-2026/
+Fuente oficial encontrada: Museos RD 
+Revisión: corregida (quité "Ese mismo día" → aclaré "el sábado 5"? No: cambié "a las 9:30 p. m." sin cambios; principalmente ajust
+[República Dominicana] CDN: texto leído 4504 letras -> https://cdn.com.do/internacionales/elecciones-en-serbia-baja-participacion-y-sin-incidentes-graves/
+[República Dominicana] El Nuevo Diario: texto leído 2637 letras -> https://elnuevodiario.com.do/las-presidenciales-serbias-discurren-sin-incidentes-graves-y-con-muy-baja-participacion/
+Cambiada de sección: República Dominicana -> Internacionales: Elecciones en Serbia transcurren con baja participación y sin incidentes graves
+Revisión: corregida (corregí la fecha de apertura de la investigación de Karic, que según las fuentes fue en 2006 y el archivo en 
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/coe-analizara-puntos-criticos-de-accidentalidad/
+No se pudo leer el artículo; no se publica para no salir corta: COE analizará puntos críticos de accidentalidad
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/internacionales/jefe-de-la-dea-elogia-resultados-de-rd-contra-el-narcotrafico/
+No se pudo leer el artículo; no se publica para no salir corta: Jefe de la DEA elogia resultados de RD contra el narcotráfico
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/actualidad/navidad-genero-4-6-millones-de-desplazamientos-en-republica-dominicana/
+[República Dominicana] PRENSA GOBIERNO DE MENDOZA: texto leído 5270 letras -> https://prensa.mendoza.gob.ar/mendoza-recibio-mas-de-55-mil-turistas-durante-el-fin-de-semana-xl-de-navidad-y-genero-un-impacto-economico-superior-a-los-22-900-millones/
+Fuente oficial encontrada: PRENSA GOBIERNO DE MENDOZA 
+Rechazada por la revisión: Navidad generó 4.6 millones de desplazamientos en República Dominicana -> cifras que no aparecen en las fuentes: 229, 55000
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/gente/estilo/es-normal-sentirse-triste-durante-las-fiestas-navidenas/
+No se pudo leer el artículo; no se publica para no salir corta: ¿Es normal sentirse triste durante las fiestas navideñas?
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+Es opinión o editorial, se salta: El amor también se construye en equipo
+Es opinión o editorial, se salta: Presentes las amenazas de invasión a Cuba
 Fuente no confiable, se salta: expansion.mx
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: robertocavada.com
@@ -34,22 +37,26 @@ Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
+[Dominicanos en EE.UU.] Noticias SIN: texto leído 1187 letras -> https://noticiassin.com/mundo/2026/12/27/buscan-a-tres-hombres-tras-un-disparo-en-un-centro-comercial-de-nueva-jersey-2196311/
+[Dominicanos en EE.UU.] Univision: texto leído 2481 letras -> https://www.univision.com/local/nueva-york-wxtv/buscan-sospechoso-american-dream-mall-tiroteo-east-rutherford-nueva-jersey
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Buscan a tres hombres tras un disparo en un centro comercial de Nueva Jersey (EE.UU.)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Según la investigación preliminar"→ mantenido; corregí "de acuerdo con repo
+Revisión: corregida (quité "Según la investigación preliminar"→ mantenido; corregí "de acuerdo con reportes de medios" en el párra
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: espn.com.pa
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: cartademexico.com
 Fuente no confiable, se salta: amexi.com.mx
 Fuente no confiable, se salta: elsoldelaflorida.com
-[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/Download_PDFS/browse/LaHistoriaDeLionelMessi/T0WCrP704548
-No se pudo leer el artículo; no se publica para no salir corta: La Historia De Lionel Messi
-[Internacionales] City of Wilsonville, Oregon (.gov): texto leído 699 letras -> https://www.wilsonvilleoregon.gov/Calendar.aspx?EID=3678&month=1&year=2027&day=27&calType=0
-Fuente oficial encontrada: City of Wilsonville, Oregon (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Calendar • Spanish Storytime
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/Article-122877822.aspx
+No se pudo leer el artículo; no se publica para no salir corta: resultados del fútbol de ayer – App Details
 No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
-[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/Article-122868249/
-No se pudo leer el artículo; no se publica para no salir corta: tiempo – App Details
-[Famosos] Diario Libre: texto leído 7000 letras -> https://www.diariolibre.com/revista/cultura/2026/12/28/entretenimiento-y-cultura-dominicana-destacan-por-talento/3759366
-La IA la descartó (no es noticia, rumor, opinión o publicidad): El año en que el talento dominicano conquistó nuevos escenarios
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/mipnews-122887169.htm
+No se pudo leer el artículo; no se publica para no salir corta: lotería del Quindío – App Details
+No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/archive-122828611.html
+No se pudo leer el artículo; no se publica para no salir corta: Casino en línea – App Details
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
@@ -59,15 +66,6 @@ Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: tropicanafm.com
 Fuente no confiable, se salta: oncenoticias.hn
 Fuente no confiable, se salta: noticialdia.com
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: oem.com.mx
-Fuente no confiable, se salta: formulatv.com
-Fuente no confiable, se salta: karlobag.eu
-Fuente no confiable, se salta: es.martincid.com
-Fuente no confiable, se salta: heraldousa.com
-Fuente no confiable, se salta: panoramaweb.com.mx
-Fuente no confiable, se salta: esbarrio.com
-Fuente no confiable, se salta: es.martincid.com
 Fuente no confiable, se salta: forbesargentina.com
 Fuente no confiable, se salta: cinencuentro.com
 Fuente no confiable, se salta: articulo14.es
@@ -75,98 +73,110 @@ Fuente no confiable, se salta: mundiario.com
 Fuente no confiable, se salta: filasiete.com
 Fuente no confiable, se salta: economis.com.ar
 Fuente no confiable, se salta: escribiendocine.com
-Fuente no confiable, se salta: huffingtonpost.es
 Fuente no confiable, se salta: mundiario.com
+Fuente no confiable, se salta: huffingtonpost.es
 Fuente no confiable, se salta: elhorizonte.mx
 Fuente no confiable, se salta: caracol.com.co
 Fuente no confiable, se salta: deia.eus
 Fuente no confiable, se salta: lavoz.com.ar
 Fuente no confiable, se salta: que.es
 Fuente no confiable, se salta: tvsantiago.icrt.cu
-[Famosos] HOLA: texto leído 2042 letras -> https://www.hola.com/actualidad/20261227942245/marta-hazas-regalos-navidad-bicicleta-muneca-marilyn-monroe/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Marta Hazas: "Siempre tuve regalos muy especiales en Navidad: desde una bicicleta superchula a una muñeca de Marilyn Monroe"
-[Famosos] Infobae: texto leído 3809 letras -> https://www.infobae.com/teleshow/2026/12/28/uma-thurman-a-pura-belleza-al-natural-en-punta-del-este-look-relajado-parador-y-buena-compania/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Uma Thurman, a pura belleza al natural en Punta del Este: look relajado, parador y buena compañía
-[Famosos] Infobae: texto leído 4540 letras -> https://www.infobae.com/teleshow/2026/12/27/gaston-edul-confirmo-que-esta-de-novio-quien-es-oriana-barquet-ex-de-juan-martin-del-potro-y-como-comenzo-su-relacion/
-Rechazada por la revisión: Gastón Edul confirmó que está de novio: quién es Oriana Barquet, ex de Juan Martín del Potro, y cómo comenzó su relación -> cifras que no aparecen en las fuentes: 24000, 33000
-[Famosos] Infobae: texto leído 4056 letras -> https://www.infobae.com/teleshow/2026/12/28/la-furia-de-miriam-lanzoni-con-sus-vecinos-por-un-contenedor-de-basura-la-gente-es-muy-mugrienta/
-Revisión: corregida (eliminé el "Lanzoni se volvió tendencia" sin respaldo en la fuente, aclaré que la fuente es el posteo/video y
-[Famosos] Univision: texto leído 3216 letras -> https://www.univision.com/noticias/trending/un-experimento-culinario-a-la-hora-del-almuerzo-dio-origen-al-famoso-cheesesteak-de-filadelfia-consolidandolo-en-la-historia-gastronomica-de-estados-unidos
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Un experimento culinario a la hora del almuerzo dio origen al famoso cheesesteak de Filadelfia, consolidándolo en la historia gastronómica de Estados Unidos
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/bravos-vs-caribes/2026/12/27/870018/final
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Bravos 3, Caribes 0 Resultado Final (27/12/2026)
-[Deportes] MLB.com: texto leído 6169 letras -> https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy
-Rechazada por la revisión: How 'The Streak' documentary led to life-saving gift from batboy to former player -> cifras que no aparecen en las fuentes: 1989
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/toni-costa-rompe-silencio-rumores-nuevo-romance-12422280
+No se pudo leer el artículo; no se publica para no salir corta: Toni Costa rompe el silencio ante los rumores de romance con una presentadora costarricense: “Es más de lo mismo”
+[Famosos] Univision: texto leído 2133 letras -> https://www.univision.com/horoscopos/virgo-horoscopo-del-lunes-28-de-diciembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Virgo, horóscopo del lunes 28 de diciembre de 2026: no descuides tus vínculos por las obligaciones
+[Famosos] Univision: texto leído 2199 letras -> https://www.univision.com/horoscopos/sagitario-horoscopo-del-lunes-28-de-diciembre-de-2026
+[Famosos] El Universal: texto leído 7000 letras -> https://www.eluniversal.com.mx/plus/horoscopo/noticias/horoscopo-de-hoy-28-de-diciembre-de-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sagitario, horóscopo del lunes 28 de diciembre de 2026: una conversación puede cambiarlo todo
+[Famosos] Univision: texto leído 2206 letras -> https://www.univision.com/horoscopos/escorpion-horoscopo-del-lunes-28-de-diciembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Escorpión, horóscopo del lunes 28 de diciembre de 2026: tus palabras pueden cambiarlo todo
+[Famosos] Univision: texto leído 2215 letras -> https://www.univision.com/horoscopos/cancer-horoscopo-del-lunes-28-de-diciembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Cáncer, horóscopo del lunes 28 de diciembre de 2026: tu renacer no admite prisa
+[Famosos] Univision: texto leído 2153 letras -> https://www.univision.com/horoscopos/libra-horoscopo-del-lunes-28-de-diciembre-de-2026
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Libra, horóscopo del lunes 28 de diciembre de 2026: lo pequeño puede abrir puertas
 Fuente no confiable, se salta: nuggets.com
-[Deportes] NBA.com: texto leído 110 letras -> https://www.nba.com/watch/video/game-recap-grizzlies-122-clippers-100-dec-26
-No se pudo leer el artículo; no se publica para no salir corta: Game Recap: Grizzlies 122, Clippers 100 (Dec. 26)
+[Deportes] NBA.com: texto leído 1881 letras -> https://www.nba.com/watch/video/game-recap-wizards-123-trail-blazers-113-dec-26
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Game Recap: Wizards 123, Trail Blazers 113 (Dec. 26)
+Fuente no confiable, se salta: beisbolmundial.com
+Fuente no confiable, se salta: albat.com
+Fuente no confiable, se salta: starnewskorea.com
+Fuente no confiable, se salta: swingcompleto.com
+[Deportes] AlMomento.net: texto leído 2730 letras -> https://almomento.net/peloteros-dominicanos-de-gl-podrian-jugar-en-mexico-2027/
+Revisión: corregida (quité "Según AlMomento.net" del párrafo para atribuir la mención de Rosario a la fuente correcta sin repetirl
+Fuente no confiable, se salta: elemergente.com
+Fuente no confiable, se salta: momentodeportivord.com
+Fuente no confiable, se salta: albat.com
+Fuente no confiable, se salta: audacy.com
+[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910864/celtics-cavaliers
+No se pudo leer el artículo; no se publica para no salir corta: Celtics vs. Cavaliers (1 de Abr., 2027) Resultados en Vivo
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Deportes] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/leones-y-ac-tienen-su-historia-luego-de-la-era-de-expansion-en-lidom/
-No se pudo leer el artículo; no se publica para no salir corta: Leones y AC tienen su historia luego de la era de expansión en Lidom
+[Deportes] AP News: texto leído 0 letras -> https://apnews.com/article/mccain-thunder-rockets-topic-nba-4991d44141851b8518579e4b40c71fd3
+No se pudo leer el artículo; no se publica para no salir corta: El Thunder vence 119-102 a los Rockets pese a bajas; Jared McCain anota 29
+Fuente no confiable, se salta: superregional.com
+[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/basquetbol/nba/juego?juegoId=401910202
+No se pudo leer el artículo; no se publica para no salir corta: Spurs 132-96 Hawks (27 de Dic., 2026) Resultado Final
+Fuente no confiable, se salta: audacy.com
 No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Deportes] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/eo-y-leones-inician-el-round-robin-con-triunfos/
-[Deportes] El Nacional: texto leído 6357 letras -> https://www.elnacional.com/2026/12/aguilas-vencio-a-leones-en-maracaibo-termino-la-temporada-con-racha-de-nueve-triunfos-y-clasifico-directo-al-round-robin/
-Revisión: corregida (cambié la cadena de carreras del sexto y séptimo inning, invertí los equipos de Lara, corregí el marcador a 5
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Deportes] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/deportes/polideportivo/mccain-y-topic-guian-a-oklahoma-al-triunfo/
-No se pudo leer el artículo; no se publica para no salir corta: McCain y Topic guian a Oklahoma al triunfo
+[Deportes] AP News: texto leído 0 letras -> https://apnews.com/article/miller-hornets-heat-nba-remontada-2403a147399bda628d013cddba8a4bf7
+No se pudo leer el artículo; no se publica para no salir corta: Brandon Miller lidera a los Hornets en remontada de 22 para vencer 129-123 al Heat
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: elfinancierocr.com
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: lineadirectaportal.com
-[Precios y combustibles] Diario Libre: texto leído 5162 letras -> https://www.diariolibre.com/politica/general/2026/12/28/leonel-cumple-73-anos-y-perfila-su-agenda-electoral-y-felicitaciones/3759527
-Cambiada de sección: Precios y combustibles -> República Dominicana: Leonel cumple 73 años y perfila su agenda electoral entre felicitaciones
-Revisión: corregida (corregido "Leonel Fernández" de la fuente; el borrador dice "celebró sus 73 años", el texto de la fuente dice
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: portugalresident.com
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: lapropuestadigital.com
-[Videojuegos] Nintendo: texto leído 907 letras -> https://es-americas-support.nintendo.com/app/topics/detail/p/172/c/190/page/3
+[Videojuegos] Nintendo: texto leído 2504 letras -> https://www.nintendo.com/es-co/store/products/ocean-shark-survival-float-home-builder-simulator-sea-explorer-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Apps y otros productos: Centro de servicio
-Fuente no confiable, se salta: notebookcheck.org
-Fuente no confiable, se salta: jeu.video
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: imdb.com
-Fuente no confiable, se salta: jeu.video
-Fuente no confiable, se salta: jeu.video
-Fuente no confiable, se salta: jeu.video
-Fuente no confiable, se salta: jeu.video
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Ocean Shark Survival - Float Home Builder Simulator: Sea Explorer
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Videojuegos] Diario AS: texto leído 6701 letras -> https://as.com/meristation/noticias/los-lanzamientos-de-videojuegos-mas-destacados-de-la-semana-desde-el-28-de-diciembre-al-3-de-enero-de-2027-f202612-n/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los lanzamientos de videojuegos más destacados de la semana desde el 28 de diciembre al 3 de enero de 2027
 Fuente no confiable, se salta: tvazteca.com
 Fuente no confiable, se salta: instagram.com
 Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: elcomercio.com
 Fuente no confiable, se salta: sipse.com
+Fuente no confiable, se salta: elcomercio.com
 Fuente no confiable, se salta: fantasymundo.com
-Fuente no confiable, se salta: notebookcheck.org
+Fuente no confiable, se salta: cinemascomics.com
 Fuente no confiable, se salta: prensamercosur.org
-Fuente no confiable, se salta: cinemascomics.com
 Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: notebookcheck.org
 Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: tvazteca.com
 Fuente no confiable, se salta: cinemascomics.com
-Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: tvazteca.com
 Fuente no confiable, se salta: nintenduo.com
 Fuente no confiable, se salta: ixbt.games
 Fuente no confiable, se salta: pcmrace.com
 Fuente no confiable, se salta: jadwallive.com
-Fuente no confiable, se salta: nintenderos.com
 Fuente no confiable, se salta: universo-nintendo.com.mx
-Fuente no confiable, se salta: nintenduo.com
+Fuente no confiable, se salta: nintenderos.com
 Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: nintenduo.com
 Fuente no confiable, se salta: es.gamegpu.com
 Fuente no confiable, se salta: ixbt.games
 Fuente no confiable, se salta: generacionxbox.com
 Fuente no confiable, se salta: tvazteca.com
 Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: players4players.com
 Fuente no confiable, se salta: comunidadxbox.com
-Fuente no confiable, se salta: xboxmaniac.es
 Fuente no confiable, se salta: generacionxbox.com
 Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: notebookcheck.org
+Fuente no confiable, se salta: jeu.video
+Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: imdb.com
+Fuente no confiable, se salta: notebookcheck.org
+Fuente no confiable, se salta: jeu.video
+Fuente no confiable, se salta: jeu.video
+Fuente no confiable, se salta: jeu.video
+Fuente no confiable, se salta: jeu.video
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 18 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 165 · ya cubiertas: 22 · no confiables: 101 · opinión: 3 · con texto leído: 21 · sin texto: 7 · medios juntados: 2 · con fuente oficial: 4 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 3 · con video: 0 · con foto oficial: 0 · error IA: 1 · descartadas por la IA: 8 · no son noticia (sin IA): 3 · cambiadas de sección: 2 · largas: 5 · ocultas (cortas): 6
+15 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 5 · ya vistas: 193 · ya cubiertas: 25 · no confiables: 102 · opinión: 3 · con texto leído: 16 · sin texto: 12 · medios juntados: 2 · con fuente oficial: 3 · aprobadas por la revisión: 0 · corregidas por la revisión: 4 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 1 · error IA: 0 · descartadas por la IA: 8 · no son noticia (sin IA): 3 · cambiadas de sección: 2 · largas: 4 · ocultas (cortas): 11
