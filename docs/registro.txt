@@ -1,142 +1,138 @@
-Corrida: 2026-12-28 11:48 AM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 220, 5900, 6100')
+Corrida: 2026-12-28 12:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6100')
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-[República Dominicana] Presidencia de la República Dominicana: texto leído 1188 letras -> https://presidencia.gob.do/noticias/republica-dominicana-alcanza-un-nuevo-record-aeronautico-con-224436-operaciones-aereas
-[República Dominicana] El Nuevo Diario: texto leído 1328 letras -> https://elnuevodiario.com.do/rd-alcanza-record-con-224436-operaciones-aereas-y-mas-de-20-5-millones-de-pasajeros-movilizados-antes-de-finalizar-el-ano/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
-Rechazada por la revisión: República Dominicana alcanza un nuevo récord aeronáutico con 224,436 operaciones aéreas -> cifras que no aparecen en las fuentes: 280, 906
-[República Dominicana] De Último Minuto: texto leído 2787 letras -> https://deultimominuto.com/nacionales/lesbianas-piden-codigo-penal/
-Revisión: corregida (se cambió el titular y el gancho para que atribuyan la decisión al tribunal y la postura a COLESDOM, se ajust
-[República Dominicana] De Último Minuto: texto leído 1119 letras -> https://deultimominuto.com/nacionales/encuentran-muerta-a-mujer-dentro/
-[República Dominicana] MILENIO: texto leído 2268 letras -> https://www.milenio.com/policia/leon-ataque-armado-pareja-en-villas-de-san-juan-deja-muertos
-No encaja en ninguna sección, se salta: Encuentran muerta a mujer dentro de su vivienda en Bajos de Haina; investigan a su pareja
-[República Dominicana] De Último Minuto: texto leído 1824 letras -> https://deultimominuto.com/internacionales/mexico-como-puente-de-dialogo/
-[República Dominicana] EFE - Agencia de noticias: texto leído 2925 letras -> https://efe.com/mundo/mexico-puente-dialogo-ataque-eeuu-cuba/
-[República Dominicana] Infobae: texto leído 4231 letras -> https://www.infobae.com/mexico/2026/12/28/onu-perdio-su-capacidad-para-garantizar-el-dialogo-y-la-paz-sheinbaum-tras-ataque-de-eeuu-a-cuba/
-Cambiada de sección: República Dominicana -> Internacionales: Sheinbaum ofrece a México como puente de diálogo tras ataque de Estados Unidos contra Cuba
-Revisión: corregida (se eliminó la frase "cabe destacar" en nada; se corrigió "ataque militar que Estados Unidos anunció" sin camb
-[República Dominicana] De Último Minuto: texto leído 4087 letras -> https://deultimominuto.com/historia/equipos-deportivos/historia-estrellas-orientales/
-Cambiada de sección: República Dominicana -> Deportes: Estrellas Orientales y los 51 años que separaron dos títulos
-Revisión: corregida (el campeón de 2019 fue contra La Romana, no contra los Toros del Este; se corrigió el rival y se eliminó la a
-[República Dominicana] El Nuevo Diario: texto leído 2439 letras -> https://elnuevodiario.com.do/estrellas-pican-delante-en-el-rr-tras-vencer-a-aguilas-con-ofensiva-de-cano-y-mateo/
-Cambiada de sección: República Dominicana -> Deportes: Estrellas pican delante en el RR tras vencer a Águilas con ofensiva de Canó y Mateo
-Revisión: corregida (se corrigió el texto de la tercera entrada: Mateo conectó jonrón entre los jardines izquierdo y central, pero
-[República Dominicana] El Nuevo Diario: texto leído 1394 letras -> https://elnuevodiario.com.do/rafael-castro-lleva-alegria-y-solidaridad-a-familias-de-proyecto-4-de-azua/
-Cambiada de sección: República Dominicana -> Deportes: Rafael Castro lleva alegría y solidaridad a familias de Proyecto 4 de Azua
-Revisión: corregida (cambié "Proyecto 4 de Azua" a "Proyecto 4" en la versión en inglés sin cambios de fondo; en español quité "de
-No se pudo bajar la página: <HTTPError 429: 'Too Many Requests'>
-[República Dominicana] El Nuevo Diario: texto leído 317 letras -> https://elnuevodiario.com.do/edicionimpresa/el-nuevo-diario-28-12-2026/
-No se pudo leer el artículo; no se publica para no salir corta: El Nuevo Diario 28/12/2026
-[República Dominicana] El Nuevo Diario: texto leído 7000 letras -> https://elnuevodiario.com.do/al-menos-128-huerfanos-por-feminicidios-en-2026-la-otra-emergencia-tras-la-tragedia-en-rd/
-Revisión: corregida (eliminé "es un movimiento cívico" → atribución ya clara; quité "Tras cada feminicidio" generalización no resp
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 2522 letras -> https://presidencia.gob.do/noticias/sb-dispone-la-devolucion-de-rd-144-millones-usuariosas-financieros-entre-enero-y-noviembre
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Rechazada por la revisión: SB dispone la devolución de RD 144 millones a usuarios/as financieros entre enero y noviembre de 2026 -> cifras que no aparecen en las fuentes: 627
+[República Dominicana] Promipyme: texto leído 642 letras -> https://promipyme.gob.do/aulavirtual/tag/index.php?tc=1&tag=An%C3%A1lisis%20de%20Datos&from=17989
+Fuente oficial encontrada: Promipyme 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Marca - Análisis de Datos | Aula Virtual
+[República Dominicana] De Último Minuto: texto leído 2522 letras -> https://deultimominuto.com/nacionales/rd-sigue-hecho-de-cuba/
+[República Dominicana] Infobae: texto leído 1776 letras -> https://www.infobae.com/america/agencias/2026/12/28/republica-dominicana-sigue-con-atencion-acontecimientos-en-cuba-tras-el-ataque-de-eeuu/
+Cambiada de sección: República Dominicana -> Internacionales: República Dominicana “sigue con atención” acontecimientos en Cuba tras el ataque de EE.UU.
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "le preocupan especialmente" y "de cómo se brindará" por ser atribuciones no
+Revisión: corregida (quité "le preocupan especialmente" y "de cómo se brindará" por ser atribuciones no dichas por la fuente; ajus
+Es opinión o editorial, se salta: IA, prueba audiovisual y presunción de inocencia
+[República Dominicana] De Último Minuto: texto leído 2320 letras -> https://deultimominuto.com/nacionales/abinader-beneficio-alcaldias/
+Revisión: corregida (eliminé frases de relleno tipo "cabe destacar"/"el reto será"; ajusté "convierta" a "conviertan"; atribuí el 
+[República Dominicana] De Último Minuto: texto leído 3006 letras -> https://deultimominuto.com/nacionales/a-10-anos-de-la-muerte-de-john/
+Revisión: corregida (se ajustó el gancho en español e inglés para que no atribuya como hecho la versión de la familia sin distingu
+[República Dominicana] De Último Minuto: texto leído 7000 letras -> https://deultimominuto.com/nacionales/de-ultimo-minuto-usa-ia-para-diagramar-su-edicion-impresa/
+Revisión: corregida (eliminé la frase de relleno "lleva al papel sus noticias con ayuda de IA" y el cierre genérico; ajusté el gan
+[Dominicanos en EE.UU.] VUCERD: texto leído 0 letras -> https://vucerd.gob.do/media/2485/tarifario-2026.pdf
+No se pudo leer el artículo; no se publica para no salir corta: FORMULARIO DE IMPORTACION ANTES DE LA DECLARACION ORGANISMO EXTERNO CONCEPTO /NOMBRE COSTO UNITARIO COSTO TOTAL NOTAS / OBSERVAC
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Dominicanos en EE.UU.] People en Español: texto leído 0 letras -> https://peopleenespanol.com/muere-el-lanzador-dominicano-pedro-montero-a-los-19-anos-12423820
+[Dominicanos en EE.UU.] 20 Minutos: texto leído 1905 letras -> https://www.20minutos.es/deportes/tragedia-beisbol-muere-los-19-anos-pedro-montero-ramirez-promesa-los-marlis-miami-un-accidente-moto_7078187_0.html
+[Dominicanos en EE.UU.] El Nuevo Día: texto leído 1416 letras -> https://www.elnuevodia.com/deportes/beisbol/notas/muere-a-los-19-anos-el-prospecto-dominicano-de-los-marlins-pedro-montero/
+Cambiada de sección: Dominicanos en EE.UU. -> Deportes: Muere el lanzador dominicano Pedro Montero, a los 19 años
+Revisión: corregida (Se corrigió "Montero, de 19 años" a edad confirmada; se atribuyó la información del accidente y la familia a 
+[Dominicanos en EE.UU.] Diario Libre: texto leído 5211 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/28/pasajes-aereos-limita-visita-de-dominicanos-para-navidad/3757248
+Revisión: corregida (eliminé "en un mundo" no; ajusté el gancho y la atribución de la agente de viajes; corregí "Plan It" y "Clari
+Fuente no confiable, se salta: tiempo.com.mx
+Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: canaldelsol.com
+[Dominicanos en EE.UU.] Acento: texto leído 1444 letras -> https://acento.com.do/actualidad/partido-del-poder-popular-afirma-que-cuba-no-esta-sola-y-llama-a-condenar-intervencion-de-ee-uu-9814761.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Partido del Poder Popular afirma que Cuba no está sola y llama a condenar intervención de EE. UU.
+Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: superregional.com
+[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 1615 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/dafne-guzman-conducira-especial-orgullo-dominicano-telesistema_589857.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Dafne Guzmán conducirá especial “Orgullo Dominicano” por Telesistema
+Fuente no confiable, se salta: asturiasmundial.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: atardecer.com.do
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: remolacha.net
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 4228 letras -> https://eldia.com.do/rafael-castro-el-dominicano-no-15-jugar-en-nba/
-Cambiada de sección: Dominicanos en EE.UU. -> Deportes: ¿Quién es Rafael Castro, el nuevo rostro dominicano que llega a la NBA?
-Revisión: corregida (corregí la cifra de Castro como "decimoquinto" en el texto, que es correcta según la fuente; el borrador decí
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: tiempo.com.mx
-Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: albertonews.com
-Fuente no confiable, se salta: superregional.com
-No se pudo bajar la página: <HTTPError 429: 'Too Many Requests'>
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 0 letras -> https://elnuevodiario.com.do/ana-garcia-reyes-destaca-programas-universitarios-para-impulsar-la-formacion-de-dominicanos-en-nueva-york/
-No se pudo leer el artículo; no se publica para no salir corta: Ana García Reyes destaca programas universitarios para impulsar la formación de dominicanos en Nueva York
-Fuente no confiable, se salta: 7dias.com.do
-Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: elpregonerord.com
-[Dominicanos en EE.UU.] CDN: texto leído 1871 letras -> https://cdn.com.do/internacionales/cuba-detiene-al-opositor-cuesta-morua-tras-ataque-de-ee-uu/
-[Dominicanos en EE.UU.] El Nacional: texto leído 1641 letras -> https://www.elnacional.com/2026/12/cuba-detiene-al-opositor-cuesta-morua-horas-despues-de-los-ataques-de-ee-uu/
-[Dominicanos en EE.UU.] El Comercio Perú: texto leído 1652 letras -> https://elcomercio.pe/mundo/centroamerica/cuba-detiene-al-opositor-manuel-cuesta-morua-horas-despues-de-los-ataques-de-estados-unidos-en-la-habana-noticia/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Video| Cuba detiene al opositor Cuesta Morúa horas después de los ataques de Estados Unidos
-Revisión: corregida (cambié "Alamar" sin cambios; corregí "EE.UU." a "EE UU" según estilo de las fuentes, precisé "según confirmó 
-[Dominicanos en EE.UU.] N Digital: texto leído 1542 letras -> https://n.com.do/2026/12/28/gobierno-dominicano-prepara-mecanismos-de-asistencia-para-nacionales-que-desean-abandonar-cuba/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Gobierno dominicano prepara mecanismos de asistencia para nacionales que desean abandonar Cuba
-Revisión: corregida (se quitó "tras un ataque anunciado por Trump" del gancho para no sugerir que el ataque fue confirmado como he
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: robertocavada.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] AP News: texto leído 0 letras -> https://apnews.com/article/cuba-trump-eeuu-ataque-drones-bb187475c0bbe2e024bfd188f889c84e
-No se pudo leer el artículo; no se publica para no salir corta: EEUU lanza ataques aéreos en Cuba, una intensificación drástica tras meses de amenazas a la isla
+[Internacionales] Office of the Historian (.gov): texto leído 443 letras -> https://history.state.gov/historicaldocuments/frus1969-76v09/pgXV
+No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1969–1976, Volume IX, Vietnam, October 1972–January 1973
+No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/content-122858112
+No se pudo leer el artículo; no se publica para no salir corta: Betsson Oscars - Características y detalles
 Fuente no confiable, se salta: dallasnews.com
 Fuente no confiable, se salta: latimes.com
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
 Fuente no confiable, se salta: ewtnnews.com
+Fuente no confiable, se salta: telemundoaustin.com
 Fuente no confiable, se salta: holanews.com
-[Internacionales] La República: texto leído 0 letras -> https://larepublica.pe/latinos-en-usa/2026/12/28/ni-el-permiso-de-trabajo-en-eeuu-estos-documentos-ya-no-frenan-las-detenciones-migratorias-del-ice-segun-el-dhs-658532
-No se pudo leer el artículo; no se publica para no salir corta: Ni el permiso de trabajo en EE.UU.: Estos documentos ya no frenan las detenciones migratorias del ICE, según el DHS
 Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: noticias.cubitanow.com
-[Internacionales] Univision: texto leído 3131 letras -> https://www.univision.com/local/miami-wltv/nuevas-imagenes-muestran-la-magnitud-del-ataque-militar-de-eeuu-a-cuba-video
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Nuevas imágenes muestran la magnitud del ataque militar de EEUU a Cuba
-[Famosos] El Nacional — La voz de todos: texto leído 2684 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/despedidas-inesperadas-estrenos-asi-movio-tv-dominicana-2026_589834.html
-Revisión: corregida (cambié "Jochy Santos y Georgina Duluc regresaron a la televisión con 'Divertido con Jochy'" en claves/gancho 
+[Internacionales] La República: texto leído 0 letras -> https://larepublica.pe/latinos-en-usa/2026/12/28/donald-trump-ataco-cuba-que-ocurrira-con-los-extranjeros-que-residen-en-eeuu-1614396
+No se pudo leer el artículo; no se publica para no salir corta: Donald Trump atacó Cuba: ¿Qué ocurrirá con los extranjeros que residen en EE.UU.?
+[Famosos] CDN: texto leído 1819 letras -> https://cdn.com.do/internacionales/trump-afirma-que-cuba-desarrollaba-armas-que-amenazaban-a-ee-uu/
+[Famosos] La Opinión: texto leído 1865 letras -> https://laopinion.com/2026/12/28/trump-justifica-ataque-y-dice-que-cuba-creo-una-amenaza-mortal-que-ee-uu-no-podia-tolerar/
+[Famosos] DW.com: texto leído 7000 letras -> https://www.dw.com/es/trump-cuba-hab%C3%ADa-creado-una-amenaza-mortal-que-no-pod%C3%ADa-tolerar/live-80303211
+Cambiada de sección: Famosos -> Internacionales: Trump dice que Cuba ha creado una "amenaza mortal" que EE.UU. no podía tolerar
+Revisión: corregida (se quitó "que Estados Unidos no podía continuar permitiendo" de la cita para ajustarla a la fuente sin cambia
+[Famosos] El Nacional — La voz de todos: texto leído 1918 letras -> https://elnacional.com.do/fama-y-vida/farandula/donaty-reconoce-actitud-molestado-fanaticos-les-pide-disculpas_589848.html
+Revisión: corregida (se quitó la frase "según declaraciones recogidas por El Nacional" del cuerpo en español y se atribuyó la fuen
+[Famosos] CDN: texto leído 1827 letras -> https://cdn.com.do/internacionales/guterres-condena-el-ataque-de-ee-uu-a-cuba-y-pide-dialogo/
+Cambiada de sección: Famosos -> Internacionales: Guterres condena el ataque de EE.UU. a Cuba y urge a evitar una mayor escalada
+Revisión: corregida (quité "Según Trump" redundante y frases de relleno como "Por su parte" y "concluyó"; atribuí la acusación de 
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: tropicanafm.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: oncenoticias.hn
+Fuente no confiable, se salta: monitorlatino.com
+Fuente no confiable, se salta: atardecer.com.do
 Fuente no confiable, se salta: remolacha.net
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] El Nuevo Diario: texto leído 0 letras -> https://elnuevodiario.com.do/fedom-asegura-que-republica-dominicana-cierra-un-2026-de-logros-historicos-en-el-beisbol-internacional/
-[Famosos] N Digital: texto leído 3231 letras -> https://n.com.do/2026/12/28/fedom-destaca-esfuerzo-de-jugadores-para-clasificacion-olimpica-y-logros-historicos-del-beisbol/
-Cambiada de sección: Famosos -> Deportes: FEDOM asegura que República Dominicana cierra un 2026 de logros históricos en el béisbol internacional
-Revisión: corregida (corregí la atribución de las cifras y del "primer en clasificar", ajusté "Sub-15" a "Sub-15" sin cambio pero 
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: atardecer.com.do
+Fuente no confiable, se salta: 7dias.com.do
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: 2001online.com
 Fuente no confiable, se salta: cuballama.com
 Fuente no confiable, se salta: trome.com
-[Famosos] Infobae: texto leído 7000 letras -> https://www.infobae.com/peru/2026/12/28/said-palao-francho-sierralta-patricio-parodi-y-mario-irivarren-la-cronologia-completa-del-ampay-en-el-yate-de-argentina-que-sacudio-la-farandula-en-2026/
-Revisión: corregida (eliminé "según la fuente que difundió el material" y "fuente" en inglés; atribuí las imágenes y los hechos a 
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/850230/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: TBD vs. TBD, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Tigres, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/aguilas-vs-leones/2026/12/29/876318/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Aguilas vs. Leones, lanzadores probables, alineaciones, y más
-[Deportes] NBA.com: texto leído 3910 letras -> https://www.nba.com/news/austin-reaves-rises-from-his-sickbed-and-scores-40-points-in-a-skid-snapping-win-for-his-lakers
-[Deportes] La Nación: texto leído 2703 letras -> https://www.lanacion.com.ar/usa/austin-reaves-scores-40-points-while-playing-through-illness-leading-lakers-past-grizzlies-110-98-nid28122026/
-Revisión: corregida (corregí "Según el medio AP" por "Según AP" en el texto en español; "Según el medio AP" suena torpe y el crédi
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibiste es un volcado binario de un PDF (formato interno: objetos, flujos comprimidos, metadatos de GemBox), no el texto de un reporte de lesiones de la NBA. Del contenido legible solo se ven')
-Fuente no confiable, se salta: remolacha.net
-[Deportes] De Último Minuto: texto leído 3992 letras -> https://deultimominuto.com/historia/equipos-deportivos/historia-toros-del-este/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero el texto que pegaste está cortado justo antes de terminar, y solo contiene una versión de la noticia (De Último Minuto). Además, parte del contenido es contradictorio en sí mismo: menc')
-Fuente no confiable, se salta: noticentro.com.do
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: extra.ec
+[Famosos] Milenio: texto leído 2722 letras -> https://amp.milenio.com/comunidad/quien-era-sofia-joven-17-anos-murio-tras-explosion-protecnia-cdmx
+No encaja en ninguna sección, se salta: ¿Quién era Sofía? Esto sabemos de la joven embarazada de 17 años que murió tras ser hospitalizada por explosió
+Fuente no confiable, se salta: trome.com
+[Famosos] Telemundo: texto leído 2083 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/yailin-la-mas-viral-es-amenazada-por-una-productora-y-esta-seria-la-razon-tmvo13258619
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Yailin 'La Más Viral' es amenazada por una productora, y esta sería la razón
+[Famosos] Infobae: texto leído 5847 letras -> https://www.infobae.com/mexico/2026/12/28/famosos-y-extranjeros-que-radican-en-mexico-reaccionan-al-operativo-militar-de-eeuu-en-cuba/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Famosos y extranjeros que radican en México reaccionan al operativo militar de EEUU en Cuba
+Fuente no confiable, se salta: swingcompleto.com
+[Deportes] Hoy Digital: texto leído 2709 letras -> https://hoy.com.do/deportes/10-grandes-brillaron-2026_1112932.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los 10 grandes que brillaron en el 2026
+Fuente no confiable, se salta: beisbolmundial.com
+Fuente no confiable, se salta: elemergente.com
+Fuente no confiable, se salta: revistamercado.do
+[Deportes] Listín Diario: texto leído 2252 letras -> https://listindiario.com/el-deporte/automovilismo/20261227/diez-pasos-clasico-dominicano-despegue_935199.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Diez pasos para que el clásico dominicano despegue
+[Deportes] Listín Diario: texto leído 1860 letras -> https://listindiario.com/el-deporte/20261227/joao-pedro-pasa-alegria-desesperacion_935170.html
+Revisión: corregida (eliminé "con el Chelsea" del título en español? No: corregí "Joao Pedro firmó" a "anotó"; quité "Según la des
+[Deportes] Listín Diario: texto leído 2524 letras -> https://listindiario.com/el-deporte/tenis/20261227/andreeva-prolonga-gran-momento-vuelve-ganar-sabalenka-conquista-the-six_935172.html
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé la atribución a Listín Diario en "Según Listín Diario", "Per the same outl
+Revisión: corregida (eliminé la atribución a Listín Diario en "Según Listín Diario", "Per the same outlet", "Según el mismo medio"
 Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: beritajejaring.co.id
-Fuente no confiable, se salta: bloomberglinea.com
-[Videojuegos] Nintendo: texto leído 575 letras -> https://www.nintendo.com/us/store/products/danganronpa-2x2-digital-deluxe-edition-switch/
+[Precios y combustibles] De Último Minuto: texto leído 2498 letras -> https://deultimominuto.com/economia/subsidios-a-los-combustibles/
+Revisión: corregida (se corrigió la unidad de "RD$1,700" y "RD$1,500" de "millones" a "millones" según la fuente; la fuente dice "
+[Videojuegos] Nintendo: texto leído 1355 letras -> https://ec.nintendo.com/AU/en/aocs/70050000086224
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Danganronpa 2x2 Digital Deluxe Edition for Nintendo Switch
-[Videojuegos] Nintendo: texto leído 2213 letras -> https://www.nintendo.com/es-ar/store/products/ticket-to-ride-ultimate-bundle-70070000041779-switch/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Classics on Screen / Joy Piano: Step by Step
+[Videojuegos] Pokemon.com: texto leído 5957 letras -> https://www.pokemon.com/uk/news/play-at-a-pokemon-tcg-mega-evolution-flowing-fists-prerelease-event
+Fuente oficial encontrada: Pokemon.com 
+Revisión: corregida (Persian no aparece en el texto original: quedó "y Persian" en el resumen y se mantuvo; corregí "Pokémon anunc
+[Videojuegos] PlayStation.Blog: texto leído 7000 letras -> https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/
+Fuente oficial encontrada: PlayStation.Blog 
+Revisión: corregida (corregí "formas tallas" a "formas tajadas"/"formas toscas" según fuente "jagged shapes"; "crujientes" en el g
+[Videojuegos] Nintendo: texto leído 736 letras -> https://www.nintendo.com/es-ar/store/products/ticket-to-ride-italy-expansion-70050000083859-switch/
 Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Aventureros al Tren®: Lote definitivo
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
-Fuente no confiable, se salta: notebookcheck.org
-Fuente no confiable, se salta: geeknetic.es
-[Videojuegos] Diario AS: texto leído 4339 letras -> https://as.com/meristation/noticias/michael-jai-white-59-anos-actor-de-gta-6-para-mi-jugar-a-videojuegos-de-adulto-es-la-definicion-de-perder-el-tiempo-f202612-n/
-Cambiada de sección: Videojuegos -> Famosos: Michael Jai White (59 años), actor de GTA 6: “Para mí, jugar a videojuegos de adulto es la definición de perde
-Revisión: corregida (corregí el título en español y en inglés: "de adulto" en lugar de "para adultos" no era el problema; el cambi
-Instagram: 29 usadas en 24 horas, quedan 13; esta corrida sube hasta 2.
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Aventureros al Tren®: Expansión Italia
+[Videojuegos] Nintendo: texto leído 2489 letras -> https://www.nintendo.com/es-ar/store/products/ticket-to-ride-pennsylvania-italy-and-united-kingdom-expansion-bundle-70070000041591-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Aventureros al Tren®: Paquete de expansiones Pensilvania, Italia y Reino Unido
+Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 2.
 Marcadores: 18 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-21 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 159 · ya cubiertas: 28 · no confiables: 52 · opinión: 0 · con texto leído: 28 · sin texto: 8 · medios juntados: 6 · con fuente oficial: 3 · aprobadas por la revisión: 0 · corregidas por la revisión: 14 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 2 · descartadas por la IA: 4 · no son noticia (sin IA): 4 · cambiadas de sección: 9 · largas: 14 · ocultas (cortas): 7
-Para Instagram (tendencia 6): Sheinbaum ofrece a México como puente de diálogo tras ataque de EE.UU. contra Cuba
-Para Instagram (tendencia 6): Ataque estadounidense en La Habana deja a Cuba en alerta y con temor a una escalada
+18 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 3 · ya vistas: 141 · ya cubiertas: 20 · no confiables: 46 · opinión: 1 · con texto leído: 30 · sin texto: 5 · medios juntados: 5 · con fuente oficial: 7 · aprobadas por la revisión: 0 · corregidas por la revisión: 14 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 2 · error IA: 0 · descartadas por la IA: 11 · no son noticia (sin IA): 4 · cambiadas de sección: 4 · largas: 14 · ocultas (cortas): 4
+Para Instagram (tendencia 6): Ataque de EE.UU. contra La Habana divide a organizaciones puertorriqueñas
+Para Instagram (tendencia 6): EE.UU. lanza un "ataque de precisión" contra instalaciones militares en La Habana
