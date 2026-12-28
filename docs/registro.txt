@@ -1,31 +1,32 @@
-Corrida: 2026-12-28 04:48 PM (hora RD)
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité frases de relleno tipo "cabe destacar"/"en resumen"; corregí que "Taveras" y
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 5900, 6100, 6200')
+Corrida: 2026-12-28 05:48 PM (hora RD)
+No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 6200')
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-[República Dominicana] Presidencia de la República Dominicana: texto leído 4358 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-reconoce-labor-de-militares-del-batallon-de-infanteria-de-dajabon
-[República Dominicana] El Dia.com.do: texto leído 4234 letras -> https://eldia.com.do/abinader-reconoce-labor-de-militares-en-la-frontera-y-agradece-su-sacrificio-durante-la-navidad/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Dia.com.do
-Revisión: corregida (quité "Abinader pasó la Navidad" → ajusté a "encuentro navideño" para no inventar que pasó la Navidad; mantuv
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Policía Nacional de la República Dominicana: texto leído 0 letras -> https://www.policianacional.gob.do/wp-includes/js/wp-emoji-release.min.js?ver=7.2
-No se pudo leer el artículo; no se publica para no salir corta: - Policía Nacional de la República Dominicana
-[República Dominicana] De Último Minuto: texto leído 1386 letras -> https://deultimominuto.com/nacionales/policia-seguridad-ano-nuevo/
-[República Dominicana] Acento: texto leído 1209 letras -> https://acento.com.do/actualidad/policia-refuerza-vigilancia-en-zonas-residenciales-y-turisticas-por-celebraciones-de-ano-nuevo-9814988.html
-[República Dominicana] N Digital: texto leído 1445 letras -> https://n.com.do/2026/12/28/pn-informa-refuerza-vigilancia-en-zonas-turisticas-y-residenciales-ante-celebraciones-de-ano-nuevo/
-Revisión: corregida (eliminé "por Año Nuevo" del título en el sentido correcto ya estaba; ajusté "fueron reforzados por el desplaz
-[República Dominicana] De Último Minuto: texto leído 1962 letras -> https://deultimominuto.com/internacionales/costa-rica-incursion-cuba/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Costa Rica llama a la prudencia y al diálogo ante incursión militar de EE.UU. en Cuba
-[República Dominicana] De Último Minuto: texto leído 1985 letras -> https://deultimominuto.com/nacionales/policia-busca-a-kiki-por/
-Revisión: corregida (cambié "de 34 años" en el cuerpo al mismo dato de la fuente; ajusté "tras herir" a "herir" en el título; quit
-[Dominicanos en EE.UU.] Homeland Security (.gov): texto leído 6925 letras -> https://www.dhs.gov/news/2026/12/28/ice-arrests-illegal-alien-nypd-employee-charged-anal-rape
-Fuente oficial encontrada: Homeland Security (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia. Las versiones que me pasas contienen un comunicado oficial del gobierno de EE.UU. que, por su contenido, describe a una persona por su condición migrato')
-Fuente no confiable, se salta: aviacionnews.com
-Fuente no confiable, se salta: lanaciondominicana.com
-Fuente no confiable, se salta: diariodigitalrd.com
-Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: proceso.com.do
+[República Dominicana] De Último Minuto: texto leído 4674 letras -> https://deultimominuto.com/estilo/prestige-modeling-academy/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Prestige Modeling Academy cierra un 2026 repleto de éxitos
+[República Dominicana] De Último Minuto: texto leído 2358 letras -> https://deultimominuto.com/internacionales/adolescente-acusada-de-matar/
+Cambiada de sección: República Dominicana -> Dominicanos en EE.UU.: Adolescente de 16 años acusada de matar a su padre y herir a su madre y hermana en Florida
+Revisión: corregida (corregí "apuñalar"/"stabbing" por no estar en las fuentes, quité "en entrevistas… se informó" y atribuí a CBS
+[República Dominicana] De Último Minuto: texto leído 1433 letras -> https://deultimominuto.com/nacionales/montero-dan-el-ultimo/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Entre lágrimas y dolor dan el último adiós al joven pelotero Pedro Ismael Montero
+[República Dominicana] De Último Minuto: texto leído 5086 letras -> https://deultimominuto.com/nacionales/siuben-prorroga-informacion-fp/
+[República Dominicana] El Nuevo Diario: texto leído 3752 letras -> https://elnuevodiario.com.do/siuben-solicita-10-dias-adicionales-para-entregar-a-la-fp-informacion-sobre-beneficiarios-de-programas-sociales/
+Revisión: corregida (eliminé la frase "Según el oficio... ", corregí "Siuben" con mayúscula inicial en ambos idiomas y el orden de
+[República Dominicana] De Último Minuto: texto leído 1975 letras -> https://deultimominuto.com/entretenimiento/kerry-kambell-eliminado-alofoke-3/
+Cambiada de sección: República Dominicana -> Famosos: Kerry Kambell queda eliminado de La Casa de Alofoke 3 tras recibir más de 143 mil votos
+Rechazada por la revisión: Kerry Kambell queda eliminado de La Casa de Alofoke 3 tras recibir más de 143 mil votos -> cifras que no aparecen en las fuentes: 143000
+[República Dominicana] De Último Minuto: texto leído 7000 letras -> https://deultimominuto.com/nacionales/salud/chatgpt-salud-mental/
+Revisión: corregida (se corrigió "en República Dominicana" a "en la República Dominicana"? No: se corrigió la atribución de la cit
+[República Dominicana] De Último Minuto: texto leído 1478 letras -> https://deultimominuto.com/en/history/biographies/kany-garcia-biography/
+Cambiada de sección: República Dominicana -> Famosos: Kany García biography: from Puerto Rico to a stadium first
+Revisión: corregida (eliminé "casi"/ajusté "Estadio Quisqueya Juan Marichal" sin cambios de hecho; cambié "llenaron el recinto" po
+[República Dominicana] De Último Minuto: texto leído 1312 letras -> https://deultimominuto.com/en/the-weather/madrid-weather-dec-28-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Madrid weather on December 28, 2026 — a mild afternoon before a clear, cooler night
+[República Dominicana] Acento: texto leído 6724 letras -> https://acento.com.do/internacional/los-drones-cubanos-que-segun-trump-amenazaban-a-ee-uu-9815029.html
+Cambiada de sección: República Dominicana -> Internacionales: Los drones cubanos que, según Trump, amenazaban a EE. UU.
+Revisión: corregida (Corregí "dron submarino"/"torpedo" que no era afirmación del texto original; quité "cabe destacar"-tipo relle
 Fuente no confiable, se salta: remolacha.net
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 2231 letras -> https://almomento.net/nueva-york-dirigente-prm-destaca-beneficios-del-gobierno/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): NUEVA YORK: Dirigente PRM destaca beneficios del Gobierno
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: eljaya.com
@@ -33,113 +34,123 @@ Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: cdndeportes.com.do
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-[Dominicanos en EE.UU.] Z Digital: texto leído 2445 letras -> https://z101digital.com/itla-y-miami-dade-college-exploran-cooperacion-en-inteligencia-artificial/
-[Dominicanos en EE.UU.] Acento: texto leído 1430 letras -> https://acento.com.do/actualidad/itla-busca-alianza-con-miami-dade-college-para-fortalecer-formacion-en-inteligencia-artificial-9814303.html
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: ITLA y Miami Dade College exploran cooperación en inteligencia artificial
-Revisión: corregida (corregí "siente las bases" a "sienten las bases" en ES y "lays the groundwork" se mantiene; ajusté "dan los p
+[Dominicanos en EE.UU.] Z Digital: texto leído 1312 letras -> https://z101digital.com/rd-sigue-con-atencion-la-situacion-en-cuba-y-ofrece-asistencia-a-dominicanos-que-quieran-salir/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: RD sigue con "atención" la situación en Cuba y ofrece asistencia a dominicanos que quieran salir
+Revisión: corregida (eliminé "por otro lado" y "en su residencia"/"prepara" ajustados a las fuentes; la frase "su participación fu
+Fuente no confiable, se salta: latinus.us
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Dominicanos en EE.UU.] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/deportes/beisbol/miami-marlins/article318752815.html
+No se pudo leer el artículo; no se publica para no salir corta: Tragedia en República Dominicana: fallece lanzador novato de los Marlins en un accidente de tránsito
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 1944 letras -> https://almomento.net/abinader-asistira-a-la-cena-convocada-por-trump-en-florida/
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Luis Abinader asistirá a cena convocada por Trump en Florida
+Revisión: corregida (se corrigió "Keiko Fujimori" en la sección de quienes no asistirán: en la fuente es presidenta de Perú pero e
+Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: canaldelsol.com
-[Internacionales] Office of the Historian (.gov): texto leído 453 letras -> https://history.state.gov/historicaldocuments/frus1969-76ve10/pgd213-07
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1969–1976, Volume E–10, Documents on American Republics, 1969–1972
+Fuente no confiable, se salta: diariodigitalrd.com
+Fuente no confiable, se salta: lanaciondominicana.com
+Fuente no confiable, se salta: aviacionnews.com
+Fuente no confiable, se salta: proceso.com.do
+Fuente no confiable, se salta: robertocavada.com
+[Internacionales] Social Security Administration (.gov): texto leído 0 letras -> https://secure.ssa.gov/myssa/myssa-vtw-ui/home
+No se pudo leer el artículo; no se publica para no salir corta: - Social Security Administration (.gov)
 Fuente no confiable, se salta: dallasnews.com
 Fuente no confiable, se salta: usatoday.com
 Fuente no confiable, se salta: elpasotimes.com
+Fuente no confiable, se salta: latimes.com
 Fuente no confiable, se salta: ewtnnews.com
 Fuente no confiable, se salta: telemundoaustin.com
 Fuente no confiable, se salta: yaleclimateconnections.org
+Fuente no confiable, se salta: vozdeamerica.com
 Fuente no confiable, se salta: holanews.com
-[Internacionales] La Opinión: texto leído 2030 letras -> https://laopinion.com/2026/12/28/conoce-cuales-son-los-precios-de-compra-y-venta-del-dolar-estadounidense-hoy-lunes-28-de-diciembre-en-mexico-y-los-principales-paises/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Conoce cuáles son los precios de compra y venta del dólar estadounidense hoy lunes 28 de diciembre en México y los principales países
 Fuente no confiable, se salta: oem.com.mx
 Fuente no confiable, se salta: fomoera.com
-[Internacionales] Univision: texto leído 3973 letras -> https://www.univision.com/noticias/mundo/asi-se-ve-cuba-tras-los-ataques-de-estados-unidos-durante-la-madrugada-de-este-lunes-fotos
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo completar esta tarea tal como está planteada. El material que me pasaste es una única versión (Univision) que, además, aparece en forma de texto de galería fotográfica, con fr')
-[Famosos] Diario Libre: texto leído 3993 letras -> https://www.diariolibre.com/revista/cultura/2026/12/28/actores-cantantes-y-comunicadores-que-murieron-durante-el-2026/3760480
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Estas son las personalidades del espectáculo nacional e internacional que fallecieron en 2026
+[Internacionales] Univision: texto leído 1915 letras -> https://www.univision.com/noticias/estados-unidos-ataca-objetivos-en-cuba-reacciones-de-donald-trump-y-miguel-diaz-canel-video
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Estados Unidos ataca objetivos en Cuba; reacciones de Donald Trump y Miguel Díaz-Canel
+[Internacionales] Univision: texto leído 5864 letras -> https://www.univision.com/noticias/america-latina/la-reaccion-mundial-al-ataque-de-estados-unidos-contra-cuba-la-onu-condena-y-colombia-respalda-a-trump
+Revisión: corregida (se quitó la atribución a Sheinbaum de la frase "las armas no pueden imponerse a la paz" y se ajustó la cita d
+[Famosos] Diario Libre: texto leído 3031 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/28/gobierno-registra-a-130-dominicanos-en-cuba-y-evalua-su-retorno/3760372
+Cambiada de sección: Famosos -> Internacionales: Gobierno tiene registrados a 130 dominicanos en Cuba
+Revisión: corregida (eliminé "Según el canciller" duplicado y frases de relleno; atribuí "dos médicos" a informaciones preliminare
+[Famosos] N Digital: texto leído 3613 letras -> https://n.com.do/2026/12/28/los-exponentes-urbanos-que-llevaron-la-musica-dominicana-a-otro-nivel-en-2026/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los exponentes urbanos que llevaron la música dominicana a otro nivel en 2026
 Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: elpais.hn
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: eluniversal.com.co
 Fuente no confiable, se salta: oncenoticias.hn
+[Famosos] Diario Libre: texto leído 4743 letras -> https://www.diariolibre.com/revista/musica/2026/12/28/el-cata-regresa-al-merengue-con-foto-de-perfil-mambo-5/3760538
+Revisión: corregida (eliminé la atribución de "uno de los dominicanos con más colaboraciones" como hecho propio sin matiz; ajusté 
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: monitorlatino.com
 Fuente no confiable, se salta: elpais.hn
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: fotogramas.es
-Fuente no confiable, se salta: kinoafisha.info
-Fuente no confiable, se salta: forbesargentina.com
-Fuente no confiable, se salta: escribiendocine.com
-Fuente no confiable, se salta: cinencuentro.com
-Fuente no confiable, se salta: vietnam.vn
-Fuente no confiable, se salta: articulo14.es
-Fuente no confiable, se salta: fmmundo.com
 Fuente no confiable, se salta: elosceolastar.com
-Fuente no confiable, se salta: canariasenpleno.com
 Fuente no confiable, se salta: xn--eltequeo-j3a.com
 Fuente no confiable, se salta: indiehoy.com
 Fuente no confiable, se salta: diariosigloxxi.com
 Fuente no confiable, se salta: caracol.com.co
-Fuente no confiable, se salta: rtvc.es
-[Famosos] HOLA: texto leído 3377 letras -> https://www.hola.com/us-es/celebrities/20261228943280/ester-exposito-kylian-mbappe-maldivas-vacaciones-fotos/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (eliminé "ellos" y "ellas" innecesarios, cambié "la Copa del Mundo"/"Mundial" sin c
-Revisión: corregida (eliminé "ellos" y "ellas" innecesarios, cambié "la Copa del Mundo"/"Mundial" sin cambios de fondo; corregí "d
-[Famosos] HOLA: texto leído 3788 letras -> https://www.hola.com/us-es/celebrities/20261228943269/isabella-ladera-bebe-koa-fotos-carita/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Isabella Ladera muestra la carita de Koa, su bebé, con las fotos más tiernas en familia
-[Famosos] HOLA: texto leído 5057 letras -> https://www.hola.com/us-es/tags/valentina-paloma-pinault/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Valentina Paloma Pinault: Actualidad, moda y belleza
-[Famosos] HOLA: texto leído 2822 letras -> https://www.hola.com/us-es/moda/20261228943248/lucero-mijares-clave-lucir-blusa-blanca-forma-mas-elegante-diciembre-2026-enero-2027/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Lucero Mijares tiene la clave para lucir una blusa blanca de la forma más elegante en diciembre de 2026 y enero de 2027
-[Famosos] HOLA: texto leído 3417 letras -> https://www.hola.com/us-es/realeza/20261228943256/meghan-markle-propiedad-reino-unido-cotswolds-video/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Meghan Markle muestra su espectacular propiedad en el Reino Unido: 'Los sueños se hacen realidad'
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/876302?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Estrellas Orientales vs Aguilas Cibaenas
-[Deportes] MLB.com: texto leído 277 letras -> https://www.mlb.com/es/video/yurisbel-gracial-da-su-2do-jonron
-No se pudo leer el artículo; no se publica para no salir corta: Yurisbel Gracial libera su 2do jonrón en el juego | 28/12/2026
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/el-mejor-tercera-base-en-la-historia-de-cada-equipo-de-mlb
-La IA la descartó (no es noticia, rumor, opinión o publicidad): El mejor tercera base en la historia de cada equipo de MLB
-[Deportes] MLB.com: texto leído 294 letras -> https://www.mlb.com/es/video/jonron-de-2-carreras-de-jorge-mateo
-No se pudo leer el artículo; no se publica para no salir corta: Jorge Mateo produce dos carreras con un jonrón | 27/12/2026
-[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/beisbol/nota/_/id/17683410/mlb-estadistica-2027-americana-exito-fracaso-equipos-la
-No se pudo leer el artículo; no se publica para no salir corta: MLB 2027: Una cifra que puede definir el éxito o fracaso de cada equipo en la LA
-Fuente no confiable, se salta: swingcompleto.com
-Fuente no confiable, se salta: tvn-2.com
-Fuente no confiable, se salta: albat.com
-[Deportes] MLB.com: texto leído 6099 letras -> https://www.mlb.com/es/news/aurelio-rodriguez-entre-los-nombres-destacados-nacidos-un-28-de-diciembre
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Aurelio Rodríguez entre los nombres destacados nacidos un 28 de diciembre
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: beritajejaring.co.id
+Fuente no confiable, se salta: canariasenpleno.com
+Fuente no confiable, se salta: elpopular.pe
+[Famosos] HOLA: texto leído 3870 letras -> https://www.hola.com/us-es/celebrities/20261228943298/jacky-bracamontes-martin-fuentes-hijas-viaje-singapur-fotos/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Jacky Bracamontes abre el álbum de sus espectaculares vacaciones familiares en Singapur
+[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/actualidad/20261228942856/daniella-bustamante-hija-paula-echevarria-y-david-bustamante-revelacion-con-18/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): El año en que descubrimos a Daniella, hija de David Bustamante y Paula Echevarría: independiente, apasionada de la lectura y sin prisa por enamorarse
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/estados-unidos-ataca-cuba-donald-trump-que-se-sabe-12423981
+No se pudo leer el artículo; no se publica para no salir corta: ¿Qué está pasando entre Estados Unidos y Cuba? Lo que se sabe del ataque ordenado por Trump
+[Deportes] MLB.com: texto leído 1257 letras -> https://www.mlb.com/es/news/marlins-prospect-pedro-montero-dies
+Revisión: corregida (se agregó atribución de la cita del ministro al comunicado original de MLB.com; se atribuyó la lista de homen
+[Deportes] NBA.com: texto leído 7000 letras -> https://www.nba.com/news/power-rankings-2026-27-week-11
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Power Rankings, Week 11: Celtics, Spurs and Lakers hold top spots before 2027
+Fuente no confiable, se salta: voz.us
+Fuente no confiable, se salta: prensa-latina.cu
+Fuente no confiable, se salta: dazn.com
+Fuente no confiable, se salta: audacy.com
+Fuente no confiable, se salta: vssports.com.py
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Deportes] El Nuevo Herald: texto leído 0 letras -> https://www.elnuevoherald.com/deportes/nba-es/miami-heat/article318757586.html
+No se pudo leer el artículo; no se publica para no salir corta: La defensa del Heat de Miami hace aguas y el entrenador Spoelstra exige una rápida reacción
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Deportes] AP News: texto leído 0 letras -> https://apnews.com/article/mitchell-cavaliers-harden-wizards-nba-c43fc09a0181fada106fd46388677b73
+No se pudo leer el artículo; no se publica para no salir corta: Cavaliers amplían racha a 4 triunfos, la mejor de la temporada, al vencer 123-104 a Wizards
+[Deportes] marca usa: texto leído 699 letras -> https://us.marca.com/nba/2026/12/28/sophie-cunningham-recibe-inesperado-descortes-trato-parte-jugadores-nhl-video.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sophie Cunningham recibe un inesperado y descortés trato por parte de los jugadores de la NHL
+Fuente no confiable, se salta: jadwallive.com
+[Deportes] NFL.com: texto leído 1616 letras -> https://www.nfl.com/news/how-to-watch-bemad-weeks-17-18
+La IA la descartó (no es noticia, rumor, opinión o publicidad): How to watch bemad weeks 17 18
 Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: noticentro.com.do
-[Precios y combustibles] Infobae: texto leído 3839 letras -> https://www.infobae.com/economia/2026/12/28/subio-la-pobreza-en-la-ciudad-de-buenos-aires-ya-afecta-al-184-de-la-poblacion-y-alcanza-a-565000-personas/
-Cambiada de sección: Precios y combustibles -> Internacionales: Subió la pobreza en la Ciudad de Buenos Aires: ya afecta al 18,4% de la población y alcanza a 565.000 personas
-Revisión: corregida (ajusté "unas 110.000 familias" a "unos 110.000 hogares" según la fuente; eliminé "cabe"-type filler no presen
 Fuente no confiable, se salta: latribuna.hn
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: rccnoticias.com.do
 Fuente no confiable, se salta: elseis.do
-No se pudo bajar la página: <HTTPError 403: 'Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.'>
-[Videojuegos] The Pokémon Company International Official Press Site: texto leído 0 letras -> https://press.pokemon.com/Files/File?url=Q81XdHF0AZe4uWM4lLOQQd7x8HGL%2BaOSgQvmSqo3pyIvT%2FvnzXhGwKr7g4vg2vwNPKzGeAV2l%2Bu2fTZTIzbMH86Dunw23jERqmmHes3t4qHJwNd7IOXhf8x6EzB8NMrQUnRqTsi9jYuhp%2FcG0FaENkzpp2QczpZbDaD3oD2bBcE8oOxuwErNqAvLoIwAOJX7W8bwtuOkPjopB30uKby%2BMvzz4GfbXGc%2BSl%2BjfqFS5LymGm2sGJ2kcwU4rlHIOiW7EJjgT%2FFGlioxsGx5%2Ff9UmO6iWB8Kf3qbazb1bHy2Uo4GJBEicuzfB9u3ZepYTyMqWJQaHM5FCFA%2BOJa%2BgP7ME2IIZGY7%2F74%2FhM6%2BxtMZoX4xI28hnrFK90yCIy3wvCEYUpQVPNIE%2BazT9hiMwGZbOSxmSGD7pI54%2F9zIAJkMc43QYA%2B1jc%2F5Xd3hJqPYnFTDXGmUazqBhQgEN99ps5Avhq0%2FcHv5JOeCkjspLXy6K2lkpkPVaHXYXL8dFl3MBvddCjRobv0zH4XL%2BaG1vvzghtGmuawI%2BzVNIAMRkYLWefStIFRWb4UBcG9aX9xr3JnqAeap5kllYX7JmT4NCTO6Rw%3D%3D
-No se pudo leer el artículo; no se publica para no salir corta: - The Pokémon Company International Official Press Site
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
-Fuente no confiable, se salta: profesionalreview.com
-Fuente no confiable, se salta: notebookcheck.org
-Fuente no confiable, se salta: tarreo.com
-Fuente no confiable, se salta: generacionxbox.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: elseis.do
+Fuente no confiable, se salta: beritajejaring.co.id
 Fuente no confiable, se salta: ixbt.games
 Fuente no confiable, se salta: atomix.vg
 Fuente no confiable, se salta: hellofriki.com
-[Videojuegos] Areajugones: texto leído 7000 letras -> https://areajugones.sport.es/videojuegos/los-juegos-mas-esperados-de-2027-estos-son-los-lanzamientos-mas-reservados-en-ps-store/
-Revisión: corregida (ajusté la atribución de "según el texto original" a Areajugones, eliminé "lanzada en 1996" vs. "desde su lleg
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 2.
+Fuente no confiable, se salta: atomix.vg
+Fuente no confiable, se salta: larazon.es
+Fuente no confiable, se salta: fantasymundo.com
+Fuente no confiable, se salta: vietnam.vn
+Fuente no confiable, se salta: atomix.vg
+Fuente no confiable, se salta: ixbt.games
+Fuente no confiable, se salta: cinemascomics.com
+Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: reporteindigo.com
+[Videojuegos] IGN España: texto leído 4706 letras -> https://es.ign.com/playstation-5-2/236859/playstation-vuelve-a-meterse-en-un-lio-con-sus-publicaciones-ahora-por-una-recomendacion-que-se-vuel
+Revisión: corregida (corregí la atribución de la cifra y la fecha según IGN; el título y el gancho ahora atribuyen la postura a la
+Instagram: 33 usadas en 24 horas, quedan 9; esta corrida sube hasta 2.
 Marcadores: 18 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-14 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 171 · ya cubiertas: 32 · no confiables: 73 · opinión: 0 · con texto leído: 22 · sin texto: 7 · medios juntados: 4 · con fuente oficial: 2 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 1 · error IA: 2 · descartadas por la IA: 9 · no son noticia (sin IA): 5 · cambiadas de sección: 2 · largas: 7 · ocultas (cortas): 7
-Para Instagram (tendencia 4): Rafael Castro reparte raciones y anuncia una cancha para niños de Proyecto 4
-Para Instagram (tendencia 4): Rafael Castro debuta en la NBA con los Hawks y suma un dominicano más en 2026
+17 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 193 · ya cubiertas: 31 · no confiables: 76 · opinión: 0 · con texto leído: 25 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 0 · aprobadas por la revisión: 0 · corregidas por la revisión: 12 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 0 · error IA: 0 · descartadas por la IA: 11 · no son noticia (sin IA): 5 · cambiadas de sección: 7 · largas: 12 · ocultas (cortas): 5
+Para Instagram (tendencia 6): Condena mundial al ataque de EE.UU. contra Cuba; la ONU pide frenar la escalada
+Para Instagram (tendencia 3): Policía refuerza vigilancia en zonas turísticas y residenciales por Año Nuevo
