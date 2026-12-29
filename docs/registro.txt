@@ -1,122 +1,137 @@
-Corrida: 2026-12-29 07:48 AM (hora RD)
+Corrida: 2026-12-29 08:45 AM (hora RD)
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-[República Dominicana] En Salud Digital: texto leído 3582 letras -> https://ensaluddigital.gob.do/maternidad-de-los-mina-reconoce-aportes-de-enfermera-y-pediatra/
-Fuente oficial encontrada: En Salud Digital 
-Revisión: corregida (ajusté "desde... 35 años" no aplica; corregí "lo dedicó" a "la dedicó"; quité "a los avances" por construcció
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=61461
-No se pudo leer el artículo; no se publica para no salir corta: Análisis : revista independiente de información y opinión. dirigida: Cándido A. Gerón.
+[República Dominicana] Presidencia de la República Dominicana: texto leído 2695 letras -> https://presidencia.gob.do/noticias/sns-destaca-reduccion-de-atenciones-traumatologicas-y-disponibilidad-de-camas-durante
+[República Dominicana] En Salud Digital: texto leído 2587 letras -> https://ensaluddigital.gob.do/sns-destaca-reduccion-de-atenciones-traumatologicas-y-disponibilidad-de-camas-durante-feriado-de-navidad/
+[República Dominicana] De Último Minuto: texto leído 4043 letras -> https://deultimominuto.com/nacionales/salud/sns-reduccion-atenciones-navidad/
+Fuente oficial encontrada: Presidencia de la República Dominicana, En Salud Digital | para completar: De Último Minuto
+Revisión: corregida (el borrador dice que el SNS "informó" y "anunció" cosas y que la baja de traumas fue en "varios hospitales"; 
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+Es opinión o editorial, se salta: DIRECCION ADMINISTRATIVA CONVOCATORIA A PROCESO DE CONTRATACION MENOR Referencia del Procedimiento: MINERD-DAF-CM-2026-0568 El M
 Es opinión o editorial, se salta: Avance de Salario y deduccion ISR
 Es opinión o editorial, se salta: Retención isr e itbis persona jurídica bajo el régimen RST
 Es opinión o editorial, se salta: PROBLEMAS CON LA GENERACION DE PLACA PROVISIONAL
-Es opinión o editorial, se salta: Aplicación de ITBIS del 10% – Servicios de obras eléctricas y energías renovables
-[República Dominicana] De Último Minuto: texto leído 2548 letras -> https://deultimominuto.com/el-tiempo/indomet-pronostica-lluvias-10/
-Revisión: corregida (eliminé "es importante señalar"/"cabe destacar"-tipo relleno, corregí "Ya en la tarde" a "En la tarde", reemp
-[República Dominicana] De Último Minuto: texto leído 6916 letras -> https://deultimominuto.com/internacionales/guerras-terremotos-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Guerras y terremotos reales y políticos en un año que cambió el mapa mundial
-[República Dominicana] Periódico elDinero: texto leído 5156 letras -> https://eldinero.com.do/393016/bukele-entra-en-haiti-8-13/
-Cambiada de sección: República Dominicana -> Internacionales: Bukele entra en Haití (8/13)
-Rechazada por la revisión: Bukele entra en Haití (8/13) -> cifras que no aparecen en las fuentes: 100, 2000
+[República Dominicana] De Último Minuto: texto leído 962 letras -> https://deultimominuto.com/el-tiempo/tiempo-en-madrid-29-diciembre-2026/
+[República Dominicana] elDiario.es: texto leído 1718 letras -> https://www.eldiario.es/madrid/somos/tiempo-madrid-hoy-29-diciembre-clima-estable-ligero-descenso-temperaturas_1_13762445.html
+[República Dominicana] El Confidencial: texto leído 82 letras -> https://www.elconfidencial.com/el-tiempo/2026-12-28/el-tiempo-en-las-rozas-de-madrid-martes_4495242/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Tiempo en Madrid hoy 29 de diciembre de 2026, sol y descenso de 15 a 7 °C
+Es opinión o editorial, se salta: La economía dominicana en 2027 y el bolsillo de las familias
+Es opinión o editorial, se salta: Ley Mirabal y garantías judiciales, el debate que propone José Armando Toribio
+[República Dominicana] De Último Minuto: texto leído 2137 letras -> https://deultimominuto.com/nacionales/cotui-nuevo-comandante-policial/
+Revisión: corregida (eliminé "cero tolerancia" del gancho y "no tolerará atropellos" en su versión EN "will not tolerate" se manti
+[Dominicanos en EE.UU.] U.S. Embassy in Cuba (.gov): texto leído 4448 letras -> https://cu.usembassy.gov/travel-advisory-update-cuba-level-3-reconsider-travel/
+Fuente oficial encontrada: U.S. Embassy in Cuba (.gov) 
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Travel Advisory Update: Cuba – Level 3 – Reconsider Travel
+Revisión: corregida (eliminé "Según la alerta" redundante en lugar de precisar, ajusté "Oficina" y corregí frase de relleno; sin c
 Fuente no confiable, se salta: canaldelsol.com
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: proceso.com.do
-Fuente no confiable, se salta: aviacionnews.com
 Fuente no confiable, se salta: asturiasmundial.com
-Fuente no confiable, se salta: lanaciondominicana.com
+Fuente no confiable, se salta: aviacionnews.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
-[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1150 letras -> https://elnuevodiario.com.do/servicios-gratuitos-de-traduccion-e-interpretacion-son-reforzados-en-ny/
-Revisión: corregida (se quitó "En entrevista con El Nuevo Diario", que no aparece en la fuente; se corrigió la atribución de "dijo
+Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: agrolatam.com
-[Internacionales] Office of the Historian (.gov): texto leído 431 letras -> https://history.state.gov/historicaldocuments/frus1961-63v17/pg492
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1961–1963, Volume XVII, Near East, 1961–1962
-[Internacionales] Office of the Historian (.gov): texto leído 436 letras -> https://history.state.gov/historicaldocuments/frus1961-63v13/pgXXII
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1961–1963, Volume XIII, Western Europe and Canada
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Internacionales] Library of Congress (.gov): texto leído 0 letras -> https://www.loc.gov/item/hlas-bi84101082/
-No se pudo leer el artículo; no se publica para no salir corta: Music and poetry in a Colombian village: a tri-cultural heritage
+[Dominicanos en EE.UU.] AlMomento.net: texto leído 2375 letras -> https://almomento.net/eu-recompensa-us20000-por-asesinos-de-un-dominicano/
+Revisión: corregida (se agregó atribución al Departamento de Policía en el gancho y se atribuyó a la Comisión Ciudadana Contra el 
+No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/content-122840838.htm
+No se pudo leer el artículo; no se publica para no salir corta: BetPlay apuestas en vivo – App Details
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/Article-122916811.aspx
+No se pudo leer el artículo; no se publica para no salir corta: Copa Sudamericana – App Details
+No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/mipnews-122921874.htm
+No se pudo leer el artículo; no se publica para no salir corta: juegos gratis - Novedades y características
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: elseis.do
+[Famosos] Infobae: texto leído 3835 letras -> https://www.infobae.com/colombia/2026/12/29/la-mama-de-andrea-valdiri-respaldo-a-su-hija-tras-el-escandalo-de-la-colombiana-en-la-casa-de-alofoke-3-ensene-a-mis-hijas-que-no-se-dejaran-de-nadie/
+Revisión: corregida (la fuente dice "colombiana" y "barranquillera"; el borrador dice "colombiana" bien. Cambios: "Valdiri gritó..
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: elpais.hn
-Fuente no confiable, se salta: eluniversal.com.co
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: monitorlatino.com
 Fuente no confiable, se salta: elpais.hn
-[Famosos] N Digital: texto leído 5162 letras -> https://n.com.do/2026/12/29/las-figuras-que-protagonizaron-el-analisis-politico-y-social-en-los-medios-dominicanos-durante-2026/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Las figuras que protagonizaron el análisis político y social en los medios dominicanos durante 2026
 Fuente no confiable, se salta: primicias.net
 Fuente no confiable, se salta: elsoberano.mx
-[Famosos] Telemundo: texto leído 3933 letras -> https://www.telemundo.com/deportes/puesta-a-punto/video/donnarumma-suma-seis-errores-y-maresca-advierte-con-sentarlo-en-el-manchester-city-puesta-a-punto-tmvo13258838
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Donnarumma suma seis errores y Maresca advierte con sentarlo en el Manchester City | Puesta a Punto
-[Famosos] Telemundo: texto leído 2873 letras -> https://www.telemundo.com/deportes/serie-a/el-sueno-de-la-lazio-podra-conquistar-la-serie-a-tras-26-anos-de-esper-rcna615588
-Cambiada de sección: Famosos -> Deportes: El sueño de la Lazio: ¿podrá conquistar la Serie A tras 26 años de espera?
-Revisión: corregida (eliminé "Tras varias temporadas lejos de la pelea por el título" no—mantenido; cambié "cabe destacar"-tipo fr
-[Famosos] Telemundo: texto leído 3838 letras -> https://www.telemundo.com/noticias/noticias-telemundo-mediodia/temporada-2026/capitulo-258/tve/noticias-telemundo-mediodia-12-28-tmvo13258836
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Noticias Telemundo Mediodía 12/28
-[Famosos] Telemundo: texto leído 4359 letras -> https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/temporada-2026/capitulo-362/tve/noticias-telemundo-en-la-noche-12-28-tmvo13258924
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Noticias Telemundo en la Noche 12/28
-[Famosos] Telemundo: texto leído 3961 letras -> https://www.telemundo.com/noticias/noticias-telemundo/video/trump-dice-que-fue-una-sorpresa-descubrir-que-cuba-tenia-armamento-muy-sofisticado-tmvo13258627
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Trump dice que fue una sorpresa descubrir que Cuba tenía armamento muy sofisticado
-[Deportes] NBA.com: texto leído 1319 letras -> https://www.nba.com/news/warriors-stephen-curry-to-get-mri-on-right-knee-will-miss-game-vs-suns
-Revisión: corregida (corregí "el delantero" a "el jugador" en el texto en inglés... no aplica; ver abajo)
-[Deportes] Diario Libre: texto leído 4671 letras -> https://www.diariolibre.com/deportes/beisbol/2026/12/28/fedom-destaca-ano-historico-del-beisbol-dominicano-en-2026/3760603
-[Deportes] N Digital: texto leído 3231 letras -> https://n.com.do/2026/12/28/fedom-destaca-esfuerzo-de-jugadores-para-clasificacion-olimpica-y-logros-historicos-del-beisbol/
-Revisión: corregida (corregí "Lidom" a "LIDOM" en el original y en inglés; ajusté "Sub-12" en la plantilla de claves por consisten
+[Famosos] Univision: texto leído 3692 letras -> https://www.univision.com/personas-shakira/page/34
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Shakira - Página 34
+[Famosos] Univision: texto leído 2437 letras -> https://www.univision.com/temas/evergreen/page/30
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Evergreen - Página 30
+[Famosos] Telemundo: texto leído 1412 letras -> https://www.telemundo.com/noticias/noticias-telemundo/shorts/diaz-canel-pide-solidaridad-internacional-y-llama-a-la-movilizacion-tmvo13258724
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Díaz-Canel pide solidaridad internacional y llama a la movilización
+Fuente no confiable, se salta: grupoanimal.mx
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] Lecturas: texto leído 0 letras -> https://www.lecturas.com/actualidad/javier-camara-se-sincera-sobre-lo-que-piensa-de-los-javis-y-la-bola-negra-de-cara-a-los-oscar-2027_203503
+No se pudo leer el artículo; no se publica para no salir corta: Javier Cámara: "Los Javis son tremendos, ¿eh? Yo soy académico de allí de Hollywood y me mandan todo lo que hacen y digo Dios santo, qué capacidad y qué bien"
+Fuente no confiable, se salta: es-us.vida-estilo.yahoo.com
+Fuente no confiable, se salta: eldiariodecoahuila.com.mx
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: elheraldoslp.com.mx
+Fuente no confiable, se salta: mujerhoy.com
+Fuente no confiable, se salta: portugalresident.com
+Fuente no confiable, se salta: grupoanimal.mx
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: elheraldo.co
+Fuente no confiable, se salta: rpp.pe
+Fuente no confiable, se salta: fmmundo.com
+Fuente no confiable, se salta: fmmundo.com
+Fuente no confiable, se salta: 2001online.com
+Fuente no confiable, se salta: 2001online.com
+[Famosos] El Nuevo Día: texto leído 3050 letras -> https://www.elnuevodia.com/entretenimiento/farandula/notas/muere-el-comediante-puertorriqueno-hector-tato-valentin-integrante-del-duo-las-palomas/
+Revisión: corregida (corregí "compañero de productor" a "colega"; quité "tras semanas de hospitalización" del gancho porque la fue
+[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/beisbol/nota/_/id/17678853/mlb-enrique-rojas-boleta-cooperstown-2027
+No se pudo leer el artículo; no se publica para no salir corta: A-Rod, Abreu, Félix, Posey, Utley y Vizquel en mi boleta de Cooperstown
+[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/nhl/juego/_/juegoId/401893014
+No se pudo leer el artículo; no se publica para no salir corta: Panthers 3-2 Predators (28 de Dic., 2026) Resultado Final
+[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/nhl/juego/_/juegoId/401893016
+No se pudo leer el artículo; no se publica para no salir corta: Hurricanes 6-2 Lightning (28 de Dic., 2026) Resultado Final
+[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/nhl/juego/_/juegoId/401893017
+No se pudo leer el artículo; no se publica para no salir corta: Sharks vs. Jets (28 de Dic., 2026) Resultados en Vivo
+[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910208
+No se pudo leer el artículo; no se publica para no salir corta: Cavaliers vs. Celtics (28 de Dic., 2026) Resultados en Vivo
+[Deportes] ESPN Deportes: texto leído 157 letras -> https://espndeportes.espn.com/futbol-americano/colegial/juego?juegoId=401915453
+No se pudo leer el artículo; no se publica para no salir corta: Duke vs. Arizona (28 de Dic., 2026) Resultados en Vivo
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: bnamericas.com
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: elpregonerord.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: surtidoreslatam.com
+[Precios y combustibles] De Último Minuto: texto leído 6579 letras -> https://deultimominuto.com/economia/subsidios-y-exenciones-presionan-las-finanzas-de-rd/
+Cambiada de sección: Precios y combustibles -> República Dominicana: Subsidios y exenciones fiscales presionan las finanzas del Gobierno dominicano
+Rechazada por la revisión: Subsidios y exenciones fiscales presionan las finanzas del Gobierno dominicano -> cifras que no aparecen en las fuentes: 588
+Fuente no confiable, se salta: bloomberglinea.com
 Fuente no confiable, se salta: noticentro.com.do
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: cachicha.com
 Fuente no confiable, se salta: rccnoticias.com.do
 Fuente no confiable, se salta: rdteve.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: elpregonerord.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: bloomberglinea.com
-[Videojuegos] Nintendo: texto leído 1536 letras -> https://www.nintendo.com/en-ca/store/products/peaceful-fishing-story-plus-sun-and-snow-pack-set-switch/
-[Videojuegos] Nintendo: texto leído 915 letras -> https://ec.nintendo.com/AU/en/bundles/70070000042649
-Fuente oficial encontrada: Nintendo, Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Peaceful Fishing Story + Sun & Snow Pack Set
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: revistaeyn.com
-Fuente no confiable, se salta: atomix.vg
-Fuente no confiable, se salta: ejecentral.com.mx
-Fuente no confiable, se salta: andaluciainformacion.es
-Fuente no confiable, se salta: root-nation.com
-Fuente no confiable, se salta: kopodo.com
-Fuente no confiable, se salta: ixbt.games
+[Videojuegos] Nintendo: texto leído 3620 letras -> https://www.nintendo.com/es-cl/store/products/brainrot-card-match-3-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Brainrot: Card Match 3
 Fuente no confiable, se salta: atomix.vg
 Fuente no confiable, se salta: es.gamegpu.com
 Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: notebookcheck.org
-Fuente no confiable, se salta: elchapuzasinformatico.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: larazon.es
-Fuente no confiable, se salta: reporteindigo.com
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
-Fuente no confiable, se salta: nintenduo.com
-Fuente no confiable, se salta: fomoera.com
-Fuente no confiable, se salta: root-nation.com
-Fuente no confiable, se salta: nextn.es
-[Videojuegos] LEVELUP: texto leído 4841 letras -> https://www.levelup.com/noticias/esta-compania-esta-convenciendo-a-otras-editoras-de-evitar-las-game-key-cards-en-nintendo-switch-2/
-Revisión: corregida (se corrigió "reafirmó que los juegos físicos... no usarán" para atribuir a la compañía las afirmaciones; se e
+[Videojuegos] Areajugones: texto leído 4984 letras -> https://areajugones.sport.es/videojuegos/si-tienes-ps-plus-no-tengas-prisa-por-comprar-estos-exclusivos-de-ps5-podrian-llegar-al-servicio-en-2027/
+Revisión: corregida (eliminé la afirmación de que Death Stranding 2 fue la excepción a los 30 meses, que no está en la fuente; atr
+Traducidas al inglés: 1 (quedan 0 por traducir)
 Instagram: 30 usadas en 24 horas, quedan 12; esta corrida sube hasta 1.
 Marcadores: 20 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 184 · ya cubiertas: 39 · no confiables: 64 · opinión: 4 · con texto leído: 17 · sin texto: 4 · medios juntados: 1 · con fuente oficial: 2 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 1 · error IA: 0 · descartadas por la IA: 7 · no son noticia (sin IA): 2 · cambiadas de sección: 2 · largas: 7 · ocultas (cortas): 4
-Para Instagram (tendencia 5): Abinader se reúne con Trump en Mar-a-Lago en medio de tensión con Cuba
+17 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 160 · ya cubiertas: 37 · no confiables: 62 · opinión: 6 · con texto leído: 16 · sin texto: 11 · medios juntados: 2 · con fuente oficial: 3 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 2 · error IA: 0 · descartadas por la IA: 5 · no son noticia (sin IA): 3 · cambiadas de sección: 2 · largas: 7 · ocultas (cortas): 10
+Para Instagram (tendencia 5): Abinader viaja a cena con Trump en medio de tensiones por ataque a Cuba
