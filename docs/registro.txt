@@ -1,33 +1,32 @@
-Corrida: 2026-12-29 12:48 PM (hora RD)
-No se pudo hacer la noticia de nota_tasa: Rechazada('cifras que no aparecen en las fuentes: 250')
+Corrida: 2026-12-29 01:48 PM (hora RD)
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (ajusté cifras de Banreservas/BHD/Banesco que estaban mal atribuidas en la compra, 
+Noticia con datos propios: Dólar hoy en RD: dónde comprar y vender para sacar más provecho
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[República Dominicana] Presidencia de la República Dominicana: texto leído 3990 letras -> https://presidencia.gob.do/noticias/ministerio-de-salud-publica-refuerza-operativos-diarios-contra-el-dengue-en-todo-el-pais
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Revisión: corregida (agregué "de la Dirección" no; corregí "La Javiela y Villa Olímpica" y ubiqué visitas programadas; quité frase
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+Es opinión o editorial, se salta: DIRECCION ADMINISTRATIVA CONVOCATORIA A PROCESO DE CONTRATACION MENOR Referencia del Procedimiento: MINERD-DAF-CM-2026-0568 El M
+Es opinión o editorial, se salta: Portal de Transparencia de la Junta Central Electoral > Inicio > Compras y Contrataciones
 Es opinión o editorial, se salta: Avance de Salario y deduccion ISR
-Es opinión o editorial, se salta: Consulta sobre ITBIS en agua de coco envasada
-Es opinión o editorial, se salta: 2da Cuota Residuos Solidos Fraccionados - Renglon Ajustado
 Es opinión o editorial, se salta: Retención isr e itbis persona jurídica bajo el régimen RST
-[República Dominicana] De Último Minuto: texto leído 3612 letras -> https://deultimominuto.com/internacionales/ee-uu-descarta-una-operacion/
-[República Dominicana] N Digital: texto leído 1138 letras -> https://n.com.do/2026/12/29/ee-uu-descarta-capturar-a-lideres-cubanos-en-operacion-similar-a-la-de-maduro-segun-fuentes/
-Cambiada de sección: República Dominicana -> Internacionales: EE. UU. descarta una operación para capturar a líderes cubanos como la de Maduro, según CNN
-Revisión: corregida (eliminé la atribución errónea a EFE y CNN de "confirmaron reuniones de alto nivel" y de "tres funcionarios"; 
-[República Dominicana] De Último Minuto: texto leído 2805 letras -> https://deultimominuto.com/nacionales/evaluacion-legislativa/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Evaluación legislativa destaca actividad parlamentaria de varios legisladores en 2026
-[República Dominicana] De Último Minuto: texto leído 2811 letras -> https://deultimominuto.com/nacionales/cnd-impacta-a-mas-de-61-mil/
-Rechazada por la revisión: CND impacta a más de 61 mil personas con jornadas preventivas durante 2026 -> cifras que no aparecen en las fuentes: 331, 412, 61000
-[República Dominicana] De Último Minuto: texto leído 1785 letras -> https://deultimominuto.com/estilo/catalina-y-juan-carlos-olea/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Catalina y Juan Carlos Olea llevan la Ruta Navideña al sector Manhattan de Samaná
-[República Dominicana] De Último Minuto: texto leído 3803 letras -> https://deultimominuto.com/economia/bancos-aclaran/
-Revisión: corregida (el titular y el gancho eran más categóricos que la fuente: la fuente dice "no es una retención ni una inmovil
-[Dominicanos en EE.UU.] CDN: texto leído 2054 letras -> https://cdn.com.do/internacionales/la-faa-amplia-la-suspension-de-vuelos-de-florida-a-la-habana/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: EE.UU. amplía la prohibición de vuelos de Florida a La Habana tras el ataque
-Revisión: corregida (se cambió "extiende la suspensión" en el titular por "amplía la prohibición" según la fuente; se eliminó "Cub
-[Dominicanos en EE.UU.] Infobae: texto leído 4863 letras -> https://www.infobae.com/estados-unidos/2026/12/29/trump-recibe-a-los-lideres-del-escudo-de-las-americas-en-florida-tras-la-operacion-militar-de-eeuu-contra-objetivos-militares-en-cuba/
-[Dominicanos en EE.UU.] Ensegundos.do: texto leído 2199 letras -> https://ensegundos.do/2026/12/29/trump-reunira-en-florida-a-lideres-del-escudo-de-las-americas-tras-el-ataque-a-cuba-77b28b1600a3b51c/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Trump recibe a los líderes del Escudo de las Américas en Florida tras la operación militar de EEUU contra objetivos militares en Cuba
-Revisión: corregida (corregí el número de países invitados a 14 según Infobae y eliminé la hora contradictoria de Ensegundos; quit
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: superregional.com
+No se pudo bajar la página: <HTTPError 404: 'Not Found'>
+Es opinión o editorial, se salta: PROBLEMAS CON LA GENERACION DE PLACA PROVISIONAL
+[República Dominicana] De Último Minuto: texto leído 4139 letras -> https://deultimominuto.com/internacionales/panama-investiga-como-dos-gemelas/
+[República Dominicana] Diario Libre: texto leído 4312 letras -> https://www.diariolibre.com/mundo/america-latina/2026/12/29/panama-investiga-el-traslado-de-gemelas-a-republica-dominicana/3761070
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió la fecha de la acusación formal, que en las fuentes es diciembre de 20
+Revisión: corregida (se corrigió la fecha de la acusación formal, que en las fuentes es diciembre de 2026 y no diciembre sin año; 
+[República Dominicana] De Último Minuto: texto leído 3508 letras -> https://deultimominuto.com/economia/oposicion-a-vehiculos-en-garantia/
+Revisión: corregida (eliminé "sin lugar a dudas"-tipo relleno, ajusté "Desde el martes" en el gancho y el ahorro de tiempo, y corr
+[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Rector de la UASD y el CAESCO abordan los desafíos de la comunicación en la era digital
 Fuente no confiable, se salta: instagram.com
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Conflicto entre Estados Unidos y Cuba introduce nuevos riesgos para la economía dominicana
 Fuente no confiable, se salta: robbreportenespanol.com
+Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
@@ -35,13 +34,19 @@ Fuente no confiable, se salta: travelandleisure-es.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: aviacionline.com
 Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: eljaya.com
-[Internacionales] Titanic Belfast: texto leído 0 letras -> https://docs.pr.gov/files/Estado/OrdenesEjecutivas/2026/OE-2026-063.pdf
-No se pudo leer el artículo; no se publica para no salir corta: GOBIERNO DE PUERTO RICO LA FORTALEZA SAN JUAN, PUERTO RICO ORDEN EJECUTIVA DE LA GOBERNADORA DE PUERTO RICO, HON. JENNIFFER A. G
-[Internacionales] Bogota.gov.co: texto leído 5550 letras -> https://bogota.gov.co/mi-ciudad/planeacion/2026-12/bogota-expide-normativa-para-construccion-edificios-de-mas-de-12-pisos
-Fuente oficial encontrada: Bogota.gov.co 
-Revisión: corregida (eliminé "Bogotá endurece" del título por no ser exacto, reemplazándolo por "endurece" → "cambia"; quité "que 
+Fuente no confiable, se salta: prensa-latina.cu
+Fuente no confiable, se salta: revistamercado.do
+[Internacionales] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/
+Fuente oficial encontrada: The White House (.gov) 
+Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia tal como está planteada, porque el material que me has pasado es insuficiente y cerrar la nota sobre una sola versión de comunicado oficial la convertiría en una reprodu')
+[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/ProductPdf/details/El%20Poder%20De%20La%20Disciplina/T2nJfs701151
+No se pudo leer el artículo; no se publica para no salir corta: El Poder De La Disciplina
+[Internacionales] Gob MX: texto leído 2644 letras -> https://www.gob.mx/profepa/prensa/profepa-asegura-896-ejemplares-de-flora-silvestre-en-un-predio-en-yucatan
+Fuente oficial encontrada: Gob MX 
+No encaja en ninguna sección, se salta: Profepa asegura 896 ejemplares de flora silvestre en un predio en Yucatán
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: periodicocubano.com
 Fuente no confiable, se salta: remolacha.net
@@ -52,91 +57,63 @@ Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: elpais.hn
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: travelandleisure-es.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: masvip.com.do
-Fuente no confiable, se salta: monitorlatino.com
 Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: serperuano.com
+Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: elsoberano.mx
 Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: eldiariodetandil.com
-Fuente no confiable, se salta: trome.com
-Fuente no confiable, se salta: fmdos.cl
-Fuente no confiable, se salta: remolacha.net
+[Famosos] Univision: texto leído 1958 letras -> https://www.univision.com/famosos/pablo-lyle-termina-condena-prision-ice
+Revisión: corregida (se atribuyó a Televisa la información de la orden de detención y la cita de ICE; se aclaró que la pena se cum
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: codigosanluis.com
 Fuente no confiable, se salta: eldiariodecoahuila.com.mx
 Fuente no confiable, se salta: tn.com.ar
-Fuente no confiable, se salta: elsiglodedurango.com.mx
 Fuente no confiable, se salta: eltelevisero.huffingtonpost.es
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: diariodesevilla.es
+Fuente no confiable, se salta: elsiglodedurango.com.mx
 Fuente no confiable, se salta: panoramadirecto.com
 Fuente no confiable, se salta: atardecer.com.do
-[Famosos] Infobae: texto leído 2696 letras -> https://www.infobae.com/america/agencias/2026/12/29/wisin-lleva-la-universidad-del-perreo-al-tenerife-cook-music-fest-2027/
-[Famosos] Diario de Avisos: texto leído 1969 letras -> https://diariodeavisos.elespanol.com/2026/12/wisin-concierto-tenerife-cook-music-fest-2027/
-Revisión: corregida (quité la atribución a Diario de Avisos del cartel de Chencho Corleone, que sí aparece en esa fuente pero no e
 Fuente no confiable, se salta: teleantioquia.co
 Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: dataconurbano.net
 Fuente no confiable, se salta: onsevilla.com
 Fuente no confiable, se salta: tribuna.com.mx
 Fuente no confiable, se salta: infopoder.com
-Fuente no confiable, se salta: lamejor.com.mx
-Fuente no confiable, se salta: yucatan.com.mx
-Fuente no confiable, se salta: heraldodemexico.com.mx
-Fuente no confiable, se salta: oem.com.mx
-Fuente no confiable, se salta: peru21.pe
-Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: formulatv.com
-Fuente no confiable, se salta: mundiario.com
-Fuente no confiable, se salta: es.hollywoodreporter.com
-Fuente no confiable, se salta: plazadearmas.com.mx
-Fuente no confiable, se salta: nacionflix.com
-Fuente no confiable, se salta: sensacine.com
-Fuente no confiable, se salta: fotogramas.es
-Fuente no confiable, se salta: escribiendocine.com
-[Famosos] HOLA: texto leído 3560 letras -> https://www.hola.com/us-es/moda/20261229943470/jeff-bezos-lauren-sanchez-bezos-looks-coordinados-aspen/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Jeff Bezos y Lauren Sánchez Bezos presumen su complicidad con looks coordinados en Aspen
-[Famosos] HOLA: texto leído 7000 letras -> https://www.hola.com/viajes/20261229943286/florencia-48-horas-que-ver-donde-comer/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): 48 horas en Florencia: la escapada italiana perfecta para despedir el año entre arte, vino y buena gastronomía
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/adolescente-acusada-asesinato-papa-segundo-grado-navidad-arma-mortal-12424101
-No se pudo leer el artículo; no se publica para no salir corta: Por un teléfono celular una joven de 16 años asesinó a su padre en Navidad
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/conmocion-mundo-deporte-entretenimiento-muerte-de-ana-gabriela-quinones-amato-12426784
-No se pudo leer el artículo; no se publica para no salir corta: Conmoción en el mundo del deporte y del entretenimiento por la muerte de Ana Gabriela Quiñones Amato: “Quién iba a pensar que iba a ser la última vez que te vería”
-[Famosos] Infobae: texto leído 4966 letras -> https://www.infobae.com/teleshow/2026/12/29/la-contundente-reaccion-de-wanda-nara-luego-de-la-citacion-a-indagatoria-de-martin-migueles/
-Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no voy a redactar esta noticia. Las versiones que me pasaste tratan sobre la vida privada de una persona famosa, con detalles de una investigación judicial en curso, y el texto de Info')
-[Deportes] MLB.com: texto leído 5192 letras -> https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin
-Revisión: corregida (eliminé "remontaron un inicio adverso" del gancho porque no es cierto que las Águilas remontaran un 3-0 en la
-Fuente no confiable, se salta: momentodeportivord.com
-Fuente no confiable, se salta: swingcompleto.com
-Fuente no confiable, se salta: beisbolmundial.com
-Fuente no confiable, se salta: albat.com
-Fuente no confiable, se salta: superregional.com
-[Deportes] Listín Diario: texto leído 2716 letras -> https://listindiario.com/el-deporte/olimpismo/20261228/carrera-san-silvestre-adelanta-salida-ola-calor-pone-alerta-brasil_935325.html
-[Deportes] Diario Libre: texto leído 2560 letras -> https://www.diariolibre.com/deportes/mas-deportes/2026/12/28/carrera-de-san-silvestre-adelanta-salida-por-ola-de-calor/3760585
-Cambiada de sección: Deportes -> Internacionales: Carrera de San Silvestre adelanta salida por ola de calor que pone en alerta a Brasil
-Revisión: corregida (se cambió "Instituto Nacional de Meterología" por "Meteorología" según la fuente; se ajustó "Brasil adelanta"
-[Deportes] Listín Diario: texto leído 1167 letras -> https://listindiario.com/el-deporte/futbol/20261228/muere-exfutbolista-escoces-bobby-kerr-leyenda-sunderland_935327.html
-Revisión: corregida (ajusté "capitán" en la frase de la final, según la fuente no dice explícitamente que Kerr fuera capitán en 19
-[Precios y combustibles] El Nacional — La voz de todos: texto leído 3461 letras -> https://elnacional.com.do/economia/banco-central-proyecta-caida-7-1-precio-petroleo-2027-bajas-gasolina-gasoil_589952.html
-Revisión: corregida (la fuente indica que el WTI "pasaría de US$84.90 por barril estimados para este año"; el borrador dice "en 20
-Fuente no confiable, se salta: notebookcheck.org
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: reporteindigo.com
-Fuente no confiable, se salta: fantasymundo.com
-Fuente no confiable, se salta: ejecentral.com.mx
+[Famosos] Infobae: texto leído 3661 letras -> https://www.infobae.com/entretenimiento/2026/12/29/tom-cruise-y-el-papel-que-pudo-cambiar-su-carrera-asi-fue-su-fallida-audicion-para-una-telenovela/
+Revisión: corregida (se corrigió "Por su parte, Reckell reaccionó" por "Reckell reaccionó" sin cambiar el sentido; se ajustó el te
+[Deportes] MLB.com: texto leído 1053 letras -> https://www.mlb.com/news/marlins-prospect-pedro-montero-dies
+Revisión: corregida (Ministerio de Deportes: la fuente dice "country's Ministry of Sports" sin decir que es dominicano; se mantuvo
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/honus-wagner-minor-leagues-integration
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Honus Wagner played on an integrated team in his first pro season
+[Deportes] Listín Diario: texto leído 3098 letras -> https://listindiario.com/el-deporte/20261229/lebron-james-42-anos-rey_935392.html
+Revisión: corregida (cambié "alero" por "forward"/"alero" sin cambio de sentido; corregí "Los Angeles Lakers" a "Lakers" en el esp
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: foodnewslatam.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: foodnewslatam.com
+Fuente no confiable, se salta: rdteve.com
+Fuente no confiable, se salta: bnamericas.com
+Fuente no confiable, se salta: foodnewslatam.com
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: surtidoreslatam.com
+Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: blogthinkbig.com
 Fuente no confiable, se salta: atomix.vg
+[Videojuegos] Areajugones: texto leído 6832 letras -> https://areajugones.sport.es/videojuegos/ps-plus-enero-2027-estos-son-los-juegos-mensuales-mas-rumoreados-y-hablados-en-internet/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): PS Plus enero 2027: Estos son los juegos mensuales más rumoreados y hablados en internet
+[Videojuegos] FayerWayer: texto leído 1653 letras -> https://www.fayerwayer.com/entretenimiento/2026/12/29/fable-llega-el-23-de-febrero-de-2027-plataformas-game-pass-y-que-se-sabe-del-reboot/
+Rechazada por la revisión: Fable llega el 23 de febrero de 2027: Plataformas, Game Pass y qué se sabe del reboot -> cifras que no aparecen en las fuentes: 1000
 Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: andaluciainformacion.es
-[Videojuegos] LEVELUP: texto leído 3793 letras -> https://www.levelup.com/noticias/el-catalogo-de-playstation-plus-empeorara-a-principios-de-2027-pues-varios-juegos-aaa-y-mas-titulos-desapareceran-en-enero/
-Revisión: corregida (se quitó "según informó Sony" y se atribuyó la información a LevelUP, ya que las fuentes dicen que la noticia
-Instagram: 29 usadas en 24 horas, quedan 13; esta corrida sube hasta 2.
+[Videojuegos] LEVELUP: texto leído 4356 letras -> https://www.levelup.com/noticias/playstation-regalara-suscripciones-a-ps-plus-y-mas-recompensas-que-los-jugadores-de-ps5-pueden-conseguir-gratis-de-una-forma-muy-sencilla/
+Revisión: corregida (cambié "un PS5 y una copia de ASTRO BOT" a "un PS5 y el juego ASTRO BOT, o una suscripción activa a PS Plus" 
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 2.
 Marcadores: 20 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-14 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 0 · ya vistas: 172 · ya cubiertas: 37 · no confiables: 77 · opinión: 4 · con texto leído: 21 · sin texto: 3 · medios juntados: 4 · con fuente oficial: 1 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 4 · no son noticia (sin IA): 2 · cambiadas de sección: 4 · largas: 11 · ocultas (cortas): 3
-Para Instagram (tendencia 5): Águilas vencen al Licey 10-6 y logran su primer triunfo del round robin
-Para Instagram (tendencia 5): Escogido y Estrellas arrancan con victoria el Round Robin de la Lidom
+12 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 160 · ya cubiertas: 31 · no confiables: 63 · opinión: 5 · con texto leído: 14 · sin texto: 3 · medios juntados: 1 · con fuente oficial: 3 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 3 · no son noticia (sin IA): 2 · cambiadas de sección: 0 · largas: 8 · ocultas (cortas): 3
+Para Instagram (tendencia 4): Trump reúne en Florida a líderes del Escudo de las Américas tras ataque a Cuba
+Para Instagram (tendencia 4): Actor de GTA 6 revela que Rockstar le exigió borrar una foto con el traje de captura de movimiento
