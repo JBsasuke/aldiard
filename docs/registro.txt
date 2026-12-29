@@ -1,52 +1,57 @@
-Corrida: 2026-12-29 01:48 PM (hora RD)
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (ajusté cifras de Banreservas/BHD/Banesco que estaban mal atribuidas en la compra, 
-Noticia con datos propios: Dólar hoy en RD: dónde comprar y vender para sacar más provecho
+Corrida: 2026-12-29 02:48 PM (hora RD)
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3990 letras -> https://presidencia.gob.do/noticias/ministerio-de-salud-publica-refuerza-operativos-diarios-contra-el-dengue-en-todo-el-pais
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (agregué "de la Dirección" no; corregí "La Javiela y Villa Olímpica" y ubiqué visitas programadas; quité frase
+[República Dominicana] Presidencia de la República Dominicana: texto leído 4910 letras -> https://presidencia.gob.do/noticias/gobierno-destina-rd-433-millones-para-vivienda-de-187-mujeres
+[República Dominicana] Acento: texto leído 2851 letras -> https://acento.com.do/observatorio-de-genero/gobierno-destina-rd-43-millones-para-facilitar-viviendas-a-187-mujeres-9815577.html
+[República Dominicana] El Nuevo Diario: texto leído 3497 letras -> https://elnuevodiario.com.do/gobierno-destina-rd43-3-millones-para-facilitar-vivienda-propia-a-187-mujeres/
+Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: El Nuevo Diario
+Revisión: corregida (cambié "Bono" por "subsidio" en el gancho; corregí la cifra de viviendas: el 10 % aplica a viviendas progresi
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 Es opinión o editorial, se salta: DIRECCION ADMINISTRATIVA CONVOCATORIA A PROCESO DE CONTRATACION MENOR Referencia del Procedimiento: MINERD-DAF-CM-2026-0568 El M
 Es opinión o editorial, se salta: Portal de Transparencia de la Junta Central Electoral > Inicio > Compras y Contrataciones
+[República Dominicana] DGII: texto leído 137 letras -> https://dgii.gov.do/rst/indexrst.aspx
+No se pudo leer el artículo; no se publica para no salir corta: Régimen Simplificado de Tributación (RST)
 Es opinión o editorial, se salta: Avance de Salario y deduccion ISR
-Es opinión o editorial, se salta: Retención isr e itbis persona jurídica bajo el régimen RST
+Es opinión o editorial, se salta: Consulta sobre ITBIS en agua de coco envasada
 No se pudo bajar la página: <HTTPError 404: 'Not Found'>
 Es opinión o editorial, se salta: PROBLEMAS CON LA GENERACION DE PLACA PROVISIONAL
-[República Dominicana] De Último Minuto: texto leído 4139 letras -> https://deultimominuto.com/internacionales/panama-investiga-como-dos-gemelas/
-[República Dominicana] Diario Libre: texto leído 4312 letras -> https://www.diariolibre.com/mundo/america-latina/2026/12/29/panama-investiga-el-traslado-de-gemelas-a-republica-dominicana/3761070
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se corrigió la fecha de la acusación formal, que en las fuentes es diciembre de 20
-Revisión: corregida (se corrigió la fecha de la acusación formal, que en las fuentes es diciembre de 2026 y no diciembre sin año; 
-[República Dominicana] De Último Minuto: texto leído 3508 letras -> https://deultimominuto.com/economia/oposicion-a-vehiculos-en-garantia/
-Revisión: corregida (eliminé "sin lugar a dudas"-tipo relleno, ajusté "Desde el martes" en el gancho y el ahorro de tiempo, y corr
-[Dominicanos en EE.UU.] centralnoticias.gob.do: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Rector de la UASD y el CAESCO abordan los desafíos de la comunicación en la era digital
+[República Dominicana] De Último Minuto: texto leído 2334 letras -> https://deultimominuto.com/nacionales/entre-fiestas-familia-y-gratitud/
+Revisión: corregida (eliminé "Dominicanos se preparan..." ajustado al tono; quité "en cambio" y "Pese a las diferencias" a frases 
+[República Dominicana] De Último Minuto: texto leído 1447 letras -> https://deultimominuto.com/internacionales/diaz-canel-putin-eeuu-cuba/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Díaz-Canel y Putin rechazan ataque de EE. UU. contra Cuba tras conversación telefónica
+[Dominicanos en EE.UU.] MIREX | Ministerio de Relaciones Exteriores: texto leído 2038 letras -> https://mirex.gob.do/cancilleria-sostiene-tercer-encuentro-con-familiares-de-dominicanos-en-rusia/
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 2393 letras -> https://elnuevodiario.com.do/cancilleria-sostiene-tercer-encuentro-con-familiares-de-dominicanos-en-rusia/
+[Dominicanos en EE.UU.] N Digital: texto leído 2076 letras -> https://n.com.do/2026/12/29/mirex-sostiene-tercer-encuentro-con-familiares-de-dominicanos-en-rusia/
+Fuente oficial encontrada: MIREX | Ministerio de Relaciones Exteriores | para completar: El Nuevo Diario
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Cancillería sostiene tercer encuentro con familiares de dominicanos en Rusia
+Revisión: corregida (eliminé la atribución de la cifra de 63 casos a la institución y la atribuí a El Nuevo Diario; quité "en el c
+[Dominicanos en EE.UU.] Diario Libre: texto leído 5957 letras -> https://www.diariolibre.com/usa/actualidad/2026/12/29/manuel-rocha-pierde-la-ciudadania-estadounidense/3761301
+[Dominicanos en EE.UU.] Telemundo Miami (51): texto leído 1889 letras -> https://www.telemundo51.com/noticias/local/victor-manuel-rocha-espia-de-cuba-pierde-ciudadania-de-eeuu-por-orden-judicial/2864629/
+[Dominicanos en EE.UU.] Infobae: texto leído 5401 letras -> https://www.infobae.com/estados-unidos/2026/12/29/el-exembajador-victor-manuel-rocha-pierde-la-ciudadania-estadounidense-por-una-orden-judicial-en-miami/
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Manuel Rocha, exdiplomático en RD y espía de Cuba, pierde la ciudadanía estadounidense
+Revisión: corregida (quité "Según el Departamento de Justicia" duplicado sin cambio de fondo; corregí "fiscal general adjunto inte
+Fuente no confiable, se salta: naiz.eus
 Fuente no confiable, se salta: instagram.com
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Conflicto entre Estados Unidos y Cuba introduce nuevos riesgos para la economía dominicana
 Fuente no confiable, se salta: robbreportenespanol.com
-Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: lapropuestadigital.com
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: travelandleisure-es.com
-Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: robbreportenespanol.com
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: aviacionline.com
 Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: revistamercado.do
-[Internacionales] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/
-Fuente oficial encontrada: The White House (.gov) 
-Error IA: ValueError('respuesta sin el formato esperado: No puedo redactar esta noticia tal como está planteada, porque el material que me has pasado es insuficiente y cerrar la nota sobre una sola versión de comunicado oficial la convertiría en una reprodu')
-[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/ProductPdf/details/El%20Poder%20De%20La%20Disciplina/T2nJfs701151
-No se pudo leer el artículo; no se publica para no salir corta: El Poder De La Disciplina
-[Internacionales] Gob MX: texto leído 2644 letras -> https://www.gob.mx/profepa/prensa/profepa-asegura-896-ejemplares-de-flora-silvestre-en-un-predio-en-yucatan
-Fuente oficial encontrada: Gob MX 
-No encaja en ninguna sección, se salta: Profepa asegura 896 ejemplares de flora silvestre en un predio en Yucatán
+[Internacionales] Secretaría Distrital de Gobierno: texto leído 4273 letras -> http://www.gobiernobogota.gov.co/noticias/candelaria-celebrara-fiesta-reyes-magos
+Fuente oficial encontrada: Secretaría Distrital de Gobierno 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): La Candelaria celebrará la Fiesta de Reyes Magos con más de 35 artistas: tres días de tradición, cultura, gastronomía y liturgia
+Fuente no confiable, se salta: diariolasamericas.com
+[Internacionales] La República: texto leído 0 letras -> https://larepublica.pe/latinos-en-usa/2026/12/29/jueza-le-da-la-razon-a-inmigrante-detenido-por-el-ice-en-aeropuerto-de-eeuu-esto-pasara-con-los-agentes-migratorios-2353176
+No se pudo leer el artículo; no se publica para no salir corta: Jueza le da la razón a inmigrante detenido por el ICE en aeropuerto de EE.UU.: Esto pasará con los agentes migratorios
+[Internacionales] Telemundo: texto leído 1481 letras -> https://www.telemundo.com/noticias/noticias-telemundo/shorts/ice-arresta-a-un-hombre-latino-en-north-hollywood-los-angeles-tmvo13239798
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ICE arresta a un hombre latino en North Hollywood, Los Ángeles
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: periodicocubano.com
 Fuente no confiable, se salta: remolacha.net
@@ -57,23 +62,21 @@ Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: televicentro.com
 Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: travelandleisure-es.com
+Fuente no confiable, se salta: robbreportenespanol.com
+Fuente no confiable, se salta: evangelicodigital.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: serperuano.com
-Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: elsoberano.mx
+Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: canaldelsol.com
-[Famosos] Univision: texto leído 1958 letras -> https://www.univision.com/famosos/pablo-lyle-termina-condena-prision-ice
-Revisión: corregida (se atribuyó a Televisa la información de la orden de detención y la cita de ICE; se aclaró que la pena se cum
-Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: codigosanluis.com
-Fuente no confiable, se salta: eldiariodecoahuila.com.mx
-Fuente no confiable, se salta: tn.com.ar
-Fuente no confiable, se salta: eltelevisero.huffingtonpost.es
-Fuente no confiable, se salta: elsiglodedurango.com.mx
+[Famosos] De Último Minuto: texto leído 2894 letras -> https://deultimominuto.com/nacionales/fallece-hector-pena-pacheco/
+[Famosos] Diario Libre: texto leído 1164 letras -> https://www.diariolibre.com/revista/musica/2026/12/29/muere-el-compositor-dominicano-hector-pena-pacheco/3761187
+[Famosos] Listín Diario: texto leído 1228 letras -> https://listindiario.com/entretenimiento/musica/20261229/reportan-muerte-hector-pena-pacheco-compositor-exitos-bachata_935389.html
+Revisión: corregida (quité "por complicaciones de salud"? No: se mantiene porque todas las fuentes lo dicen. Cambios reales: el dí
 Fuente no confiable, se salta: panoramadirecto.com
 Fuente no confiable, se salta: atardecer.com.do
 Fuente no confiable, se salta: teleantioquia.co
@@ -82,14 +85,31 @@ Fuente no confiable, se salta: dataconurbano.net
 Fuente no confiable, se salta: onsevilla.com
 Fuente no confiable, se salta: tribuna.com.mx
 Fuente no confiable, se salta: infopoder.com
-[Famosos] Infobae: texto leído 3661 letras -> https://www.infobae.com/entretenimiento/2026/12/29/tom-cruise-y-el-papel-que-pudo-cambiar-su-carrera-asi-fue-su-fallida-audicion-para-una-telenovela/
-Revisión: corregida (se corrigió "Por su parte, Reckell reaccionó" por "Reckell reaccionó" sin cambiar el sentido; se ajustó el te
-[Deportes] MLB.com: texto leído 1053 letras -> https://www.mlb.com/news/marlins-prospect-pedro-montero-dies
-Revisión: corregida (Ministerio de Deportes: la fuente dice "country's Ministry of Sports" sin decir que es dominicano; se mantuvo
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/news/honus-wagner-minor-leagues-integration
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Honus Wagner played on an integrated team in his first pro season
-[Deportes] Listín Diario: texto leído 3098 letras -> https://listindiario.com/el-deporte/20261229/lebron-james-42-anos-rey_935392.html
-Revisión: corregida (cambié "alero" por "forward"/"alero" sin cambio de sentido; corregí "Los Angeles Lakers" a "Lakers" en el esp
+Fuente no confiable, se salta: yucatan.com.mx
+Fuente no confiable, se salta: peru21.pe
+Fuente no confiable, se salta: heraldodemexico.com.mx
+Fuente no confiable, se salta: oem.com.mx
+Fuente no confiable, se salta: formulatv.com
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: mundiario.com
+[Famosos] HOLA: texto leído 4982 letras -> https://www.hola.com/actualidad/20261229941332/la-bola-negra-los-javis-fin-romance-historia-hollywood/
+Revisión: corregida (corregí "rodada mientras terminaban" a una formulación fiel a la fuente, quité "Ambrossi y Calvo" en el orden
+[Deportes] Lidom: texto leído 1598 letras -> https://lidom.com/tigres-del-licey/vladimir-guerrero-jr-considera-un-sueno-cumplido-jugar-con-licey-105045.html
+Revisión: corregida (cambié "en el Round Robin" a "en el Round Robin" sin cambio real; ajusté la frase sobre la final para que coi
+[Deportes] MLB.com: texto leído 5997 letras -> https://www.mlb.com/es/pirates/news/las-10-mejores-posturas-de-bateo-historia-mlb
+La IA la descartó (no es noticia, rumor, opinión o publicidad): ¡Inconfundibles! Las 10 posturas de bateo más memorables en la historia de MLB
+[Deportes] MLB.com: texto leído 2994 letras -> https://www.mlb.com/es/braves/news/nombres-de-peso-entre-los-cumpleaneros-del-29-de-diciembre
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Nombres de peso entre los cumpleañeros del 29 de diciembre
+[Deportes] Diario Libre: texto leído 2396 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/28/familia-busca-a-henry-vicente-mata-en-conflicto/3760322
+Cambiada de sección: Deportes -> Dominicanos en EE.UU.: Familia de dominicano que viajó a Rusia pide a las autoridades confirmar si murió en la guerra
+Revisión: corregida (quité "Según su relato" suelto en el inglés y lo traduje; reemplacé "Pérez explicó" por la atribución directa
+[Deportes] Diario Libre: texto leído 3064 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/28/crisis-entre-washington-y-cuba-afecta-vuelos-desde-y-hacia-el-aila/3760677
+Cambiada de sección: Deportes -> Internacionales: Cancelan seis vuelos en el AILA en medio de la tensión por los ataques de EE. UU. a Cuba
+Revisión: corregida (se atribuyó a Diario Libre la información de los ataques y de la sesión de la ONU, se quitó "en medio de la t
+[Deportes] Diario Libre: texto leído 3021 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/28/feminicidio-en-san-cristobal-yuderki-matos-vivio-relacion-de-control/3760673
+[Deportes] Ensegundos.do: texto leído 1619 letras -> https://ensegundos.do/2026/12/29/tres-meses-de-convivencia-marcadas-por-los-celos-y-control-antes-de-morir-a-manos-de-su-pareja/
+Cambiada de sección: Deportes -> República Dominicana: Tres meses de convivencia marcados por el control: lo que vivió Yuderkis junto al hombre que la mató
+Revisión: corregida (Cambié "pasola" por "motocicleta" en el inglés? No: se mantuvo "pasola" en español porque es el término de la
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: revistamercado.do
@@ -100,20 +120,13 @@ Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: es.gamegpu.com
-Fuente no confiable, se salta: blogthinkbig.com
-Fuente no confiable, se salta: atomix.vg
-[Videojuegos] Areajugones: texto leído 6832 letras -> https://areajugones.sport.es/videojuegos/ps-plus-enero-2027-estos-son-los-juegos-mensuales-mas-rumoreados-y-hablados-en-internet/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): PS Plus enero 2027: Estos son los juegos mensuales más rumoreados y hablados en internet
-[Videojuegos] FayerWayer: texto leído 1653 letras -> https://www.fayerwayer.com/entretenimiento/2026/12/29/fable-llega-el-23-de-febrero-de-2027-plataformas-game-pass-y-que-se-sabe-del-reboot/
-Rechazada por la revisión: Fable llega el 23 de febrero de 2027: Plataformas, Game Pass y qué se sabe del reboot -> cifras que no aparecen en las fuentes: 1000
-Fuente no confiable, se salta: ixbt.games
-[Videojuegos] LEVELUP: texto leído 4356 letras -> https://www.levelup.com/noticias/playstation-regalara-suscripciones-a-ps-plus-y-mas-recompensas-que-los-jugadores-de-ps5-pueden-conseguir-gratis-de-una-forma-muy-sencilla/
-Revisión: corregida (cambié "un PS5 y una copia de ASTRO BOT" a "un PS5 y el juego ASTRO BOT, o una suscripción activa a PS Plus" 
-Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 2.
+[Videojuegos] XBOX Wire: texto leído 1214 letras -> https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/
+Fuente oficial encontrada: XBOX Wire 
+Revisión: corregida (eliminé "Si eres fanático de Xbox en RD o en EE.UU." del campo IMPORTA porque la fuente no menciona República
+Video de YouTube agregado: Introducing the XBOX Wireless Controller - Lunar New Year Special Edition
+Instagram: 34 usadas en 24 horas, quedan 8; esta corrida sube hasta 1.
 Marcadores: 20 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-12 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 160 · ya cubiertas: 31 · no confiables: 63 · opinión: 5 · con texto leído: 14 · sin texto: 3 · medios juntados: 1 · con fuente oficial: 3 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 3 · no son noticia (sin IA): 2 · cambiadas de sección: 0 · largas: 8 · ocultas (cortas): 3
-Para Instagram (tendencia 4): Trump reúne en Florida a líderes del Escudo de las Américas tras ataque a Cuba
-Para Instagram (tendencia 4): Actor de GTA 6 revela que Rockstar le exigió borrar una foto con el traje de captura de movimiento
+13 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 152 · ya cubiertas: 35 · no confiables: 62 · opinión: 5 · con texto leído: 25 · sin texto: 2 · medios juntados: 7 · con fuente oficial: 4 · aprobadas por la revisión: 0 · corregidas por la revisión: 11 · rechazadas por la revisión: 0 · con video: 1 · con foto oficial: 3 · error IA: 0 · descartadas por la IA: 5 · no son noticia (sin IA): 2 · cambiadas de sección: 5 · largas: 11 · ocultas (cortas): 2
+Para Instagram (tendencia 3): Policía apresa a 18 personas y ocupa armas, drogas y vehículos robados en Santiago
