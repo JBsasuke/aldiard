@@ -1,67 +1,69 @@
-Corrida: 2026-12-30 11:48 AM (hora RD)
+Corrida: 2026-12-30 12:48 PM (hora RD)
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-[República Dominicana] Presidencia de la República Dominicana: texto leído 3189 letras -> https://presidencia.gob.do/noticias/sns-refuerza-capacidad-de-respuesta-hospitalaria-ante-segunda-fase-del-operativo-de
-[República Dominicana] N Digital: texto leído 2870 letras -> https://n.com.do/2026/12/30/sns-refuerza-capacidad-de-respuesta-hospitalaria-ante-segunda-fase-del-operativo-de-navidad-y-ano-nuevo/
-Fuente oficial encontrada: Presidencia de la República Dominicana | para completar: N Digital
-Revisión: corregida (quité "sin excepción"? no aplica; corregí "Ciudad Sanitaria" sin cambios de fondo, ajusté "Luis Abinader" sin
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=62020
-No se pudo leer el artículo; no se publica para no salir corta: El a´s de capos : hazañas del sello criminal "La Élite" / José Miguel González Rossi
-Es opinión o editorial, se salta: Flujo de Actividad - Medio Ambiente-Organizaciones
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+Es opinión o editorial, se salta: Flujo de Actividad - Instituto Tecnológico de Las Américas (ITLA)-Organizaciones
+Es opinión o editorial, se salta: Flujo de Actividad - Instituto Dominicano de las Telecomunicaciones (INDOTEL)-Organizaciones
+No se pudo bajar la página: URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))
 Es opinión o editorial, se salta: Buscar Proceso de Compra
 Es opinión o editorial, se salta: Consejo Nacional de Promoción y Apoyo a la Micro, Pequeña y Mediana Empresa (PROMIPYME)
-Es opinión o editorial, se salta: Link de Acceso y Registro al Portal 311 sobre Quejas, Reclmaciones, Sugerencias y Denuncias
 Es opinión o editorial, se salta: Tasa de Cambio en Factura
 Es opinión o editorial, se salta: Certificado del contribuyente en un software en la nube solo durante la certificación (CA5198)
 Es opinión o editorial, se salta: Nota de credito errónea
-[Dominicanos en EE.UU.] The White House (.gov): texto leído 7000 letras -> https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/
-Fuente oficial encontrada: The White House (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba
-Fuente no confiable, se salta: remolacha.net
+[República Dominicana] Consultoría Jurídica del Poder Ejecutivo: texto leído 0 letras -> https://www.consultoria.gov.do/api/document/3289092
+No se pudo leer el artículo; no se publica para no salir corta: - 639 - ' HECTOR B, TRUJILLQ MOLINA. $wretario.
+Es opinión o editorial, se salta: PERSONA JURIDICA CUYA ACTIVIDAD COMERCIAL ES LA PRESTACION DE SERVICIOS COMO DOCUMENTAR Y PRESENTAR A LA DGII LOS COSTOS DE ESTOS SERVICIOS
+[Dominicanos en EE.UU.] U.S. Embassy & Consulates in Türkiye (.gov): texto leído 1068 letras -> https://tr.usembassy.gov/routine-message-ongoing-potential-for-demonstrations-u-s-mission-turkiye-december-29-2026/
+Fuente oficial encontrada: U.S. Embassy & Consulates in Türkiye (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Routine Message: Ongoing Potential for Demonstrations (U.S. Mission Türkiye, December 29, 2026)
+Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: prensa-latina.cu
 Fuente no confiable, se salta: legacy.com
+[Dominicanos en EE.UU.] De Último Minuto: texto leído 2384 letras -> https://deultimominuto.com/internacionales/detienen-en-chile-a-dominicano/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Detienen en Chile a dominicano buscado por Interpol por presunto homicidio en República Dominicana
+Revisión: corregida (ajusté "Chilean police" a "Chilean police (Carabineros)" sin cambios de fondo; el resto coincide con las fuen
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: remolacha.net
+[Dominicanos en EE.UU.] Infobae: texto leído 4027 letras -> https://www.infobae.com/republica-dominicana/2026/12/30/cubanos-en-republica-dominicana-salen-a-las-calles-tras-la-operacion-militar-de-estados-unidos-en-la-habana/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, pero no puedo redactar esta noticia tal como está planteada. La única versión que me pasaste es de Infobae y el texto se corta antes de llegar al final, y además trae una fecha inconsistent')
+Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: prensa-latina.cu
-Fuente no confiable, se salta: superregional.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 2626 letras -> https://eldia.com.do/vinicio-castillo-respalda-postura-de-abinader-sobre-cuba-y-apoyo-a-estados-unidos/
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Vinicio Castillo respalda postura de Abinader sobre Cuba y apoyo a Estados Unidos
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí la atribución de la fecha de salida de los Trujillo y la frase sobre Estad
-Revisión: corregida (corregí la atribución de la fecha de salida de los Trujillo y la frase sobre Estados Unidos y Venezuela, que 
 Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: ultimasnoticias.com.do
+[Dominicanos en EE.UU.] CDN: texto leído 1499 letras -> https://cdn.com.do/internacionales/estados-unidos/asesinan-mujer-en-alto-manhattan-y-hombre-en-el-bronx-presuntamente-son-dominicanos/
+Revisión: corregida (se cambió "el mismo día" por "este jueves" en el gancho porque la fuente no da fecha exacta del primer caso; 
 Fuente no confiable, se salta: robbreportenespanol.com
-[Dominicanos en EE.UU.] Listín Diario: texto leído 3140 letras -> https://listindiario.com/la-republica/20261230/tragica-muerte-joven-dominicano-familia-nueva-york-salir-carcel_935518.html
-Revisión: corregida (corregí "pasar la Navidad" donde las fuentes dicen "pasar Navidad"; quité "según la investigación" del gancho
+Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: primicias.net
-[Internacionales] Office of the Historian (.gov): texto leído 443 letras -> https://history.state.gov/historicaldocuments/frus1964-68v18/pg402
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1964–1968, Volume XVIII, Arab-Israeli Dispute, 1964–1967
-[Internacionales] CareerForce Minnesota (.gov): texto leído 554 letras -> https://careerforce.mn.gov/es/events/event-occurrence/854
-Fuente oficial encontrada: CareerForce Minnesota (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Job Seeker Question and Answer Session Wednesday, Enero 6, 2027
-[Internacionales] LA County Public Works (.gov): texto leído 0 letras -> https://pw.lacounty.gov/core-service-areas/uploads/2026/12/Meeting-Calendar-2027-Draft.pdf
-No se pudo leer el artículo; no se publica para no salir corta: COUNTY OF LOS ANGELES
+Fuente no confiable, se salta: elpregonerord.com
+[Dominicanos en EE.UU.] El Nuevo Diario: texto leído 1111 letras -> https://elnuevodiario.com.do/policia-apresa-a-hombre-acusado-de-robar-rd49200-de-camion-en-san-juan/
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Policía apresa a hombre acusado de robar RD$49,200 de camión en San Juan
+Revisión: corregida (atribución a El Nuevo Diario en el texto español e inglés, la cifra y datos sin cambios; se eliminó el uso de
 Fuente no confiable, se salta: remolacha.net
+[Internacionales] Office of the Historian (.gov): texto leído 426 letras -> https://history.state.gov/historicaldocuments/frus1969-76v21/pg110
+No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1969–1976, Volume XXI, Chile, 1969–1973
+[Internacionales] USGS (.gov): texto leído 282 letras -> https://earthquake.usgs.gov/earthquakes/eventpage/ci41382007
+No se pudo leer el artículo; no se publica para no salir corta: Error 0. Something went wrong. - Earthquake Hazards Program
+No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/page-123044710/
+No se pudo leer el artículo; no se publica para no salir corta: snake – App Details
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: elseis.do
-Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: instagram.com
+[Famosos] Diario Libre: texto leído 6250 letras -> https://www.diariolibre.com/revista/musica/2026/12/30/violinista-dominicana-aisha-syed-hace-historia-en-el-teatro-colon/3753660
+Revisión: corregida (Cambié "Dominican violinist Aisha Syed performed..." sin cambios de hecho; ajusté "premiere" a "debut"/estren
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: masvip.com.do
+Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: lakalle.bluradio.com
+Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: lakalle.bluradio.com
 Fuente no confiable, se salta: elpregonerord.com
 Fuente no confiable, se salta: robbreportenespanol.com
@@ -69,55 +71,66 @@ Fuente no confiable, se salta: masvip.com.do
 Fuente no confiable, se salta: lanaciondominicana.com
 Fuente no confiable, se salta: evangelicodigital.com
 Fuente no confiable, se salta: 7dias.com.do
-[Famosos] BioBioChile: texto leído 5292 letras -> https://www.biobiochile.cl/noticias/espectaculos-y-tv/notas-espectaculos-tv/2026/12/30/quiebres-tras-mas-de-20-anos-de-relacion-y-nuevos-romances-las-parejas-de-la-farandula-de-este-2026.shtml
-Error IA: ValueError('respuesta sin el formato esperado: Lo que tengo en el material es una única versión (BioBioChile, PERIÓDICO), y es un recuento de romances y quiebres de farándula chilena, sin fuente oficial. No es una noticia concreta sobre un hecho v')
-Fuente no confiable, se salta: diariodelyaqui.mx
-[Famosos] Infobae: texto leído 2967 letras -> https://www.infobae.com/peru/2026/12/30/shirley-arica-descarta-un-amiste-con-tilsa-lozano-no-me-interesa-tenerla-como-amiga/
-Revisión: corregida (ajusté "Dominican model" y "Dominican" al ser la fuente un medio peruano que no lo menciona; quité "Dominican
+Fuente no confiable, se salta: extra.ec
 Fuente no confiable, se salta: fmdos.cl
-[Famosos] El Comercio Perú: texto leído 3972 letras -> https://elcomercio.pe/respuestas/farandula/de-la-television-al-matrimonio-exintegrante-de-al-fondo-hay-sitio-confirma-compromiso-a-sus-35-anos-tdpe-noticia/
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (se quitó "Lisseth Pineda" como "creadora de contenido" en el gancho, se cambió a "
-Revisión: corregida (se quitó "Lisseth Pineda" como "creadora de contenido" en el gancho, se cambió a "influencer" en el texto par
-Video de YouTube agregado: ENTREVISTA A FRANCO IZA (EL JAPI DE AL FONDO HAY SITIO) - Conociendo más de...
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/pirates-vs-braves/2027/05/30/854339/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Pirates vs. Braves, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-aguilas/2027/01/05/876306/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres vs. Aguilas, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 4502 letras -> https://www.mlb.com/es/news/estrellas-desatan-su-ofensiva-y-agravan-el-mal-momento-del-licey
-Revisión: corregida (se corrigió la atribución del jonrón de Olivares y la cifra de carreras de Mejía, se quitó la mención de jonr
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/los-mochis-vs-guasave/2026/12/29/850242/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Los Mochis at Guasave, Probable Pitchers, Lineups, and more
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/tigres-vs-aguilas/2026/12/28/876319/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Tigres at Aguilas, Probable Pitchers, Lineups, and more
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: swingcompleto.com
+[Famosos] El Nuevo Día: texto leído 2279 letras -> https://www.elnuevodia.com/entretenimiento/farandula/notas/madison-anderson-por-fin-logra-lo-que-tanto-anhelaba-en-puerto-rico/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Madison Anderson por fin logra lo que tanto anhelaba en Puerto Rico
+Fuente no confiable, se salta: hoy.com.py
+Fuente no confiable, se salta: diariodelyaqui.mx
+Fuente no confiable, se salta: laprensadecoahuila.com.mx
+Fuente no confiable, se salta: telemundoamarillo.com
+[Famosos] Telemundo: texto leído 2109 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/exesposa-de-pablo-lyle-compartio-estas-fotografias-y-generaron-dudas-tmvo13259340
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Exesposa de Pablo Lyle compartió estas fotografías y generaron dudas
+Fuente no confiable, se salta: tvazteca.com
+[Famosos] La República: texto leído 0 letras -> https://larepublica.pe/espectaculos/2026/12/30/muere-querido-actor-de-dos-mujeres-un-camino-a-los-56-anos-y-famosos-los-despiden-con-emotivos-mensajes-599880
+No se pudo leer el artículo; no se publica para no salir corta: Muere querido actor de 'Dos mujeres, un camino' a los 56 años y famosos los despiden con emotivos mensajes
+Fuente no confiable, se salta: emisorasunidas.com
+Fuente no confiable, se salta: lasestrellas.tv
+Fuente no confiable, se salta: rpp.pe
+Fuente no confiable, se salta: cronista.com
+Fuente no confiable, se salta: emsavalles.com
+[Famosos] Infobae: texto leído 6963 letras -> https://www.infobae.com/espana/cultura/2026/12/30/estas-son-las-10-mejores-canciones-espanolas-de-2026-del-fenomeno-de-la-bola-negra-al-regueton-satanico-de-metrika/
+Error IA: ValueError('respuesta sin el formato esperado: Lo siento, no puedo escribir esta noticia con los textos que me has pasado. La versión que tengo es una única publicación de Infobae sin fuente oficial, y es una lista de "las 10 mejores canciones esp')
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: nuevecuatrouno.com
+Fuente no confiable, se salta: contrareplica.mx
+Fuente no confiable, se salta: tvynovelas.com
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: es.hollywoodreporter.com
+Fuente no confiable, se salta: trendencias.com
+Fuente no confiable, se salta: fotogramas.es
+[Famosos] El Universo: texto leído 7000 letras -> https://www.eluniverso.com/entretenimiento/gente/hollywood-le-dice-adios-a-sus-estrellas-en-2026-nota/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Hollywood le dice adiós a sus estrellas en 2026
+[Deportes] Lidom: texto leído 2903 letras -> https://lidom.com/aguilas-cibaenas/moore-jonronea-y-smeltzer-lanza-cinco-entradas-en-blanco-105096.html
+Revisión: corregida (se corrigió "pitcheó" a "lanzó" en inglés no aplica; se corrigió la atribución del récord 75-71 que la fuente
 Fuente no confiable, se salta: quintafuerza.mx
+Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: elmeridiano.co
 Fuente no confiable, se salta: elemergente.com
+Fuente no confiable, se salta: swingcompleto.com
 Fuente no confiable, se salta: canaldelsol.com
-[Deportes] Listín Diario: texto leído 0 letras -> sin enlace
-[Deportes] AlMomento.net: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: Freddy Tapia conquista su tercer título navideño de boliche
+[Deportes] Listín Diario: texto leído 3444 letras -> https://listindiario.com/el-deporte/baloncesto/20261230/triple-doble-lebron-vispera-42-doncic-regresa-40-baja-navidena_935521.html
+[Deportes] BioBioChile: texto leído 3286 letras -> https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/30/triple-doble-de-lebron-en-la-vispera-de-sus-42-y-doncic-regresa-notable-tras-su-baja-navidena.shtml
+Revisión: corregida (marcador de 85-118 corregido a 118-85 según fuentes, que el marcador fue 85-118 a favor de Philadelphia; el r
 Es opinión o editorial, se salta: Ministerio de Industria, Comercio y Mipymes
-Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: instagram.com
-Fuente no confiable, se salta: revistamercado.do
-Fuente no confiable, se salta: fmgente.com.uy
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: lanueva.com
-Fuente no confiable, se salta: eljaya.com
-[Precios y combustibles] Hoy Digital: texto leído 1504 letras -> https://hoy.com.do/economia/asi-cotiza-dolar-30-diciembre-rd_1113153.html
-Revisión: corregida (ajusté el tono de algunas frases de relleno en ambos idiomas, quité "importante" y "especialmente importante"
-Fuente no confiable, se salta: voiceoverherald.com
-Fuente no confiable, se salta: es-us.noticias.yahoo.com
-[Videojuegos] Vandal: texto leído 3539 letras -> https://vandal.elespanol.com/noticia/2026364020/los-fans-de-gta-6-especulan-con-proximos-dlc-para-un-jugador-a-partir-del-contenido-recortado-por-rockstar/
-Revisión: corregida (corregí el título y el texto para que coincidan con las fuentes: Sundown Beach se describe como ciudad recort
+Fuente no confiable, se salta: facebook.com
+Fuente no confiable, se salta: instagram.com
+Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: fmgente.com.uy
+[Videojuegos] PlayStation.Blog: texto leído 3525 letras -> https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/
+Fuente oficial encontrada: PlayStation.Blog 
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (quité "Ghost of Yōtei Legends es un juego multijugador en línea"... en realidad aj
+Revisión: corregida (quité "Ghost of Yōtei Legends es un juego multijugador en línea"... en realidad ajusté el texto para que no s
+[Videojuegos] Nintendo: texto leído 602 letras -> https://share.music.nintendo.com/es-ES/ES/tracks/ca68ff6a-75fd-4579-b1b4-8331a265ab9b
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Escuchar música de Donkey Kong Country 2: Diddy's Kong Quest
 Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 1.
 Marcadores: 18 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-16 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 9 · ya vistas: 150 · ya cubiertas: 34 · no confiables: 57 · opinión: 8 · con texto leído: 12 · sin texto: 9 · medios juntados: 1 · con fuente oficial: 3 · aprobadas por la revisión: 0 · corregidas por la revisión: 8 · rechazadas por la revisión: 0 · con video: 1 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 2 · no son noticia (sin IA): 2 · cambiadas de sección: 1 · largas: 8 · ocultas (cortas): 8
-Para Instagram (tendencia 3): Estrellas golean al Licey y el béisbol se reparte la cima del round robin
+12 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 166 · ya cubiertas: 32 · no confiables: 72 · opinión: 9 · con texto leído: 15 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 3 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 1 · error IA: 2 · descartadas por la IA: 5 · no son noticia (sin IA): 2 · cambiadas de sección: 2 · largas: 7 · ocultas (cortas): 5
+Para Instagram (tendencia 3): Cristiano Ronaldo señala a cuatro jugadores como sus posibles sucesores
