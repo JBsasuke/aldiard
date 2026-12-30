@@ -1,141 +1,115 @@
-Corrida: 2026-12-29 09:48 PM (hora RD)
+Corrida: 2026-12-29 10:48 PM (hora RD)
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
+[República Dominicana] Presidencia de la República Dominicana: texto leído 2509 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-agradece-trump-su-compromiso-con-latinoamerica-y-reafirma-la
+Fuente oficial encontrada: Presidencia de la República Dominicana 
+Revisión: corregida (eliminé "Los detalles, aquí." del gancho por ser relleno tipo clickbait; cambié "al cierre del año" por lo qu
 Es opinión o editorial, se salta: Portal de Transparencia de la Junta Central Electoral > Inicio > Compras y Contrataciones
-[República Dominicana] INAIPI: texto leído 2044 letras -> https://www.inaipi.gob.do/videos/page/4/
-Fuente oficial encontrada: INAIPI 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Videos – Página 4
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:14856
+No se pudo leer el artículo; no se publica para no salir corta: Resultados de la búsqueda para 'an:14856'
 Es opinión o editorial, se salta: Tasa de Cambio en Factura
 Es opinión o editorial, se salta: Certificado del contribuyente en un software en la nube solo durante la certificación (CA5198)
 Es opinión o editorial, se salta: Nota de credito errónea
+Es opinión o editorial, se salta: Consulta técnica sobre anticipos pendientes y presentación anticipada del IR-2
 Es opinión o editorial, se salta: COMPRA TERRENO AL CEA
-Es opinión o editorial, se salta: retencion sobre los provedore del estado facturando, con la faturacion electronica..
-Es opinión o editorial, se salta: Estatus de mi solicitud de Bono Vivienda de Bajo Costo
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'dat
-[República Dominicana] datos.gov.do: texto leído 5187 letras -> https://datos.gov.do/es/organization/activity/gabinete-de-politicas-sociales?before=1792522484.919801
-Fuente oficial encontrada: datos.gov.do 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Gabinete de Políticas Sociales (GPS)
-Es opinión o editorial, se salta: Flujo de Actividad - Dirección Central de Policía de Turismo (POLITUR)-Organizaciones
-[Dominicanos en EE.UU.] United States Mission to the United Nations (.gov): texto leído 4153 letras -> https://usun.usmission.gov/additional-remarks-at-a-un-security-council-meeting-on-cuba/
-[Dominicanos en EE.UU.] DPPA: texto leído 6442 letras -> https://dppa.un.org/en/speeches-and-statements/remarks-by-assistant-secretary-general-at-the-security-council-on-threats-to-international-peace-and-security-cuba-as-delivered
-Fuente oficial encontrada: United States Mission to the United Nations (.gov), DPPA 
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Additional Remarks at a UN Security Council Meeting on Cuba
-Revisión: corregida (eliminada atribución a "según los textos" y precisada la fuente del ataque como ONU/Subsecretaría; corregido 
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: foodnewslatam.com
-Fuente no confiable, se salta: remolacha.net
+[República Dominicana] DGII: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: retencion sobre los provedore del estado facturando, con la faturacion electronica..
+[Dominicanos en EE.UU.] MIREX | Ministerio de Relaciones Exteriores: texto leído 2426 letras -> https://mirex.gob.do/gobierno-recibe-a-18-dominicanos-que-regresan-voluntariamente-desde-la-republica-de-cuba/
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Dominicanos en EE.UU.] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/gobierno-recibe-18-dominicanos-regresan-desde-cuba/
+Fuente oficial encontrada: MIREX | Ministerio de Relaciones Exteriores 
+Revisión: corregida (eliminé "Gobierno recibe en Santo Domingo", ajusté "dijo" por la atribución a la Cancillería en el texto, y r
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+Es opinión o editorial, se salta: Buscar Proceso de Compra
+[Dominicanos en EE.UU.] Junta Central Electoral de la República Dominicana: texto leído 7000 letras -> https://jce.gob.do/logros-y-avances/linea-de-tiempo/la-jce-deja-abierto-el-proceso-de-cedulacion-a-nivel-nacional-en-su-103-aniversario-1
+Fuente oficial encontrada: Junta Central Electoral de la República Dominicana 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: La JCE deja abierto el proceso de cedulación a nivel nacional en su 103 aniversario
+Revisión: corregida (quité "de cedulación" del título inglés? no — cambios: se corrigió "no es un simple trámite" no aplica; se añ
+[Dominicanos en EE.UU.] Junta Central Electoral de la República Dominicana: texto leído 6252 letras -> https://jce.gob.do/conformacion-juntas-electorales/jce-alcanza-cinco-millones-de-cedulas-renovadas-y-advierte-que-no-habra-prorroga
+Fuente oficial encontrada: Junta Central Electoral de la República Dominicana 
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: JCE alcanza cinco millones de cédulas renovadas y advierte que no habrá prórroga
+La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "% of the citizens" que faltaba la cifra en inglés (60%); eliminé "Dominic
+Revisión: corregida (corregí "% of the citizens" que faltaba la cifra en inglés (60%); eliminé "Dominicans... in the United States
 Fuente no confiable, se salta: prensa-latina.cu
+[Dominicanos en EE.UU.] El Dia.com.do: texto leído 2896 letras -> https://eldia.com.do/abinader-aboga-por-la-libertad-del-pueblo-cubano/
+Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Abinader aboga por la libertad del pueblo cubano
+Revisión: corregida (ortografía en Paraguay/asistieron/preserva/canciller Ecuador-Perú; "Trinidad y Tobago" y nombres; "Escudo de 
+Fuente no confiable, se salta: ellibertador.hn
 Fuente no confiable, se salta: legacy.com
-Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: superregional.com
-[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 3950 letras -> https://elnacional.com.do/nacionales/protestan-frente-mirex-exigen-abinader-declarar-rd-zona-paz-tension-cuba_590004.html
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: Protestan frente al Mirex y exigen a Abinader declarar a RD zona de paz ante tensión con Cuba
-Revisión: corregida (eliminé "con el acompañamiento" y precisé que el mediador es el país con apoyo de Celac/Caricom según fuente;
-Fuente no confiable, se salta: naiz.eus
-Fuente no confiable, se salta: primicias.net
-Fuente no confiable, se salta: lapropuestadigital.com
-Fuente no confiable, se salta: robbreportenespanol.com
-Fuente no confiable, se salta: ultimasnoticias.com.do
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: aviacionline.com
-[Dominicanos en EE.UU.] El Nacional — La voz de todos: texto leído 2193 letras -> https://elnacional.com.do/mundo/gas-pimienta-podra-adquirir-multiples-negocios-ny-dominicanos_589917.html
-Revisión: corregida (ajusté "Hasta ahora... solo podían comprarse en farmacias y distribuidores autorizados" para reflejar que la 
-[Internacionales] Office of the Historian (.gov): texto leído 441 letras -> https://history.state.gov/historicaldocuments/frus1961-63v10/pg23
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1961–1963, Volume X, Cuba, January 1961–September 1962
-[Internacionales] SF.gov: texto leído 157 letras -> https://www.sf.gov/es/meeting--january-13-2026--01-13-27-juvenile-probation-commission-meeting
-No se pudo leer el artículo; no se publica para no salir corta: 13-01-27 Reunión de la Comisión de Libertad Condicional Juvenil
-[Internacionales] NOAA (.gov): texto leído 1208 letras -> https://www.ndbc.noaa.gov/station_page.php?station=41043
-Fuente oficial encontrada: NOAA (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Station 41043 - NE PUERTO RICO - 170 NM NNE of San Juan, PR
+[Dominicanos en EE.UU.] Infobae: texto leído 3599 letras -> https://www.infobae.com/republica-dominicana/2026/12/30/el-ministerio-de-relaciones-exteriores-recibe-a-18-dominicanos-que-regresaron-voluntariamente-desde-cuba/
+[Dominicanos en EE.UU.] Diario Libre: texto leído 3288 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/29/retorno-de-dominicanos-desde-cuba-tras-ataque-de-ee-uu-a-la-isla/3761639
+Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: El Ministerio de Relaciones Exteriores recibe a 18 dominicanos que regresaron voluntariamente desde Cuba
+Revisión: corregida (corregí la fecha del tuit de las fuentes no aplica; ajusté "ataque de EE. UU." no usado; quité "Parrado" como
+[Internacionales] Office of the Historian (.gov): texto leído 441 letras -> https://history.state.gov/historicaldocuments/frus1949v07p2/pg871
+No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1949, The Far East and Australasia, Volume VII, Part 2
+[Internacionales] Office of the Historian (.gov): texto leído 440 letras -> https://history.state.gov/historicaldocuments/frus1969-76v06/pg376
+No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1969–1976, Volume VI, Vietnam, January 1969–July 1970
+[Internacionales] Ventura County Resource Management Agency (.gov): texto leído 2068 letras -> https://rma.venturacounty.gov/programa-de-monitoreo-de-la-calidad-del-agua-oceanica-del-condado-de-ventura-aviso-de-aguas-pluviales-12-29-2026/
+Fuente oficial encontrada: Ventura County Resource Management Agency (.gov) 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Programa de Monitoreo de la Calidad del Agua Oceánica del Condado de Ventura: Aviso de Aguas Pluviales
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: periodicocubano.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-[Famosos] CDN: texto leído 950 letras -> https://cdn.com.do/internacionales/america-latina/se-eleva-a-110-los-fallecidos-por-accidente-aereo-en-cuba/
-Cambiada de sección: Famosos -> Internacionales: Se eleva a 110 los fallecidos por accidente aéreo en Cuba
-Revisión: corregida (se atribuyó a CDN/Cubadebate la cifra y el rol del hospital y la nota de Cubadebate sobre el estado de salud,
-Fuente no confiable, se salta: remolacha.net
-[Famosos] El Dia.com.do: texto leído 2056 letras -> https://eldia.com.do/murio-el-compositor-hector-pena-autor-de-vale-la-pena-y-aceptame-como-soy/
-Revisión: corregida (se atribuyó a El Dia la fecha del fallecimiento y la residencia; se corrigió "Vale la pena" como tema de Yósk
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
+[Famosos] El Nuevo Diario: texto leído 2631 letras -> https://elnuevodiario.com.do/alofoke-radio-show-alcanza-los-10-millones-de-suscriptores-en-youtube-y-obtiene-el-reconocimiento-diamond/
+Revisión: corregida (eliminé "importante" en la frase de logro, quité "Por llegar a" y ajusté el inicio; tradujé "reality show" y 
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: lakalle.bluradio.com
 Fuente no confiable, se salta: robbreportenespanol.com
+[Famosos] El Nacional — La voz de todos: texto leído 1783 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/francis-nino-bachatero-vuelve-sorprender-version-ay-mami-exito-jey-one-simpaticos-tipicos_590008.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Francis El Niño Bachatero lleva a su estilo “Ay mami”, el éxito de Jey One y Los Simpáticos Típicos
 Fuente no confiable, se salta: evangelicodigital.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: 7dias.com.do
 Fuente no confiable, se salta: serperuano.com
-Fuente no confiable, se salta: elsoberano.mx
 Fuente no confiable, se salta: canaldelsol.com
-[Famosos] El Diario NY: texto leído 2794 letras -> https://eldiariony.com/2026/12/29/artistas-cubanos-reaccionan-al-ataque-de-estados-unidos-emilio-estefan-alberto-guerra-adrian-di-monte-y-sissi-fleitas-se-pronuncian/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Artistas cubanos reaccionan al ataque de Estados Unidos: Emilio Estefan, Alberto Guerra, Adrián Di Monte y Sissi Fleitas se pronuncian
 Fuente no confiable, se salta: laprensadecoahuila.com.mx
 Fuente no confiable, se salta: hoy.com.py
 Fuente no confiable, se salta: eldiariodetandil.com
 Fuente no confiable, se salta: trome.com
 Fuente no confiable, se salta: cronica.com.ar
-Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: fmdos.cl
 Fuente no confiable, se salta: facebook.com
-[Famosos] Telemundo: texto leído 2068 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/pablo-lyle-podria-enfrentar-una-deportacion-expres-a-mexico-tmvo13258992
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Pablo Lyle podría enfrentar una deportación exprés a México
-Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: sdpnoticias.com
-Fuente no confiable, se salta: noticias.perfil.com
-Fuente no confiable, se salta: debate.com.mx
-[Famosos] Telemundo: texto leído 2107 letras -> https://www.telemundo.com/shows/hoy-dia/famosos/video/de-hollywood-a-los-tribunales-los-casos-judiciales-que-sacudieron-al-mundo-del-espectaculo-en-2026-tmvo13259008
-Error IA: ValueError('respuesta sin el formato esperado: No hay una noticia concreta que redactar. La única versión que me pasaste es la portada de Telemundo: un resumen de sentencias y casos judiciales de famosos durante 2026, más una lista de titulares de')
-Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: emsavalles.com
-Fuente no confiable, se salta: teleantioquia.co
-Fuente no confiable, se salta: cdmxsecreta.com
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: onsevilla.com
-Fuente no confiable, se salta: debate.com.mx
-Fuente no confiable, se salta: monclova.com
-Fuente no confiable, se salta: infopoder.com
-Fuente no confiable, se salta: facebook.com
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Famosos] La Prensa Gráfica: texto leído 0 letras -> https://www.laprensagrafica.com/farandula/muere-famoso-actor-mexicano-que-aparecio-en-telenovelas-como-dos-mujeres-y-un-camino-y-muchachitas-20261229-0040.html
-No se pudo leer el artículo; no se publica para no salir corta: Muere famoso actor mexicano que apareció en telenovelas como ‘Dos mujeres y un camino’ y ‘Muchachitas’
-[Deportes] Lidom: texto leído 1236 letras -> https://lidom.com/leones-del-escogido/carlos-teller-esta-de-vuelta-con-los-leones-105065.html
-Revisión: corregida (Se atribuyó la información a la fuente: la fuente es Escogido.com/Lidom, no un comunicado directo del equipo.
-[Deportes] Lidom: texto leído 3009 letras -> https://lidom.com/lidom/humberto-mejia-se-enfrenta-a-nestor-cortes-105049.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Humberto Mejía se enfrenta a Néstor Cortes
-[Deportes] MLB.com: texto leído 1635 letras -> https://www.mlb.com/es/video/robert-moore-pega-jonron-solitario
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Robert Moore pega jonrón solitario en la 3ra | 29/12/2026
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/mazatlan-vs-obregon/2026/12/28/850241/live
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Mazatlan vs. Obregon, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 248 letras -> https://www.mlb.com/video/lidom-live-licey-vs-estrellas-251848
-No se pudo leer el artículo; no se publica para no salir corta: LIVE: Tigres del Licey @ Estrellas Orientales | 12/29/2026
-[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_00PM.pdf
-Error IA: ValueError('respuesta sin el formato esperado: Lo que recibí como "VERSIÓN 1" es un archivo PDF en crudo (código binario, objetos, imágenes codificadas), no el texto de una noticia. No contiene ninguna información legible sobre un hecho concreto: ')
+[Famosos] Telemundo: texto leído 1996 letras -> https://www.telemundo.com/shows/al-rojo-vivo/famosos/video/pablo-lyle-sale-de-prision-pero-su-libertad-debera-esperar-el-actor-queda-bajo-custodia-de-ice-tmvo13259154
+Revisión: corregida (ajusté el titular y el gancho para que no afirmen más de lo que dice la fuente; quedó claro que el reporte no
+[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/876315?ins=previa&sec=boxscore
+No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Leones del Escogido vs Aguilas Cibaenas
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/871978/final/wrap
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Ponce 7, Carolina 3 Resultado Final (29/12/2026)
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/reds-prospects-vs-guardians-prospects/2027/03/08/868583/preview
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Reds Prospects vs. Guardians Prospects, lanzadores probables, alineaciones, y más
+[Deportes] MLB.com: texto leído 265 letras -> https://www.mlb.com/es/video/raul-brito-sella-la-victoria-x3623
+No se pudo leer el artículo; no se publica para no salir corta: Raul Brito sella la victoria
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/los-12-mejores-momentos-de-la-temporada-2026-de-ligas-menores
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los 12 momentos más memorables del 2026 en Ligas Menores
+[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/33-innings-8-horas-y-3-fogatas-la-increible-historia-del-juego-mas-largo-del-beisbol
+Rechazada por la revisión: 33 innings, 8 horas y 3 fogatas: la increíble historia del juego más largo del béisbol -> cifras que no aparecen en las fuentes: 740
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: revistamercado.do
+Fuente no confiable, se salta: fmgente.com.uy
 Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: bnamericas.com
+Fuente no confiable, se salta: elperiodico.com.do
 Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: surtidoreslatam.com
-[Videojuegos] Nintendo: texto leído 3881 letras -> https://www.nintendo.com/es-co/store/products/brainrot-card-match-4-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Brainrot : Card Match 4
-Fuente no confiable, se salta: notebookcheck.org
-Fuente no confiable, se salta: fantasymundo.com
 Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: reporteindigo.com
-[Videojuegos] Vandal: texto leído 2523 letras -> https://vandal.elespanol.com/noticia/2026363017/un-estudio-indie-publica-su-juego-en-roblox-antes-del-estreno-en-steam-para-evitar-los-clones-con-ia/
-Revisión: corregida (cambié "Draw a Lie" en Roblox de "publicó su próximo videojuego" a precisar que ya es una adaptación; corregí
-Instagram: 32 usadas en 24 horas, quedan 10; esta corrida sube hasta 3.
+Fuente no confiable, se salta: adn40.mx
+[Videojuegos] Hobbyconsolas: texto leído 3448 letras -> https://www.hobbyconsolas.com/videojuegos/sony-saca-pecho-con-los-grandes-juegos-ps5-2027-pero-se-topa-con-los-reproches-habituales-gracias-por-darnos-ultimo-ano-con-formato-fisico_7078856_0.html
+Revisión: corregida (se corrigió la afirmación de que los títulos de 2028 llegarán sin disco, que la fuente sitúa en 2027 o sin fe
+Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 3.
 Marcadores: 20 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-12 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 138 · ya cubiertas: 39 · no confiables: 68 · opinión: 8 · con texto leído: 18 · sin texto: 5 · medios juntados: 1 · con fuente oficial: 5 · aprobadas por la revisión: 0 · corregidas por la revisión: 7 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 1 · error IA: 2 · descartadas por la IA: 8 · no son noticia (sin IA): 1 · cambiadas de sección: 3 · largas: 7 · ocultas (cortas): 5
-Para Instagram (tendencia 3): Policía proyecta cerrar 2026 con una cifra de homicidios "histórica
-Para Instagram (tendencia 3): Salud intensifica operativos diarios contra el dengue en todo el país
-Para Instagram (tendencia 1): Dólar hoy en RD: dónde comprar y vender para sacar más provecho
+17 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 99 · ya cubiertas: 30 · no confiables: 41 · opinión: 7 · con texto leído: 14 · sin texto: 9 · medios juntados: 1 · con fuente oficial: 5 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 4 · error IA: 0 · descartadas por la IA: 3 · no son noticia (sin IA): 1 · cambiadas de sección: 4 · largas: 9 · ocultas (cortas): 8
+Para Instagram (tendencia 6): Abinader agradece a Trump su apoyo a Latinoamérica y defiende la democracia en la región
+Para Instagram (tendencia 4): Pablo Lyle sale de prisión y queda bajo custodia de ICE
+Para Instagram (tendencia 3): JCE alcanza cinco millones de cédulas renovadas y advierte que no habrá prórroga
