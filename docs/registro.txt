@@ -1,95 +1,100 @@
-Corrida: 2026-12-29 10:48 PM (hora RD)
+Corrida: 2026-12-29 11:48 PM (hora RD)
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
-[República Dominicana] Presidencia de la República Dominicana: texto leído 2509 letras -> https://presidencia.gob.do/noticias/presidente-luis-abinader-agradece-trump-su-compromiso-con-latinoamerica-y-reafirma-la
-Fuente oficial encontrada: Presidencia de la República Dominicana 
-Revisión: corregida (eliminé "Los detalles, aquí." del gancho por ser relleno tipo clickbait; cambié "al cierre del año" por lo qu
-Es opinión o editorial, se salta: Portal de Transparencia de la Junta Central Electoral > Inicio > Compras y Contrataciones
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[República Dominicana] Biblioteca Nacional Pedro Henríquez Ureña: texto leído 0 letras -> https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-search.pl?q=an:14856
-No se pudo leer el artículo; no se publica para no salir corta: Resultados de la búsqueda para 'an:14856'
+Es opinión o editorial, se salta: Flujo de Actividad - Ministerio de la Vivienda, Hábitat y Edificaciones MIVHED-Organizaciones
+Es opinión o editorial, se salta: Link de Acceso y Registro al Portal 311 sobre Quejas, Reclmaciones, Sugerencias y Denuncias
 Es opinión o editorial, se salta: Tasa de Cambio en Factura
 Es opinión o editorial, se salta: Certificado del contribuyente en un software en la nube solo durante la certificación (CA5198)
 Es opinión o editorial, se salta: Nota de credito errónea
 Es opinión o editorial, se salta: Consulta técnica sobre anticipos pendientes y presentación anticipada del IR-2
 Es opinión o editorial, se salta: COMPRA TERRENO AL CEA
-[República Dominicana] DGII: texto leído 0 letras -> sin enlace
-No se pudo leer el artículo; no se publica para no salir corta: retencion sobre los provedore del estado facturando, con la faturacion electronica..
-[Dominicanos en EE.UU.] MIREX | Ministerio de Relaciones Exteriores: texto leído 2426 letras -> https://mirex.gob.do/gobierno-recibe-a-18-dominicanos-que-regresan-voluntariamente-desde-la-republica-de-cuba/
-No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
-[Dominicanos en EE.UU.] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/pais/gobierno-recibe-18-dominicanos-regresan-desde-cuba/
-Fuente oficial encontrada: MIREX | Ministerio de Relaciones Exteriores 
-Revisión: corregida (eliminé "Gobierno recibe en Santo Domingo", ajusté "dijo" por la atribución a la Cancillería en el texto, y r
+Es opinión o editorial, se salta: Estatus de mi solicitud de Bono Vivienda de Bajo Costo
+[República Dominicana] Banco Central de la República Dominicana: texto leído 0 letras -> https://cdn.bancentral.gov.do/documents/estadisticas/sector-externo/documents/GL_ZF_Mensuales_Joyeria_54.xls?v=1797465600198
+No se pudo leer el artículo; no se publica para no salir corta: 54_GL_ZF_Mensuales_Joyería - Banco Central de la República Dominicana
+No se pudo bajar la página: TimeoutError('The read operation timed out')
+[Dominicanos en EE.UU.] tc.gob.do: texto leído 1810 letras -> https://tribunalconstitucional.gob.do/
+Fuente oficial encontrada: tc.gob.do 
+Error IA: ValueError('respuesta sin el formato esperado: Lo que tengo es la página de inicio del Tribunal Constitucional (tc.gob.do), y no contiene una noticia concreta: sólo lista títulos de expedientes y secciones del sitio. El único párrafo informativo d')
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 Es opinión o editorial, se salta: Buscar Proceso de Compra
-[Dominicanos en EE.UU.] Junta Central Electoral de la República Dominicana: texto leído 7000 letras -> https://jce.gob.do/logros-y-avances/linea-de-tiempo/la-jce-deja-abierto-el-proceso-de-cedulacion-a-nivel-nacional-en-su-103-aniversario-1
-Fuente oficial encontrada: Junta Central Electoral de la República Dominicana 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: La JCE deja abierto el proceso de cedulación a nivel nacional en su 103 aniversario
-Revisión: corregida (quité "de cedulación" del título inglés? no — cambios: se corrigió "no es un simple trámite" no aplica; se añ
-[Dominicanos en EE.UU.] Junta Central Electoral de la República Dominicana: texto leído 6252 letras -> https://jce.gob.do/conformacion-juntas-electorales/jce-alcanza-cinco-millones-de-cedulas-renovadas-y-advierte-que-no-habra-prorroga
-Fuente oficial encontrada: Junta Central Electoral de la República Dominicana 
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: JCE alcanza cinco millones de cédulas renovadas y advierte que no habrá prórroga
-La revisión no respondió bien; se sigue con la comprobación de cifras: ValueError('respuesta sin el formato esperado: REVISION: corregida (corregí "% of the citizens" que faltaba la cifra en inglés (60%); eliminé "Dominic
-Revisión: corregida (corregí "% of the citizens" que faltaba la cifra en inglés (60%); eliminé "Dominicans... in the United States
-Fuente no confiable, se salta: prensa-latina.cu
-[Dominicanos en EE.UU.] El Dia.com.do: texto leído 2896 letras -> https://eldia.com.do/abinader-aboga-por-la-libertad-del-pueblo-cubano/
-Cambiada de sección: Dominicanos en EE.UU. -> Internacionales: Abinader aboga por la libertad del pueblo cubano
-Revisión: corregida (ortografía en Paraguay/asistieron/preserva/canciller Ecuador-Perú; "Trinidad y Tobago" y nombres; "Escudo de 
-Fuente no confiable, se salta: ellibertador.hn
+[Dominicanos en EE.UU.] Homeland Security (.gov): texto leído 3823 letras -> https://www.dhs.gov/news/2026/12/28/worst-worst-ice-arrests-pedophiles-rapists-drug-traffickers-and-robbers-over
+Fuente oficial encontrada: Homeland Security (.gov) 
+Revisión: corregida (eliminé la frase de notas internas "Hmm, you didn't tell me the ages..." que estaba en el GANCHO; corregí "ci
 Fuente no confiable, se salta: legacy.com
 Fuente no confiable, se salta: canaldelsol.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: superregional.com
-[Dominicanos en EE.UU.] Infobae: texto leído 3599 letras -> https://www.infobae.com/republica-dominicana/2026/12/30/el-ministerio-de-relaciones-exteriores-recibe-a-18-dominicanos-que-regresaron-voluntariamente-desde-cuba/
-[Dominicanos en EE.UU.] Diario Libre: texto leído 3288 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/29/retorno-de-dominicanos-desde-cuba-tras-ataque-de-ee-uu-a-la-isla/3761639
-Cambiada de sección: Dominicanos en EE.UU. -> República Dominicana: El Ministerio de Relaciones Exteriores recibe a 18 dominicanos que regresaron voluntariamente desde Cuba
-Revisión: corregida (corregí la fecha del tuit de las fuentes no aplica; ajusté "ataque de EE. UU." no usado; quité "Parrado" como
-[Internacionales] Office of the Historian (.gov): texto leído 441 letras -> https://history.state.gov/historicaldocuments/frus1949v07p2/pg871
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1949, The Far East and Australasia, Volume VII, Part 2
-[Internacionales] Office of the Historian (.gov): texto leído 440 letras -> https://history.state.gov/historicaldocuments/frus1969-76v06/pg376
-No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1969–1976, Volume VI, Vietnam, January 1969–July 1970
-[Internacionales] Ventura County Resource Management Agency (.gov): texto leído 2068 letras -> https://rma.venturacounty.gov/programa-de-monitoreo-de-la-calidad-del-agua-oceanica-del-condado-de-ventura-aviso-de-aguas-pluviales-12-29-2026/
-Fuente oficial encontrada: Ventura County Resource Management Agency (.gov) 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Programa de Monitoreo de la Calidad del Agua Oceánica del Condado de Ventura: Aviso de Aguas Pluviales
+Fuente no confiable, se salta: naiz.eus
+Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: robbreportenespanol.com
+Fuente no confiable, se salta: ultimasnoticias.com.do
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: aviacionline.com
+Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: foodnewslatam.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: prensa-latina.cu
+Fuente no confiable, se salta: elperiodico.com.do
+[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/index.jsp/browse/GreenEggsAndHamInSpanish/TBQK2z701229
+No se pudo leer el artículo; no se publica para no salir corta: Green Eggs And Ham In Spanish
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+[Internacionales] ICETEX: texto leído 1527 letras -> https://web.icetex.gov.co/group/portal/~/control_panel/manage?p_p_id=com_liferay_sharing_web_portlet_SharingPortlet&p_p_lifecycle=0&p_p_state=pop_up&_com_liferay_sharing_web_portlet_SharingPortlet_mvcRenderCommandName=%2Fsharing%2Fshare&p_p_auth=6EgBRtgL
+Fuente oficial encontrada: ICETEX 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): créditos educativos, becas, fondos y noticias
+No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
+[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/content-123076191/
+No se pudo leer el artículo; no se publica para no salir corta: comprar criptomonedas Colombia – App Details
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: periodicocubano.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-[Famosos] El Nuevo Diario: texto leído 2631 letras -> https://elnuevodiario.com.do/alofoke-radio-show-alcanza-los-10-millones-de-suscriptores-en-youtube-y-obtiene-el-reconocimiento-diamond/
-Revisión: corregida (eliminé "importante" en la frase de logro, quité "Por llegar a" y ajusté el inicio; tradujé "reality show" y 
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: superregional.com
+Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
-Fuente no confiable, se salta: t.co
+Fuente no confiable, se salta: lakalle.bluradio.com
 Fuente no confiable, se salta: robbreportenespanol.com
-[Famosos] El Nacional — La voz de todos: texto leído 1783 letras -> https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/francis-nino-bachatero-vuelve-sorprender-version-ay-mami-exito-jey-one-simpaticos-tipicos_590008.html
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Francis El Niño Bachatero lleva a su estilo “Ay mami”, el éxito de Jey One y Los Simpáticos Típicos
+[Famosos] Noticias SIN: texto leído 1901 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/29/lil-naay-abre-2027-con-concierto-en-el-teo-cruz-2197640/
+Revisión: corregida (se quitó "tras agotar" y "se agotó"/"sold out" en lo que respecta a la función de noviembre porque la fuente 
 Fuente no confiable, se salta: evangelicodigital.com
-Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: 7dias.com.do
 Fuente no confiable, se salta: serperuano.com
 Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: laprensadecoahuila.com.mx
-Fuente no confiable, se salta: hoy.com.py
-Fuente no confiable, se salta: eldiariodetandil.com
-Fuente no confiable, se salta: trome.com
-Fuente no confiable, se salta: cronica.com.ar
-Fuente no confiable, se salta: fmdos.cl
+Fuente no confiable, se salta: telemundoamarillo.com
 Fuente no confiable, se salta: facebook.com
-[Famosos] Telemundo: texto leído 1996 letras -> https://www.telemundo.com/shows/al-rojo-vivo/famosos/video/pablo-lyle-sale-de-prision-pero-su-libertad-debera-esperar-el-actor-queda-bajo-custodia-de-ice-tmvo13259154
-Revisión: corregida (ajusté el titular y el gancho para que no afirmen más de lo que dice la fuente; quedó claro que el reporte no
-[Deportes] Lidom: texto leído 97 letras -> https://lidom.com/estadisticas/juego/876315?ins=previa&sec=boxscore
-No se pudo leer el artículo; no se publica para no salir corta: Estadísticas del juego Leones del Escogido vs Aguilas Cibaenas
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/871978/final/wrap
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Ponce 7, Carolina 3 Resultado Final (29/12/2026)
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/reds-prospects-vs-guardians-prospects/2027/03/08/868583/preview
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Reds Prospects vs. Guardians Prospects, lanzadores probables, alineaciones, y más
-[Deportes] MLB.com: texto leído 265 letras -> https://www.mlb.com/es/video/raul-brito-sella-la-victoria-x3623
-No se pudo leer el artículo; no se publica para no salir corta: Raul Brito sella la victoria
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/los-12-mejores-momentos-de-la-temporada-2026-de-ligas-menores
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Los 12 momentos más memorables del 2026 en Ligas Menores
-[Deportes] MLB.com: texto leído 7000 letras -> https://www.mlb.com/es/news/33-innings-8-horas-y-3-fogatas-la-increible-historia-del-juego-mas-largo-del-beisbol
-Rechazada por la revisión: 33 innings, 8 horas y 3 fogatas: la increíble historia del juego más largo del béisbol -> cifras que no aparecen en las fuentes: 740
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: noticias.perfil.com
+Fuente no confiable, se salta: anroca.com.ar
+Fuente no confiable, se salta: lasestrellas.tv
+Fuente no confiable, se salta: facebook.com
+[Famosos] El Universal: texto leído 2482 letras -> https://www.eluniversal.com.mx/espectaculos/fernando-colunga-pasea-en-crucero-junto-a-blanca-soto-la-senora-acero-disfrutan-de-un-viaje-familiar/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Fernando Colunga pasea en crucero con Blanca Soto, la "Señora Acero": disfrutan de un viaje familiar
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: tvazteca.com
+Fuente no confiable, se salta: es.hollywoodreporter.com
+[Famosos] El Nuevo Día: texto leído 7000 letras -> https://www.elnuevodia.com/entretenimiento/peliculas-series/notas/las-peliculas-que-fracasaron-en-taquilla-en-2026-y-que-aprendio-hollywood/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Las películas que fracasaron en taquilla en 2026 y qué aprendió Hollywood
+Fuente no confiable, se salta: mundiario.com
+Fuente no confiable, se salta: es.hollywoodreporter.com
+[Famosos] Diario AS: texto leído 4048 letras -> https://as.com/meristation/cine/sale-a-la-luz-la-ultima-foto-de-clint-eastwood-mi-padre-no-solo-me-pertenece-a-mi-pertenece-a-todo-el-mundo-f202612-n/
+[Famosos] EL PAÍS: texto leído 4101 letras -> https://elpais.com/gente/2026-12-29/francesca-hija-de-clint-eastwood-comparte-la-ultima-foto-que-le-hizo-a-su-padre-antes-de-morir-al-final-aun-le-brillaban-los-ojos.html
+[Famosos] La Vanguardia: texto leído 3205 letras -> https://www.lavanguardia.com/gente/20261229/11718706/hija-clint-eastwood-comparte-ultima-foto-tomo-actor-muerte-mi-papa-me-pertenece-mi.html
+Revisión: corregida (quité "Una semana después" sin cambiar la fecha; corregí "fue dirigida por Eastwood" no aplica; ajusté la atr
+[Deportes] MLB.com: texto leído 283 letras -> https://www.mlb.com/es/video/jefry-yan-sella-la-victoria
+No se pudo leer el artículo; no se publica para no salir corta: Jefry Yan sella la victoria
+[Deportes] MLB.com: texto leído 259 letras -> https://www.mlb.com/es/video/lmp-live-2-jaguares-vs-naranjeros-251853
+No se pudo leer el artículo; no se publica para no salir corta: LMP LIVE: Jaguares @ Naranjeros | 29/12/2026
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/mexicali-vs-jalisco/2026/12/29/850245
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday live updates: Mexicali at Jalisco game on 12/29/2026 free
+[Deportes] NBA.com: texto leído 1182 letras -> https://www.nba.com/news/blazers-damian-lillard-cleared-to-return
+[Deportes] La Nación: texto leído 0 letras -> sin enlace
+Revisión: corregida (se cambió "Damian Lillard ya tiene autorización" por lenguaje más natural; se ajustó "tiene muchas ganas" y s
+[Deportes] NBA.com: texto leído 932 letras -> https://www.nba.com/news/hornets-point-guard-coby-white-expected-to-miss-at-least-2-weeks-with-groin-strain
+Revisión: corregida (corregí "la semana pasada" sin cambios de fondo; quité frase de relleno "en plena racha del equipo" del ganch
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: revistamercado.do
@@ -101,15 +106,17 @@ Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: robertocavada.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: surtidoreslatam.com
-Fuente no confiable, se salta: ixbt.games
-Fuente no confiable, se salta: adn40.mx
-[Videojuegos] Hobbyconsolas: texto leído 3448 letras -> https://www.hobbyconsolas.com/videojuegos/sony-saca-pecho-con-los-grandes-juegos-ps5-2027-pero-se-topa-con-los-reproches-habituales-gracias-por-darnos-ultimo-ano-con-formato-fisico_7078856_0.html
-Revisión: corregida (se corrigió la afirmación de que los títulos de 2028 llegarán sin disco, que la fuente sitúa en 2027 o sin fe
-Instagram: 31 usadas en 24 horas, quedan 11; esta corrida sube hasta 3.
+[Videojuegos] Nintendo: texto leído 3313 letras -> https://www.nintendo.com/es-ar/store/products/snowman-boyfriend-he-melts-when-you-kiss-him-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Snowman Boyfriend: He Melts When You Kiss Him
+[Videojuegos] Nintendo: texto leído 2577 letras -> https://www.nintendo.com/es-pe/store/products/island-survive-simulator-craft-build-grow-explorers-edition-bundle-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Island Survive Simulator - Craft, Build, Grow: Explorer’s Edition Bundle
+[Videojuegos] Nintendo: texto leído 3194 letras -> https://www.nintendo.com/es-co/store/products/snowman-girlfriend-she-melts-when-you-kiss-her-switch/
+Fuente oficial encontrada: Nintendo 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Snowman Girlfriend: She Melts When You Kiss Her
+Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
 Marcadores: 20 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-17 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 10 · ya vistas: 99 · ya cubiertas: 30 · no confiables: 41 · opinión: 7 · con texto leído: 14 · sin texto: 9 · medios juntados: 1 · con fuente oficial: 5 · aprobadas por la revisión: 0 · corregidas por la revisión: 9 · rechazadas por la revisión: 1 · con video: 0 · con foto oficial: 4 · error IA: 0 · descartadas por la IA: 3 · no son noticia (sin IA): 1 · cambiadas de sección: 4 · largas: 9 · ocultas (cortas): 8
-Para Instagram (tendencia 6): Abinader agradece a Trump su apoyo a Latinoamérica y defiende la democracia en la región
-Para Instagram (tendencia 4): Pablo Lyle sale de prisión y queda bajo custodia de ICE
-Para Instagram (tendencia 3): JCE alcanza cinco millones de cédulas renovadas y advierte que no habrá prórroga
+11 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 148 · ya cubiertas: 41 · no confiables: 57 · opinión: 9 · con texto leído: 14 · sin texto: 7 · medios juntados: 3 · con fuente oficial: 6 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 6 · no son noticia (sin IA): 1 · cambiadas de sección: 0 · largas: 5 · ocultas (cortas): 6
