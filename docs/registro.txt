@@ -1,30 +1,28 @@
-Corrida: 2026-12-29 11:48 PM (hora RD)
+Corrida: 2026-12-30 12:48 AM (hora RD)
 No se pudo hacer la noticia de nota_combustibles: TypeError("unsupported operand type(s) for -: 'float' and 'NoneType'")
 Es opinión o editorial, se salta: Flujo de Actividad - Ministerio de la Vivienda, Hábitat y Edificaciones MIVHED-Organizaciones
 Es opinión o editorial, se salta: Link de Acceso y Registro al Portal 311 sobre Quejas, Reclmaciones, Sugerencias y Denuncias
+Es opinión o editorial, se salta: Portal de Transparencia de la Junta Central Electoral > Inicio > Compras y Contrataciones
 Es opinión o editorial, se salta: Tasa de Cambio en Factura
 Es opinión o editorial, se salta: Certificado del contribuyente en un software en la nube solo durante la certificación (CA5198)
 Es opinión o editorial, se salta: Nota de credito errónea
 Es opinión o editorial, se salta: Consulta técnica sobre anticipos pendientes y presentación anticipada del IR-2
-Es opinión o editorial, se salta: COMPRA TERRENO AL CEA
-Es opinión o editorial, se salta: Estatus de mi solicitud de Bono Vivienda de Bajo Costo
-[República Dominicana] Banco Central de la República Dominicana: texto leído 0 letras -> https://cdn.bancentral.gov.do/documents/estadisticas/sector-externo/documents/GL_ZF_Mensuales_Joyeria_54.xls?v=1797465600198
-No se pudo leer el artículo; no se publica para no salir corta: 54_GL_ZF_Mensuales_Joyería - Banco Central de la República Dominicana
-No se pudo bajar la página: TimeoutError('The read operation timed out')
-[Dominicanos en EE.UU.] tc.gob.do: texto leído 1810 letras -> https://tribunalconstitucional.gob.do/
-Fuente oficial encontrada: tc.gob.do 
-Error IA: ValueError('respuesta sin el formato esperado: Lo que tengo es la página de inicio del Tribunal Constitucional (tc.gob.do), y no contiene una noticia concreta: sólo lista títulos de expedientes y secciones del sitio. El único párrafo informativo d')
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'dat
+[República Dominicana] datos.gov.do: texto leído 6801 letras -> https://datos.gov.do/es/organization/activity/sistema-nacional-de-atencion-a-emergencias-y-seguridad-911?before=1784577019.209946
+Fuente oficial encontrada: datos.gov.do 
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Sistema Nacional de Atención a Emergencias y Seguridad 911
+[República Dominicana] De Último Minuto: texto leído 2953 letras -> https://deultimominuto.com/deportes/beisbol/ronny-simon-conecta-jonron-y-lidera-triunfo-de-las-estrellas-sobre-el-licey/
+[República Dominicana] Listín Diario: texto leído 3003 letras -> https://listindiario.com/el-deporte/beisbol/20261229/simon-lidera-ofensiva-estrellas-imponen-8-2-tigres-licey_935515.html
+Cambiada de sección: República Dominicana -> Deportes: Ronny Simon conecta jonrón y lidera triunfo de las Estrellas sobre el Licey
+Revisión: corregida (Se cambió "Round Robin" a "Serie Semifinal" en el texto principal y "de Round Robin" a "Serie Semifinal" en i
 No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 Es opinión o editorial, se salta: Buscar Proceso de Compra
-[Dominicanos en EE.UU.] Homeland Security (.gov): texto leído 3823 letras -> https://www.dhs.gov/news/2026/12/28/worst-worst-ice-arrests-pedophiles-rapists-drug-traffickers-and-robbers-over
-Fuente oficial encontrada: Homeland Security (.gov) 
-Revisión: corregida (eliminé la frase de notas internas "Hmm, you didn't tell me the ages..." que estaba en el GANCHO; corregí "ci
-Fuente no confiable, se salta: legacy.com
-Fuente no confiable, se salta: canaldelsol.com
+No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+Es opinión o editorial, se salta: Periodo Fiscal: 2026 10 2026 DD MM AAAA 2.3.1.1.01 25.500,00 No. Referencia: HMC-DAF-CD-2026-0040 SERVICIO NACIONAL DE SALU
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: superregional.com
 Fuente no confiable, se salta: naiz.eus
-Fuente no confiable, se salta: primicias.net
+Fuente no confiable, se salta: lapropuestadigital.com
 Fuente no confiable, se salta: robbreportenespanol.com
 Fuente no confiable, se salta: ultimasnoticias.com.do
 Fuente no confiable, se salta: remolacha.net
@@ -34,89 +32,115 @@ Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: prensa-latina.cu
-Fuente no confiable, se salta: elperiodico.com.do
-[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/index.jsp/browse/GreenEggsAndHamInSpanish/TBQK2z701229
-No se pudo leer el artículo; no se publica para no salir corta: Green Eggs And Ham In Spanish
-No se pudo bajar la página: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-[Internacionales] ICETEX: texto leído 1527 letras -> https://web.icetex.gov.co/group/portal/~/control_panel/manage?p_p_id=com_liferay_sharing_web_portlet_SharingPortlet&p_p_lifecycle=0&p_p_state=pop_up&_com_liferay_sharing_web_portlet_SharingPortlet_mvcRenderCommandName=%2Fsharing%2Fshare&p_p_auth=6EgBRtgL
-Fuente oficial encontrada: ICETEX 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): créditos educativos, becas, fondos y noticias
-No se pudo bajar la página: <HTTPError 404: 'NOT FOUND'>
-[Internacionales] Secretaría de Integración Social: texto leído 0 letras -> https://www.integracionsocial.gov.co/content-123076191/
-No se pudo leer el artículo; no se publica para no salir corta: comprar criptomonedas Colombia – App Details
+Fuente no confiable, se salta: ellibertador.hn
+Fuente no confiable, se salta: legacy.com
+Fuente no confiable, se salta: canaldelsol.com
+[Internacionales] Office of the Historian (.gov): texto leído 443 letras -> https://history.state.gov/historicaldocuments/frus1961-63v11/pgIV
+[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/index.jsp/libweb/Cuban%20Missile%20Crisis%20Worksheet%20Answer%20Key/TuybJl701151
+No se pudo leer el artículo; no se publica para no salir corta: Foreign Relations of the United States, 1961–1963, Volume XI, Cuban Missile Crisis and Aftermath
+[Internacionales] KDHE, KS (.gov): texto leído 0 letras -> https://kic.kdheks.gov/default.aspx/TtJoW3/706746/Como%20Es%20El%20Examen%20De%20La%20Tuberculosis.pdf
+No se pudo leer el artículo; no se publica para no salir corta: Como Es El Examen De La Tuberculosis
+[Internacionales] Gobierno del Estado de México: texto leído 184 letras -> https://pagosytramites.edomex.gob.mx/agua/
+No se pudo leer el artículo; no se publica para no salir corta: Pago de Agua del Estado de México
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: periodicocubano.com
+[Famosos] Noticias SIN: texto leído 0 letras -> sin enlace
+No se pudo leer el artículo; no se publica para no salir corta: Las figuras dominicanas que nos dejaron en 2026
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
 Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: superregional.com
-Fuente no confiable, se salta: remolacha.net
-Fuente no confiable, se salta: remolacha.net
+Fuente no confiable, se salta: elseis.do
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: t.co
 Fuente no confiable, se salta: lakalle.bluradio.com
 Fuente no confiable, se salta: robbreportenespanol.com
-[Famosos] Noticias SIN: texto leído 1901 letras -> https://noticiassin.com/vida-y-estilo/musica/2026/12/29/lil-naay-abre-2027-con-concierto-en-el-teo-cruz-2197640/
-Revisión: corregida (se quitó "tras agotar" y "se agotó"/"sold out" en lo que respecta a la función de noviembre porque la fuente 
 Fuente no confiable, se salta: evangelicodigital.com
 Fuente no confiable, se salta: 7dias.com.do
 Fuente no confiable, se salta: serperuano.com
 Fuente no confiable, se salta: canaldelsol.com
-Fuente no confiable, se salta: telemundoamarillo.com
+Fuente no confiable, se salta: emsavalles.com
+Fuente no confiable, se salta: teleantioquia.co
+Fuente no confiable, se salta: cdmxsecreta.com
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: monclova.com
+Fuente no confiable, se salta: infopoder.com
 Fuente no confiable, se salta: facebook.com
-Fuente no confiable, se salta: tvazteca.com
-Fuente no confiable, se salta: noticias.perfil.com
-Fuente no confiable, se salta: anroca.com.ar
-Fuente no confiable, se salta: lasestrellas.tv
-Fuente no confiable, se salta: facebook.com
-[Famosos] El Universal: texto leído 2482 letras -> https://www.eluniversal.com.mx/espectaculos/fernando-colunga-pasea-en-crucero-junto-a-blanca-soto-la-senora-acero-disfrutan-de-un-viaje-familiar/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Fernando Colunga pasea en crucero con Blanca Soto, la "Señora Acero": disfrutan de un viaje familiar
+Fuente no confiable, se salta: tvynovelas.com
 Fuente no confiable, se salta: debate.com.mx
 Fuente no confiable, se salta: tvazteca.com
 Fuente no confiable, se salta: es.hollywoodreporter.com
-[Famosos] El Nuevo Día: texto leído 7000 letras -> https://www.elnuevodia.com/entretenimiento/peliculas-series/notas/las-peliculas-que-fracasaron-en-taquilla-en-2026-y-que-aprendio-hollywood/
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Las películas que fracasaron en taquilla en 2026 y qué aprendió Hollywood
 Fuente no confiable, se salta: mundiario.com
 Fuente no confiable, se salta: es.hollywoodreporter.com
-[Famosos] Diario AS: texto leído 4048 letras -> https://as.com/meristation/cine/sale-a-la-luz-la-ultima-foto-de-clint-eastwood-mi-padre-no-solo-me-pertenece-a-mi-pertenece-a-todo-el-mundo-f202612-n/
-[Famosos] EL PAÍS: texto leído 4101 letras -> https://elpais.com/gente/2026-12-29/francesca-hija-de-clint-eastwood-comparte-la-ultima-foto-que-le-hizo-a-su-padre-antes-de-morir-al-final-aun-le-brillaban-los-ojos.html
-[Famosos] La Vanguardia: texto leído 3205 letras -> https://www.lavanguardia.com/gente/20261229/11718706/hija-clint-eastwood-comparte-ultima-foto-tomo-actor-muerte-mi-papa-me-pertenece-mi.html
-Revisión: corregida (quité "Una semana después" sin cambiar la fecha; corregí "fue dirigida por Eastwood" no aplica; ajusté la atr
-[Deportes] MLB.com: texto leído 283 letras -> https://www.mlb.com/es/video/jefry-yan-sella-la-victoria
-No se pudo leer el artículo; no se publica para no salir corta: Jefry Yan sella la victoria
-[Deportes] MLB.com: texto leído 259 letras -> https://www.mlb.com/es/video/lmp-live-2-jaguares-vs-naranjeros-251853
-No se pudo leer el artículo; no se publica para no salir corta: LMP LIVE: Jaguares @ Naranjeros | 29/12/2026
-[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/mexicali-vs-jalisco/2026/12/29/850245
-No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday live updates: Mexicali at Jalisco game on 12/29/2026 free
-[Deportes] NBA.com: texto leído 1182 letras -> https://www.nba.com/news/blazers-damian-lillard-cleared-to-return
-[Deportes] La Nación: texto leído 0 letras -> sin enlace
-Revisión: corregida (se cambió "Damian Lillard ya tiene autorización" por lenguaje más natural; se ajustó "tiene muchas ganas" y s
-[Deportes] NBA.com: texto leído 932 letras -> https://www.nba.com/news/hornets-point-guard-coby-white-expected-to-miss-at-least-2-weeks-with-groin-strain
-Revisión: corregida (corregí "la semana pasada" sin cambios de fondo; quité frase de relleno "en plena racha del equipo" del ganch
+Fuente no confiable, se salta: la100.cienradios.com
+Fuente no confiable, se salta: kinoafisha.info
+[Famosos] La Vanguardia: texto leído 7000 letras -> https://www.lavanguardia.com/cultura/20261229/11719070/diez-grandes-fiascos-cine-2026.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Los diez grandes fiascos del cine en 2026
+Fuente no confiable, se salta: noticiasargentinas.com
+Fuente no confiable, se salta: latingrammy.com
+Fuente no confiable, se salta: zocalo.com.mx
+Fuente no confiable, se salta: latingrammy.com
+Fuente no confiable, se salta: elfrente.com.co
+Fuente no confiable, se salta: chicmagazine.com.mx
+Fuente no confiable, se salta: planoinformativo.com
+Fuente no confiable, se salta: debate.com.mx
+Fuente no confiable, se salta: nuevodiarioweb.com.ar
+Fuente no confiable, se salta: zonacero.com
+[Famosos] HOLA: texto leído 3918 letras -> https://www.hola.com/us-es/celebrities/20261229943460/cristiano-ronaldo-georgina-rodriguez-hijos-junior-mateo-globe-soccer-2026/
+Revisión: corregida (se corrigió "Mateo tiene otro ídolo" a "prefiere a Mbappé" en el gancho según la fuente, se atribuyó "según e
+[Famosos] HOLA: texto leído 5728 letras -> https://www.hola.com/viajes/20261229943360/paz-padilla-refugio-cadiz-zahara-de-los-atunes/
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Paz Padilla y su refugio junto al mar: "En Cádiz recargo las pilas del humor y de las ganas de vivir"
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Famosos] People en Español: texto leído 0 letras -> https://peopleenespanol.com/karla-monroig-comparte-foto-nueva-pareja-12427295
+No se pudo leer el artículo; no se publica para no salir corta: Karla Monroig comparte su primera foto pública con su nueva pareja: “Rodeada de amor”
+[Famosos] Infobae: texto leído 3571 letras -> https://www.infobae.com/teleshow/2026/12/30/la-insolita-acusacion-que-recibio-tinelli-de-una-rescatista-por-su-perro-marcelo-la-va-a-denunciar-por-hostigamiento/
+Revisión: corregida (se corrigió "Tibet" a "Tíbet" en español, se cambió "Tibetan Mastiff" por "Tibetan Mastiff" sin cambio pero s
+[Deportes] Lidom: texto leído 1387 letras -> https://lidom.com/leones-del-escogido/escogido-apuesta-a-la-resiliencia-de-sus-jugadores-para-mantener-el-paso-ganador-105076.html
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Escogido apuesta a la resiliencia de sus jugadores para mantener el paso ganador
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/es/gameday/tigres-vs-estrellas/2026/12/29/876317
+No se pudo leer el artículo; no se publica para no salir corta: Actualizaciones en vivo de MLB Gameday: Juego de los Tigres contra los Estrellas el 29/12/2026 gratis
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/obregon-vs-mazatlan/2026/12/29/850392
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday live updates: Obregon at Mazatlan game on 12/29/2026 free
+[Deportes] MLB.com: texto leído 0 letras -> https://www.mlb.com/gameday/mexicali-vs-jalisco/2026/12/28/850240
+No se pudo leer el artículo; no se publica para no salir corta: MLB Gameday: Mexicali at Jalisco, Probable Pitchers, Lineups, and more
+[Deportes] NBA.com: texto leído 7000 letras -> https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_07_30PM.pdf
+La IA la descartó (no es noticia, rumor, opinión o publicidad): Injury Report: 12/29/26 07:30 PM
+[Deportes] Diario Libre: texto leído 3712 letras -> https://www.diariolibre.com/actualidad/nacional/2026/12/29/abajo-el-comunismo-cubanos-en-rd-exigen-libertad-pais/3761622
+Cambiada de sección: Deportes -> Internacionales: “¡Abajo el comunismo, patria y vida!”: cubanos en RD exigen libertad para su país
+Revisión: corregida (se corrigió "Luis Abinader" a "Abinader" en el texto del borrador sin cambio de cargo; se atribuyó a Padrón l
+Fuente no confiable, se salta: bnamericas.com
+Fuente no confiable, se salta: elperiodico.com.do
+Fuente no confiable, se salta: foodnewslatam.com
+No se pudo bajar la página: <HTTPError 403: 'Forbidden'>
+[Precios y combustibles] El Caribe: texto leído 0 letras -> https://www.elcaribe.com.do/panorama/internacionales/cuba-mantiene-su-rutina-y-la-estabilidad-precios-tras-ataque-aereo/
+[Precios y combustibles] Acento: texto leído 2846 letras -> https://acento.com.do/internacional/cuba-mantiene-su-rutina-y-estabilidad-de-precios-tras-ataque-aereo-de-estados-unidos-9815787.html
+Cambiada de sección: Precios y combustibles -> Internacionales: Cuba mantiene su rutina y la estabilidad precios tras ataque aéreo
+Revisión: corregida (quité "Estados Unidos se convirtió en 2026..." sin cambios; ajusté la atribución de "principal proveedor" y "
+Fuente no confiable, se salta: eljaya.com
+Fuente no confiable, se salta: surtidoreslatam.com
 Fuente no confiable, se salta: eljaya.com
 Fuente no confiable, se salta: foodnewslatam.com
 Fuente no confiable, se salta: revistamercado.do
 Fuente no confiable, se salta: fmgente.com.uy
 Fuente no confiable, se salta: foodnewslatam.com
-Fuente no confiable, se salta: bnamericas.com
-Fuente no confiable, se salta: elperiodico.com.do
-Fuente no confiable, se salta: foodnewslatam.com
-Fuente no confiable, se salta: robertocavada.com
-Fuente no confiable, se salta: eljaya.com
-Fuente no confiable, se salta: surtidoreslatam.com
-[Videojuegos] Nintendo: texto leído 3313 letras -> https://www.nintendo.com/es-ar/store/products/snowman-boyfriend-he-melts-when-you-kiss-him-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Snowman Boyfriend: He Melts When You Kiss Him
-[Videojuegos] Nintendo: texto leído 2577 letras -> https://www.nintendo.com/es-pe/store/products/island-survive-simulator-craft-build-grow-explorers-edition-bundle-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Island Survive Simulator - Craft, Build, Grow: Explorer’s Edition Bundle
-[Videojuegos] Nintendo: texto leído 3194 letras -> https://www.nintendo.com/es-co/store/products/snowman-girlfriend-she-melts-when-you-kiss-her-switch/
-Fuente oficial encontrada: Nintendo 
-La IA la descartó (no es noticia, rumor, opinión o publicidad): Snowman Girlfriend: She Melts When You Kiss Her
+[Videojuegos] Rockstar Games: texto leído 0 letras -> https://signin.rockstargames.com/tpa/np/login?cid=socialclub&lang=en-US
+No se pudo leer el artículo; no se publica para no salir corta: PlayStation Network - Rockstar Games
+Fuente no confiable, se salta: generacionxbox.com
+Fuente no confiable, se salta: softonic.com
+Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: es.gamegpu.com
+Fuente no confiable, se salta: es-us.noticias.yahoo.com
+[Videojuegos] IGN Latinoamérica: texto leído 143 letras -> https://latam.ign.com/grand-theft-auto-vi/115936/explorando-gta-6-a-pie
+No se pudo leer el artículo; no se publica para no salir corta: Galería: Explorando GTA 6 a pie
+Fuente no confiable, se salta: imdb.com
+Fuente no confiable, se salta: expansion.mx
+Fuente no confiable, se salta: broadwayworld.com
+Fuente no confiable, se salta: vidaextra.com
+[Videojuegos] Vandal: texto leído 0 letras -> https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/eventos-y-misiones-ocultas
+No se pudo leer el artículo; no se publica para no salir corta: GTA 6 - Los mejores eventos y misiones secretas: recompensas y cómo completarlos
 Instagram: de madrugada no se publica (solo de 7:00 a 23:00, hora RD).
-Marcadores: 20 juegos de LIDOM entre hace 3 días y dentro de 5
+Marcadores: 18 juegos de LIDOM entre hace 3 días y dentro de 5
 Fotos para subir a mano: 60 en aldiard.com/fotosjb88/
-11 noticias nuevas, 400 en total
-RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 148 · ya cubiertas: 41 · no confiables: 57 · opinión: 9 · con texto leído: 14 · sin texto: 7 · medios juntados: 3 · con fuente oficial: 6 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 1 · error IA: 1 · descartadas por la IA: 6 · no son noticia (sin IA): 1 · cambiadas de sección: 0 · largas: 5 · ocultas (cortas): 6
+16 noticias nuevas, 400 en total
+RESUMEN DE LA CORRIDA: tasa/combustibles (usamos datos propios): 11 · ya vistas: 160 · ya cubiertas: 43 · no confiables: 76 · opinión: 9 · con texto leído: 11 · sin texto: 13 · medios juntados: 2 · con fuente oficial: 1 · aprobadas por la revisión: 0 · corregidas por la revisión: 5 · rechazadas por la revisión: 0 · con video: 0 · con foto oficial: 0 · error IA: 0 · descartadas por la IA: 5 · no son noticia (sin IA): 1 · cambiadas de sección: 3 · largas: 5 · ocultas (cortas): 11
